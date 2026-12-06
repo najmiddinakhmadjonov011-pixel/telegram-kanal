@@ -16,7 +16,7 @@ for f in sorted((ROOT / "navbat").glob("*.json")):
             xatolar.append(f"{f.name}: vaqtda vaqt zonasi yo'q")
         vaqtlar.setdefault(p["vaqt"], []).append(f.name)
         t = p["tur"]
-        if t == "matn":
+        if t in ("matn", "tahrir"):
             if not 1 <= len(p["matn"]) <= 4096:
                 xatolar.append(f"{f.name}: matn uzunligi {len(p['matn'])} (max 4096)")
         elif t == "quiz":

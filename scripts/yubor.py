@@ -92,6 +92,11 @@ def yubor(post):
                 post["_yuborildi"] = i
                 raise
             time.sleep(3)
+    elif tur == "tahrir":
+        # Kanaldagi bot yuborgan xabarni tahrirlash
+        api("editMessageText", {"chat_id": CHAT_ID, "message_id": int(post["message_id"]),
+                                "text": post["matn"], "parse_mode": "HTML",
+                                "disable_web_page_preview": True})
     elif tur == "hujjat":
         api("sendDocument", {"chat_id": CHAT_ID, "caption": post.get("matn", ""),
                              "parse_mode": "HTML"}, files={"document": ROOT / post["fayl"]})
