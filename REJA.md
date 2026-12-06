@@ -11,7 +11,7 @@ Bu fayl har hafta kontent yaratadigan Claude uchun ko'rsatma.
 | 16:00 | Mini-dars; Chorshanba va Shanba — 👩‍🏫 o'qituvchilar uchun | Hafta yakuni + keyingi hafta mavzusi |
 | 20:00 | 10 ta quiz — 🔴 mustahkamlash testi (o'sha hafta mavzusi, oddiy test). SHANBA 20:00 — sertifikat uslubidagi 10 ta qiyin savol | Javoblar PDF (kalit + to'liq yechimlar) |
 
-Haftada 28 ta post, ulardan 13 tasi `quizlar` turida (har birida kamida 10 ta savol — jami 130+ savol). Bir haftaning barcha postlari bitta mavzu atrofida bo'ladi.
+Haftada 28 ta asosiy post + faollik uchun 3 ta qo'shimcha post: seshanba 16:01 va juma 16:01 — oddiy so'rovnoma (`"tur": "sorovnoma"`, mavzu yoki kanal haqida fikr so'rash), juma 19:59 — "do'stingizni taklif qiling" posti (qadalgan bepul qo'llanmani eslatib). Asosiy postlar: ulardan 13 tasi `quizlar` turida (har birida kamida 10 ta savol — jami 130+ savol). Bir haftaning barcha postlari bitta mavzu atrofida bo'ladi.
 
 ## Mavzular ketma-ketligi
 
