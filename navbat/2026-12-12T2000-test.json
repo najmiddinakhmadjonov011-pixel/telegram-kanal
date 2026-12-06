@@ -2,117 +2,117 @@
   "vaqt": "2026-12-12T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Molekula shakli, qutblilik va hisob\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🔴 <b>Sertifikat uslubidagi savollar: 10 ta</b>\nMavzu: haftaning barcha mavzulari — atom tuzilishi, bog‘lanish, modda miqdori\n\nBu savollar milliy sertifikat darajasida — shoshilmang, qog‘ozda hisoblang. Omad! 👇",
   "savollar": [
     {
-      "savol": "Qaysi molekula qutbsiz?",
+      "savol": "Element E²⁺ ionida 24 ta elektron bor, atomining massa soni 56. Yadrodagi neytronlar sonini toping.",
       "variantlar": [
-        "H₂O",
-        "NH₃",
-        "CO₂",
-        "HCl"
-      ],
-      "togri": 2,
-      "izoh": "CO₂ chiziqli (O=C=O): ikki qutbli bog‘ bir-birini muvozanatlaydi."
-    },
-    {
-      "savol": "Ammiak (NH₃) molekulasi qanday shaklga ega?",
-      "variantlar": [
-        "Yassi uchburchak",
-        "Uchburchakli piramida",
-        "Tetraedr",
-        "Chiziqli"
+        "26",
+        "30",
+        "32",
+        "28"
       ],
       "togri": 1,
-      "izoh": "N sp³ gibridlangan, bitta orbitalni bo‘linmagan juft egallagan — piramida."
+      "izoh": "Z = 24 + 2 = 26 (Fe). n = 56 − 26 = 30."
     },
     {
-      "savol": "Suv molekulasidagi H–O–H burchagi taxminan qancha?",
+      "savol": "Qaysi qatorda zarrachalar radiusi kamayib boradi?",
       "variantlar": [
-        "180°",
-        "120°",
-        "104,5°",
-        "90°"
+        "Mg²⁺, Na⁺, F⁻, O²⁻",
+        "O²⁻, F⁻, Na⁺, Mg²⁺",
+        "Na⁺, Mg²⁺, O²⁻, F⁻",
+        "F⁻, O²⁻, Mg²⁺, Na⁺"
       ],
-      "togri": 2,
-      "izoh": "Ikki bo‘linmagan juft bog‘larni siqadi: 109,5° o‘rniga ~104,5°."
+      "togri": 1,
+      "izoh": "Hammasida 10 ta e⁻. Yadro zaryadi ortgan sari (8→9→11→12) elektronlar kuchliroq tortiladi, radius kichrayadi."
     },
     {
-      "savol": "Qaysi molekula qutbli?",
+      "savol": "Bor ikki izotopdan iborat: ¹⁰B va ¹¹B, o‘rtacha atom massasi 10,8. 100 ta bor atomidan nechtasi ¹⁰B?",
       "variantlar": [
-        "CO₂",
-        "CH₄",
-        "BF₃",
-        "SO₂"
+        "80",
+        "50",
+        "10",
+        "20"
       ],
       "togri": 3,
-      "izoh": "SO₂ burchakli shaklda, dipollar muvozanatlashmaydi. Qolganlari simmetrik va qutbsiz."
+      "izoh": "10x + 11(1 − x) = 10,8 → x = 0,2. 100 ta atomdan 20 tasi ¹⁰B."
     },
     {
-      "savol": "Fotosintezda 6 mol CO₂ dan necha mol glyukoza hosil bo‘ladi?",
+      "savol": "Fosfor (Z = 15) atomida asosiy va qo‘zg‘algan holatda nechtadan toq elektron bo‘ladi?",
       "variantlar": [
-        "1 mol",
-        "6 mol",
-        "2 mol",
-        "3 mol"
+        "3 va 5",
+        "1 va 3",
+        "3 va 3",
+        "5 va 5"
       ],
       "togri": 0,
-      "izoh": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. 6 mol CO₂ → 1 mol glyukoza."
+      "izoh": "Asosiy: 3s² 3p³ — 3 ta. Qo‘zg‘algan: 3s¹ 3p³ 3d¹ — 5 ta (shuning uchun PCl₅ hosil bo‘ladi)."
     },
     {
-      "savol": "180 g glyukoza hosil bo‘lganda n.sh. da necha litr O₂ ajraladi?",
+      "savol": "Qaysi molekulada barcha atomlar bir tekislikda yotadi?",
       "variantlar": [
+        "NH₃",
+        "CH₄",
+        "C₂H₄",
+        "C₂H₆"
+      ],
+      "togri": 2,
+      "izoh": "Etilenda C atomlari sp², barcha 6 atom bir tekislikda. NH₃ — piramida, CH₄ va C₂H₆ — tetraedrik."
+    },
+    {
+      "savol": "1,204·10²³ ta molekula tutgan gaz normal sharoitda qancha hajm egallaydi?",
+      "variantlar": [
+        "2,24 l",
+        "4,48 l",
         "22,4 l",
-        "134,4 l",
-        "67,2 l",
-        "6 l"
+        "11,2 l"
       ],
       "togri": 1,
-      "izoh": "180 g = 1 mol glyukoza → 6 mol O₂. V = 6 · 22,4 = 134,4 l."
+      "izoh": "n = 1,204·10²³ / 6,02·10²³ = 0,2 mol. V = 0,2 · 22,4 = 4,48 l."
     },
     {
-      "savol": "Qaysi molekulaning dipol momenti nolga teng?",
+      "savol": "3,4 g ammiak (NH₃) tarkibidagi elektronlar sonini toping.",
       "variantlar": [
-        "H₂S",
-        "PCl₃",
-        "BeCl₂",
+        "6,02·10²³",
+        "1,204·10²³",
+        "2,408·10²⁴",
+        "1,204·10²⁴"
+      ],
+      "togri": 3,
+      "izoh": "n = 3,4 / 17 = 0,2 mol. Bir NH₃ da 7 + 3 = 10 e⁻ → 2 mol e⁻ = 1,204·10²⁴."
+    },
+    {
+      "savol": "X₂O₅ oksidida kislorodning massa ulushi 56,34%. X elementni aniqlang.",
+      "variantlar": [
+        "Azot",
+        "Mishyak",
+        "Fosfor",
+        "Vanadiy"
+      ],
+      "togri": 2,
+      "izoh": "80 / (2M + 80) = 0,5634 → 2M + 80 = 142 → M = 31 — fosfor (P₂O₅)."
+    },
+    {
+      "savol": "Qaysi zarrachada donor-akseptor mexanizmi bo‘yicha hosil bo‘lgan bog‘ bor?",
+      "variantlar": [
+        "H₃O⁺",
+        "H₂O",
+        "CH₄",
         "NH₃"
       ],
-      "togri": 2,
-      "izoh": "BeCl₂ chiziqli (Cl–Be–Cl), ikki dipol bir-birini yo‘qqa chiqaradi."
+      "togri": 0,
+      "izoh": "H₂O dagi kislorodning bo‘linmagan jufti H⁺ ga beriladi: H₂O + H⁺ → H₃O⁺."
     },
     {
-      "savol": "Metan (CH₄) molekulasi qanday shaklga ega?",
+      "savol": "CO va N₂ dan iborat ixtiyoriy aralashmaning vodorodga nisbatan zichligi qancha?",
       "variantlar": [
-        "Kvadrat",
-        "Chiziqli",
-        "Piramida",
-        "Tetraedr"
+        "28",
+        "7",
+        "Tarkibiga bog‘liq",
+        "14"
       ],
       "togri": 3,
-      "izoh": "C sp³ gibridlangan, 4 ta H tetraedr uchlarida, burchak 109°28′."
-    },
-    {
-      "savol": "SO₂ da oltingugurtning oksidlanish darajasi qancha?",
-      "variantlar": [
-        "+2",
-        "+4",
-        "+6",
-        "−2"
-      ],
-      "togri": 1,
-      "izoh": "x + 2·(−2) = 0 → x = +4."
-    },
-    {
-      "savol": "Qaysi gaz suvda eng yaxshi eriydi?",
-      "variantlar": [
-        "NH₃",
-        "N₂",
-        "O₂",
-        "H₂"
-      ],
-      "togri": 0,
-      "izoh": "Ammiak suv bilan vodorod bog‘lar hosil qiladi: 1 hajm suvda ~700 hajm NH₃ eriydi."
+      "izoh": "M(CO) = M(N₂) = 28, shuning uchun har qanday aralashmada M = 28. D(H₂) = 28 / 2 = 14."
     }
   ]
 }

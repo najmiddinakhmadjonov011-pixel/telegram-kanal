@@ -9,7 +9,7 @@ Bu fayl har hafta kontent yaratadigan Claude uchun ko'rsatma.
 | 08:00 | Kimyo yangiligi (Dush, Chor, Jum, Shan) yoki kun fakti (Sesh, Pay) | Haftalik PDF test — milliy sertifikat formatida |
 | 12:00 | 10 ta quiz — 🟢 7–9-sinf                             | 10 ta quiz — 🟢 7–9-sinf             |
 | 16:00 | Mini-dars; Chorshanba va Shanba — 👩‍🏫 o'qituvchilar uchun | Hafta yakuni + keyingi hafta mavzusi |
-| 20:00 | 10 ta quiz — 🔴 mustahkamlash testi (o'sha hafta mavzusi, oddiy test) | Javoblar PDF (kalit + to'liq yechimlar) |
+| 20:00 | 10 ta quiz — 🔴 mustahkamlash testi (o'sha hafta mavzusi, oddiy test). SHANBA 20:00 — sertifikat uslubidagi 10 ta qiyin savol | Javoblar PDF (kalit + to'liq yechimlar) |
 
 Haftada 28 ta post, ulardan 13 tasi `quizlar` turida (har birida kamida 10 ta savol — jami 130+ savol). Bir haftaning barcha postlari bitta mavzu atrofida bo'ladi.
 
