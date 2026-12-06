@@ -92,6 +92,12 @@ def yubor(post):
                 post["_yuborildi"] = i
                 raise
             time.sleep(3)
+    elif tur == "sorovnoma":
+        # Oddiy (viktorina emas) so'rovnoma
+        api("sendPoll", {"chat_id": CHAT_ID, "question": post["savol"],
+                         "options": [{"text": v} for v in post["variantlar"]],
+                         "is_anonymous": True,
+                         "allows_multiple_answers": bool(post.get("kop_javob", False))})
     elif tur == "tahrir":
         # Kanaldagi bot yuborgan xabarni tahrirlash
         api("editMessageText", {"chat_id": CHAT_ID, "message_id": int(post["message_id"]),

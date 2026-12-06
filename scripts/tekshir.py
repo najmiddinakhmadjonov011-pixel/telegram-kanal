@@ -31,6 +31,11 @@ for f in sorted((ROOT / "navbat").glob("*.json")):
                 xatolar.append(f"{f.name}: togri indeks noto'g'ri")
             if len(p.get("izoh", "")) > 200:
                 xatolar.append(f"{f.name}: izoh {len(p['izoh'])} belgi (max 200)")
+        elif t == "sorovnoma":
+            if len(p["savol"]) > 300:
+                xatolar.append(f"{f.name}: savol {len(p['savol'])} belgi (max 300)")
+            if not 2 <= len(p["variantlar"]) <= 10 or any(not 1 <= len(o) <= 100 for o in p["variantlar"]):
+                xatolar.append(f"{f.name}: variantlar noto'g'ri")
         elif t == "quizlar":
             qs = p["savollar"]
             if len(qs) < 10:
