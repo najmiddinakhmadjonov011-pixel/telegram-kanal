@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-06T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Kimyoviy formula va tenglamalar\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "2H₂O yozuvida jami nechta vodorod atomi bor?",
+      "variantlar": [
+        "2",
+        "4",
+        "6",
+        "3"
+      ],
+      "togri": 1,
+      "izoh": "2 ta molekula × 2 ta H = 4 ta vodorod atomi."
+    },
+    {
+      "savol": "Fe₂O₃ ning nisbiy molekulyar massasini toping. (Ar: Fe = 56, O = 16)",
+      "variantlar": [
+        "160",
+        "72",
+        "232",
+        "88"
+      ],
+      "togri": 0,
+      "izoh": "Mr = 2·56 + 3·16 = 112 + 48 = 160."
+    },
+    {
+      "savol": "CO₂ da uglerodning massa ulushi taxminan qancha?",
+      "variantlar": [
+        "12%",
+        "72,7%",
+        "27,3%",
+        "50%"
+      ],
+      "togri": 2,
+      "izoh": "ω(C) = 12 / 44 = 0,273, ya’ni 27,3%."
+    },
+    {
+      "savol": "Qaysi tenglama to‘g‘ri tenglashtirilgan?",
+      "variantlar": [
+        "H₂ + O₂ → H₂O",
+        "2H₂ + 2O₂ → 2H₂O",
+        "H₂ + 2O₂ → H₂O",
+        "2H₂ + O₂ → 2H₂O"
+      ],
+      "togri": 3,
+      "izoh": "Chapda 4 H va 2 O, o‘ngda ham 4 H va 2 O."
+    },
+    {
+      "savol": "4Al + 3O₂ → 2Al₂O₃ tenglamasidagi koeffitsientlar yig‘indisi nechaga teng?",
+      "variantlar": [
+        "7",
+        "9",
+        "8",
+        "10"
+      ],
+      "togri": 1,
+      "izoh": "4 + 3 + 2 = 9."
+    },
+    {
+      "savol": "Kalsiy gidroksid Ca(OH)₂ tarkibida jami nechta atom bor?",
+      "variantlar": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "togri": 2,
+      "izoh": "1 ta Ca + 2 ta O + 2 ta H = 5 ta atom."
+    },
+    {
+      "savol": "Suvda kislorodning massa ulushi qancha?",
+      "variantlar": [
+        "11,1%",
+        "50%",
+        "66,7%",
+        "88,9%"
+      ],
+      "togri": 3,
+      "izoh": "ω(O) = 16 / 18 = 0,889, ya’ni 88,9%."
+    },
+    {
+      "savol": "Qaysi moddaning nisbiy molekulyar massasi eng katta?",
+      "variantlar": [
+        "CO₂",
+        "H₂SO₄",
+        "NaCl",
+        "HNO₃"
+      ],
+      "togri": 1,
+      "izoh": "CO₂ — 44, H₂SO₄ — 98, NaCl — 58,5, HNO₃ — 63."
+    },
+    {
+      "savol": "Cu + O₂ → CuO tenglamasi tenglashtirilganda CuO oldiga qanday koeffitsient qo‘yiladi?",
+      "variantlar": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "togri": 0,
+      "izoh": "2Cu + O₂ → 2CuO: ikki tomonda 2 tadan Cu va O."
+    },
+    {
+      "savol": "Moddada magniy va kislorod massalari nisbati 3 : 2 ga teng. Uning formulasi qanday?",
+      "variantlar": [
+        "MgO₂",
+        "Mg₂O",
+        "MgO",
+        "Mg₃O₂"
+      ],
+      "togri": 2,
+      "izoh": "MgO: 24 : 16 = 3 : 2. Mg₂O da 48 : 16, MgO₂ da 24 : 32 bo‘lardi."
+    }
+  ]
+}

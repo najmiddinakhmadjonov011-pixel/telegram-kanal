@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-06T10:10:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Kimyoga kirish — moddalar va hodisalar\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Qaysi hodisa kimyoviy hodisa hisoblanadi?",
+      "variantlar": [
+        "Muzning erishi",
+        "Temirning zanglashi",
+        "Shishaning sinishi",
+        "Suvning bug‘lanishi"
+      ],
+      "togri": 1,
+      "izoh": "Zanglashda yangi modda (temir oksidi) hosil bo‘ladi. Qolganlarida modda o‘zgarmaydi — bu fizik hodisalar."
+    },
+    {
+      "savol": "Qaysi modda oddiy modda?",
+      "variantlar": [
+        "Suv",
+        "Osh tuzi",
+        "Kislorod (O₂)",
+        "Karbonat angidrid"
+      ],
+      "togri": 2,
+      "izoh": "Oddiy modda bitta element atomlaridan tuziladi: O₂ faqat kisloroddan iborat."
+    },
+    {
+      "savol": "Qaysi modda murakkab modda?",
+      "variantlar": [
+        "Temir",
+        "Azot",
+        "Mis",
+        "Suv"
+      ],
+      "togri": 3,
+      "izoh": "Suv (H₂O) ikki xil element — vodorod va kisloroddan tuzilgan."
+    },
+    {
+      "savol": "«O» belgisi qaysi elementga tegishli?",
+      "variantlar": [
+        "Kislorod",
+        "Oltin",
+        "Osmiy",
+        "Oltingugurt"
+      ],
+      "togri": 0,
+      "izoh": "O — kislorod. Oltin — Au, osmiy — Os, oltingugurt — S."
+    },
+    {
+      "savol": "Qaysi hodisa fizik hodisa?",
+      "variantlar": [
+        "Qog‘ozning yonishi",
+        "Sutning achishi",
+        "Suvning muzlashi",
+        "Ovqatning buzilishi"
+      ],
+      "togri": 2,
+      "izoh": "Muzlashda suv faqat holatini o‘zgartiradi, yangi modda hosil bo‘lmaydi."
+    },
+    {
+      "savol": "Qaysi aralashmani filtrlash orqali ajratish mumkin?",
+      "variantlar": [
+        "Suv va qum",
+        "Suv va shakar",
+        "Suv va tuz",
+        "Suv va spirt"
+      ],
+      "togri": 0,
+      "izoh": "Qum suvda erimaydi va filtrda qoladi. Shakar, tuz va spirt suvda eriydi."
+    },
+    {
+      "savol": "Kimyoviy elementlar davriy jadvalini kim yaratgan?",
+      "variantlar": [
+        "Lomonosov",
+        "Mendeleyev",
+        "Dalton",
+        "Lavuaze"
+      ],
+      "togri": 1,
+      "izoh": "Dmitriy Mendeleyev 1869-yilda davriy qonunni kashf etib, jadvalni tuzgan."
+    },
+    {
+      "savol": "Sulfat kislota (H₂SO₄) molekulasida jami nechta atom bor?",
+      "variantlar": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "togri": 2,
+      "izoh": "2 ta H + 1 ta S + 4 ta O = 7 ta atom."
+    },
+    {
+      "savol": "Qaysi belgi kimyoviy reaksiya sodir bo‘layotganini ko‘rsatadi?",
+      "variantlar": [
+        "Moddaning maydalanishi",
+        "Rang o‘zgarishi va gaz ajralishi",
+        "Shaklning o‘zgarishi",
+        "Erish"
+      ],
+      "togri": 1,
+      "izoh": "Rang o‘zgarishi, gaz, cho‘kma, issiqlik yoki yorug‘lik ajralishi — reaksiya belgilari."
+    },
+    {
+      "savol": "Moddalar massasining saqlanish qonunini kimlar kashf etgan?",
+      "variantlar": [
+        "Mendeleyev",
+        "Avogadro",
+        "Lomonosov va Lavuaze",
+        "Nils Bor"
+      ],
+      "togri": 2,
+      "izoh": "Reaksiyaga kirgan moddalar massasi hosil bo‘lgan moddalar massasiga teng."
+    }
+  ]
+}
