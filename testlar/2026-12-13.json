@@ -1,27 +1,440 @@
 {
-  "raqam": 1,
-  "sana": "13-dekabr 2026",
-  "mavzu": "Atom tuzilishi, kimyoviy bog‘lanish, modda miqdori",
-  "savollar": [
-    {"savol": "Atom yadrosining zaryadini nima belgilaydi?", "variantlar": ["neytronlar soni", "protonlar soni", "elektronlar soni", "massa soni"], "togri": 1},
-    {"savol": "²⁷Al atomida nechta neytron bor? (Z = 13)", "variantlar": ["13", "27", "14", "40"], "togri": 2},
-    {"savol": "Mg²⁺ ionida nechta elektron bor? (Z = 12)", "variantlar": ["12", "10", "14", "2"], "togri": 1},
-    {"savol": "Bitta elektron qavatdagi eng ko‘p elektronlar soni qaysi formula bilan topiladi?", "variantlar": ["2n", "n²", "2n²", "n + 2"], "togri": 2},
-    {"savol": "Kaliy (Z = 19) atomida elektronlar qavatlar bo‘yicha qanday taqsimlangan?", "variantlar": ["2, 8, 9", "2, 8, 8, 1", "2, 9, 8", "2, 8, 7, 2"], "togri": 1},
-    {"savol": "Qaysi metall xona haroratida (25 °C) suyuq holatda bo‘ladi?", "variantlar": ["Ga", "Hg", "Na", "Cs"], "togri": 1},
-    {"savol": "Qaysi modda uglerodning allotropik shakli emas?", "variantlar": ["olmos", "grafit", "fulleren", "ozon"], "togri": 3},
-    {"savol": "Olmosda uglerod atomlari qanday gibridlangan?", "variantlar": ["sp", "sp²", "sp³", "sp³d"], "togri": 2},
-    {"savol": "Quruq havoda azotning hajmiy ulushi taxminan qancha?", "variantlar": ["21%", "78%", "50%", "1%"], "togri": 1},
-    {"savol": "HCl molekulasida qanday kimyoviy bog‘ bor?", "variantlar": ["ion", "kovalent qutbsiz", "kovalent qutbli", "metall"], "togri": 2},
-    {"savol": "Qaysi modda ion bog‘li?", "variantlar": ["Cl₂", "H₂O", "KCl", "CH₄"], "togri": 2},
-    {"savol": "Qaysi moddada metall bog‘ mavjud?", "variantlar": ["Cu", "NaCl", "O₂", "HF"], "togri": 0},
-    {"savol": "2 mol suvning (H₂O) massasi qancha?", "variantlar": ["18 g", "36 g", "20 g", "9 g"], "togri": 1},
-    {"savol": "8 g kislorod (O₂) necha mol bo‘ladi?", "variantlar": ["0,25 mol", "0,5 mol", "4 mol", "2 mol"], "togri": 0},
-    {"savol": "1 mol moddada nechta struktur zarracha bo‘ladi?", "variantlar": ["6,02·10²³", "3,01·10²³", "6,02·10²²", "22,4"], "togri": 0},
-    {"savol": "0,5 mol CO₂ da nechta molekula bor?", "variantlar": ["3,01·10²³", "6,02·10²³", "1,2·10²⁴", "22,4"], "togri": 0},
-    {"savol": "Qaysi molekula qutbsiz?", "variantlar": ["NH₃", "H₂O", "CH₄", "HF"], "togri": 2},
-    {"savol": "NH₃ molekulasida azot atomi qanday gibridlangan?", "variantlar": ["sp", "sp²", "sp³", "sp³d²"], "togri": 2},
-    {"savol": "Bir elementning izotoplari bir-biridan nima bilan farq qiladi?", "variantlar": ["protonlar soni", "neytronlar soni", "elektronlar soni", "tartib raqami"], "togri": 1},
-    {"savol": "Temir (Z = 26) atomining 3d qavatchasida nechta elektron bor?", "variantlar": ["6", "8", "2", "5"], "togri": 0}
-  ]
+ "raqam": 1,
+ "sana": "13-dekabr 2026",
+ "mavzu": "Atom tuzilishi, kimyoviy bog‘lanish, modda miqdori",
+ "yopiq": [
+  {
+   "savol": "Atom yadrosining zaryadini nima belgilaydi?",
+   "variantlar": [
+    "neytronlar soni",
+    "protonlar soni",
+    "elektronlar soni",
+    "massa soni"
+   ],
+   "togri": 1
+  },
+  {
+   "savol": "²⁷Al atomida nechta neytron bor? (Z = 13)",
+   "variantlar": [
+    "13",
+    "27",
+    "14",
+    "40"
+   ],
+   "togri": 2,
+   "izoh": "n = 27 − 13 = 14"
+  },
+  {
+   "savol": "Mg²⁺ ionida nechta elektron bor? (Z = 12)",
+   "variantlar": [
+    "12",
+    "10",
+    "14",
+    "2"
+   ],
+   "togri": 1,
+   "izoh": "Mg²⁺: 12 − 2 = 10 e⁻"
+  },
+  {
+   "savol": "Bitta elektron qavatdagi eng ko‘p elektronlar soni qaysi formula bilan topiladi?",
+   "variantlar": [
+    "2n",
+    "n²",
+    "2n²",
+    "n + 2"
+   ],
+   "togri": 2
+  },
+  {
+   "savol": "Kaliy (Z = 19) atomida elektronlar qavatlar bo‘yicha qanday taqsimlangan?",
+   "variantlar": [
+    "2, 8, 9",
+    "2, 8, 8, 1",
+    "2, 9, 8",
+    "2, 8, 7, 2"
+   ],
+   "togri": 1
+  },
+  {
+   "savol": "Qaysi metall xona haroratida (25 °C) suyuq holatda bo‘ladi?",
+   "variantlar": [
+    "Ga",
+    "Hg",
+    "Na",
+    "Cs"
+   ],
+   "togri": 1
+  },
+  {
+   "savol": "Qaysi modda uglerodning allotropik shakli emas?",
+   "variantlar": [
+    "olmos",
+    "grafit",
+    "fulleren",
+    "ozon"
+   ],
+   "togri": 3,
+   "izoh": "Ozon (O₃) — kislorod allotropi"
+  },
+  {
+   "savol": "Olmosda uglerod atomlari qanday gibridlangan?",
+   "variantlar": [
+    "sp",
+    "sp²",
+    "sp³",
+    "sp³d"
+   ],
+   "togri": 2
+  },
+  {
+   "savol": "Quruq havoda azotning hajmiy ulushi taxminan qancha?",
+   "variantlar": [
+    "21%",
+    "78%",
+    "50%",
+    "1%"
+   ],
+   "togri": 1
+  },
+  {
+   "savol": "HCl molekulasida qanday kimyoviy bog‘ bor?",
+   "variantlar": [
+    "ion",
+    "kovalent qutbsiz",
+    "kovalent qutbli",
+    "metall"
+   ],
+   "togri": 2
+  },
+  {
+   "savol": "Qaysi modda ion bog‘li?",
+   "variantlar": [
+    "Cl₂",
+    "H₂O",
+    "KCl",
+    "CH₄"
+   ],
+   "togri": 2
+  },
+  {
+   "savol": "Qaysi moddada metall bog‘ mavjud?",
+   "variantlar": [
+    "Cu",
+    "NaCl",
+    "O₂",
+    "HF"
+   ],
+   "togri": 0
+  },
+  {
+   "savol": "2 mol suvning (H₂O) massasi qancha?",
+   "variantlar": [
+    "18 g",
+    "36 g",
+    "20 g",
+    "9 g"
+   ],
+   "togri": 1
+  },
+  {
+   "savol": "8 g kislorod (O₂) necha mol bo‘ladi?",
+   "variantlar": [
+    "0,25 mol",
+    "0,5 mol",
+    "4 mol",
+    "2 mol"
+   ],
+   "togri": 0,
+   "izoh": "n = 8 / 32 = 0,25 mol"
+  },
+  {
+   "savol": "1 mol moddada nechta struktur zarracha bo‘ladi?",
+   "variantlar": [
+    "6,02·10²³",
+    "3,01·10²³",
+    "6,02·10²²",
+    "22,4"
+   ],
+   "togri": 0
+  },
+  {
+   "savol": "0,5 mol CO₂ da nechta molekula bor?",
+   "variantlar": [
+    "3,01·10²³",
+    "6,02·10²³",
+    "1,2·10²⁴",
+    "22,4"
+   ],
+   "togri": 0,
+   "izoh": "N = 0,5 · 6,02·10²³ = 3,01·10²³"
+  },
+  {
+   "savol": "Qaysi molekula qutbsiz?",
+   "variantlar": [
+    "NH₃",
+    "H₂O",
+    "CH₄",
+    "HF"
+   ],
+   "togri": 2,
+   "izoh": "CH₄ simmetrik tetraedr, dipollar muvozanatlashadi"
+  },
+  {
+   "savol": "NH₃ molekulasida azot atomi qanday gibridlangan?",
+   "variantlar": [
+    "sp",
+    "sp²",
+    "sp³",
+    "sp³d²"
+   ],
+   "togri": 2
+  },
+  {
+   "savol": "Bir elementning izotoplari bir-biridan nima bilan farq qiladi?",
+   "variantlar": [
+    "protonlar soni",
+    "neytronlar soni",
+    "elektronlar soni",
+    "tartib raqami"
+   ],
+   "togri": 1
+  },
+  {
+   "savol": "Temir (Z = 26) atomining 3d qavatchasida nechta elektron bor?",
+   "variantlar": [
+    "6",
+    "8",
+    "2",
+    "5"
+   ],
+   "togri": 0,
+   "izoh": "Fe: [Ar] 3d⁶ 4s²"
+  },
+  {
+   "savol": "Qaysi qatorda elementlarning elektromanfiyligi ortib boradi?",
+   "variantlar": [
+    "F, O, N",
+    "N, O, F",
+    "O, F, N",
+    "F, N, O"
+   ],
+   "togri": 1,
+   "izoh": "Davr bo‘yicha chapdan o‘ngga elektromanfiylik ortadi: N < O < F."
+  },
+  {
+   "savol": "Qaysi qatorda atom radiusi ortib boradi?",
+   "variantlar": [
+    "Li, Na, K",
+    "K, Na, Li",
+    "Na, Li, K",
+    "Li, K, Na"
+   ],
+   "togri": 0,
+   "izoh": "Guruh bo‘yicha yuqoridan pastga qavatlar soni, demak radius ortadi."
+  },
+  {
+   "savol": "Marganes (Mn, Z = 25) atomida nechta toq (juftlashmagan) elektron bor?",
+   "variantlar": [
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "togri": 2,
+   "izoh": "Mn: [Ar] 3d⁵ 4s² — beshta d-orbitalda bittadan elektron."
+  },
+  {
+   "savol": "S²⁻ ionining elektron konfiguratsiyasi qaysi atomnikiga o‘xshaydi?",
+   "variantlar": [
+    "Ne",
+    "Cl",
+    "K",
+    "Ar"
+   ],
+   "togri": 3,
+   "izoh": "S²⁻: 16 + 2 = 18 e⁻ — argon bilan izoelektron."
+  },
+  {
+   "savol": "C₂H₆ → C₂H₄ → C₂H₂ qatorida uglerod–uglerod bog‘ining uzunligi qanday o‘zgaradi?",
+   "variantlar": [
+    "Ortadi",
+    "Kamayadi",
+    "O‘zgarmaydi",
+    "Avval ortib, keyin kamayadi"
+   ],
+   "togri": 1,
+   "izoh": "Bog‘ karraligi ortgan sari (C–C, C=C, C≡C) bog‘ qisqaradi."
+  },
+  {
+   "savol": "Etilen (C₂H₄) molekulasida nechta σ-bog‘ bor?",
+   "variantlar": [
+    "6",
+    "4",
+    "3",
+    "5"
+   ],
+   "togri": 3,
+   "izoh": "4 ta C–H va 1 ta C–C σ-bog‘ = 5 ta; qo‘sh bog‘dagi ikkinchisi π-bog‘."
+  },
+  {
+   "savol": "Vodorod peroksidda (H₂O₂) kislorodning oksidlanish darajasi qancha?",
+   "variantlar": [
+    "−1",
+    "−2",
+    "0",
+    "+1"
+   ],
+   "togri": 0,
+   "izoh": "2·(+1) + 2x = 0 → x = −1."
+  },
+  {
+   "savol": "Qaysi moddaning kristall panjarasi molekulyar?",
+   "variantlar": [
+    "NaCl",
+    "Olmos",
+    "Fe",
+    "I₂ (yod)"
+   ],
+   "togri": 3,
+   "izoh": "Yod panjarasining tugunlarida I₂ molekulalari turadi. NaCl — ion, olmos — atom, Fe — metall."
+  },
+  {
+   "savol": "Normal sharoitda 5,6 l gazning massasi 7 g. Bu qaysi gaz?",
+   "variantlar": [
+    "O₂",
+    "N₂",
+    "CO₂",
+    "H₂S"
+   ],
+   "togri": 1,
+   "izoh": "n = 5,6 / 22,4 = 0,25 mol; M = 7 / 0,25 = 28 g/mol — N₂."
+  },
+  {
+   "savol": "Oltingugurt oksidi tarkibida massa jihatdan 40% S va 60% O bor. Oksid formulasi qaysi?",
+   "variantlar": [
+    "SO₂",
+    "SO₃",
+    "SO",
+    "S₂O₃"
+   ],
+   "togri": 1,
+   "izoh": "S : O = 40/32 : 60/16 = 1,25 : 3,75 = 1 : 3 → SO₃."
+  },
+  {
+   "savol": "Jami 12,04·10²³ ta atom tutgan ammiakning (NH₃) massasini toping.",
+   "variantlar": [
+    "8,5 g",
+    "17 g",
+    "34 g",
+    "4,25 g"
+   ],
+   "togri": 0,
+   "izoh": "Atomlar 2 mol; NH₃ da 4 ta atom → 0,5 mol NH₃; m = 0,5 · 17 = 8,5 g."
+  },
+  {
+   "savol": "Qaysi juftlikda ikkala molekula ham qutbli?",
+   "variantlar": [
+    "CO₂ va H₂O",
+    "CH₄ va HCl",
+    "H₂O va NH₃",
+    "BF₃ va NH₃"
+   ],
+   "togri": 2,
+   "izoh": "H₂O (burchakli) va NH₃ (piramida) — qutbli. CO₂, CH₄, BF₃ — simmetrik, qutbsiz."
+  }
+ ],
+ "vaqt": "180 daqiqa",
+ "moslashtirish": [
+  {
+   "savol": "Zarracha va undagi elektronlar sonini moslashtiring.",
+   "chap": [
+    "Na⁺",
+    "Cl⁻",
+    "Mg",
+    "O"
+   ],
+   "ong": [
+    "10",
+    "12",
+    "18",
+    "17",
+    "8"
+   ],
+   "javob": "1–A, 2–C, 3–B, 4–E"
+  },
+  {
+   "savol": "Modda va undagi kimyoviy bog‘ turini moslashtiring.",
+   "chap": [
+    "Al",
+    "HBr",
+    "KF",
+    "N₂"
+   ],
+   "ong": [
+    "ion",
+    "kovalent qutbsiz",
+    "kovalent qutbli",
+    "metall"
+   ],
+   "javob": "1–D, 2–C, 3–A, 4–B"
+  },
+  {
+   "savol": "Molekula va markaziy atomning gibridlanish turini moslashtiring.",
+   "chap": [
+    "BeCl₂",
+    "BF₃",
+    "CH₄",
+    "C₂H₄ (har bir C)"
+   ],
+   "ong": [
+    "sp",
+    "sp²",
+    "sp³",
+    "sp³d"
+   ],
+   "javob": "1–A, 2–B, 3–C, 4–B"
+  }
+ ],
+ "ochiq": [
+  {
+   "savol": "³²S²⁻ ionidagi protonlar, neytronlar va elektronlar sonlarining yig‘indisini toping. (Z(S) = 16)",
+   "javob": "p = 16, n = 32 − 16 = 16, e = 16 + 2 = 18. Yig‘indi: <b>50</b>"
+  },
+  {
+   "savol": "0,2 mol Al₂(SO₄)₃ tarkibidagi kislorod atomlari sonini toping. (Nₐ = 6,02·10²³)",
+   "javob": "Bir formula birligida 12 ta O → 0,2 · 12 = 2,4 mol O. N = 2,4 · 6,02·10²³ = <b>1,4448·10²⁴</b>"
+  },
+  {
+   "savol": "Mis (Cu, Z = 29) atomida orbital kvant soni l = 2 bo‘lgan elektronlar nechta?",
+   "javob": "l = 2 — d-elektronlar. Cu: [Ar] 3d¹⁰ 4s¹ → <b>10</b>"
+  },
+  {
+   "savol": "Azot va vodoroddan iborat 0,5 mol gaz aralashmasining massasi 6,2 g. Aralashmadagi azotning modda miqdorini (mol) toping.",
+   "javob": "28x + 2(0,5 − x) = 6,2 → 26x = 5,2 → x = <b>0,2 mol</b> N₂"
+  },
+  {
+   "savol": "2 mol CO₂ va 3 mol O₂ dan iborat gaz aralashmasining o‘rtacha molyar massasini toping (g/mol).",
+   "javob": "(2·44 + 3·32) / 5 = 184 / 5 = <b>36,8 g/mol</b>"
+  }
+ ],
+ "yozma": [
+  {
+   "ball": 25,
+   "savol": "Tabiiy xlor ikki izotopdan iborat: ³⁵Cl va ³⁷Cl. Xlorning o‘rtacha nisbiy atom massasi 35,45.\na) Har bir izotopning mol ulushini (%) toping.\nb) 0,5 mol Cl₂ molekulalari tarkibida nechta ³⁷Cl atomi bor?\nc) ³⁷Cl⁻ ionidagi proton, neytron va elektronlar sonini yozing.",
+   "yechim": "a) ³⁵Cl ulushi x bo‘lsin: 35x + 37(1 − x) = 35,45 → 37 − 2x = 35,45 → x = 0,775.\n³⁵Cl — 77,5%, ³⁷Cl — 22,5%.\nb) 0,5 mol Cl₂ da 1 mol Cl atomi bor. n(³⁷Cl) = 1 · 0,225 = 0,225 mol.\nN = 0,225 · 6,02·10²³ = 1,3545·10²³ ta atom.\nc) ³⁷Cl⁻: p = 17, n = 37 − 17 = 20, e = 17 + 1 = 18.",
+   "baholash": "a) tenglama — 5, natija — 5; b) atomlar mol soni — 4, N — 6; c) har bir son — 1 balldan, to‘liq — 5."
+  },
+  {
+   "ball": 25,
+   "savol": "Ammiak (NH₃) va metan (CH₄) aralashmasining normal sharoitdagi hajmi 11,2 l, massasi 8,3 g.\na) Aralashmadagi har bir gazning modda miqdorini toping.\nb) Gazlarning hajmiy ulushlarini (%) toping.\nc) Aralashmadagi vodorod atomlari sonini toping.",
+   "yechim": "a) n(umumiy) = 11,2 / 22,4 = 0,5 mol. n(NH₃) = x bo‘lsin:\n17x + 16(0,5 − x) = 8,3 → x + 8 = 8,3 → x = 0,3.\nn(NH₃) = 0,3 mol, n(CH₄) = 0,2 mol.\nb) φ(NH₃) = 0,3 / 0,5 = 60%, φ(CH₄) = 40%.\nc) n(H) = 0,3 · 3 + 0,2 · 4 = 1,7 mol. N = 1,7 · 6,02·10²³ = 1,0234·10²⁴ ta atom.",
+   "baholash": "a) umumiy mol — 3, tenglama — 5, javob — 4; b) — 5; c) n(H) — 5, N — 3."
+  },
+  {
+   "ball": 25,
+   "savol": "X elementining X₂O₃ tarkibli oksidida kislorodning massa ulushi 47,06%.\na) X elementni aniqlang.\nb) X atomining to‘liq elektron konfiguratsiyasini yozing va toq elektronlar sonini ko‘rsating.\nc) X³⁺ ionidagi elektronlar sonini toping va u qaysi inert gaz bilan izoelektron ekanini ayting.",
+   "yechim": "a) ω(O) = 48 / (2M + 48) = 0,4706 → 2M + 48 = 102 → M = 27 g/mol. X — alyuminiy (Al).\nb) Al: 1s² 2s² 2p⁶ 3s² 3p¹. Toq elektron — 1 ta (3p¹).\nc) Al³⁺: 13 − 3 = 10 ta elektron, neon (Ne) bilan izoelektron.",
+   "baholash": "a) tenglama — 6, element — 4; b) konfiguratsiya — 6, toq elektron — 3; c) elektronlar — 4, inert gaz — 2."
+  }
+ ]
 }

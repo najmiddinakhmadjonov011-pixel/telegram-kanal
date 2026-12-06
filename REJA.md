@@ -6,10 +6,10 @@ Bu fayl har hafta kontent yaratadigan Claude uchun ko'rsatma.
 
 | Vaqt  | Dushanba–Shanba                                     | Yakshanba                          |
 |-------|-----------------------------------------------------|------------------------------------|
-| 08:00 | Kimyo yangiligi (Dush, Chor, Jum, Shan) yoki kun fakti (Sesh, Pay) | Haftalik PDF test (20 savol)       |
+| 08:00 | Kimyo yangiligi (Dush, Chor, Jum, Shan) yoki kun fakti (Sesh, Pay) | Haftalik PDF test — milliy sertifikat formatida |
 | 12:00 | 10 ta quiz — 🟢 7–9-sinf                             | 10 ta quiz — 🟢 7–9-sinf             |
 | 16:00 | Mini-dars; Chorshanba va Shanba — 👩‍🏫 o'qituvchilar uchun | Hafta yakuni + keyingi hafta mavzusi |
-| 20:00 | 10 ta quiz — 🔴 abituriyent (DTM / milliy sertifikat darajasi) | Haftalik test javoblari + izohlar  |
+| 20:00 | 10 ta quiz — 🔴 mustahkamlash testi (o'sha hafta mavzusi, oddiy test) | Javoblar PDF (kalit + to'liq yechimlar) |
 
 Haftada 28 ta post, ulardan 13 tasi `quizlar` turida (har birida kamida 10 ta savol — jami 130+ savol). Bir haftaning barcha postlari bitta mavzu atrofida bo'ladi.
 
@@ -40,7 +40,9 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
 - Quiz: savol ≤ 300 belgi, variant ≤ 100, izoh ≤ 200, aniq 4 variant, to'g'ri javob o'rni har xil bo'lsin.
 - Yangiliklar faqat haqiqiy, oxirgi 1–2 oydagi manbadan (web qidiruv). Manba nomini yoz. O'ylab topma. Yangilik topilmasa — kun fakti.
 - Har bir hisob va javobni ikki marta tekshir: Z, massa sonlari, molyar massalar, konfiguratsiyalar.
-- Haftalik test kaliti (testlar/*.json) bilan yakshanba 20:00 dagi javoblar posti bir xil bo'lishi shart.
+- Yakshanba 20:00 izohidagi kalit testlar/*.json bilan bir xil bo'lishi shart (kod bilan yasalsin).
 - Fayl nomi: `navbat/YYYY-MM-DDTHH00-tur.json`, vaqt: `YYYY-MM-DDTHH:00:00+05:00`.
-- PDF: `python3 scripts/pdf_test.py testlar/SANA.json navbat/fayllar/haftalik-test-SANA.pdf`
+- Kundalik testlar oddiy testlar: faqat o'sha haftaning mavzusi bo'yicha, milliy sertifikat formatida EMAS.
+- Haftalik test — milliy sertifikat formatida, o'sha hafta mavzusi bo'yicha: 32 ta yopiq test, 3 ta moslashtirish (33–35), 5 ta ochiq javobli (36–40), 3 ta yozma masala 25 balldan (41–43), 180 daqiqa. testlar/2026-12-13.json — namuna.
+- PDF: `python3 scripts/pdf_test.py testlar/SANA.json navbat/fayllar/haftalik-test-SANA.pdf` va `... navbat/fayllar/javoblar-SANA.pdf --javoblar`. Yakshanba 20:00 — javoblar PDF (hujjat), izohida 1-qism kaliti.
 - Push qilishdan oldin: `python3 scripts/tekshir.py` xatosiz o'tsin.
