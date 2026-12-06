@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-17T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Termokimyoviy tenglamalar bo‘yicha hisoblar\n\nQog‘oz va qalam tayyorlang. Javobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "C + O₂ → CO₂ + 394 kJ. 6 g uglerod yonganda qancha issiqlik ajraladi (kJ)?",
+      "variantlar": [
+        "394",
+        "98,5",
+        "197",
+        "788"
+      ],
+      "togri": 2,
+      "izoh": "n(C) = 6/12 = 0,5 mol → Q = 0,5·394 = 197 kJ."
+    },
+    {
+      "savol": "2H₂ + O₂ → 2H₂O + 572 kJ. 1 g vodorod yonganda qancha issiqlik ajraladi (kJ)?",
+      "variantlar": [
+        "286",
+        "143",
+        "572",
+        "71,5"
+      ],
+      "togri": 1,
+      "izoh": "n(H₂) = 1/2 = 0,5 mol. 2 mol → 572 kJ, 0,5 mol → 143 kJ."
+    },
+    {
+      "savol": "CaCO₃ → CaO + CO₂ − 178 kJ. 200 g CaCO₃ ni parchalash uchun qancha issiqlik kerak (kJ)?",
+      "variantlar": [
+        "356",
+        "178",
+        "89",
+        "712"
+      ],
+      "togri": 0,
+      "izoh": "n(CaCO₃) = 200/100 = 2 mol → Q = 2·178 = 356 kJ."
+    },
+    {
+      "savol": "S + O₂ → SO₂ + 297 kJ. 1485 kJ issiqlik ajralishi uchun necha g oltingugurt yonishi kerak?",
+      "variantlar": [
+        "32",
+        "96",
+        "320",
+        "160"
+      ],
+      "togri": 3,
+      "izoh": "n(S) = 1485/297 = 5 mol → m = 5·32 = 160 g."
+    },
+    {
+      "savol": "N₂ + 3H₂ ⇄ 2NH₃ + 92 kJ. 0,5 mol NH₃ hosil bo‘lganda qancha issiqlik ajraladi (kJ)?",
+      "variantlar": [
+        "46",
+        "23",
+        "92",
+        "11,5"
+      ],
+      "togri": 1,
+      "izoh": "2 mol NH₃ → 92 kJ, demak 0,5 mol → 92·0,5/2 = 23 kJ."
+    },
+    {
+      "savol": "4P + 5O₂ → 2P₂O₅ + 3010 kJ. 31 g fosfor yonganda qancha issiqlik ajraladi (kJ)?",
+      "variantlar": [
+        "752,5",
+        "3010",
+        "1505",
+        "376,25"
+      ],
+      "togri": 0,
+      "izoh": "n(P) = 31/31 = 1 mol. 4 mol → 3010 kJ, 1 mol → 752,5 kJ."
+    },
+    {
+      "savol": "Ekzotermik reaksiya uchun issiqlik effekti (Q) va entalpiya o‘zgarishi (ΔH) ishoralari qanday?",
+      "variantlar": [
+        "Q manfiy, ΔH musbat",
+        "Q va ΔH musbat",
+        "Q musbat, ΔH manfiy",
+        "Q va ΔH manfiy"
+      ],
+      "togri": 2,
+      "izoh": "Issiqlik ajralsa, sistema energiya yo‘qotadi: Q > 0, ΔH = −Q < 0."
+    },
+    {
+      "savol": "CH₄ + 2O₂ → CO₂ + 2H₂O + 890 kJ. 11,2 l (n.sh.) metan yonganda qancha issiqlik ajraladi (kJ)?",
+      "variantlar": [
+        "890",
+        "445",
+        "222,5",
+        "1780"
+      ],
+      "togri": 1,
+      "izoh": "n(CH₄) = 11,2/22,4 = 0,5 mol → Q = 0,5·890 = 445 kJ."
+    },
+    {
+      "savol": "2,4 g magniy yonganda 60,2 kJ issiqlik ajraldi. 2Mg + O₂ → 2MgO + Q tenglamasidagi Q ni toping (kJ).",
+      "variantlar": [
+        "602",
+        "60,2",
+        "301",
+        "1204"
+      ],
+      "togri": 3,
+      "izoh": "n(Mg) = 0,1 mol → 60,2 kJ. 2 mol Mg uchun: 60,2·20 = 1204 kJ."
+    },
+    {
+      "savol": "2Al + Fe₂O₃ → Al₂O₃ + 2Fe + 853 kJ. 10,8 g alyuminiy reaksiyaga kirsa, qancha issiqlik ajraladi (kJ)?",
+      "variantlar": [
+        "170,6",
+        "341,2",
+        "85,3",
+        "853"
+      ],
+      "togri": 0,
+      "izoh": "n(Al) = 10,8/27 = 0,4 mol. 2 mol → 853 kJ, 0,4 mol → 170,6 kJ."
+    }
+  ]
+}

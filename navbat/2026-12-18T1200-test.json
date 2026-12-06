@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-18T12:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Tenglama bo‘yicha oddiy hisoblashlar\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "2H₂ + O₂ → 2H₂O. 2 mol vodorod yonganda necha mol suv hosil bo‘ladi?",
+      "variantlar": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "togri": 1,
+      "izoh": "n(H₂) : n(H₂O) = 2 : 2 = 1 : 1."
+    },
+    {
+      "savol": "C + O₂ → CO₂. 3 mol uglerod yonganda necha mol CO₂ hosil bo‘ladi?",
+      "variantlar": [
+        "1",
+        "3",
+        "6",
+        "1,5"
+      ],
+      "togri": 1,
+      "izoh": "n(C) : n(CO₂) = 1 : 1."
+    },
+    {
+      "savol": "2Mg + O₂ → 2MgO. 1 mol kislorod bilan necha mol magniy reaksiyaga kirishadi?",
+      "variantlar": [
+        "2",
+        "1",
+        "0,5",
+        "4"
+      ],
+      "togri": 0,
+      "izoh": "n(Mg) : n(O₂) = 2 : 1."
+    },
+    {
+      "savol": "N₂ + 3H₂ → 2NH₃. 2 mol azotdan necha mol ammiak hosil bo‘ladi?",
+      "variantlar": [
+        "2",
+        "6",
+        "4",
+        "3"
+      ],
+      "togri": 2,
+      "izoh": "n(N₂) : n(NH₃) = 1 : 2 → 2·2 = 4 mol."
+    },
+    {
+      "savol": "C + O₂ → CO₂. 12 g uglerod yonganda necha g CO₂ hosil bo‘ladi?",
+      "variantlar": [
+        "12",
+        "32",
+        "22",
+        "44"
+      ],
+      "togri": 3,
+      "izoh": "n(C) = 12/12 = 1 mol → 1 mol CO₂ = 44 g."
+    },
+    {
+      "savol": "Zn + 2HCl → ZnCl₂ + H₂. 0,5 mol rux reaksiyaga kirsa, necha mol H₂ ajraladi?",
+      "variantlar": [
+        "1",
+        "0,25",
+        "2",
+        "0,5"
+      ],
+      "togri": 3,
+      "izoh": "n(Zn) : n(H₂) = 1 : 1."
+    },
+    {
+      "savol": "2H₂ + O₂ → 2H₂O. 3 mol kislorod yetarli vodorod bilan reaksiyaga kirsa, necha mol suv hosil bo‘ladi?",
+      "variantlar": [
+        "3",
+        "1,5",
+        "6",
+        "9"
+      ],
+      "togri": 2,
+      "izoh": "n(O₂) : n(H₂O) = 1 : 2 → 3·2 = 6 mol."
+    },
+    {
+      "savol": "CaCO₃ → CaO + CO₂. 100 g CaCO₃ parchalanganda necha g CaO hosil bo‘ladi?",
+      "variantlar": [
+        "56",
+        "44",
+        "100",
+        "28"
+      ],
+      "togri": 0,
+      "izoh": "1 mol CaCO₃ (100 g) → 1 mol CaO (56 g)."
+    },
+    {
+      "savol": "S + O₂ → SO₂. 32 g oltingugurt yonganda necha litr SO₂ (n.sh.) hosil bo‘ladi?",
+      "variantlar": [
+        "22,4",
+        "11,2",
+        "44,8",
+        "32"
+      ],
+      "togri": 0,
+      "izoh": "n(S) = 1 mol → n(SO₂) = 1 mol → 22,4 l."
+    },
+    {
+      "savol": "2H₂O → 2H₂ + O₂. 36 g suv parchalanganda necha g kislorod hosil bo‘ladi?",
+      "variantlar": [
+        "16",
+        "32",
+        "64",
+        "4"
+      ],
+      "togri": 1,
+      "izoh": "n(H₂O) = 2 mol → n(O₂) = 1 mol → 32 g."
+    }
+  ]
+}

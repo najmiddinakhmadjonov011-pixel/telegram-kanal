@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-20T12:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Hafta takrori\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Reaksiya natijasida hosil bo‘lgan moddalar nima deyiladi?",
+      "variantlar": [
+        "Reagentlar",
+        "Mahsulotlar",
+        "Katalizatorlar",
+        "Indikatorlar"
+      ],
+      "togri": 1,
+      "izoh": "Reaksiyaga kirgan moddalar — reagentlar (boshlang‘ich moddalar), hosil bo‘lganlari — mahsulotlar."
+    },
+    {
+      "savol": "Qaysi belgi kimyoviy reaksiya borganini ko‘rsatadi?",
+      "variantlar": [
+        "Shaklning o‘zgarishi",
+        "Bo‘laklarga bo‘linishi",
+        "Agregat holatning o‘zgarishi",
+        "Yorug‘lik va issiqlik chiqishi"
+      ],
+      "togri": 3,
+      "izoh": "Yorug‘lik va issiqlik chiqishi — yonish kabi reaksiyalarning belgisi. Qolganlari fizik o‘zgarishlar."
+    },
+    {
+      "savol": "2Na + 2H₂O → 2NaOH + H₂↑ reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Birikish",
+        "Parchalanish",
+        "O‘rin olish",
+        "Almashinish"
+      ],
+      "togri": 2,
+      "izoh": "Natriy suvdagi bitta vodorod atomining o‘rnini oladi."
+    },
+    {
+      "savol": "SO₃ + H₂O → H₂SO₄ reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Birikish",
+        "Parchalanish",
+        "O‘rin olish",
+        "Almashinish"
+      ],
+      "togri": 0,
+      "izoh": "Ikki moddadan bitta modda — sulfat kislota hosil bo‘ldi."
+    },
+    {
+      "savol": "2HgO → 2Hg + O₂ reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Birikish",
+        "O‘rin olish",
+        "Almashinish",
+        "Parchalanish"
+      ],
+      "togri": 3,
+      "izoh": "Simob(II) oksidi qizdirilganda simob va kislorodga parchalanadi."
+    },
+    {
+      "savol": "_Fe + 3O₂ → 2Fe₂O₃. Temir oldidagi koeffitsientni toping.",
+      "variantlar": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "togri": 0,
+      "izoh": "2Fe₂O₃ da 4 ta Fe atomi bor: 4Fe + 3O₂ → 2Fe₂O₃."
+    },
+    {
+      "savol": "P₂O₅ + _H₂O → 2H₃PO₄. Suv oldidagi koeffitsientni toping.",
+      "variantlar": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "togri": 2,
+      "izoh": "2H₃PO₄ da 6 ta H atomi bor → 3H₂O."
+    },
+    {
+      "savol": "Quyidagilardan qaysi biri ekzotermik reaksiya?",
+      "variantlar": [
+        "CaCO₃ ning parchalanishi",
+        "Metanning yonishi",
+        "Suvning elektrolizi",
+        "Cu(OH)₂ ning parchalanishi"
+      ],
+      "togri": 1,
+      "izoh": "CH₄ + 2O₂ → CO₂ + 2H₂O + 890 kJ. Yonishda issiqlik ajraladi."
+    },
+    {
+      "savol": "2Ca + O₂ → 2CaO. 4 g kalsiy yonganda necha g CaO hosil bo‘ladi?",
+      "variantlar": [
+        "5,6",
+        "4,8",
+        "2,8",
+        "11,2"
+      ],
+      "togri": 0,
+      "izoh": "n(Ca) = 4/40 = 0,1 mol → n(CaO) = 0,1 mol → 0,1·56 = 5,6 g."
+    },
+    {
+      "savol": "Tenglamadagi «t°» belgisi nimani bildiradi?",
+      "variantlar": [
+        "Katalizator ishlatiladi",
+        "Reaksiya qizdirilganda boradi",
+        "Reaksiya qaytar",
+        "Gaz ajraladi"
+      ],
+      "togri": 1,
+      "izoh": "Masalan: CaCO₃ → CaO + CO₂ (t°)."
+    }
+  ]
+}

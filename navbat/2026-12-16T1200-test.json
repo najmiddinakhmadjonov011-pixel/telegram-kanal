@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-16T12:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Tenglamalarni tenglashtirish\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "_H₂ + O₂ → 2H₂O. Vodorod oldiga qanday koeffitsient qo‘yiladi?",
+      "variantlar": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "togri": 0,
+      "izoh": "2H₂ + O₂ → 2H₂O: chapda 4 ta H, o‘ngda 4 ta H."
+    },
+    {
+      "savol": "Mg + _HCl → MgCl₂ + H₂. HCl oldiga qanday koeffitsient qo‘yiladi?",
+      "variantlar": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "togri": 2,
+      "izoh": "O‘ngda 2 ta Cl va 2 ta H bor, demak chapda 2HCl kerak."
+    },
+    {
+      "savol": "_Na + Cl₂ → 2NaCl. Natriy oldidagi koeffitsientni toping.",
+      "variantlar": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "togri": 3,
+      "izoh": "O‘ngda 2 ta Na atomi bor: 2Na + Cl₂ → 2NaCl."
+    },
+    {
+      "savol": "N₂ + _H₂ → 2NH₃. Vodorod oldidagi koeffitsientni toping.",
+      "variantlar": [
+        "1",
+        "3",
+        "2",
+        "6"
+      ],
+      "togri": 1,
+      "izoh": "2NH₃ da 6 ta H atomi bor: 3H₂ = 6 ta H."
+    },
+    {
+      "savol": "4Al + _O₂ → 2Al₂O₃. Kislorod oldidagi koeffitsientni toping.",
+      "variantlar": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "togri": 1,
+      "izoh": "2Al₂O₃ da 6 ta O atomi bor: 3O₂ = 6 ta O."
+    },
+    {
+      "savol": "Qaysi tenglama to‘g‘ri tenglashtirilgan?",
+      "variantlar": [
+        "2H₂ + O₂ → 2H₂O",
+        "H₂ + O₂ → H₂O",
+        "2H₂ + 2O₂ → 2H₂O",
+        "H₂ + 2O₂ → 2H₂O"
+      ],
+      "togri": 0,
+      "izoh": "Faqat bunda har ikki tomonda 4 ta H va 2 ta O atomi bor."
+    },
+    {
+      "savol": "Tenglamani tenglashtirishda nima qilinadi?",
+      "variantlar": [
+        "Formulalardagi indekslar o‘zgartiriladi",
+        "Formulalar oldiga koeffitsient qo‘yiladi",
+        "Yangi moddalar qo‘shiladi",
+        "Ortiqcha moddalar o‘chiriladi"
+      ],
+      "togri": 1,
+      "izoh": "Indeksni o‘zgartirib bo‘lmaydi — u boshqa moddaga aylanib qoladi (H₂O ≠ H₂O₂)."
+    },
+    {
+      "savol": "_Fe + 3Cl₂ → 2FeCl₃. Temir oldidagi koeffitsientni toping.",
+      "variantlar": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "togri": 0,
+      "izoh": "O‘ngda 2FeCl₃ — 2 ta Fe atomi."
+    },
+    {
+      "savol": "CaCO₃ + _HCl → CaCl₂ + CO₂ + H₂O. HCl oldidagi koeffitsientni toping.",
+      "variantlar": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "togri": 3,
+      "izoh": "CaCl₂ da 2 ta Cl, H₂O da 2 ta H bor — 2HCl kerak."
+    },
+    {
+      "savol": "P + O₂ → P₂O₅ tenglamasi tenglashtirilganda koeffitsientlar yig‘indisi nechaga teng?",
+      "variantlar": [
+        "9",
+        "7",
+        "11",
+        "13"
+      ],
+      "togri": 2,
+      "izoh": "4P + 5O₂ → 2P₂O₅: 4 + 5 + 2 = 11."
+    }
+  ]
+}

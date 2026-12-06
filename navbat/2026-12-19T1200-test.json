@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-19T12:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Hafta takrori: reaksiya turlari va tenglamalar\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Quyidagi jarayonlardan qaysi biri kimyoviy hodisa?",
+      "variantlar": [
+        "Atir hidining xonaga tarqalishi",
+        "Sutning achishi",
+        "Shamning erib oqishi",
+        "Suvning muzlashi"
+      ],
+      "togri": 1,
+      "izoh": "Sut achiganda yangi modda — sut kislotasi hosil bo‘ladi."
+    },
+    {
+      "savol": "2Cu + O₂ → 2CuO reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Birikish",
+        "Parchalanish",
+        "O‘rin olish",
+        "Almashinish"
+      ],
+      "togri": 0,
+      "izoh": "Ikki oddiy moddadan bitta murakkab modda hosil bo‘ldi."
+    },
+    {
+      "savol": "Cu(OH)₂ → CuO + H₂O (qizdirilganda) reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Parchalanish",
+        "Birikish",
+        "O‘rin olish",
+        "Almashinish"
+      ],
+      "togri": 0,
+      "izoh": "Ko‘k Cu(OH)₂ qizdirilganda qora CuO va suvga parchalanadi."
+    },
+    {
+      "savol": "Fe + 2HCl → FeCl₂ + H₂↑ reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Almashinish",
+        "Birikish",
+        "O‘rin olish",
+        "Parchalanish"
+      ],
+      "togri": 2,
+      "izoh": "Temir kislotadagi vodorod o‘rnini oldi."
+    },
+    {
+      "savol": "KOH + HNO₃ → KNO₃ + H₂O reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "O‘rin olish",
+        "Birikish",
+        "Parchalanish",
+        "Almashinish"
+      ],
+      "togri": 3,
+      "izoh": "Asos va kislota o‘rtasidagi neytrallanish — almashinish reaksiyasi."
+    },
+    {
+      "savol": "_Al + 3Cl₂ → 2AlCl₃. Alyuminiy oldidagi koeffitsientni toping.",
+      "variantlar": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "togri": 3,
+      "izoh": "O‘ngda 2AlCl₃ — 2 ta Al atomi."
+    },
+    {
+      "savol": "Ca + H₂O → Ca(OH)₂ + H₂ tenglamasi tenglashtirilganda koeffitsientlar yig‘indisi nechaga teng?",
+      "variantlar": [
+        "4",
+        "6",
+        "5",
+        "3"
+      ],
+      "togri": 2,
+      "izoh": "Ca + 2H₂O → Ca(OH)₂ + H₂: 1 + 2 + 1 + 1 = 5."
+    },
+    {
+      "savol": "Qaysi reaksiya issiqlik yutilishi bilan boradi?",
+      "variantlar": [
+        "Vodorodning yonishi",
+        "Suvning elektr toki ta’sirida parchalanishi",
+        "Natriyning suv bilan reaksiyasi",
+        "Metanning yonishi"
+      ],
+      "togri": 1,
+      "izoh": "Suvni parchalash uchun doimiy energiya sarflash kerak — bu endotermik jarayon."
+    },
+    {
+      "savol": "2Ca + O₂ → 2CaO. 4 mol kalsiy bilan necha mol kislorod reaksiyaga kirishadi?",
+      "variantlar": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ],
+      "togri": 1,
+      "izoh": "n(Ca) : n(O₂) = 2 : 1 → 4/2 = 2 mol."
+    },
+    {
+      "savol": "2H₂O → 2H₂ + O₂. 9 g suv parchalanganda necha g vodorod hosil bo‘ladi?",
+      "variantlar": [
+        "1",
+        "2",
+        "0,5",
+        "8"
+      ],
+      "togri": 0,
+      "izoh": "n(H₂O) = 9/18 = 0,5 mol → n(H₂) = 0,5 mol → 0,5·2 = 1 g."
+    }
+  ]
+}

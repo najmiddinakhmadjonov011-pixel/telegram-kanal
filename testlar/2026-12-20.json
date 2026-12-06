@@ -1,0 +1,454 @@
+{
+  "raqam": 2,
+  "sana": "20-dekabr 2026",
+  "mavzu": "Kimyoviy reaksiyalar turlari, tenglamalarni tenglashtirish",
+  "yopiq": [
+    {
+      "savol": "Qaysi jarayon kimyoviy hodisa?",
+      "variantlar": [
+        "Yod kristallarining bug‘lanishi",
+        "Mis simning qizdirilganda qorayishi",
+        "Suvning muzlashi",
+        "Neftni haydash"
+      ],
+      "togri": 1,
+      "izoh": "2Cu + O₂ → 2CuO — qora mis(II) oksidi hosil bo‘ladi."
+    },
+    {
+      "savol": "Qaysi jarayon fizik hodisa?",
+      "variantlar": [
+        "Neftni fraksiyalarga haydash",
+        "Sutdan qatiq olish",
+        "Ko‘mirning yonishi",
+        "Kumushning qorayishi"
+      ],
+      "togri": 0,
+      "izoh": "Haydashda moddalar qaynash haroratiga ko‘ra ajratiladi, yangi modda hosil bo‘lmaydi."
+    },
+    {
+      "savol": "Massaning saqlanish qonuni qaysi javobda to‘g‘ri ifodalangan?",
+      "variantlar": [
+        "Reaksiyaga kirgan moddalar massasi hosil bo‘lgan moddalar massasiga teng",
+        "Reaksiyada molekulalar soni o‘zgarmaydi",
+        "Reaksiyada gazlar hajmi o‘zgarmaydi",
+        "Mahsulotlar massasi har doim reagentlar massasidan katta"
+      ],
+      "togri": 0,
+      "izoh": "Atomlar soni va turi saqlanadi, shuning uchun massa ham saqlanadi."
+    },
+    {
+      "savol": "12 g magniy kislorodda yonib, 20 g MgO hosil qildi. Necha g kislorod sarflangan?",
+      "variantlar": [
+        "32",
+        "16",
+        "4",
+        "8"
+      ],
+      "togri": 3,
+      "izoh": "m(O₂) = 20 − 12 = 8 g."
+    },
+    {
+      "savol": "4NO₂ + O₂ + 2H₂O → 4HNO₃ reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Parchalanish",
+        "Birikish",
+        "O‘rin olish",
+        "Almashinish"
+      ],
+      "togri": 1,
+      "izoh": "Uch moddadan bitta modda hosil bo‘ladi."
+    },
+    {
+      "savol": "2Fe(OH)₃ → Fe₂O₃ + 3H₂O (qizdirilganda) reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Birikish",
+        "O‘rin olish",
+        "Parchalanish",
+        "Almashinish"
+      ],
+      "togri": 2,
+      "izoh": "Bitta moddadan ikki modda hosil bo‘ldi."
+    },
+    {
+      "savol": "Mg + CuCl₂ → MgCl₂ + Cu reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Almashinish",
+        "Birikish",
+        "O‘rin olish",
+        "Parchalanish"
+      ],
+      "togri": 2,
+      "izoh": "Faol magniy tuz tarkibidagi misni siqib chiqaradi."
+    },
+    {
+      "savol": "Na₂CO₃ + 2HCl → 2NaCl + CO₂ + H₂O reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "O‘rin olish",
+        "Almashinish",
+        "Birikish",
+        "Parchalanish"
+      ],
+      "togri": 1,
+      "izoh": "Ikki murakkab modda tarkibiy qismlarini almashtiradi (H₂CO₃ beqaror, CO₂ va H₂O ga parchalanadi)."
+    },
+    {
+      "savol": "Qaysi metall FeSO₄ eritmasidan temirni siqib chiqara oladi?",
+      "variantlar": [
+        "Cu",
+        "Ag",
+        "Hg",
+        "Zn"
+      ],
+      "togri": 3,
+      "izoh": "Faollik qatorida Zn temirdan chapda: Zn + FeSO₄ → ZnSO₄ + Fe."
+    },
+    {
+      "savol": "Qaysi almashinish reaksiyasi cho‘kma hosil bo‘lishi hisobiga oxirigacha boradi?",
+      "variantlar": [
+        "HCl + NaOH",
+        "AgNO₃ + NaCl",
+        "Na₂CO₃ + HCl",
+        "KNO₃ + NaCl"
+      ],
+      "togri": 1,
+      "izoh": "AgNO₃ + NaCl → AgCl↓ + NaNO₃. HCl + NaOH da suv, Na₂CO₃ + HCl da gaz hosil bo‘ladi; KNO₃ + NaCl reaksiyaga kirishmaydi."
+    },
+    {
+      "savol": "KNO₃ → KNO₂ + O₂ tenglamasi tenglashtirilganda koeffitsientlar yig‘indisi nechaga teng?",
+      "variantlar": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "togri": 1,
+      "izoh": "2KNO₃ → 2KNO₂ + O₂: 2 + 2 + 1 = 5."
+    },
+    {
+      "savol": "Fe₃O₄ + H₂ → Fe + H₂O tenglamasi tenglashtirilganda koeffitsientlar yig‘indisi nechaga teng?",
+      "variantlar": [
+        "12",
+        "10",
+        "8",
+        "11"
+      ],
+      "togri": 0,
+      "izoh": "Fe₃O₄ + 4H₂ → 3Fe + 4H₂O: 1 + 4 + 3 + 4 = 12."
+    },
+    {
+      "savol": "C₄H₁₀ + O₂ → CO₂ + H₂O. Butan yonishi tenglamasida kislorod oldidagi koeffitsient nechaga teng?",
+      "variantlar": [
+        "9",
+        "11",
+        "13",
+        "15"
+      ],
+      "togri": 2,
+      "izoh": "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O: o‘ngda 16 + 10 = 26 ta O atomi."
+    },
+    {
+      "savol": "Ca₃(PO₄)₂ + H₂SO₄ → CaSO₄ + H₃PO₄ tenglamasidagi koeffitsientlar yig‘indisini toping.",
+      "variantlar": [
+        "7",
+        "8",
+        "10",
+        "9"
+      ],
+      "togri": 3,
+      "izoh": "Ca₃(PO₄)₂ + 3H₂SO₄ → 3CaSO₄ + 2H₃PO₄: 1 + 3 + 3 + 2 = 9."
+    },
+    {
+      "savol": "Na₂O₂ + CO₂ → Na₂CO₃ + O₂ tenglamasidagi koeffitsientlar yig‘indisini toping.",
+      "variantlar": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "togri": 0,
+      "izoh": "2Na₂O₂ + 2CO₂ → 2Na₂CO₃ + O₂: 2 + 2 + 2 + 1 = 7."
+    },
+    {
+      "savol": "MnO₂ + HCl → MnCl₂ + Cl₂ + H₂O tenglamasidagi koeffitsientlar yig‘indisini toping.",
+      "variantlar": [
+        "7",
+        "9",
+        "8",
+        "11"
+      ],
+      "togri": 1,
+      "izoh": "MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O: 1 + 4 + 1 + 1 + 2 = 9."
+    },
+    {
+      "savol": "Qaysi tenglama NOTO‘G‘RI tenglashtirilgan?",
+      "variantlar": [
+        "CuO + 2H₂ → Cu + H₂O",
+        "2Al + 3S → Al₂S₃",
+        "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+        "2KOH + H₂SO₄ → K₂SO₄ + 2H₂O"
+      ],
+      "togri": 0,
+      "izoh": "To‘g‘risi: CuO + H₂ → Cu + H₂O. Chapda 4 ta H, o‘ngda 2 ta H — tenglik buzilgan."
+    },
+    {
+      "savol": "Qaysi reaksiya ekzotermik?",
+      "variantlar": [
+        "CaCO₃ ning parchalanishi",
+        "Suvning elektrolizi",
+        "Termit reaksiyasi (Al + Fe₂O₃)",
+        "N₂ + O₂ → 2NO"
+      ],
+      "togri": 2,
+      "izoh": "Termit reaksiyasida juda ko‘p issiqlik ajraladi. Qolganlari issiqlik yutilishi bilan boradi."
+    },
+    {
+      "savol": "Katalizator haqidagi qaysi fikr to‘g‘ri?",
+      "variantlar": [
+        "Reaksiyaning issiqlik effektini oshiradi",
+        "Mahsulot unumini doim 100% ga yetkazadi",
+        "Faqat endotermik reaksiyalarda ishlatiladi",
+        "Reaksiya tezligini oshiradi, oxirida o‘zgarmay qoladi"
+      ],
+      "togri": 3,
+      "izoh": "Katalizator reaksiya yo‘lini o‘zgartirib tezlashtiradi, lekin issiqlik effektini o‘zgartirmaydi."
+    },
+    {
+      "savol": "C + O₂ → CO₂ + 394 kJ. 36 g uglerod yonganda qancha issiqlik ajraladi (kJ)?",
+      "variantlar": [
+        "394",
+        "788",
+        "1182",
+        "591"
+      ],
+      "togri": 2,
+      "izoh": "n(C) = 3 mol → 3·394 = 1182 kJ."
+    },
+    {
+      "savol": "2H₂ + O₂ → 2H₂O(bug‘) + 484 kJ. 1452 kJ issiqlik olish uchun necha g vodorod yonishi kerak?",
+      "variantlar": [
+        "6",
+        "3",
+        "24",
+        "12"
+      ],
+      "togri": 3,
+      "izoh": "1452/484 = 3 → 3·2 = 6 mol H₂ → 6·2 = 12 g."
+    },
+    {
+      "savol": "2,8 g temir oltingugurt bilan reaksiyaga kirganda 4,8 kJ issiqlik ajraldi. Fe + S → FeS + Q tenglamasidagi Q ni toping (kJ).",
+      "variantlar": [
+        "96",
+        "48",
+        "4,8",
+        "192"
+      ],
+      "togri": 0,
+      "izoh": "n(Fe) = 0,05 mol → Q = 4,8/0,05 = 96 kJ."
+    },
+    {
+      "savol": "2Fe + 3Cl₂ → 2FeCl₃. 28 g temir mo‘l xlorda yondirilganda necha g FeCl₃ hosil bo‘ladi?",
+      "variantlar": [
+        "63,5",
+        "162,5",
+        "40,625",
+        "81,25"
+      ],
+      "togri": 3,
+      "izoh": "n(Fe) = 0,5 mol → n(FeCl₃) = 0,5 mol → 0,5·162,5 = 81,25 g."
+    },
+    {
+      "savol": "2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂. 10,8 g alyuminiydan necha litr H₂ (n.sh.) ajraladi?",
+      "variantlar": [
+        "8,96",
+        "6,72",
+        "13,44",
+        "4,48"
+      ],
+      "togri": 2,
+      "izoh": "n(Al) = 0,4 mol → n(H₂) = 0,6 mol → 13,44 l."
+    },
+    {
+      "savol": "8 g H₂ va 48 g O₂ aralashmasi portlatildi. Necha g suv hosil bo‘ladi?",
+      "variantlar": [
+        "56",
+        "72",
+        "54",
+        "27"
+      ],
+      "togri": 2,
+      "izoh": "n(H₂) = 4 mol, n(O₂) = 1,5 mol. O₂ yetishmaydi: 1,5·2 = 3 mol H₂O = 54 g."
+    },
+    {
+      "savol": "50 g CaCO₃ qizdirilganda qattiq qoldiq massasi 39 g ga teng bo‘ldi. CaCO₃ ning necha foizi parchalangan?",
+      "variantlar": [
+        "25%",
+        "50%",
+        "78%",
+        "22%"
+      ],
+      "togri": 1,
+      "izoh": "m(CO₂) = 11 g = 0,25 mol → 25 g CaCO₃ parchalangan: 25/50 = 50%."
+    },
+    {
+      "savol": "N₂ + 3H₂ ⇄ 2NH₃. 56 g azotdan 17 g ammiak olindi. Reaksiya unumi necha foiz?",
+      "variantlar": [
+        "50%",
+        "25%",
+        "30%",
+        "12,5%"
+      ],
+      "togri": 1,
+      "izoh": "Nazariy: 2 mol N₂ → 4 mol NH₃ = 68 g. Unum = 17/68 = 25%."
+    },
+    {
+      "savol": "20 g Cu va Fe aralashmasi mo‘l xlorid kislota bilan 4,48 l (n.sh.) H₂ ajratdi. Aralashmadagi mis massasini toping (g).",
+      "variantlar": [
+        "8,8",
+        "11,2",
+        "6,4",
+        "13,6"
+      ],
+      "togri": 0,
+      "izoh": "Mis reaksiyaga kirishmaydi. n(Fe) = 0,2 mol = 11,2 g → m(Cu) = 20 − 11,2 = 8,8 g."
+    },
+    {
+      "savol": "N₂ + 3H₂ → 2NH₃. 15 l vodorod bilan necha litr azot reaksiyaga kirishadi (bir xil sharoitda)?",
+      "variantlar": [
+        "10",
+        "15",
+        "5",
+        "45"
+      ],
+      "togri": 2,
+      "izoh": "V(N₂) : V(H₂) = 1 : 3 → 15/3 = 5 l."
+    },
+    {
+      "savol": "2CO + O₂ → 2CO₂. 40 ml CO va 30 ml O₂ aralashmasi portlatildi. Reaksiyadan keyin gazlarning umumiy hajmi (ml, bir xil sharoit)?",
+      "variantlar": [
+        "40",
+        "70",
+        "60",
+        "50"
+      ],
+      "togri": 3,
+      "izoh": "40 ml CO + 20 ml O₂ → 40 ml CO₂; 10 ml O₂ ortib qoladi. Jami 50 ml."
+    },
+    {
+      "savol": "Ikki valentli metall oksidi (MO) ning 8 g i vodorod bilan qaytarilganda 1,8 g suv hosil bo‘ldi. Metallni aniqlang.",
+      "variantlar": [
+        "Zn",
+        "Fe",
+        "Ni",
+        "Cu"
+      ],
+      "togri": 3,
+      "izoh": "MO + H₂ → M + H₂O. n = 0,1 mol → M(MO) = 80 → M = 64 — mis."
+    },
+    {
+      "savol": "40 g KClO₃ va KCl aralashmasi MnO₂ ishtirokida qizdirilganda 6,72 l (n.sh.) O₂ ajraldi. Dastlabki aralashmadagi KCl massasini toping (g).",
+      "variantlar": [
+        "15,5",
+        "24,5",
+        "14,9",
+        "25,1"
+      ],
+      "togri": 0,
+      "izoh": "2KClO₃ → 2KCl + 3O₂. n(O₂) = 0,3 mol → n(KClO₃) = 0,2 mol = 24,5 g. KCl = 40 − 24,5 = 15,5 g."
+    }
+  ],
+  "vaqt": "180 daqiqa",
+  "moslashtirish": [
+    {
+      "savol": "Reaksiya tenglamasi va reaksiya turini moslashtiring.",
+      "chap": [
+        "2KMnO₄ → K₂MnO₄ + MnO₂ + O₂",
+        "BaCl₂ + H₂SO₄ → BaSO₄ + 2HCl",
+        "Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag",
+        "4P + 5O₂ → 2P₂O₅"
+      ],
+      "ong": [
+        "birikish",
+        "parchalanish",
+        "o‘rin olish",
+        "almashinish"
+      ],
+      "javob": "1–B, 2–D, 3–C, 4–A"
+    },
+    {
+      "savol": "Reaksiya sxemasi va tenglashtirilgandan keyingi koeffitsientlar yig‘indisini moslashtiring.",
+      "chap": [
+        "Al + O₂ → Al₂O₃",
+        "Fe + Cl₂ → FeCl₃",
+        "H₂S + O₂ → SO₂ + H₂O",
+        "NH₃ + O₂ → N₂ + H₂O"
+      ],
+      "ong": [
+        "7",
+        "9",
+        "15",
+        "11",
+        "5"
+      ],
+      "javob": "1–B, 2–A, 3–B, 4–C"
+    },
+    {
+      "savol": "Reaksiya va uning kuzatiladigan belgisini moslashtiring.",
+      "chap": [
+        "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂",
+        "CuSO₄ + 2NaOH → Cu(OH)₂ + Na₂SO₄",
+        "2Mg + O₂ → 2MgO",
+        "AgNO₃ + NaCl → AgCl + NaNO₃"
+      ],
+      "ong": [
+        "gaz pufakchalari ajraladi",
+        "ko‘k cho‘kma tushadi",
+        "oq cho‘kma tushadi",
+        "ko‘zni qamashtiruvchi yorqin nur chiqadi",
+        "eritma rangsizlanadi"
+      ],
+      "javob": "1–A, 2–B, 3–D, 4–C"
+    }
+  ],
+  "ochiq": [
+    {
+      "savol": "Fe₂(SO₄)₃ + KOH → Fe(OH)₃ + K₂SO₄ tenglamasini tenglashtiring va koeffitsientlar yig‘indisini toping.",
+      "javob": "Fe₂(SO₄)₃ + 6KOH → 2Fe(OH)₃ + 3K₂SO₄. Yig‘indi: 1 + 6 + 2 + 3 = <b>12</b>"
+    },
+    {
+      "savol": "6,4 g mis mo‘l kislorodda qizdirildi (2Cu + O₂ → 2CuO). Hosil bo‘lgan CuO massasini toping (g).",
+      "javob": "n(Cu) = 6,4 / 64 = 0,1 mol → n(CuO) = 0,1 mol → m = 0,1 · 80 = <b>8 g</b>"
+    },
+    {
+      "savol": "2H₂ + O₂ → 2H₂O + 572 kJ. 33,6 l (n.sh.) vodorod yonganda qancha issiqlik ajraladi (kJ)?",
+      "javob": "n(H₂) = 33,6 / 22,4 = 1,5 mol. 2 mol → 572 kJ, 1,5 mol → 572 · 1,5 / 2 = <b>429 kJ</b>"
+    },
+    {
+      "savol": "4 g NaOH va 4,9 g H₂SO₄ tutgan eritmalar aralashtirildi. Hosil bo‘lgan Na₂SO₄ massasini toping (g).",
+      "javob": "2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O. n(NaOH) = 0,1 mol, n(H₂SO₄) = 0,05 mol — to‘liq mos (2 : 1). n(Na₂SO₄) = 0,05 mol → m = 0,05 · 142 = <b>7,1 g</b>"
+    },
+    {
+      "savol": "25 g CaCO₃ parchalanganda reaksiya unumi 80% bo‘lsa, necha litr CO₂ (n.sh.) olinadi?",
+      "javob": "n(CaCO₃) = 25 / 100 = 0,25 mol → nazariy V(CO₂) = 5,6 l. Amaliy: 5,6 · 0,8 = <b>4,48 l</b>"
+    }
+  ],
+  "yozma": [
+    {
+      "ball": 25,
+      "savol": "Rux va rux oksididan iborat 21,1 g aralashma mo‘l xlorid kislotada eritildi. Bunda 4,48 l (n.sh.) gaz ajraldi.\na) Sodir bo‘lgan reaksiyalar tenglamalarini yozing va ularning turini aniqlang.\nb) Aralashmadagi rux va rux oksidining massalarini hamda ZnO ning massa ulushini (%) toping.\nc) Reaksiyalarga sarflangan HCl massasini toping.",
+      "yechim": "a) Zn + 2HCl → ZnCl₂ + H₂↑ — o‘rin olish;\nZnO + 2HCl → ZnCl₂ + H₂O — almashinish.\nb) Gaz faqat ruxdan ajraladi: n(H₂) = 4,48 / 22,4 = 0,2 mol = n(Zn).\nm(Zn) = 0,2 · 65 = 13 g; m(ZnO) = 21,1 − 13 = 8,1 g (n = 8,1 / 81 = 0,1 mol).\nω(ZnO) = 8,1 / 21,1 · 100% ≈ 38,4%.\nc) n(HCl) = 2 · 0,2 + 2 · 0,1 = 0,6 mol; m(HCl) = 0,6 · 36,5 = 21,9 g.",
+      "baholash": "a) har bir tenglama — 3 ball, har bir tur — 1 ball (8); b) n(Zn) — 3, m(Zn) va m(ZnO) — 4, ω — 3 (10); c) HCl mol soni — 4, massa — 3 (7)."
+    },
+    {
+      "ball": 25,
+      "savol": "Metanning yonish tenglamasi: CH₄ + 2O₂ → CO₂ + 2H₂O + 890 kJ.\na) 8 g metan yonganda qancha issiqlik ajraladi?\nb) 2225 kJ issiqlik olish uchun necha litr metan (n.sh.) va necha litr havo kerak? (havoda kislorodning hajmiy ulushi 21%)\nc) Metan va vodoroddan iborat 11,2 l (n.sh.) aralashma yonganda 324,2 kJ issiqlik ajraldi. Aralashmadagi metanning hajmiy ulushini (%) toping. (2H₂ + O₂ → 2H₂O + 572 kJ)",
+      "yechim": "a) n(CH₄) = 8 / 16 = 0,5 mol → Q = 0,5 · 890 = 445 kJ.\nb) n(CH₄) = 2225 / 890 = 2,5 mol → V(CH₄) = 2,5 · 22,4 = 56 l.\nn(O₂) = 2 · 2,5 = 5 mol → V(O₂) = 112 l → V(havo) = 112 / 0,21 ≈ 533,3 l.\nc) n(aralashma) = 0,5 mol. n(CH₄) = x, n(H₂) = 0,5 − x. 1 mol H₂ yonganda 286 kJ ajraladi.\n890x + 286(0,5 − x) = 324,2 → 604x = 181,2 → x = 0,3 mol.\nφ(CH₄) = 0,3 / 0,5 · 100% = 60%.",
+      "baholash": "a) mol soni — 3, issiqlik — 3 (6); b) V(CH₄) — 4, V(O₂) — 3, V(havo) — 3 (10); c) tenglama tuzish — 5, x — 2, ulush — 2 (9)."
+    },
+    {
+      "ball": 25,
+      "savol": "Uch valentli metallning 5,4 g i mo‘l xlorid kislota bilan reaksiyaga kirib, 6,72 l (n.sh.) vodorod ajratdi.\na) Reaksiya tenglamasini umumiy ko‘rinishda yozing va metallni aniqlang.\nb) Hosil bo‘lgan tuz massasini toping.\nc) Shu metallning 5,4 g ini yondirish uchun necha litr kislorod (n.sh.) kerak va necha gramm oksid hosil bo‘ladi?",
+      "yechim": "a) 2M + 6HCl → 2MCl₃ + 3H₂. n(H₂) = 6,72 / 22,4 = 0,3 mol → n(M) = 0,3 · 2 / 3 = 0,2 mol.\nM = 5,4 / 0,2 = 27 g/mol — alyuminiy (Al).\nb) n(AlCl₃) = 0,2 mol → m = 0,2 · 133,5 = 26,7 g.\nc) 4Al + 3O₂ → 2Al₂O₃. n(O₂) = 0,2 · 3 / 4 = 0,15 mol → V = 3,36 l.\nn(Al₂O₃) = 0,1 mol → m = 0,1 · 102 = 10,2 g.",
+      "baholash": "a) tenglama — 4, mol soni — 3, metall — 3 (10); b) tuz formulasi — 2, massa — 4 (6); c) tenglama — 3, V(O₂) — 3, m(oksid) — 3 (9)."
+    }
+  ]
+}

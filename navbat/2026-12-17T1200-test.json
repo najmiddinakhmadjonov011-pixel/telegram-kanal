@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-17T12:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Reaksiyaning issiqlik effekti, katalizator\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Issiqlik ajralib chiqishi bilan boradigan reaksiya qanday ataladi?",
+      "variantlar": [
+        "Ekzotermik",
+        "Endotermik",
+        "Qaytar",
+        "Katalitik"
+      ],
+      "togri": 0,
+      "izoh": "«Ekzo» — tashqariga: issiqlik tashqariga chiqadi."
+    },
+    {
+      "savol": "Issiqlik yutilishi bilan boradigan reaksiya qanday ataladi?",
+      "variantlar": [
+        "Ekzotermik",
+        "Qaytmas",
+        "Endotermik",
+        "Neytrallanish"
+      ],
+      "togri": 2,
+      "izoh": "«Endo» — ichkariga: reaksiya issiqlikni yutadi."
+    },
+    {
+      "savol": "Qaysi jarayon ekzotermik?",
+      "variantlar": [
+        "CaCO₃ ning parchalanishi",
+        "Ko‘mirning yonishi",
+        "Suvning elektrolizi",
+        "Fotosintez"
+      ],
+      "togri": 1,
+      "izoh": "Har qanday yonish reaksiyasida issiqlik ajraladi: C + O₂ → CO₂ + Q."
+    },
+    {
+      "savol": "Katalizator haqidagi to‘g‘ri fikrni toping.",
+      "variantlar": [
+        "Reaksiyada to‘liq sarflanadi",
+        "Reaksiyani tezlashtiradi, o‘zi sarflanmaydi",
+        "Mahsulot massasini oshiradi",
+        "Har doim reaksiyani to‘xtatadi"
+      ],
+      "togri": 1,
+      "izoh": "Katalizator reaksiya oxirida o‘zgarmay qoladi."
+    },
+    {
+      "savol": "Vodorod peroksid (H₂O₂) parchalanishida MnO₂ qanday vazifani bajaradi?",
+      "variantlar": [
+        "Katalizator",
+        "Reagent",
+        "Mahsulot",
+        "Indikator"
+      ],
+      "togri": 0,
+      "izoh": "2H₂O₂ → 2H₂O + O₂. MnO₂ reaksiyani tezlashtiradi, lekin o‘zi sarflanmaydi."
+    },
+    {
+      "savol": "Termokimyoviy tenglamada qo‘shimcha ravishda nima ko‘rsatiladi?",
+      "variantlar": [
+        "Issiqlik effekti (Q)",
+        "Reaksiya tezligi",
+        "Idish hajmi",
+        "Katalizator massasi"
+      ],
+      "togri": 0,
+      "izoh": "Masalan: C + O₂ → CO₂ + 394 kJ."
+    },
+    {
+      "savol": "Qaytar reaksiya tenglamasida qaysi belgi qo‘yiladi?",
+      "variantlar": [
+        "→",
+        "↑",
+        "↓",
+        "⇄"
+      ],
+      "togri": 3,
+      "izoh": "⇄ — reaksiya ikki tomonga ham boradi. Masalan: N₂ + 3H₂ ⇄ 2NH₃."
+    },
+    {
+      "savol": "Tenglamadagi «↑» belgisi nimani bildiradi?",
+      "variantlar": [
+        "Cho‘kma tushishini",
+        "Gaz ajralishini",
+        "Issiqlik ajralishini",
+        "Katalizatorni"
+      ],
+      "togri": 1,
+      "izoh": "Masalan: Zn + 2HCl → ZnCl₂ + H₂↑."
+    },
+    {
+      "savol": "Tenglamadagi «↓» belgisi nimani bildiradi?",
+      "variantlar": [
+        "Gaz ajralishini",
+        "Issiqlik yutilishini",
+        "Cho‘kma tushishini",
+        "Qaytar reaksiyani"
+      ],
+      "togri": 2,
+      "izoh": "Masalan: BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl."
+    },
+    {
+      "savol": "Qaysi jarayon endotermik?",
+      "variantlar": [
+        "Tabiiy gazning yonishi",
+        "Magniyning yonishi",
+        "Kislota va ishqorning neytrallanishi",
+        "Ohaktoshni kuydirish (CaCO₃ → CaO + CO₂)"
+      ],
+      "togri": 3,
+      "izoh": "Ohaktosh faqat kuchli qizdirilganda parchalanadi — issiqlik yutiladi."
+    }
+  ]
+}

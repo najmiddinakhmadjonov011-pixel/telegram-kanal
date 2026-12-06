@@ -1,0 +1,5 @@
+{
+  "vaqt": "2026-12-16T16:00:00+05:00",
+  "tur": "matn",
+  "matn": "👩‍🏫 <b>O‘qituvchilar uchun: tenglashtirishni 4 qadamda o‘rgatish</b>\n\nKo‘p o‘quvchilar koeffitsientni «taxmin» bilan qo‘yadi. Ularga aniq algoritm bering:\n\n1️⃣ Har bir element atomlarini chap va o‘ng tomonda sanab, kichik jadvalga yozing.\n2️⃣ Avval <b>metallarni</b>, keyin <b>nometallarni</b>, oxirida <b>vodorod</b> va <b>kislorodni</b> tenglang.\n3️⃣ Indeksni hech qachon o‘zgartirmang — faqat koeffitsient qo‘ying.\n4️⃣ Oxirida jadval bo‘yicha yana bir bor tekshiring.\n\n✏️ Doskada birga yeching:\nAl + H₂SO₄ → Al₂(SO₄)₃ + H₂\n• Al: o‘ngda 2 ta → <b>2Al</b>\n• SO₄ guruhi: o‘ngda 3 ta → <b>3H₂SO₄</b>\n• H: chapda 6 ta → <b>3H₂</b>\nJavob: 2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂\n\n💡 Maslahat: kislota qoldig‘i (SO₄, NO₃, PO₄) reaksiyada o‘zgarmasa, uni bitta «blok» sifatida sanash vaqtni tejaydi.\n\nSinfingizda qaysi tenglamalar eng ko‘p qiyinchilik tug‘diradi? 👇\n\n#oqituvchilar #metodika\n\n👉 @kimyo_noldann"
+}

@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-14T12:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Fizik va kimyoviy hodisalar, reaksiya belgilari\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Qaysi biri kimyoviy hodisa?",
+      "variantlar": [
+        "Muzning erishi",
+        "Suvning bug‘lanishi",
+        "Shishaning sinishi",
+        "Temirning zanglashi"
+      ],
+      "togri": 3,
+      "izoh": "Zanglashda yangi modda (temir oksidi) hosil bo‘ladi. Qolganlarida modda o‘zgarmaydi — bular fizik hodisalar."
+    },
+    {
+      "savol": "Qaysi biri fizik hodisa?",
+      "variantlar": [
+        "Qog‘ozning yonishi",
+        "Shakarning suvda erishi",
+        "Sutning achishi",
+        "Yog‘ochning chirishi"
+      ],
+      "togri": 1,
+      "izoh": "Shakar eriganda yangi modda hosil bo‘lmaydi: suvni bug‘latsak, shakar yana qoladi."
+    },
+    {
+      "savol": "Qaysi biri kimyoviy reaksiya belgisi EMAS?",
+      "variantlar": [
+        "Gaz ajralishi",
+        "Cho‘kma tushishi",
+        "Moddaning maydalanishi",
+        "Rang o‘zgarishi"
+      ],
+      "togri": 2,
+      "izoh": "Maydalanganda modda o‘zgarmaydi, faqat bo‘laklar kichrayadi — bu fizik hodisa."
+    },
+    {
+      "savol": "Bo‘r (CaCO₃) ustiga xlorid kislota tomizilsa, nima kuzatiladi?",
+      "variantlar": [
+        "Oq cho‘kma tushadi",
+        "Ko‘k rang paydo bo‘ladi",
+        "Gaz pufakchalari ajraladi",
+        "Hech narsa o‘zgarmaydi"
+      ],
+      "togri": 2,
+      "izoh": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂↑. Ajralgan CO₂ pufakchalar hosil qiladi."
+    },
+    {
+      "savol": "Massaning saqlanish qonunini kimlar kashf etgan?",
+      "variantlar": [
+        "M. Lomonosov va A. Lavuaze",
+        "D. Mendeleyev",
+        "J. Dalton",
+        "A. Avogadro"
+      ],
+      "togri": 0,
+      "izoh": "Lomonosov (1748–1756) va Lavuaze (1789) bir-biridan mustaqil ravishda bu qonunni isbotlagan."
+    },
+    {
+      "savol": "Reaksiya tenglamasida «→» belgisining chap tomonida nima yoziladi?",
+      "variantlar": [
+        "Reaksiya mahsulotlari",
+        "Boshlang‘ich moddalar",
+        "Faqat katalizator",
+        "Issiqlik miqdori"
+      ],
+      "togri": 1,
+      "izoh": "Chapda reaksiyaga kirayotgan (boshlang‘ich) moddalar, o‘ngda hosil bo‘lgan moddalar (mahsulotlar) yoziladi."
+    },
+    {
+      "savol": "«2H₂O» yozuvidagi katta «2» nima deyiladi?",
+      "variantlar": [
+        "Koeffitsient",
+        "Indeks",
+        "Valentlik",
+        "Tartib raqami"
+      ],
+      "togri": 0,
+      "izoh": "Formula oldidagi son — koeffitsient: 2 ta suv molekulasi."
+    },
+    {
+      "savol": "H₂O formulasidagi kichik «₂» nimani bildiradi?",
+      "variantlar": [
+        "Molekuladagi H atomlari sonini",
+        "Molekulalar sonini",
+        "Vodorod valentligini",
+        "Kislorod atomlari sonini"
+      ],
+      "togri": 0,
+      "izoh": "Indeks — bitta molekuladagi atomlar soni. H₂O da 2 ta H va 1 ta O atomi bor."
+    },
+    {
+      "savol": "Sham yonganda qanday hodisalar kuzatiladi?",
+      "variantlar": [
+        "Faqat fizik",
+        "Ham fizik, ham kimyoviy",
+        "Faqat kimyoviy",
+        "Hech qanday hodisa yo‘q"
+      ],
+      "togri": 1,
+      "izoh": "Parafinning erishi — fizik hodisa, parafin bug‘ining yonishi — kimyoviy hodisa."
+    },
+    {
+      "savol": "6 g uglerod 16 g kislorod bilan to‘liq reaksiyaga kirdi. Necha g CO₂ hosil bo‘ldi?",
+      "variantlar": [
+        "10",
+        "44",
+        "16",
+        "22"
+      ],
+      "togri": 3,
+      "izoh": "Massaning saqlanish qonuni: 6 + 16 = 22 g."
+    }
+  ]
+}

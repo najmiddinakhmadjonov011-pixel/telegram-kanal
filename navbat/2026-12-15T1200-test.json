@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-15T12:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Kimyoviy reaksiyalar turlari\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "A + B → AB sxemasi qaysi reaksiya turiga mos keladi?",
+      "variantlar": [
+        "Birikish",
+        "Parchalanish",
+        "O‘rin olish",
+        "Almashinish"
+      ],
+      "togri": 0,
+      "izoh": "Ikki yoki undan ortiq moddadan bitta murakkab modda hosil bo‘lsa — birikish reaksiyasi."
+    },
+    {
+      "savol": "AB → A + B sxemasi qaysi reaksiya turiga mos keladi?",
+      "variantlar": [
+        "Birikish",
+        "Parchalanish",
+        "O‘rin olish",
+        "Almashinish"
+      ],
+      "togri": 1,
+      "izoh": "Bitta murakkab moddadan ikki yoki undan ortiq modda hosil bo‘lsa — parchalanish."
+    },
+    {
+      "savol": "Zn + 2HCl → ZnCl₂ + H₂↑ reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Birikish",
+        "Parchalanish",
+        "Almashinish",
+        "O‘rin olish"
+      ],
+      "togri": 3,
+      "izoh": "Oddiy modda (Zn) murakkab moddadagi vodorod o‘rnini egalladi — o‘rin olish."
+    },
+    {
+      "savol": "NaOH + HCl → NaCl + H₂O reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Birikish",
+        "Parchalanish",
+        "Almashinish",
+        "O‘rin olish"
+      ],
+      "togri": 2,
+      "izoh": "Ikki murakkab modda tarkibiy qismlarini almashtirdi. Bu neytrallanish reaksiyasi ham deyiladi."
+    },
+    {
+      "savol": "CaO + H₂O → Ca(OH)₂ reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Parchalanish",
+        "Birikish",
+        "O‘rin olish",
+        "Almashinish"
+      ],
+      "togri": 1,
+      "izoh": "Ikki moddadan bitta modda — so‘ndirilgan ohak hosil bo‘ldi."
+    },
+    {
+      "savol": "Suvning elektr toki ta’sirida H₂ va O₂ ga ajralishi qaysi turdagi reaksiya?",
+      "variantlar": [
+        "Parchalanish",
+        "Birikish",
+        "O‘rin olish",
+        "Almashinish"
+      ],
+      "togri": 0,
+      "izoh": "2H₂O → 2H₂ + O₂. Bitta moddadan ikki modda hosil bo‘ldi."
+    },
+    {
+      "savol": "Fe + CuSO₄ → FeSO₄ + Cu reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Almashinish",
+        "Birikish",
+        "O‘rin olish",
+        "Parchalanish"
+      ],
+      "togri": 2,
+      "izoh": "Faolroq temir tuz tarkibidagi misni siqib chiqaradi."
+    },
+    {
+      "savol": "Qaysi reaksiya parchalanish reaksiyasi?",
+      "variantlar": [
+        "C + O₂ → CO₂",
+        "CaCO₃ → CaO + CO₂",
+        "Zn + H₂SO₄ → ZnSO₄ + H₂",
+        "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl"
+      ],
+      "togri": 1,
+      "izoh": "Ohaktosh qizdirilganda ikki moddaga — CaO va CO₂ ga parchalanadi."
+    },
+    {
+      "savol": "O‘rin olish reaksiyasida qanday moddalar ishtirok etadi?",
+      "variantlar": [
+        "Faqat ikki murakkab modda",
+        "Faqat bitta murakkab modda",
+        "Faqat oddiy moddalar",
+        "Oddiy va murakkab modda"
+      ],
+      "togri": 3,
+      "izoh": "O‘rin olish: oddiy modda + murakkab modda → yangi oddiy modda + yangi murakkab modda."
+    },
+    {
+      "savol": "Kislota va asos o‘rtasidagi neytrallanish reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Almashinish",
+        "Birikish",
+        "O‘rin olish",
+        "Parchalanish"
+      ],
+      "togri": 0,
+      "izoh": "Kislota + asos → tuz + suv. Ikki murakkab modda tarkibiy qismlarini almashtiradi."
+    }
+  ]
+}

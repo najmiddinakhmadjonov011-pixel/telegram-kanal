@@ -1,0 +1,118 @@
+{
+  "vaqt": "2026-12-15T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Reaksiya turlari va ular bo‘yicha hisoblar\n\nQog‘oz va qalam tayyorlang. Javobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Qaysi reaksiyada ikki murakkab moddadan ikki yangi murakkab modda hosil bo‘ladi?",
+      "variantlar": [
+        "2Na + Cl₂ → 2NaCl",
+        "AgNO₃ + NaCl → AgCl + NaNO₃",
+        "2HgO → 2Hg + O₂",
+        "Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag"
+      ],
+      "togri": 1,
+      "izoh": "Bu almashinish reaksiyasi; oq AgCl cho‘kmasi hosil bo‘ladi."
+    },
+    {
+      "savol": "Qaysi metall CuSO₄ eritmasidan misni siqib chiqara oladi?",
+      "variantlar": [
+        "Ag",
+        "Au",
+        "Pt",
+        "Zn"
+      ],
+      "togri": 3,
+      "izoh": "Faollik qatorida misdan chapda turgan metall uni siqib chiqaradi: Zn + CuSO₄ → ZnSO₄ + Cu."
+    },
+    {
+      "savol": "Qaysi metall suyultirilgan xlorid kislotadan vodorodni siqib chiqarmaydi?",
+      "variantlar": [
+        "Zn",
+        "Mg",
+        "Cu",
+        "Fe"
+      ],
+      "togri": 2,
+      "izoh": "Mis faollik qatorida vodoroddan keyin turadi, shuning uchun HCl bilan reaksiyaga kirishmaydi."
+    },
+    {
+      "savol": "2Al(OH)₃ → Al₂O₃ + 3H₂O (qizdirilganda) reaksiyasi qaysi turga kiradi?",
+      "variantlar": [
+        "Parchalanish",
+        "Birikish",
+        "Almashinish",
+        "O‘rin olish"
+      ],
+      "togri": 0,
+      "izoh": "Bitta murakkab moddadan ikki modda hosil bo‘ldi — parchalanish."
+    },
+    {
+      "savol": "Almashinish reaksiyasi qachon oxirigacha boradi?",
+      "variantlar": [
+        "Cho‘kma, gaz yoki suv hosil bo‘lganda",
+        "Katalizator qo‘shilganda",
+        "Harorat pasaytirilganda",
+        "Eritma suyultirilganda"
+      ],
+      "togri": 0,
+      "izoh": "Bunday mahsulot eritmadan chiqib ketadi va reaksiya orqaga qaytmaydi."
+    },
+    {
+      "savol": "Qaysi juftlik eritmalari aralashtirilganda reaksiya oxirigacha boradi?",
+      "variantlar": [
+        "KCl va NaNO₃",
+        "Na₂SO₄ va KCl",
+        "NH₄Cl va KNO₃",
+        "BaCl₂ va K₂SO₄"
+      ],
+      "togri": 3,
+      "izoh": "BaCl₂ + K₂SO₄ → BaSO₄↓ + 2KCl. Oq BaSO₄ cho‘kmasi tushadi."
+    },
+    {
+      "savol": "Zn + 2HCl → ZnCl₂ + H₂. 13 g rux mo‘l kislota bilan reaksiyaga kirsa, necha litr H₂ (n.sh.) ajraladi?",
+      "variantlar": [
+        "2,24",
+        "4,48",
+        "22,4",
+        "8,96"
+      ],
+      "togri": 1,
+      "izoh": "n(Zn) = 13/65 = 0,2 mol → n(H₂) = 0,2 mol → V = 0,2·22,4 = 4,48 l."
+    },
+    {
+      "savol": "CaCO₃ → CaO + CO₂. 50 g CaCO₃ to‘liq parchalanganda necha litr CO₂ (n.sh.) ajraladi?",
+      "variantlar": [
+        "22,4",
+        "5,6",
+        "11,2",
+        "44,8"
+      ],
+      "togri": 2,
+      "izoh": "n(CaCO₃) = 50/100 = 0,5 mol → V(CO₂) = 0,5·22,4 = 11,2 l."
+    },
+    {
+      "savol": "Fe + CuSO₄ → FeSO₄ + Cu. 11,2 g temir to‘liq reaksiyaga kirsa, necha g mis ajraladi?",
+      "variantlar": [
+        "12,8",
+        "6,4",
+        "11,2",
+        "32"
+      ],
+      "togri": 0,
+      "izoh": "n(Fe) = 11,2/56 = 0,2 mol → n(Cu) = 0,2 mol → 0,2·64 = 12,8 g."
+    },
+    {
+      "savol": "Qaysi juftlikdagi ikkala reaksiya ham birikish reaksiyasi?",
+      "variantlar": [
+        "CaCO₃ → CaO + CO₂ va C + O₂ → CO₂",
+        "CaO + H₂O → Ca(OH)₂ va 2SO₂ + O₂ → 2SO₃",
+        "Zn + CuCl₂ → ZnCl₂ + Cu va NH₃ + HCl → NH₄Cl",
+        "NaOH + HCl → NaCl + H₂O va 2H₂ + O₂ → 2H₂O"
+      ],
+      "togri": 1,
+      "izoh": "Har ikkisida ikki moddadan bitta modda hosil bo‘ladi."
+    }
+  ]
+}
