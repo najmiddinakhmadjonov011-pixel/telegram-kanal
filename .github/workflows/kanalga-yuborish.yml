@@ -30,9 +30,10 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "${{ inputs.fayl }}" > royxat.txt
           else
-            git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'xabarlar/*.md' > royxat.txt || true
+            git diff-tree --root --no-commit-id --name-only -r --diff-filter=AM HEAD -- 'xabarlar/*.md' > royxat.txt
           fi
           cat royxat.txt
+          if [ ! -s royxat.txt ]; then echo "::warning::Yuboriladigan xabar fayli topilmadi"; fi
 
       - name: Telegram'ga yuborish
         env:
