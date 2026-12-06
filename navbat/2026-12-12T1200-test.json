@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-12T12:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🟢 [7–9-sinf] Fotosintez jarayonida o‘simlik havodan qaysi gazni yutadi?",
-  "variantlar": [
-    "Kislorod (O₂)",
-    "Karbonat angidrid (CO₂)",
-    "Azot (N₂)",
-    "Vodorod (H₂)"
-  ],
-  "togri": 1,
-  "izoh": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. O‘simlik CO₂ ni yutadi va O₂ ajratadi."
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Gazlar va fotosintez\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Fotosintez jarayonida o‘simlik havodan qaysi gazni yutadi?",
+      "variantlar": [
+        "Kislorod (O₂)",
+        "Karbonat angidrid (CO₂)",
+        "Azot (N₂)",
+        "Vodorod (H₂)"
+      ],
+      "togri": 1,
+      "izoh": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. O‘simlik CO₂ ni yutib, O₂ ajratadi."
+    },
+    {
+      "savol": "Fotosintez natijasida havoga qaysi gaz ajralib chiqadi?",
+      "variantlar": [
+        "Kislorod",
+        "Azot",
+        "Karbonat angidrid",
+        "Metan"
+      ],
+      "togri": 0,
+      "izoh": "O‘simliklar havoni kislorod bilan boyitadi."
+    },
+    {
+      "savol": "Fotosintez sodir bo‘lishi uchun nima zarur?",
+      "variantlar": [
+        "Qorong‘ilik",
+        "Quyosh nuri",
+        "Sovuq",
+        "Osh tuzi"
+      ],
+      "togri": 1,
+      "izoh": "Fotosintez — yorug‘lik energiyasi hisobiga boradigan jarayon."
+    },
+    {
+      "savol": "Ohakli suv qaysi gaz ta’sirida loyqalanadi?",
+      "variantlar": [
+        "O₂",
+        "N₂",
+        "H₂",
+        "CO₂"
+      ],
+      "togri": 3,
+      "izoh": "Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O. Erimaydigan CaCO₃ loyqa hosil qiladi."
+    },
+    {
+      "savol": "Fotosintezda qanday uglevod hosil bo‘ladi?",
+      "variantlar": [
+        "Oqsil",
+        "Yog‘",
+        "Glyukoza",
+        "Osh tuzi"
+      ],
+      "togri": 2,
+      "izoh": "Fotosintez mahsuloti — glyukoza (C₆H₁₂O₆)."
+    },
+    {
+      "savol": "Eng yengil gaz qaysi?",
+      "variantlar": [
+        "Geliy",
+        "Vodorod",
+        "Azot",
+        "Kislorod"
+      ],
+      "togri": 1,
+      "izoh": "M(H₂) = 2 g/mol — barcha gazlar ichida eng kichik."
+    },
+    {
+      "savol": "Qaysi gaz issiqxona effektini kuchaytiradi?",
+      "variantlar": [
+        "Karbonat angidrid",
+        "Kislorod",
+        "Azot",
+        "Argon"
+      ],
+      "togri": 0,
+      "izoh": "CO₂ Yer qaytargan issiqlikni ushlab qoladi va sayyorani isitadi."
+    },
+    {
+      "savol": "Suv molekulasida nechta atom bor?",
+      "variantlar": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "togri": 2,
+      "izoh": "H₂O: 2 ta vodorod + 1 ta kislorod = 3 ta atom."
+    },
+    {
+      "savol": "Cho‘g‘lanib turgan cho‘p qaysi gazda alangalanib ketadi?",
+      "variantlar": [
+        "Azot",
+        "CO₂",
+        "Argon",
+        "Kislorod"
+      ],
+      "togri": 3,
+      "izoh": "Bu kislorodni aniqlash usuli: cho‘g‘ toza kislorodda alangalanadi."
+    },
+    {
+      "savol": "Metanning formulasi qaysi?",
+      "variantlar": [
+        "C₂H₆",
+        "CH₄",
+        "CO",
+        "CH₃OH"
+      ],
+      "togri": 1,
+      "izoh": "Metan — eng oddiy uglevodorod: CH₄. C₂H₆ — etan, CH₃OH — metanol."
+    }
+  ]
 }

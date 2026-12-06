@@ -31,6 +31,25 @@ for f in sorted((ROOT / "navbat").glob("*.json")):
                 xatolar.append(f"{f.name}: togri indeks noto'g'ri")
             if len(p.get("izoh", "")) > 200:
                 xatolar.append(f"{f.name}: izoh {len(p['izoh'])} belgi (max 200)")
+        elif t == "quizlar":
+            qs = p["savollar"]
+            if len(qs) < 10:
+                xatolar.append(f"{f.name}: quizlar soni {len(qs)} (kamida 10)")
+            for i, q in enumerate(qs, 1):
+                to_liq = f"{p.get('daraja', '')} {i}/{len(qs)}. {q['savol']}"
+                if len(to_liq) > 300:
+                    xatolar.append(f"{f.name} #{i}: savol {len(to_liq)} belgi (max 300)")
+                if len(q["variantlar"]) != 4:
+                    xatolar.append(f"{f.name} #{i}: 4 ta variant bo'lishi kerak")
+                for o in q["variantlar"]:
+                    if not 1 <= len(o) <= 100:
+                        xatolar.append(f"{f.name} #{i}: variant '{o[:30]}' {len(o)} belgi")
+                if len(set(q["variantlar"])) != len(q["variantlar"]):
+                    xatolar.append(f"{f.name} #{i}: takroriy variant")
+                if not 0 <= q["togri"] < len(q["variantlar"]):
+                    xatolar.append(f"{f.name} #{i}: togri indeks noto'g'ri")
+                if len(q.get("izoh", "")) > 200:
+                    xatolar.append(f"{f.name} #{i}: izoh {len(q['izoh'])} belgi (max 200)")
         elif t == "hujjat":
             if not (ROOT / p["fayl"]).exists():
                 xatolar.append(f"{f.name}: fayl topilmadi {p['fayl']}")

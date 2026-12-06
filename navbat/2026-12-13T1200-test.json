@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-13T12:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🟢 [7–9-sinf] Kislorod atomida (Z = 8) nechta elektron bor?",
-  "variantlar": [
-    "6",
-    "8",
-    "16",
-    "10"
-  ],
-  "togri": 1,
-  "izoh": "Neytral atomda elektronlar soni protonlar soniga, ya’ni tartib raqamiga teng: 8."
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Hafta takrori\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Kislorod atomida (Z = 8) nechta elektron bor?",
+      "variantlar": [
+        "6",
+        "8",
+        "16",
+        "10"
+      ],
+      "togri": 1,
+      "izoh": "Neytral atomda elektronlar soni tartib raqamiga teng: 8."
+    },
+    {
+      "savol": "Uglerodning tartib raqami nechaga teng?",
+      "variantlar": [
+        "6",
+        "12",
+        "14",
+        "8"
+      ],
+      "togri": 0,
+      "izoh": "Uglerod — 6-element. 12 — uning massa soni."
+    },
+    {
+      "savol": "Qaysi modda metall?",
+      "variantlar": [
+        "Oltingugurt",
+        "Uglerod",
+        "Mis",
+        "Kislorod"
+      ],
+      "togri": 2,
+      "izoh": "Mis (Cu) — metall: tok o‘tkazadi, yaltiroq, bolg‘alanadi."
+    },
+    {
+      "savol": "Havo tarkibida hajm bo‘yicha ikkinchi o‘rinda qaysi gaz turadi?",
+      "variantlar": [
+        "Azot",
+        "Argon",
+        "CO₂",
+        "Kislorod"
+      ],
+      "togri": 3,
+      "izoh": "Azot ~78%, kislorod ~21%, argon ~0,9%."
+    },
+    {
+      "savol": "Grafit qanday rangda bo‘ladi?",
+      "variantlar": [
+        "Shaffof",
+        "Qora-kulrang",
+        "Sariq",
+        "Yashil"
+      ],
+      "togri": 1,
+      "izoh": "Grafit — qora-kulrang, yaltiroq, yumshoq modda. Olmos esa shaffof."
+    },
+    {
+      "savol": "Qaysi modda ion bog‘li?",
+      "variantlar": [
+        "Cl₂",
+        "H₂O",
+        "KBr",
+        "N₂"
+      ],
+      "togri": 2,
+      "izoh": "KBr — faol metall (K) va faol nometall (Br) birikmasi."
+    },
+    {
+      "savol": "Kalsiy (Z = 20) atomida nechta elektron qavat bor?",
+      "variantlar": [
+        "2",
+        "3",
+        "20",
+        "4"
+      ],
+      "togri": 3,
+      "izoh": "Ca: 2, 8, 8, 2 — to‘rtta qavat (4-davr)."
+    },
+    {
+      "savol": "1 mol suvning massasi qancha?",
+      "variantlar": [
+        "18 g",
+        "1 g",
+        "36 g",
+        "9 g"
+      ],
+      "togri": 0,
+      "izoh": "M(H₂O) = 18 g/mol, demak 1 mol = 18 g."
+    },
+    {
+      "savol": "Elementning kimyoviy xossalarini asosan nima belgilaydi?",
+      "variantlar": [
+        "Neytronlar soni",
+        "Tashqi qavatdagi elektronlar",
+        "Massa soni",
+        "Atomning rangi"
+      ],
+      "togri": 1,
+      "izoh": "Reaksiyalarda aynan tashqi (valent) elektronlar ishtirok etadi."
+    },
+    {
+      "savol": "Qaysi zarracha atom yadrosida bo‘lmaydi?",
+      "variantlar": [
+        "Proton",
+        "Neytron",
+        "Elektron",
+        "Proton ham, neytron ham"
+      ],
+      "togri": 2,
+      "izoh": "Elektronlar yadro atrofida harakatlanadi, yadroda faqat proton va neytron bor."
+    }
+  ]
 }

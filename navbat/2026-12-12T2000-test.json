@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-12T20:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🔴 [Abituriyent] Qaysi molekula qutbsiz?",
-  "variantlar": [
-    "H₂O",
-    "NH₃",
-    "CO₂",
-    "HCl"
-  ],
-  "togri": 2,
-  "izoh": "CO₂ chiziqli (O=C=O): ikki qutbli bog‘ bir-birini muvozanatlaydi. H₂O, NH₃, HCl esa qutbli."
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Abituriyentlar (DTM / milliy sertifikat): 10 ta test</b>\nMavzu: Molekula shakli, qutblilik va hisob\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Qaysi molekula qutbsiz?",
+      "variantlar": [
+        "H₂O",
+        "NH₃",
+        "CO₂",
+        "HCl"
+      ],
+      "togri": 2,
+      "izoh": "CO₂ chiziqli (O=C=O): ikki qutbli bog‘ bir-birini muvozanatlaydi."
+    },
+    {
+      "savol": "Ammiak (NH₃) molekulasi qanday shaklga ega?",
+      "variantlar": [
+        "Yassi uchburchak",
+        "Uchburchakli piramida",
+        "Tetraedr",
+        "Chiziqli"
+      ],
+      "togri": 1,
+      "izoh": "N sp³ gibridlangan, bitta orbitalni bo‘linmagan juft egallagan — piramida."
+    },
+    {
+      "savol": "Suv molekulasidagi H–O–H burchagi taxminan qancha?",
+      "variantlar": [
+        "180°",
+        "120°",
+        "104,5°",
+        "90°"
+      ],
+      "togri": 2,
+      "izoh": "Ikki bo‘linmagan juft bog‘larni siqadi: 109,5° o‘rniga ~104,5°."
+    },
+    {
+      "savol": "Qaysi molekula qutbli?",
+      "variantlar": [
+        "CO₂",
+        "CH₄",
+        "BF₃",
+        "SO₂"
+      ],
+      "togri": 3,
+      "izoh": "SO₂ burchakli shaklda, dipollar muvozanatlashmaydi. Qolganlari simmetrik va qutbsiz."
+    },
+    {
+      "savol": "Fotosintezda 6 mol CO₂ dan necha mol glyukoza hosil bo‘ladi?",
+      "variantlar": [
+        "1 mol",
+        "6 mol",
+        "2 mol",
+        "3 mol"
+      ],
+      "togri": 0,
+      "izoh": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. 6 mol CO₂ → 1 mol glyukoza."
+    },
+    {
+      "savol": "180 g glyukoza hosil bo‘lganda n.sh. da necha litr O₂ ajraladi?",
+      "variantlar": [
+        "22,4 l",
+        "134,4 l",
+        "67,2 l",
+        "6 l"
+      ],
+      "togri": 1,
+      "izoh": "180 g = 1 mol glyukoza → 6 mol O₂. V = 6 · 22,4 = 134,4 l."
+    },
+    {
+      "savol": "Qaysi molekulaning dipol momenti nolga teng?",
+      "variantlar": [
+        "H₂S",
+        "PCl₃",
+        "BeCl₂",
+        "NH₃"
+      ],
+      "togri": 2,
+      "izoh": "BeCl₂ chiziqli (Cl–Be–Cl), ikki dipol bir-birini yo‘qqa chiqaradi."
+    },
+    {
+      "savol": "Metan (CH₄) molekulasi qanday shaklga ega?",
+      "variantlar": [
+        "Kvadrat",
+        "Chiziqli",
+        "Piramida",
+        "Tetraedr"
+      ],
+      "togri": 3,
+      "izoh": "C sp³ gibridlangan, 4 ta H tetraedr uchlarida, burchak 109°28′."
+    },
+    {
+      "savol": "SO₂ da oltingugurtning oksidlanish darajasi qancha?",
+      "variantlar": [
+        "+2",
+        "+4",
+        "+6",
+        "−2"
+      ],
+      "togri": 1,
+      "izoh": "x + 2·(−2) = 0 → x = +4."
+    },
+    {
+      "savol": "Qaysi gaz suvda eng yaxshi eriydi?",
+      "variantlar": [
+        "NH₃",
+        "N₂",
+        "O₂",
+        "H₂"
+      ],
+      "togri": 0,
+      "izoh": "Ammiak suv bilan vodorod bog‘lar hosil qiladi: 1 hajm suvda ~700 hajm NH₃ eriydi."
+    }
+  ]
 }

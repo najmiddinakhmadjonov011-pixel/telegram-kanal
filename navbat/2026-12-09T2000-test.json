@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-09T20:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🔴 [Abituriyent] Grafitda uglerod atomlari qanday gibridlangan holatda bo‘ladi?",
-  "variantlar": [
-    "sp",
-    "sp²",
-    "sp³",
-    "sp³d"
-  ],
-  "togri": 1,
-  "izoh": "Grafitda har bir C atomi 3 ta qo‘shnisi bilan bir tekislikda bog‘langan, bu sp². Olmosda esa sp³."
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Abituriyentlar (DTM / milliy sertifikat): 10 ta test</b>\nMavzu: Gibridlanish va molekula shakli\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Grafitda uglerod atomlari qanday gibridlangan?",
+      "variantlar": [
+        "sp",
+        "sp²",
+        "sp³",
+        "sp³d"
+      ],
+      "togri": 1,
+      "izoh": "Grafitda har bir C atomi 3 ta qo‘shnisi bilan bir tekislikda bog‘langan: sp². Olmosda esa sp³."
+    },
+    {
+      "savol": "Metan (CH₄) molekulasida uglerod qanday gibridlangan?",
+      "variantlar": [
+        "sp",
+        "sp²",
+        "sp³",
+        "sp³d"
+      ],
+      "togri": 2,
+      "izoh": "C 4 ta σ-bog‘ hosil qiladi, molekula tetraedr shaklida: sp³."
+    },
+    {
+      "savol": "Asetilen (C₂H₂) molekulasida uglerod qanday gibridlangan?",
+      "variantlar": [
+        "sp",
+        "sp²",
+        "sp³",
+        "sp³d²"
+      ],
+      "togri": 0,
+      "izoh": "H–C≡C–H: har bir C da 2 ta σ-bog‘, molekula chiziqli: sp."
+    },
+    {
+      "savol": "Etilen (C₂H₄) molekulasida uglerod qanday gibridlangan?",
+      "variantlar": [
+        "sp³",
+        "sp",
+        "dsp²",
+        "sp²"
+      ],
+      "togri": 3,
+      "izoh": "H₂C=CH₂: har bir C da 3 ta σ-bog‘ va 1 ta π-bog‘: sp²."
+    },
+    {
+      "savol": "sp³ gibrid orbitallar orasidagi burchak qancha?",
+      "variantlar": [
+        "180°",
+        "120°",
+        "109°28′",
+        "90°"
+      ],
+      "togri": 2,
+      "izoh": "sp — 180°, sp² — 120°, sp³ — 109°28′ (tetraedr)."
+    },
+    {
+      "savol": "sp gibridlangan markaziy atomli molekula qanday shaklda bo‘ladi?",
+      "variantlar": [
+        "Chiziqli",
+        "Tetraedr",
+        "Burchakli",
+        "Yassi uchburchak"
+      ],
+      "togri": 0,
+      "izoh": "Ikki gibrid orbital 180° burchak ostida joylashadi, masalan BeCl₂, CO₂."
+    },
+    {
+      "savol": "BF₃ molekulasi qanday shaklga ega?",
+      "variantlar": [
+        "Tetraedr",
+        "Yassi uchburchak",
+        "Chiziqli",
+        "Piramida"
+      ],
+      "togri": 1,
+      "izoh": "Bor sp² gibridlangan, 3 ta F atomi bir tekislikda 120° burchak ostida."
+    },
+    {
+      "savol": "Suv (H₂O) molekulasida kislorod atomi qanday gibridlangan?",
+      "variantlar": [
+        "sp",
+        "sp²",
+        "sp³d",
+        "sp³"
+      ],
+      "togri": 3,
+      "izoh": "O da 2 ta σ-bog‘ va 2 ta bo‘linmagan juft: sp³. Juftlar tufayli burchak ~104,5°."
+    },
+    {
+      "savol": "Olmosning kristall panjarasi qanday turga kiradi?",
+      "variantlar": [
+        "Ion",
+        "Molekulyar",
+        "Atom",
+        "Metall"
+      ],
+      "togri": 2,
+      "izoh": "Olmos panjarasining tugunlarida kovalent bog‘langan C atomlari turadi — atom panjara."
+    },
+    {
+      "savol": "Yangi kashf etilgan diamondiinda uglerodning qaysi gibridlanish turlari birga uchraydi?",
+      "variantlar": [
+        "sp² va sp³",
+        "sp va sp³",
+        "faqat sp²",
+        "faqat sp³"
+      ],
+      "togri": 1,
+      "izoh": "Diamondiin sp va sp³ gibridlangan uglerod atomlarini birlashtiradi (bugungi ertalabki yangilik)."
+    }
+  ]
 }

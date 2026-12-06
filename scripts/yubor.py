@@ -70,6 +70,28 @@ def yubor(post):
         if post.get("oldin_matn"):
             api("sendMessage", {"chat_id": CHAT_ID, "text": post["oldin_matn"], "parse_mode": "HTML"})
         api("sendPoll", d)
+    elif tur == "quizlar":
+        # Bir nechta quiz ketma-ket. Xato bo'lsa, qayerda to'xtagani faylga yoziladi
+        # va keyingi urinishda o'sha joydan davom etadi.
+        boshla = post.get("_yuborildi", 0)
+        if not post.get("_kirish") and post.get("oldin_matn"):
+            api("sendMessage", {"chat_id": CHAT_ID, "text": post["oldin_matn"], "parse_mode": "HTML"})
+            post["_kirish"] = True
+            time.sleep(2)
+        jami = len(post["savollar"])
+        for i in range(boshla, jami):
+            q = post["savollar"][i]
+            d = {"chat_id": CHAT_ID, "question": f"{post.get('daraja', '')} {i + 1}/{jami}. {q['savol']}".strip(),
+                 "type": "quiz", "options": [{"text": v} for v in q["variantlar"]],
+                 "correct_option_id": q["togri"], "is_anonymous": True}
+            if q.get("izoh"):
+                d["explanation"] = q["izoh"]
+            try:
+                api("sendPoll", d)
+            except Exception:
+                post["_yuborildi"] = i
+                raise
+            time.sleep(3)
     elif tur == "hujjat":
         api("sendDocument", {"chat_id": CHAT_ID, "caption": post.get("matn", ""),
                              "parse_mode": "HTML"}, files={"document": ROOT / post["fayl"]})
@@ -94,7 +116,12 @@ def main():
     YUBORILGAN.mkdir(exist_ok=True)
     for vaqt, f, p in postlar:
         try:
-            yubor(p)
+            try:
+                yubor(p)
+            except Exception:
+                if "_yuborildi" in p or "_kirish" in p:
+                    f.write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
+                raise
             print(f"OK  {f.name}")
             shutil.move(str(f), YUBORILGAN / f.name)
             if p.get("tur") == "hujjat" and (ROOT / p["fayl"]).exists():

@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-07T12:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🟢 [7–9-sinf] Atom yadrosi tarkibiga qaysi zarrachalar kiradi?",
-  "variantlar": [
-    "Proton va elektron",
-    "Proton va neytron",
-    "Neytron va elektron",
-    "Faqat elektron"
-  ],
-  "togri": 1,
-  "izoh": "Yadro proton (+) va neytronlardan (zaryadsiz) iborat. Elektronlar yadro atrofida harakatlanadi."
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Atom tuzilishi\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Atom yadrosi tarkibiga qaysi zarrachalar kiradi?",
+      "variantlar": [
+        "Proton va elektron",
+        "Proton va neytron",
+        "Neytron va elektron",
+        "Faqat elektron"
+      ],
+      "togri": 1,
+      "izoh": "Yadro proton (+) va neytronlardan (zaryadsiz) iborat. Elektronlar yadro atrofida harakatlanadi."
+    },
+    {
+      "savol": "Elektron qanday zaryadga ega?",
+      "variantlar": [
+        "Musbat",
+        "Manfiy",
+        "Zaryadsiz",
+        "Goh musbat, goh manfiy"
+      ],
+      "togri": 1,
+      "izoh": "Elektron manfiy (−1), proton musbat (+1), neytron zaryadsiz."
+    },
+    {
+      "savol": "Natriy (Z = 11) atomida nechta proton bor?",
+      "variantlar": [
+        "23",
+        "12",
+        "11",
+        "10"
+      ],
+      "togri": 2,
+      "izoh": "Protonlar soni tartib raqamiga teng: 11."
+    },
+    {
+      "savol": "Elementning tartib raqami nimaga teng?",
+      "variantlar": [
+        "Protonlar soniga",
+        "Neytronlar soniga",
+        "Massa soniga",
+        "Qavatlar soniga"
+      ],
+      "togri": 0,
+      "izoh": "Tartib raqami (Z) = yadrodagi protonlar soni."
+    },
+    {
+      "savol": "¹²C atomida nechta neytron bor? (Z = 6)",
+      "variantlar": [
+        "12",
+        "6",
+        "18",
+        "0"
+      ],
+      "togri": 1,
+      "izoh": "N = A − Z = 12 − 6 = 6."
+    },
+    {
+      "savol": "Atom massasining deyarli hammasi qayerda joylashgan?",
+      "variantlar": [
+        "Elektron qobiqda",
+        "Yadroda",
+        "Teng taqsimlangan",
+        "Elektronlarda"
+      ],
+      "togri": 1,
+      "izoh": "Proton va neytron elektrondan ~1840 marta og‘ir, ular yadroda."
+    },
+    {
+      "savol": "Neytral atomda qaysi zarrachalar soni o‘zaro teng?",
+      "variantlar": [
+        "Proton va neytron",
+        "Neytron va elektron",
+        "Proton va elektron",
+        "Hammasi doim teng"
+      ],
+      "togri": 2,
+      "izoh": "Neytral atomda musbat va manfiy zaryadlar teng: p = e."
+    },
+    {
+      "savol": "¹⁶O atomida nechta neytron bor? (Z = 8)",
+      "variantlar": [
+        "8",
+        "16",
+        "24",
+        "6"
+      ],
+      "togri": 0,
+      "izoh": "N = 16 − 8 = 8."
+    },
+    {
+      "savol": "Qaysi zarracha zaryadsiz?",
+      "variantlar": [
+        "Proton",
+        "Elektron",
+        "Neytron",
+        "Kation"
+      ],
+      "togri": 2,
+      "izoh": "Neytron zaryadga ega emas."
+    },
+    {
+      "savol": "Vodorodning eng keng tarqalgan izotopi ¹H yadrosida nechta neytron bor?",
+      "variantlar": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "togri": 2,
+      "izoh": "Protiy (¹H) yadrosi bitta protondan iborat, neytroni yo‘q."
+    }
+  ]
 }

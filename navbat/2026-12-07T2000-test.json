@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-07T20:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🔴 [Abituriyent] ³⁵Cl⁻ ionida nechta elektron bor? (Cl uchun Z = 17)",
-  "variantlar": [
-    "17",
-    "18",
-    "35",
-    "16"
-  ],
-  "togri": 1,
-  "izoh": "Neytral Cl atomida 17 e⁻. Cl⁻ ioni 1 ta elektron qabul qilgan: 17 + 1 = 18."
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Abituriyentlar (DTM / milliy sertifikat): 10 ta test</b>\nMavzu: Atom tuzilishi, izotoplar, ionlar\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "³⁵Cl⁻ ionida nechta elektron bor? (Z = 17)",
+      "variantlar": [
+        "17",
+        "18",
+        "35",
+        "16"
+      ],
+      "togri": 1,
+      "izoh": "Neytral Cl da 17 e⁻. Cl⁻ bitta elektron qabul qilgan: 17 + 1 = 18."
+    },
+    {
+      "savol": "⁵⁶Fe³⁺ ionida p, n va e soni qancha? (Z = 26)",
+      "variantlar": [
+        "26 p, 30 n, 29 e",
+        "26 p, 30 n, 23 e",
+        "26 p, 56 n, 23 e",
+        "23 p, 30 n, 26 e"
+      ],
+      "togri": 1,
+      "izoh": "p = 26, n = 56 − 26 = 30, e = 26 − 3 = 23."
+    },
+    {
+      "savol": "Qaysi juftlikdagi zarrachalarda elektronlar soni bir xil?",
+      "variantlar": [
+        "Na va Ne",
+        "Cl⁻ va Ne",
+        "Na⁺ va Ne",
+        "Mg va Ne"
+      ],
+      "togri": 2,
+      "izoh": "Na⁺: 11 − 1 = 10 e⁻, Ne: 10 e⁻. Bunday zarrachalar izoelektron deyiladi."
+    },
+    {
+      "savol": "⁴⁰Ar, ⁴⁰K, ⁴⁰Ca atomlari qanday ataladi?",
+      "variantlar": [
+        "Izotoplar",
+        "Izobarlar",
+        "Izotonlar",
+        "Allotroplar"
+      ],
+      "togri": 1,
+      "izoh": "Massa sonlari bir xil, protonlar soni har xil — izobarlar."
+    },
+    {
+      "savol": "³⁹K va ⁴⁰Ca atomlarida nima bir xil? (Z: K = 19, Ca = 20)",
+      "variantlar": [
+        "Protonlar soni",
+        "Massa soni",
+        "Neytronlar soni",
+        "Elektronlar soni"
+      ],
+      "togri": 2,
+      "izoh": "K: 39 − 19 = 20 n; Ca: 40 − 20 = 20 n. Neytronlar soni teng — izotonlar."
+    },
+    {
+      "savol": "Xlorning o‘rtacha atom massasi 35,5. ³⁵Cl va ³⁷Cl aralashmasida ³⁵Cl ning ulushi qancha?",
+      "variantlar": [
+        "50%",
+        "25%",
+        "90%",
+        "75%"
+      ],
+      "togri": 3,
+      "izoh": "35x + 37(1 − x) = 35,5 → 2x = 1,5 → x = 0,75, ya’ni 75%."
+    },
+    {
+      "savol": "Yadro zaryadi +16 bo‘lgan element ionida 18 ta elektron bor. Ion zaryadi qancha?",
+      "variantlar": [
+        "−1",
+        "+2",
+        "−2",
+        "0"
+      ],
+      "togri": 2,
+      "izoh": "Z = 16 (S). 16 − 18 = −2, ya’ni S²⁻ ioni."
+    },
+    {
+      "savol": "Massa soni 31, neytronlari 16 ta bo‘lgan element qaysi?",
+      "variantlar": [
+        "Kremniy",
+        "Fosfor",
+        "Oltingugurt",
+        "Galliy"
+      ],
+      "togri": 1,
+      "izoh": "Z = 31 − 16 = 15 — fosfor."
+    },
+    {
+      "savol": "Tritiy (³H) yadrosida nechta neytron bor?",
+      "variantlar": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "togri": 0,
+      "izoh": "Tritiy: 1 proton + 2 neytron, A = 3."
+    },
+    {
+      "savol": "X²⁺ ionida 18 ta elektron va 20 ta neytron bor. X ning massa sonini toping.",
+      "variantlar": [
+        "38",
+        "40",
+        "42",
+        "20"
+      ],
+      "togri": 1,
+      "izoh": "Z = 18 + 2 = 20 (Ca). A = 20 + 20 = 40."
+    }
+  ]
 }

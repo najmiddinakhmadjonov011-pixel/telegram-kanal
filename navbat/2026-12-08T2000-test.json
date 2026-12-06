@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-08T20:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🔴 [Abituriyent] Temir (Fe, Z = 26) atomining elektron konfiguratsiyasi qanday tugaydi?",
-  "variantlar": [
-    "…3d⁶ 4s²",
-    "…3d⁸",
-    "…3d⁵ 4s¹",
-    "…3d⁴ 4s² 4p²"
-  ],
-  "togri": 0,
-  "izoh": "Fe: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s². Avval 4s, keyin 3d to‘ladi: 18 + 2 + 6 = 26."
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Abituriyentlar (DTM / milliy sertifikat): 10 ta test</b>\nMavzu: Elektron konfiguratsiya\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Temir (Fe, Z = 26) atomining elektron konfiguratsiyasi qanday tugaydi?",
+      "variantlar": [
+        "…3d⁶ 4s²",
+        "…3d⁸",
+        "…3d⁵ 4s¹",
+        "…3d⁴ 4s² 4p²"
+      ],
+      "togri": 0,
+      "izoh": "Fe: [Ar] 3d⁶ 4s². Avval 4s, keyin 3d to‘ladi: 18 + 2 + 6 = 26."
+    },
+    {
+      "savol": "Xrom (Cr, Z = 24) atomining tashqi elektron konfiguratsiyasi qanday?",
+      "variantlar": [
+        "3d⁴ 4s²",
+        "3d⁵ 4s¹",
+        "3d⁶",
+        "3d³ 4s² 4p¹"
+      ],
+      "togri": 1,
+      "izoh": "Cr da elektron «sakrashi» bor: yarim to‘lgan 3d⁵ barqarorroq, shuning uchun 3d⁵ 4s¹."
+    },
+    {
+      "savol": "Mis (Cu, Z = 29) atomining tashqi elektron konfiguratsiyasi qanday?",
+      "variantlar": [
+        "3d⁹ 4s²",
+        "3d⁸ 4s² 4p¹",
+        "3d¹⁰ 4s¹",
+        "3d¹⁰ 4p¹"
+      ],
+      "togri": 2,
+      "izoh": "Cu da ham «sakrash»: to‘liq to‘lgan 3d¹⁰ barqaror, shuning uchun 3d¹⁰ 4s¹."
+    },
+    {
+      "savol": "Fe³⁺ ionining 3d qavatchasida nechta elektron bor?",
+      "variantlar": [
+        "6",
+        "3",
+        "8",
+        "5"
+      ],
+      "togri": 3,
+      "izoh": "Fe: 3d⁶ 4s². Ion hosil bo‘lishida avval 4s dan 2 ta, keyin 3d dan 1 ta chiqadi: 3d⁵."
+    },
+    {
+      "savol": "p-qavatchaga eng ko‘pi bilan nechta elektron sig‘adi?",
+      "variantlar": [
+        "2",
+        "6",
+        "10",
+        "14"
+      ],
+      "togri": 1,
+      "izoh": "p-qavatchada 3 ta orbital, har birida 2 tadan: 6. s — 2, d — 10, f — 14."
+    },
+    {
+      "savol": "Qaysi element s-elementlarga kiradi?",
+      "variantlar": [
+        "Al",
+        "Fe",
+        "K",
+        "Cl"
+      ],
+      "togri": 2,
+      "izoh": "K: …4s¹ — oxirgi elektron s-qavatchaga tushadi. Al va Cl — p, Fe — d-element."
+    },
+    {
+      "savol": "1s² 2s² 2p⁶ 3s² 3p³ konfiguratsiya qaysi elementga tegishli?",
+      "variantlar": [
+        "Fosfor (P)",
+        "Azot (N)",
+        "Oltingugurt (S)",
+        "Alyuminiy (Al)"
+      ],
+      "togri": 0,
+      "izoh": "Elektronlar yig‘indisi: 2 + 2 + 6 + 2 + 3 = 15 — fosfor."
+    },
+    {
+      "savol": "Azot (Z = 7) atomida nechta toq (juftlashmagan) elektron bor?",
+      "variantlar": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "togri": 3,
+      "izoh": "N: 1s² 2s² 2p³. Uchta p-elektron uchta orbitalda bittadan joylashadi (Hund qoidasi)."
+    },
+    {
+      "savol": "4s va 3d qavatchalardan qaysi biri avval to‘ladi?",
+      "variantlar": [
+        "3d",
+        "4s",
+        "Ikkalasi bir vaqtda",
+        "4p"
+      ],
+      "togri": 1,
+      "izoh": "4s ning energiyasi 3d dan past (n + l qoidasi: 4 + 0 < 3 + 2), shuning uchun avval 4s to‘ladi."
+    },
+    {
+      "savol": "Orbital kvant soni l = 2 qaysi qavatchaga mos keladi?",
+      "variantlar": [
+        "d",
+        "s",
+        "p",
+        "f"
+      ],
+      "togri": 0,
+      "izoh": "l = 0 — s, l = 1 — p, l = 2 — d, l = 3 — f."
+    }
+  ]
 }

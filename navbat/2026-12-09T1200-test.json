@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-09T12:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🟢 [7–9-sinf] Qaysi modda uglerodning allotropik shakli EMAS?",
-  "variantlar": [
-    "Olmos",
-    "Grafit",
-    "Fulleren",
-    "Karborund (SiC)"
-  ],
-  "togri": 3,
-  "izoh": "Karborund — kremniy karbidi SiC, ya’ni birikma. Allotrop esa bitta elementning turli shakllari."
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Uglerod va allotropiya\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Qaysi modda uglerodning allotropik shakli EMAS?",
+      "variantlar": [
+        "Olmos",
+        "Grafit",
+        "Fulleren",
+        "Karborund (SiC)"
+      ],
+      "togri": 3,
+      "izoh": "Karborund — kremniy karbidi SiC, ya’ni birikma. Allotrop — bitta elementning turli shakllari."
+    },
+    {
+      "savol": "Eng qattiq tabiiy modda qaysi?",
+      "variantlar": [
+        "Grafit",
+        "Olmos",
+        "Temir",
+        "Kvars"
+      ],
+      "togri": 1,
+      "izoh": "Olmosda har bir C atomi 4 ta qo‘shnisi bilan mustahkam bog‘langan — eng qattiq tabiiy modda."
+    },
+    {
+      "savol": "Qalam o‘zagining asosiy qismi qaysi moddadan iborat?",
+      "variantlar": [
+        "Grafit",
+        "Olmos",
+        "Qo‘rg‘oshin",
+        "Temir"
+      ],
+      "togri": 0,
+      "izoh": "Qalam o‘zagi grafit va loy aralashmasidan qilinadi. Unda qo‘rg‘oshin yo‘q."
+    },
+    {
+      "savol": "Qaysi modda kislorodning allotropi hisoblanadi?",
+      "variantlar": [
+        "Suv",
+        "Azot",
+        "Ozon (O₃)",
+        "Karbonat angidrid"
+      ],
+      "togri": 2,
+      "izoh": "O₂ va O₃ — kislorod elementining ikki xil oddiy moddasi."
+    },
+    {
+      "savol": "Allotropiya nima?",
+      "variantlar": [
+        "Turli elementlarning birikishi",
+        "Moddaning erishi",
+        "Izotoplar hosil bo‘lishi",
+        "Bitta elementning bir necha oddiy modda hosil qilishi"
+      ],
+      "togri": 3,
+      "izoh": "Masalan, uglerod — olmos, grafit, fulleren; kislorod — O₂ va O₃."
+    },
+    {
+      "savol": "Grafit elektr tokini o‘tkazadimi?",
+      "variantlar": [
+        "Yo‘q",
+        "Ha, o‘tkazadi",
+        "Faqat suvda",
+        "Faqat muzlatilganda"
+      ],
+      "togri": 1,
+      "izoh": "Grafitda qatlamlar bo‘ylab harakatlanuvchi erkin elektronlar bor, shuning uchun u tok o‘tkazadi."
+    },
+    {
+      "savol": "Fulleren C₆₀ molekulasi nimaga o‘xshaydi?",
+      "variantlar": [
+        "Futbol to‘piga",
+        "Kubga",
+        "Zanjirga",
+        "Tekis varaqqa"
+      ],
+      "togri": 0,
+      "izoh": "C₆₀ — 60 ta uglerod atomidan iborat, beshburchak va oltiburchaklardan tuzilgan «to‘p»."
+    },
+    {
+      "savol": "Olmos va grafit qaysi elementdan tashkil topgan?",
+      "variantlar": [
+        "Kremniy",
+        "Bor",
+        "Uglerod",
+        "Oltingugurt"
+      ],
+      "togri": 2,
+      "izoh": "Ikkalasi ham faqat uglerod atomlaridan iborat, faqat atomlarning joylashishi farq qiladi."
+    },
+    {
+      "savol": "Grafen nima?",
+      "variantlar": [
+        "Uglerod va vodorod birikmasi",
+        "Grafitning suvdagi eritmasi",
+        "Olmos kukuni",
+        "Bir atom qalinlikdagi uglerod qatlami"
+      ],
+      "togri": 3,
+      "izoh": "Grafen — grafitdan ajratilgan bitta atom qalinlikdagi qatlam."
+    },
+    {
+      "savol": "Ozon qatlami Yerni nimadan himoya qiladi?",
+      "variantlar": [
+        "Ultrabinafsha nurlardan",
+        "Yomg‘irdan",
+        "Shamoldan",
+        "Meteoritlardan"
+      ],
+      "togri": 0,
+      "izoh": "Ozon (O₃) Quyoshning xavfli ultrabinafsha nurlarini yutadi."
+    }
+  ]
 }

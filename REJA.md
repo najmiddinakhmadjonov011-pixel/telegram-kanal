@@ -7,11 +7,11 @@ Bu fayl har hafta kontent yaratadigan Claude uchun ko'rsatma.
 | Vaqt  | Dushanba–Shanba                                     | Yakshanba                          |
 |-------|-----------------------------------------------------|------------------------------------|
 | 08:00 | Kimyo yangiligi (Dush, Chor, Jum, Shan) yoki kun fakti (Sesh, Pay) | Haftalik PDF test (20 savol)       |
-| 12:00 | Quiz — 🟢 [7–9-sinf]                                 | Quiz — 🟢 [7–9-sinf]                |
+| 12:00 | 10 ta quiz — 🟢 7–9-sinf                             | 10 ta quiz — 🟢 7–9-sinf             |
 | 16:00 | Mini-dars; Chorshanba va Shanba — 👩‍🏫 o'qituvchilar uchun | Hafta yakuni + keyingi hafta mavzusi |
-| 20:00 | Quiz — 🔴 [Abituriyent] (DTM / milliy sertifikat darajasi) | Haftalik test javoblari + izohlar  |
+| 20:00 | 10 ta quiz — 🔴 abituriyent (DTM / milliy sertifikat darajasi) | Haftalik test javoblari + izohlar  |
 
-Haftada 28 ta post. Bir haftaning barcha postlari bitta mavzu atrofida bo'ladi.
+Haftada 28 ta post, ulardan 13 tasi `quizlar` turida (har birida kamida 10 ta savol — jami 130+ savol). Bir haftaning barcha postlari bitta mavzu atrofida bo'ladi.
 
 ## Mavzular ketma-ketligi
 
@@ -36,6 +36,7 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
 
 - O'zbek tili, lotin yozuvi (o‘, g‘ — U+2018 bilan). Sodda, o'quvchiga tushunarli.
 - Matn postlari: HTML (`<b>`, `<i>`). Markdown ishlatilmaydi. Oxiriga skript o'zi imzo qo'shmaydi — `👉 @kimyo_noldann` ni o'zing qo'sh.
+- Quiz to'plami: `{"tur": "quizlar", "daraja": "🟢" yoki "🔴", "oldin_matn": "...", "savollar": [{"savol", "variantlar", "togri", "izoh"}]}` — namunani 1-hafta fayllaridan ko'r. Savollar bir-birini takrorlamasin, oson → qiyin tartibda.
 - Quiz: savol ≤ 300 belgi, variant ≤ 100, izoh ≤ 200, aniq 4 variant, to'g'ri javob o'rni har xil bo'lsin.
 - Yangiliklar faqat haqiqiy, oxirgi 1–2 oydagi manbadan (web qidiruv). Manba nomini yoz. O'ylab topma. Yangilik topilmasa — kun fakti.
 - Har bir hisob va javobni ikki marta tekshir: Z, massa sonlari, molyar massalar, konfiguratsiyalar.

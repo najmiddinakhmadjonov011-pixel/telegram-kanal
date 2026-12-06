@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-11T12:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🟢 [7–9-sinf] Bor elementining kimyoviy belgisi qaysi?",
-  "variantlar": [
-    "B",
-    "Br",
-    "Be",
-    "Ba"
-  ],
-  "togri": 0,
-  "izoh": "B — bor, Br — brom, Be — berilliy, Ba — bariy."
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Kimyoviy belgilar va mol\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Bor elementining kimyoviy belgisi qaysi?",
+      "variantlar": [
+        "B",
+        "Br",
+        "Be",
+        "Ba"
+      ],
+      "togri": 0,
+      "izoh": "B — bor, Br — brom, Be — berilliy, Ba — bariy."
+    },
+    {
+      "savol": "Na belgisi qaysi elementga tegishli?",
+      "variantlar": [
+        "Azot",
+        "Natriy",
+        "Neon",
+        "Nikel"
+      ],
+      "togri": 1,
+      "izoh": "Na — natriy (lotincha Natrium). Azot — N, neon — Ne, nikel — Ni."
+    },
+    {
+      "savol": "Fe belgisi qaysi elementga tegishli?",
+      "variantlar": [
+        "Ftor",
+        "Fosfor",
+        "Temir",
+        "Fransiy"
+      ],
+      "togri": 2,
+      "izoh": "Fe — temir (lotincha Ferrum). Ftor — F, fosfor — P."
+    },
+    {
+      "savol": "Kaliyning kimyoviy belgisi qaysi?",
+      "variantlar": [
+        "Ca",
+        "Kr",
+        "Co",
+        "K"
+      ],
+      "togri": 3,
+      "izoh": "K — kaliy (Kalium). Ca — kalsiy, Kr — kripton, Co — kobalt."
+    },
+    {
+      "savol": "Suvning kimyoviy formulasi qaysi?",
+      "variantlar": [
+        "H₂O₂",
+        "HO",
+        "H₂O",
+        "H₃O"
+      ],
+      "togri": 2,
+      "izoh": "Suv molekulasi 2 ta vodorod va 1 ta kislorod atomidan iborat. H₂O₂ — vodorod peroksid."
+    },
+    {
+      "savol": "Suvning molyar massasi qancha?",
+      "variantlar": [
+        "16 g/mol",
+        "18 g/mol",
+        "20 g/mol",
+        "10 g/mol"
+      ],
+      "togri": 1,
+      "izoh": "M(H₂O) = 2·1 + 16 = 18 g/mol."
+    },
+    {
+      "savol": "1 mol moddada nechta zarracha bo‘ladi?",
+      "variantlar": [
+        "1000",
+        "22,4",
+        "6,02·10²³",
+        "100"
+      ],
+      "togri": 2,
+      "izoh": "Bu Avogadro soni: Nₐ = 6,02·10²³. 22,4 l — 1 mol gazning hajmi (n.sh.)."
+    },
+    {
+      "savol": "Kislorod molekulasining (O₂) molyar massasi qancha?",
+      "variantlar": [
+        "16 g/mol",
+        "8 g/mol",
+        "64 g/mol",
+        "32 g/mol"
+      ],
+      "togri": 3,
+      "izoh": "M(O₂) = 2·16 = 32 g/mol."
+    },
+    {
+      "savol": "n = m / M formulasida M nimani bildiradi?",
+      "variantlar": [
+        "Massani",
+        "Molyar massani",
+        "Molekulalar sonini",
+        "Hajmni"
+      ],
+      "togri": 1,
+      "izoh": "M — molyar massa (g/mol), m — massa (g), n — modda miqdori (mol)."
+    },
+    {
+      "savol": "Ag belgisi qaysi elementga tegishli?",
+      "variantlar": [
+        "Oltin",
+        "Alyuminiy",
+        "Kumush",
+        "Argon"
+      ],
+      "togri": 2,
+      "izoh": "Ag — kumush (Argentum). Oltin — Au, alyuminiy — Al, argon — Ar."
+    }
+  ]
 }

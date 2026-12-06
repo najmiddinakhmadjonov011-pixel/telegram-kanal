@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-08T12:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🟢 [7–9-sinf] Qaysi metall xona haroratida suyuq holatda bo‘ladi?",
-  "variantlar": [
-    "Natriy (Na)",
-    "Simob (Hg)",
-    "Temir (Fe)",
-    "Alyuminiy (Al)"
-  ],
-  "togri": 1,
-  "izoh": "Simob −38,8 °C da qotadi, shuning uchun xona haroratida suyuq bo‘ladi."
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Elektron qavatlar va metallar\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Qaysi metall xona haroratida suyuq holatda bo‘ladi?",
+      "variantlar": [
+        "Natriy (Na)",
+        "Simob (Hg)",
+        "Temir (Fe)",
+        "Alyuminiy (Al)"
+      ],
+      "togri": 1,
+      "izoh": "Simob −38,8 °C da qotadi, shuning uchun xona haroratida suyuq."
+    },
+    {
+      "savol": "Birinchi elektron qavatga eng ko‘pi bilan nechta elektron sig‘adi?",
+      "variantlar": [
+        "2",
+        "8",
+        "18",
+        "32"
+      ],
+      "togri": 0,
+      "izoh": "2n² = 2·1² = 2."
+    },
+    {
+      "savol": "Magniy (Z = 12) atomida nechta elektron qavat bor?",
+      "variantlar": [
+        "2",
+        "4",
+        "3",
+        "12"
+      ],
+      "togri": 2,
+      "izoh": "Mg: 2, 8, 2 — uchta qavat (3-davr elementi)."
+    },
+    {
+      "savol": "Xlor (Z = 17) atomining tashqi qavatida nechta elektron bor?",
+      "variantlar": [
+        "1",
+        "5",
+        "8",
+        "7"
+      ],
+      "togri": 3,
+      "izoh": "Cl: 2, 8, 7. Tashqi qavatda 7 ta elektron (VII guruh)."
+    },
+    {
+      "savol": "Natriy (Z = 11) atomida elektronlar qavatlar bo‘yicha qanday taqsimlangan?",
+      "variantlar": [
+        "2, 9",
+        "2, 8, 1",
+        "2, 8, 2",
+        "1, 8, 2"
+      ],
+      "togri": 1,
+      "izoh": "Avval 1-qavat (2), so‘ng 2-qavat (8), qolgan 1 ta 3-qavatga."
+    },
+    {
+      "savol": "Qaysi element atomining tashqi qavatida 2 ta elektron bor?",
+      "variantlar": [
+        "Na",
+        "Al",
+        "Cl",
+        "Mg"
+      ],
+      "togri": 3,
+      "izoh": "Mg: 2, 8, 2. Na da 1 ta, Al da 3 ta, Cl da 7 ta."
+    },
+    {
+      "savol": "Galliy metali necha gradusda eriydi?",
+      "variantlar": [
+        "100 °C",
+        "29,8 °C",
+        "0 °C",
+        "660 °C"
+      ],
+      "togri": 1,
+      "izoh": "Galliy 29,8 °C da eriydi — kaftda ham suyuqlanadi. 660 °C — alyuminiyniki."
+    },
+    {
+      "savol": "Ikkinchi elektron qavatga eng ko‘pi bilan nechta elektron sig‘adi?",
+      "variantlar": [
+        "2",
+        "18",
+        "8",
+        "6"
+      ],
+      "togri": 2,
+      "izoh": "2n² = 2·2² = 8."
+    },
+    {
+      "savol": "Neytral atomida 10 ta elektron bo‘lgan element qaysi?",
+      "variantlar": [
+        "Neon",
+        "Natriy",
+        "Ftor",
+        "Kislorod"
+      ],
+      "togri": 0,
+      "izoh": "Z = 10 — neon (Ne), inert gaz."
+    },
+    {
+      "savol": "Qaysi xossa metallar uchun xos?",
+      "variantlar": [
+        "Mo‘rt va shaffof",
+        "Odatda gaz holatda",
+        "Elektr tokini o‘tkazmaydi",
+        "Elektr tokini yaxshi o‘tkazadi"
+      ],
+      "togri": 3,
+      "izoh": "Metallarda erkin elektronlar bor, shuning uchun ular tok va issiqlikni yaxshi o‘tkazadi."
+    }
+  ]
 }

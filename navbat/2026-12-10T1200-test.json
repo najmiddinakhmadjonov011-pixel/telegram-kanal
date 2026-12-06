@@ -1,13 +1,118 @@
 {
   "vaqt": "2026-12-10T12:00:00+05:00",
-  "tur": "quiz",
-  "savol": "🟢 [7–9-sinf] Havoda hajm bo‘yicha eng ko‘p qaysi gaz bor?",
-  "variantlar": [
-    "Kislorod",
-    "Azot",
-    "Karbonat angidrid",
-    "Argon"
-  ],
-  "togri": 1,
-  "izoh": "Quruq havoning taxminan 78% ini azot, 21% ini kislorod tashkil qiladi."
+  "tur": "quizlar",
+  "daraja": "🟢",
+  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Kimyoviy bog‘ va havo\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "Havoda hajm bo‘yicha eng ko‘p qaysi gaz bor?",
+      "variantlar": [
+        "Kislorod",
+        "Azot",
+        "Karbonat angidrid",
+        "Argon"
+      ],
+      "togri": 1,
+      "izoh": "Quruq havoning ~78% i azot, ~21% i kislorod."
+    },
+    {
+      "savol": "Osh tuzi (NaCl) da qanday kimyoviy bog‘ bor?",
+      "variantlar": [
+        "Ion",
+        "Kovalent qutbsiz",
+        "Metall",
+        "Vodorod"
+      ],
+      "togri": 0,
+      "izoh": "Na — faol metall, Cl — faol nometall. Ular orasida ion bog‘ hosil bo‘ladi."
+    },
+    {
+      "savol": "Kislorod molekulasida (O₂) qanday bog‘ bor?",
+      "variantlar": [
+        "Ion",
+        "Metall",
+        "Kovalent qutbsiz",
+        "Kovalent qutbli"
+      ],
+      "togri": 2,
+      "izoh": "Bir xil nometall atomlari orasidagi bog‘ — kovalent qutbsiz."
+    },
+    {
+      "savol": "Suv (H₂O) molekulasida qanday bog‘ bor?",
+      "variantlar": [
+        "Ion",
+        "Kovalent qutbli",
+        "Metall",
+        "Kovalent qutbsiz"
+      ],
+      "togri": 1,
+      "izoh": "H va O — har xil nometallar, elektron jufti O tomonga siljigan: kovalent qutbli."
+    },
+    {
+      "savol": "Mis simda qanday kimyoviy bog‘ bor?",
+      "variantlar": [
+        "Ion",
+        "Kovalent qutbli",
+        "Kovalent qutbsiz",
+        "Metall"
+      ],
+      "togri": 3,
+      "izoh": "Metallarda erkin elektronlar hisobiga metall bog‘ hosil bo‘ladi."
+    },
+    {
+      "savol": "Havoda kislorodning hajmiy ulushi taxminan qancha?",
+      "variantlar": [
+        "21%",
+        "78%",
+        "1%",
+        "50%"
+      ],
+      "togri": 0,
+      "izoh": "Kislorod havoning taxminan beshdan bir qismini tashkil qiladi: ~21%."
+    },
+    {
+      "savol": "Qaysi gaz yonishni ta’minlaydi?",
+      "variantlar": [
+        "Azot",
+        "Argon",
+        "Kislorod",
+        "Geliy"
+      ],
+      "togri": 2,
+      "izoh": "Yonish — moddaning kislorod bilan tez reaksiyaga kirishishi."
+    },
+    {
+      "savol": "Qaysi gaz inert (asl) gazlarga kiradi?",
+      "variantlar": [
+        "Kislorod",
+        "Argon",
+        "Vodorod",
+        "Xlor"
+      ],
+      "togri": 1,
+      "izoh": "Argon — VIII A guruh elementi, deyarli reaksiyaga kirishmaydi."
+    },
+    {
+      "savol": "Qaysi moddada ion bog‘ bor?",
+      "variantlar": [
+        "H₂",
+        "CO₂",
+        "HCl",
+        "MgO"
+      ],
+      "togri": 3,
+      "izoh": "MgO — faol metall (Mg) va faol nometall (O) birikmasi."
+    },
+    {
+      "savol": "Kovalent bog‘ qanday hosil bo‘ladi?",
+      "variantlar": [
+        "Umumiy elektron juftlar hisobiga",
+        "Elektronning to‘liq o‘tishi hisobiga",
+        "Protonlar almashinuvi hisobiga",
+        "Neytronlar hisobiga"
+      ],
+      "togri": 0,
+      "izoh": "Kovalent bog‘da atomlar elektron juftlarini umumlashtiradi. Elektronning to‘liq o‘tishi — ion bog‘."
+    }
+  ]
 }
