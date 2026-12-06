@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""navbat/ papkasidagi vaqti kelgan postlarni Telegram kanalga yuboradi.
+
+Har bir post — navbat/ ichidagi bitta .json fayl:
+  {"vaqt": "2026-12-07T08:00:00+05:00", "tur": "matn", "matn": "..."}
+  {"vaqt": "...", "tur": "quiz", "savol": "...", "variantlar": ["A","B","C","D"],
+   "togri": 1, "izoh": "..."}
+  {"vaqt": "...", "tur": "hujjat", "fayl": "navbat/fayllar/test.pdf", "matn": "izoh"}
+
+Yuborilgan post yuborilgan/ papkasiga ko'chiriladi.
+Ishlatish: python3 scripts/yubor.py [--hammasi-hozir FAYL]
+"""
+import datetime as dt
+import json
+import os
+import shutil
+import sys
+import time
+import urllib.request
+import uuid
+from pathlib import Path
+
+TOKEN = "".join(os.environ.get("TELEGRAM_TOKEN", "").split())
+CHAT_ID = "".join(os.environ.get("TELEGRAM_CHAT_ID", "").split())
+OLDINDAN = dt.timedelta(minutes=int(os.environ.get("OLDINDAN_DAQIQA", "20")))
+ROOT = Path(__file__).resolve().parent.parent
+NAVBAT = ROOT / "navbat"
+YUBORILGAN = ROOT / "yuborilgan"
+
+
+def api(method, data=None, files=None):
+    url = f"https://api.telegram.org/bot{TOKEN}/{method}"
+    if files:
+        chegara = uuid.uuid4().hex
+        tana = b""
+        for k, v in (data or {}).items():
+            tana += (f"--{chegara}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n"
+                     f"{v}\r\n").encode()
+        for k, yol in files.items():
+            tana += (f"--{chegara}\r\nContent-Disposition: form-data; name=\"{k}\"; "
+                     f"filename=\"{Path(yol).name}\"\r\nContent-Type: application/octet-stream\r\n\r\n").encode()
+            tana += Path(yol).read_bytes() + b"\r\n"
+        tana += f"--{chegara}--\r\n".encode()
+        req = urllib.request.Request(url, data=tana, headers={
+            "Content-Type": f"multipart/form-data; boundary={chegara}"})
+    else:
+        req = urllib.request.Request(url, data=json.dumps(data).encode(),
+                                     headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            javob = json.load(r)
+    except urllib.error.HTTPError as e:
+        javob = json.load(e)
+    if not javob.get("ok"):
+        raise RuntimeError(f"{method}: {javob}")
+    return javob
+
+
+def yubor(post):
+    tur = post["tur"]
+    if tur == "matn":
+        api("sendMessage", {"chat_id": CHAT_ID, "text": post["matn"], "parse_mode": "HTML",
+                            "disable_web_page_preview": True})
+    elif tur == "quiz":
+        d = {"chat_id": CHAT_ID, "question": post["savol"], "type": "quiz",
+             "options": [{"text": v} for v in post["variantlar"]],
+             "correct_option_id": post["togri"], "is_anonymous": True}
+        if post.get("izoh"):
+            d["explanation"] = post["izoh"]
+        if post.get("oldin_matn"):
+            api("sendMessage", {"chat_id": CHAT_ID, "text": post["oldin_matn"], "parse_mode": "HTML"})
+        api("sendPoll", d)
+    elif tur == "hujjat":
+        api("sendDocument", {"chat_id": CHAT_ID, "caption": post.get("matn", ""),
+                             "parse_mode": "HTML"}, files={"document": ROOT / post["fayl"]})
+    else:
+        raise ValueError(f"Noma'lum tur: {tur}")
+
+
+def main():
+    if not TOKEN or not CHAT_ID:
+        sys.exit("TELEGRAM_TOKEN yoki TELEGRAM_CHAT_ID secret topilmadi")
+    hozir = dt.datetime.now(dt.timezone.utc)
+    majburiy = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--hammasi-hozir" else None
+    postlar = []
+    for f in sorted(NAVBAT.glob("*.json")):
+        p = json.loads(f.read_text(encoding="utf-8"))
+        vaqt = dt.datetime.fromisoformat(p["vaqt"])
+        if (majburiy and f.name == Path(majburiy).name) or (not majburiy and vaqt <= hozir + OLDINDAN):
+            postlar.append((vaqt, f, p))
+    postlar.sort(key=lambda x: x[0])
+    print(f"Yuboriladigan postlar: {len(postlar)}")
+    xatolar = 0
+    YUBORILGAN.mkdir(exist_ok=True)
+    for vaqt, f, p in postlar:
+        try:
+            yubor(p)
+            print(f"OK  {f.name}")
+            shutil.move(str(f), YUBORILGAN / f.name)
+            if p.get("tur") == "hujjat" and (ROOT / p["fayl"]).exists():
+                (YUBORILGAN / "fayllar").mkdir(exist_ok=True)
+                shutil.move(str(ROOT / p["fayl"]), YUBORILGAN / "fayllar" / Path(p["fayl"]).name)
+        except Exception as e:  # bitta xato qolganlarini to'xtatmasin
+            xatolar += 1
+            print(f"XATO {f.name}: {e}")
+        time.sleep(2)
+    if xatolar:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

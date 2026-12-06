@@ -1,0 +1,13 @@
+{
+  "vaqt": "2026-12-12T20:00:00+05:00",
+  "tur": "quiz",
+  "savol": "🔴 [Abituriyent] Qaysi molekula qutbsiz?",
+  "variantlar": [
+    "H₂O",
+    "NH₃",
+    "CO₂",
+    "HCl"
+  ],
+  "togri": 2,
+  "izoh": "CO₂ chiziqli (O=C=O): ikki qutbli bog‘ bir-birini muvozanatlaydi. H₂O, NH₃, HCl esa qutbli."
+}

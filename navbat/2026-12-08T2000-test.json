@@ -1,0 +1,13 @@
+{
+  "vaqt": "2026-12-08T20:00:00+05:00",
+  "tur": "quiz",
+  "savol": "🔴 [Abituriyent] Temir (Fe, Z = 26) atomining elektron konfiguratsiyasi qanday tugaydi?",
+  "variantlar": [
+    "…3d⁶ 4s²",
+    "…3d⁸",
+    "…3d⁵ 4s¹",
+    "…3d⁴ 4s² 4p²"
+  ],
+  "togri": 0,
+  "izoh": "Fe: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s². Avval 4s, keyin 3d to‘ladi: 18 + 2 + 6 = 26."
+}

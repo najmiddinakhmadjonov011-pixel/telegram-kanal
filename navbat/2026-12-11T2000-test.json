@@ -1,0 +1,13 @@
+{
+  "vaqt": "2026-12-11T20:00:00+05:00",
+  "tur": "quiz",
+  "savol": "🔴 [Abituriyent] 4,4 g karbonat angidrid (CO₂) necha mol bo‘ladi?",
+  "variantlar": [
+    "0,1 mol",
+    "0,2 mol",
+    "1 mol",
+    "0,44 mol"
+  ],
+  "togri": 0,
+  "izoh": "M(CO₂) = 12 + 2·16 = 44 g/mol. n = 4,4 / 44 = 0,1 mol."
+}

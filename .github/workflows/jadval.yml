@@ -1,0 +1,52 @@
+name: Jadval bo'yicha yuborish
+
+# Toshkent vaqti bilan 08:00, 12:00, 16:00, 20:00 postlari uchun.
+# Ish 5 daqiqa oldin boshlanadi (GitHub cron odatda bir necha daqiqa kechikadi).
+# Vaqti kelgan (yoki o'tib ketgan) navbat/*.json postlar yuboriladi
+# va yuborilgan/ papkasiga ko'chiriladi.
+on:
+  schedule:
+    - cron: "55 2,6,10,14 * * *"
+  workflow_dispatch:
+    inputs:
+      fayl:
+        description: "Bitta postni hozir yuborish (masalan navbat/2026-12-07T0800-fakt.json). Bo'sh qoldirsangiz, vaqti kelganlari yuboriladi."
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jadval
+  cancel-in-progress: false
+
+jobs:
+  yuborish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Postlarni yuborish
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OLDINDAN_DAQIQA: "10"
+          FAYL: ${{ inputs.fayl }}
+        run: |
+          if [ -n "$FAYL" ]; then
+            python3 scripts/yubor.py --hammasi-hozir "$FAYL"
+          else
+            python3 scripts/yubor.py
+          fi
+
+      - name: Yuborilganlarni saqlash
+        if: always()
+        run: |
+          git config user.name "kanal-bot"
+          git config user.email "kanal-bot@users.noreply.github.com"
+          git add -A navbat yuborilgan
+          if ! git diff --cached --quiet; then
+            git commit -m "Yuborildi: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi

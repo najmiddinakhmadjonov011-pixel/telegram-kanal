@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""navbat/ dagi postlarni Telegram cheklovlariga tekshiradi. Xato bo'lsa 1 bilan chiqadi."""
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+xatolar = []
+vaqtlar = {}
+for f in sorted((ROOT / "navbat").glob("*.json")):
+    try:
+        p = json.loads(f.read_text(encoding="utf-8"))
+        v = dt.datetime.fromisoformat(p["vaqt"])
+        if v.tzinfo is None:
+            xatolar.append(f"{f.name}: vaqtda vaqt zonasi yo'q")
+        vaqtlar.setdefault(p["vaqt"], []).append(f.name)
+        t = p["tur"]
+        if t == "matn":
+            if not 1 <= len(p["matn"]) <= 4096:
+                xatolar.append(f"{f.name}: matn uzunligi {len(p['matn'])} (max 4096)")
+        elif t == "quiz":
+            if len(p["savol"]) > 300:
+                xatolar.append(f"{f.name}: savol {len(p['savol'])} belgi (max 300)")
+            if not 2 <= len(p["variantlar"]) <= 10:
+                xatolar.append(f"{f.name}: variantlar soni 2-10 bo'lishi kerak")
+            for o in p["variantlar"]:
+                if not 1 <= len(o) <= 100:
+                    xatolar.append(f"{f.name}: variant '{o[:30]}' {len(o)} belgi (max 100)")
+            if not 0 <= p["togri"] < len(p["variantlar"]):
+                xatolar.append(f"{f.name}: togri indeks noto'g'ri")
+            if len(p.get("izoh", "")) > 200:
+                xatolar.append(f"{f.name}: izoh {len(p['izoh'])} belgi (max 200)")
+        elif t == "hujjat":
+            if not (ROOT / p["fayl"]).exists():
+                xatolar.append(f"{f.name}: fayl topilmadi {p['fayl']}")
+            if len(p.get("matn", "")) > 1024:
+                xatolar.append(f"{f.name}: hujjat izohi {len(p['matn'])} belgi (max 1024)")
+        else:
+            xatolar.append(f"{f.name}: noma'lum tur {t}")
+    except Exception as e:
+        xatolar.append(f"{f.name}: {e}")
+
+print(f"Tekshirildi: {sum(len(x) for x in vaqtlar.values())} ta post")
+for x in xatolar:
+    print("XATO", x)
+sys.exit(1 if xatolar else 0)

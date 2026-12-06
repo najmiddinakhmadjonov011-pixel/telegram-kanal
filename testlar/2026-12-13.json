@@ -1,0 +1,27 @@
+{
+  "raqam": 1,
+  "sana": "13-dekabr 2026",
+  "mavzu": "Atom tuzilishi, kimyoviy bog‘lanish, modda miqdori",
+  "savollar": [
+    {"savol": "Atom yadrosining zaryadini nima belgilaydi?", "variantlar": ["neytronlar soni", "protonlar soni", "elektronlar soni", "massa soni"], "togri": 1},
+    {"savol": "²⁷Al atomida nechta neytron bor? (Z = 13)", "variantlar": ["13", "27", "14", "40"], "togri": 2},
+    {"savol": "Mg²⁺ ionida nechta elektron bor? (Z = 12)", "variantlar": ["12", "10", "14", "2"], "togri": 1},
+    {"savol": "Bitta elektron qavatdagi eng ko‘p elektronlar soni qaysi formula bilan topiladi?", "variantlar": ["2n", "n²", "2n²", "n + 2"], "togri": 2},
+    {"savol": "Kaliy (Z = 19) atomida elektronlar qavatlar bo‘yicha qanday taqsimlangan?", "variantlar": ["2, 8, 9", "2, 8, 8, 1", "2, 9, 8", "2, 8, 7, 2"], "togri": 1},
+    {"savol": "Qaysi metall xona haroratida (25 °C) suyuq holatda bo‘ladi?", "variantlar": ["Ga", "Hg", "Na", "Cs"], "togri": 1},
+    {"savol": "Qaysi modda uglerodning allotropik shakli emas?", "variantlar": ["olmos", "grafit", "fulleren", "ozon"], "togri": 3},
+    {"savol": "Olmosda uglerod atomlari qanday gibridlangan?", "variantlar": ["sp", "sp²", "sp³", "sp³d"], "togri": 2},
+    {"savol": "Quruq havoda azotning hajmiy ulushi taxminan qancha?", "variantlar": ["21%", "78%", "50%", "1%"], "togri": 1},
+    {"savol": "HCl molekulasida qanday kimyoviy bog‘ bor?", "variantlar": ["ion", "kovalent qutbsiz", "kovalent qutbli", "metall"], "togri": 2},
+    {"savol": "Qaysi modda ion bog‘li?", "variantlar": ["Cl₂", "H₂O", "KCl", "CH₄"], "togri": 2},
+    {"savol": "Qaysi moddada metall bog‘ mavjud?", "variantlar": ["Cu", "NaCl", "O₂", "HF"], "togri": 0},
+    {"savol": "2 mol suvning (H₂O) massasi qancha?", "variantlar": ["18 g", "36 g", "20 g", "9 g"], "togri": 1},
+    {"savol": "8 g kislorod (O₂) necha mol bo‘ladi?", "variantlar": ["0,25 mol", "0,5 mol", "4 mol", "2 mol"], "togri": 0},
+    {"savol": "1 mol moddada nechta struktur zarracha bo‘ladi?", "variantlar": ["6,02·10²³", "3,01·10²³", "6,02·10²²", "22,4"], "togri": 0},
+    {"savol": "0,5 mol CO₂ da nechta molekula bor?", "variantlar": ["3,01·10²³", "6,02·10²³", "1,2·10²⁴", "22,4"], "togri": 0},
+    {"savol": "Qaysi molekula qutbsiz?", "variantlar": ["NH₃", "H₂O", "CH₄", "HF"], "togri": 2},
+    {"savol": "NH₃ molekulasida azot atomi qanday gibridlangan?", "variantlar": ["sp", "sp²", "sp³", "sp³d²"], "togri": 2},
+    {"savol": "Bir elementning izotoplari bir-biridan nima bilan farq qiladi?", "variantlar": ["protonlar soni", "neytronlar soni", "elektronlar soni", "tartib raqami"], "togri": 1},
+    {"savol": "Temir (Z = 26) atomining 3d qavatchasida nechta elektron bor?", "variantlar": ["6", "8", "2", "5"], "togri": 0}
+  ]
+}
