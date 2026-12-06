@@ -1,0 +1,52 @@
+name: Kanalga yuborish
+
+# xabarlar/ papkasiga yangi yoki o'zgargan .md fayl push qilinsa,
+# uning matni Telegram kanalga yuboriladi.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "xabarlar/**.md"
+  workflow_dispatch:
+    inputs:
+      fayl:
+        description: "Qo'lda yuborish uchun fayl yo'li (masalan: xabarlar/salom.md)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  yuborish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Yuboriladigan fayllarni aniqlash
+        id: fayllar
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "${{ inputs.fayl }}" > royxat.txt
+          else
+            git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'xabarlar/*.md' > royxat.txt || true
+          fi
+          cat royxat.txt
+
+      - name: Telegram'ga yuborish
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          set -e
+          while IFS= read -r fayl; do
+            [ -f "$fayl" ] || continue
+            echo "Yuborilmoqda: $fayl"
+            jq -n --arg chat "$CHAT_ID" --rawfile text "$fayl" \
+              '{chat_id: $chat, text: $text, parse_mode: "HTML"}' > body.json
+            javob=$(curl -s -X POST "https://api.telegram.org/bot${TOKEN}/sendMessage" \
+              -H "Content-Type: application/json" -d @body.json)
+            echo "$javob" | jq -e '.ok == true' > /dev/null || { echo "Xato: $javob"; exit 1; }
+            sleep 2
+          done < royxat.txt
