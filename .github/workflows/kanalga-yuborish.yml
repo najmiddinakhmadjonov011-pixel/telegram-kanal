@@ -41,6 +41,10 @@ jobs:
           CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           set -e
+          TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+          CHAT_ID=$(printf '%s' "$CHAT_ID" | tr -d '[:space:]')
+          [ -n "$TOKEN" ] || { echo "::error::TELEGRAM_TOKEN secret topilmadi"; exit 1; }
+          [ -n "$CHAT_ID" ] || { echo "::error::TELEGRAM_CHAT_ID secret topilmadi"; exit 1; }
           while IFS= read -r fayl; do
             [ -f "$fayl" ] || continue
             echo "Yuborilmoqda: $fayl"
