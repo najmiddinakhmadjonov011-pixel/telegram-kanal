@@ -114,5 +114,27 @@
       "togri": 1,
       "izoh": "Diamondiin sp va sp³ gibridlangan uglerod atomlarini birlashtiradi (bugungi ertalabki yangilik)."
     }
-  ]
+  ],
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305
+      ],
+      "kirish": true,
+      "n": 10
+    }
+  }
 }
