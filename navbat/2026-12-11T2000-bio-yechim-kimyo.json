@@ -1,0 +1,8 @@
+{
+  "vaqt": "2026-12-11T20:00:00+05:00",
+  "kanallar": [
+    "@biokimyoatm"
+  ],
+  "tur": "matn",
+  "matn": "🧪 <b>Kimyo: sertifikat savollari yechimi</b>\nMavzu: Modda miqdori va gaz aralashmalari\nAvval o‘zingiz yeching, keyin yechimni oching 👇\n\n<b>1-savol.</b> Massasi 8 g bo‘lgan metan va kislorod aralashmasi n.sh. da 8,96 l hajm egallaydi. Aralashmadagi metanning massa ulushini toping.\n\nA) 40%\nB) 60%\nC) 75%\nD) 30%\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: B) 60%\n\nn(aralashma) = 8,96 / 22,4 = 0,4 mol.\nn(CH₄) = x: 16x + 32(0,4 − x) = 8 → 12,8 − 16x = 8 → x = 0,3 mol.\nm(CH₄) = 0,3 · 16 = 4,8 g → ω = 4,8 / 8 = 60%.</tg-spoiler>\n\n💡 <b>Usul:</b> aralashma masalasida ikki tenglama tuzing: mollar yig‘indisi va massalar yig‘indisi.\n\n➖➖➖➖➖\n\n<b>2-savol.</b> Tarkibida 3,612·10²³ ta kislorod atomi bo‘lgan temir(III) oksidning massasini toping.\n\nA) 96 g\nB) 16 g\nC) 48 g\nD) 32 g\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: D) 32 g\n\nn(O) = 3,612·10²³ / 6,02·10²³ = 0,6 mol.\nFe₂O₃ da 3 ta O → n(Fe₂O₃) = 0,6 / 3 = 0,2 mol.\nm = 0,2 · 160 = 32 g.</tg-spoiler>\n\n💡 <b>Usul:</b> atomlar soni berilsa, avval atomlar molini toping va uni formuladagi indeksga bo‘ling.\n\n👉 @biokimyoatm"
+}
