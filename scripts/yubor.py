@@ -139,10 +139,37 @@ def yubor(post, chat, holat):
                           "parse_mode": "HTML"}, files={"photo": ROOT / post["fayl"]})
     elif tur == "video":
         # Video (reel) + izoh. Izoh ≤ 1024 belgi, video ≤ 50 MB.
-        api("sendVideo", {"chat_id": chat, "caption": m(post.get("matn", "")),
+        r = api("sendVideo", {"chat_id": chat, "caption": m(post.get("matn", "")),
                           "parse_mode": "HTML", "supports_streaming": "true",
                           "width": post.get("eni", 720), "height": post.get("boyi", 1280)},
             files={"video": ROOT / post["fayl"]})
+        holat["message_id"] = r["result"]["message_id"]  # keyin tahrirlash uchun
+    elif tur == "video_tahrir":
+        # Kanaldagi oxirgi video postning izohini (va tugmasini) yangilaydi.
+        # message_id saqlanmagan eski postlar uchun: sinov xabari bilan oxirgi id topiladi,
+        # so'ng orqaga qarab davomiyligi mos keladigan video qidiriladi.
+        tugma = {"inline_keyboard": [[{"text": post["tugma_matn"], "url": post["tugma_url"]}]]}
+        mid = post.get("message_ids", {}).get(chat)
+        if not mid:
+            sinov = api("sendMessage", {"chat_id": chat, "text": "·", "disable_notification": True})
+            oxirgi = sinov["result"]["message_id"]
+            api("deleteMessage", {"chat_id": chat, "message_id": oxirgi})
+            for nomzod in range(oxirgi - 1, oxirgi - 8, -1):
+                try:
+                    r = api("editMessageReplyMarkup", {"chat_id": chat, "message_id": nomzod,
+                                                       "reply_markup": tugma})["result"]
+                except RuntimeError:
+                    continue
+                if abs(r.get("video", {}).get("duration", -9) - post["davomiylik"]) <= 1:
+                    mid = nomzod
+                    break
+                api("editMessageReplyMarkup", {"chat_id": chat, "message_id": nomzod,
+                                               "reply_markup": {"inline_keyboard": []}})
+            if not mid:
+                raise RuntimeError("video post topilmadi")
+        api("editMessageCaption", {"chat_id": chat, "message_id": mid, "caption": m(post["matn"]),
+                                   "parse_mode": "HTML", "reply_markup": tugma})
+        holat["message_id"] = mid
     elif tur == "hujjat":
         api("sendDocument", {"chat_id": chat, "caption": m(post.get("matn", "")),
                              "parse_mode": "HTML"}, files={"document": ROOT / post["fayl"]})
