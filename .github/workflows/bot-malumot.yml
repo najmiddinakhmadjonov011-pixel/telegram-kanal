@@ -1,0 +1,17 @@
+name: Bot ma'lumoti
+
+# Botning nomi va holatini ko'rsatadi (qo'lda ishga tushiriladi).
+on:
+  workflow_dispatch:
+
+jobs:
+  malumot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: getMe va webhook holati
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+          curl -s "https://api.telegram.org/bot$TOKEN/getMe" | jq '.result | {username, first_name, id}'
+          curl -s "https://api.telegram.org/bot$TOKEN/getWebhookInfo" | jq '.result | {url, pending_update_count, last_error_message}'
