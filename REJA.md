@@ -55,3 +55,11 @@ ularga `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]` qo'yiladi:
 - yakshanba 08:00 haftalik test PDF va 20:00 javoblar.
 Matnlarda doim `@kimyo_noldann` yoz — @biokimyoatm da u avtomatik o'sha kanal nomiga almashadi.
 @biokimyoatm ning o'z postlari (biologiya va boshqalar) — REJA-BIOKIMYO.md.
+
+## 🖼 Kun misoli (rasmli savol) — har kuni 12:01
+
+- Dushanba, chorshanba, juma, yakshanba — 🧪 kimyo: `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]`, fayl `SANAT1201-kun-misoli.json` (kimyo haftalik vazifasi tayyorlaydi).
+- Seshanba, payshanba, shanba — 🧬 biologiya: `"kanallar": ["@biokimyoatm"]`, fayl `SANAT1201-bio-kun-misoli.json` (biokimyo haftalik vazifasi tayyorlaydi).
+- `"tur": "rasm"`, `"fayl": "navbat/fayllar/kun-misoli-SANA.png"`, izoh (caption) ≤ 1024 belgi: "🖼 <b>Kun misoli</b> · fan", savol (a/b bandli bo'lishi mumkin), 4 variant, javob va yechim `<tg-spoiler>` ichida, "💡 Usul".
+- Rasmni o'zing chiz: SVG → PNG, `scripts/rasmlar.py` yordamchilari (ramka, raqam, orbitallar, saqla). Internetdan rasm olma. Raqamli ko'rsatkichlar qisqa va kesishmasin. PNG ni ochib ko'rib tekshir.
+- Mavzu — o'sha haftaning mavzusi. Namuna: 2026-12-09 … 2026-12-13 dagi kun-misoli fayllari va scripts/rasmlar.py.

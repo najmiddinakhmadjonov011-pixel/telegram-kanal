@@ -57,3 +57,11 @@ Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-.
 - 18:00 yechimlar: savol + variantlar ochiq; "✅ Javob va yechim" `<tg-spoiler>` ichida; yechim har bir variant nega to'g'ri/noto'g'ri ekanini tushuntiradi; oxirida 1 qatorli "💡 Usul" — shunday savollarni qanday ishlash kerakligi. Biologiya savoli haftaning biologiya mavzusidan, kimyo savoli @kimyo_noldann haftasining mavzusidan.
 - Mini-darslar: "qanday ishlash kerak" — yodlash usullari, jadval/sxema, masala yechish algoritmi, testdagi tuzoqlar.
 - Biologiya haftalik testi: testlar/bio-SANA.json, `"format_nomi": "biologiya"`, 20 ta yopiq savol, izohlar bilan; PDF: `python3 scripts/pdf_test.py testlar/bio-SANA.json navbat/fayllar/bio-test-SANA.pdf` va `--javoblar`.
+
+## 🖼 Kun misoli (rasmli savol) — har kuni 12:01
+
+- Dushanba, chorshanba, juma, yakshanba — 🧪 kimyo: `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]`, fayl `SANAT1201-kun-misoli.json` (kimyo haftalik vazifasi tayyorlaydi).
+- Seshanba, payshanba, shanba — 🧬 biologiya: `"kanallar": ["@biokimyoatm"]`, fayl `SANAT1201-bio-kun-misoli.json` (biokimyo haftalik vazifasi tayyorlaydi).
+- `"tur": "rasm"`, `"fayl": "navbat/fayllar/kun-misoli-SANA.png"`, izoh (caption) ≤ 1024 belgi: "🖼 <b>Kun misoli</b> · fan", savol (a/b bandli bo'lishi mumkin), 4 variant, javob va yechim `<tg-spoiler>` ichida, "💡 Usul".
+- Rasmni o'zing chiz: SVG → PNG, `scripts/rasmlar.py` yordamchilari (ramka, raqam, orbitallar, saqla). Internetdan rasm olma. Raqamli ko'rsatkichlar qisqa va kesishmasin. PNG ni ochib ko'rib tekshir.
+- Mavzu — o'sha haftaning mavzusi. Namuna: 2026-12-09 … 2026-12-13 dagi kun-misoli fayllari va scripts/rasmlar.py.
