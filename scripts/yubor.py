@@ -71,11 +71,35 @@ ASOSIY_IMZO = "@kimyo_noldann"
 
 
 def kanallar_royxati(post):
-    """Post qaysi kanallarga ketadi: post["kanallar"] bo'lsa o'sha, aks holda asosiy + qo'shimchalar."""
+    """Post qaysi kanallarga ketadi: post["kanallar"] bo'lsa o'sha, aks holda asosiy + qo'shimchalar.
+    Asosiy kanal doim birinchi: boshqa kanallarga undan forward qilinadi."""
     if post.get("kanallar"):
-        return post["kanallar"]
-    qosh = [k.strip() for k in os.environ.get("QOSHIMCHA_KANALLAR", "").split(",") if k.strip()]
-    return [CHAT_ID] + [k for k in qosh if k != CHAT_ID]
+        k = list(post["kanallar"])
+    else:
+        qosh = [k.strip() for k in os.environ.get("QOSHIMCHA_KANALLAR", "").split(",") if k.strip()]
+        k = [CHAT_ID] + [x for x in qosh if x != CHAT_ID]
+    if CHAT_ID in k:
+        k.remove(CHAT_ID)
+        k.insert(0, CHAT_ID)
+    return k
+
+
+TAHRIR_TURLARI = ("tahrir", "video_tahrir")
+
+
+def forward_qilinadimi(post, chat):
+    """Asosiy kanalga ham ketgan post boshqa kanalga nusxa emas, forward (peresylka) qilinadi.
+    Nusxa kerak bo'lsa postga "nusxa": true qo'shiladi."""
+    return (chat != CHAT_ID and CHAT_ID in kanallar_royxati(post)
+            and post["tur"] not in TAHRIR_TURLARI and not post.get("nusxa"))
+
+
+def forward(post, chat, holatlar, tugadi):
+    asosiy = holatlar.get(CHAT_ID, {})
+    ids = asosiy.get("ids")
+    if CHAT_ID not in tugadi or not ids:
+        raise RuntimeError(f"avval {CHAT_ID} ga yuborilishi kerak (forward uchun)")
+    api("forwardMessages", {"from_chat_id": CHAT_ID, "chat_id": chat, "message_ids": ids})
 
 
 def moslash(matn, chat):
@@ -89,13 +113,20 @@ def yubor(post, chat, holat):
     """holat — shu kanal uchun yuborish holati (qayta urinishda davom ettirish uchun)."""
     tur = post["tur"]
     m = lambda t: moslash(t, chat)
+
+    def yub(method, data, files=None):
+        """Yuboradi va xabar raqamini holatga yozadi (keyin forward/tahrir uchun)."""
+        r = api(method, data, files)
+        holat.setdefault("ids", []).append(r["result"]["message_id"])
+        return r
+
     if tur == "matn":
         matn = m(post["matn"])
         # @kimyo_noldann dan boshqa kanalga nusxa qilingan matn (kimyo yangiliklari) —
         # oxiriga asosiy kimyo kanali havolasi qo'shiladi
         if chat != CHAT_ID and CHAT_ID in post.get("kanallar", []):
             matn += f"\n👉 {CHAT_ID}"
-        api("sendMessage", {"chat_id": chat, "text": matn, "parse_mode": "HTML",
+        yub("sendMessage", {"chat_id": chat, "text": matn, "parse_mode": "HTML",
                             "disable_web_page_preview": True})
     elif tur == "quiz":
         d = {"chat_id": chat, "question": post["savol"], "type": "quiz",
@@ -104,13 +135,13 @@ def yubor(post, chat, holat):
         if post.get("izoh"):
             d["explanation"] = post["izoh"]
         if post.get("oldin_matn"):
-            api("sendMessage", {"chat_id": chat, "text": m(post["oldin_matn"]), "parse_mode": "HTML"})
-        api("sendPoll", d)
+            yub("sendMessage", {"chat_id": chat, "text": m(post["oldin_matn"]), "parse_mode": "HTML"})
+        yub("sendPoll", d)
     elif tur == "quizlar":
         # Bir nechta quiz ketma-ket. Xato bo'lsa, qayerda to'xtagani holatga yoziladi
         # va keyingi urinishda o'sha joydan davom etadi.
         if not holat.get("kirish") and post.get("oldin_matn"):
-            api("sendMessage", {"chat_id": chat, "text": m(post["oldin_matn"]), "parse_mode": "HTML"})
+            yub("sendMessage", {"chat_id": chat, "text": m(post["oldin_matn"]), "parse_mode": "HTML"})
             holat["kirish"] = True
             time.sleep(2)
         jami = len(post["savollar"])
@@ -121,11 +152,11 @@ def yubor(post, chat, holat):
                  "correct_option_id": q["togri"], "is_anonymous": True}
             if q.get("izoh"):
                 d["explanation"] = q["izoh"]
-            api("sendPoll", d)
+            yub("sendPoll", d)
             holat["n"] = i + 1
             time.sleep(3)
     elif tur == "sorovnoma":
-        api("sendPoll", {"chat_id": chat, "question": post["savol"],
+        yub("sendPoll", {"chat_id": chat, "question": post["savol"],
                          "options": [{"text": v} for v in post["variantlar"]],
                          "is_anonymous": True,
                          "allows_multiple_answers": bool(post.get("kop_javob", False))})
@@ -135,11 +166,11 @@ def yubor(post, chat, holat):
                                 "disable_web_page_preview": True})
     elif tur == "rasm":
         # Rasm + izoh (savol, variantlar, spoyler ichida javob). Izoh ≤ 1024 belgi.
-        api("sendPhoto", {"chat_id": chat, "caption": m(post.get("matn", "")),
+        yub("sendPhoto", {"chat_id": chat, "caption": m(post.get("matn", "")),
                           "parse_mode": "HTML"}, files={"photo": ROOT / post["fayl"]})
     elif tur == "video":
         # Video (reel) + izoh. Izoh ≤ 1024 belgi, video ≤ 50 MB.
-        r = api("sendVideo", {"chat_id": chat, "caption": m(post.get("matn", "")),
+        r = yub("sendVideo", {"chat_id": chat, "caption": m(post.get("matn", "")),
                           "parse_mode": "HTML", "supports_streaming": "true",
                           "width": post.get("eni", 720), "height": post.get("boyi", 1280)},
             files={"video": ROOT / post["fayl"]})
@@ -171,7 +202,7 @@ def yubor(post, chat, holat):
                                    "parse_mode": "HTML", "reply_markup": tugma})
         holat["message_id"] = mid
     elif tur == "hujjat":
-        api("sendDocument", {"chat_id": chat, "caption": m(post.get("matn", "")),
+        yub("sendDocument", {"chat_id": chat, "caption": m(post.get("matn", "")),
                              "parse_mode": "HTML"}, files={"document": ROOT / post["fayl"]})
     else:
         raise ValueError(f"Noma'lum tur: {tur}")
@@ -200,7 +231,10 @@ def main():
             if chat in tugadi:
                 continue
             try:
-                yubor(p, chat, holatlar.setdefault(chat, {}))
+                if forward_qilinadimi(p, chat):
+                    forward(p, chat, holatlar, tugadi)
+                else:
+                    yubor(p, chat, holatlar.setdefault(chat, {}))
                 tugadi.append(chat)
                 print(f"OK   {f.name} -> {chat}")
             except Exception as e:  # bitta kanal yoki post xatosi qolganlarini to'xtatmasin
