@@ -133,6 +133,10 @@ def yubor(post, chat, holat):
         api("editMessageText", {"chat_id": chat, "message_id": int(post["message_id"]),
                                 "text": m(post["matn"]), "parse_mode": "HTML",
                                 "disable_web_page_preview": True})
+    elif tur == "rasm":
+        # Rasm + izoh (savol, variantlar, spoyler ichida javob). Izoh ≤ 1024 belgi.
+        api("sendPhoto", {"chat_id": chat, "caption": m(post.get("matn", "")),
+                          "parse_mode": "HTML"}, files={"photo": ROOT / post["fayl"]})
     elif tur == "hujjat":
         api("sendDocument", {"chat_id": chat, "caption": m(post.get("matn", "")),
                              "parse_mode": "HTML"}, files={"document": ROOT / post["fayl"]})
@@ -174,7 +178,7 @@ def main():
         if hammasi:
             shutil.move(str(f), YUBORILGAN / f.name)
             (YUBORILGAN / f.name).write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
-            if p.get("tur") == "hujjat" and (ROOT / p["fayl"]).exists():
+            if p.get("tur") in ("hujjat", "rasm") and (ROOT / p["fayl"]).exists():
                 (YUBORILGAN / "fayllar").mkdir(exist_ok=True)
                 shutil.move(str(ROOT / p["fayl"]), YUBORILGAN / "fayllar" / Path(p["fayl"]).name)
         else:

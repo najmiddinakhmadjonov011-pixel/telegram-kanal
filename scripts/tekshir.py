@@ -55,7 +55,7 @@ for f in sorted((ROOT / "navbat").glob("*.json")):
                     xatolar.append(f"{f.name} #{i}: togri indeks noto'g'ri")
                 if len(q.get("izoh", "")) > 200:
                     xatolar.append(f"{f.name} #{i}: izoh {len(q['izoh'])} belgi (max 200)")
-        elif t == "hujjat":
+        elif t in ("hujjat", "rasm"):
             if not (ROOT / p["fayl"]).exists():
                 xatolar.append(f"{f.name}: fayl topilmadi {p['fayl']}")
             if len(p.get("matn", "")) > 1024:
