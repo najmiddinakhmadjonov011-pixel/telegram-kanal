@@ -1,0 +1,18 @@
+name = "biokimyo-test-bot"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+# Yakshanba 19:00 (Toshkent) — haftalik g'oliblar kanalga e'lon qilinadi
+[triggers]
+crons = ["0 14 * * SUN"]
+
+[[rules]]
+type = "Data"
+globs = ["**/*.ttf"]
+fallthrough = true
+
+# id ni deploy workflow o'zi qo'yadi (KV_ID_BU_YERGA)
+[[kv_namespaces]]
+binding = "KV"
+id = "KV_ID_BU_YERGA"

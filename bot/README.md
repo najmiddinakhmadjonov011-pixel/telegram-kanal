@@ -1,0 +1,29 @@
+# Test boti (@kimyo_noldann + @biokimyoatm)
+
+Kanallar boti endi shaxsiy chatda ham ishlaydi. Undan faqat ikkala kanalga obuna bo'lganlar foydalana oladi.
+
+## Botda nima bor
+| Bo'lim | Nima qiladi |
+|---|---|
+| ✅ Obuna tekshiruvi | @biokimyoatm va @kimyo_noldann'ga obuna bo'lmaguncha bot ochilmaydi. Kanaldan chiqib ketgan foydalanuvchi uchun bot yana yopiladi. |
+| 📝 Kunlik test | Har kuni 10 ta savol, hamma uchun bir xil. Savollar kanalga chiqqan testlardan olinadi. |
+| 📚 Haftalik testlar | `testlar/*.json` dan olinadi. Test fayl nomidagi sanada soat 08:00 dan ochiladi. |
+| 🏆 Reyting | Haftalik reyting, unga faqat birinchi urinish kiradi. Yakshanba 19:00 da top-10 @kimyo_noldann'ga e'lon qilinadi va @biokimyoatm'ga forward qilinadi. |
+| 🎓 Sertifikat | Haftalik testdan 80%+ natija olganlarga ism-familiyasi yozilgan PDF sertifikat beriladi. |
+| 🎁 Materiallar | Kanalga chiqqan PDF qo'llanmalar, bosilganda darhol yuboriladi. |
+| /stat | Faqat admin uchun: foydalanuvchilar soni. Ishlashi uchun GitHub'ga `ADMIN_ID` secret'ini qo'shish kerak. |
+
+## Bir martalik sozlash (5 daqiqa)
+1. https://dash.cloudflare.com/sign-up sahifasida bepul akkaunt oching.
+2. **My Profile → API Tokens → Create Token** bo'limida **"Edit Cloudflare Workers"** shablonini tanlang. **Account Resources** va **Zone Resources** uchun *All accounts* va *All zones* ni belgilang, so'ng **Create Token** ni bosib, tokenni nusxalang.
+3. GitHub'da repo'ni oching: **Settings → Secrets and variables → Actions → New repository secret**.
+   - Name: `CLOUDFLARE_API_TOKEN`, Secret: nusxalangan token.
+   - Ixtiyoriy: `ADMIN_ID` — Telegram ID'ingiz (uni @userinfobot'dan bilasiz).
+4. **Actions → "Test botini joylash (Cloudflare)" → Run workflow** ni bosing.
+
+Qolganini workflow o'zi bajaradi: KV xotirasini yaratadi, botni joylaydi, webhook'ni ulaydi. Bot esa kanallarga post yuboradigan o'sha bot bo'lib qoladi.
+
+## Yangilash
+- Yangi haftalik test qo'shish uchun uni `testlar/` ga qo'ying, bot o'zi qayta joylanadi.
+- Har kuni 08:30 da savollar banki va materiallar avtomatik yangilanadi.
+- Lokal sinov: `cd bot && npm i && python3 build.py && npx wrangler dev`. `.dev.vars` faylida `BOT_TOKEN`, `WEBHOOK_SECRET` va `TG_API` bo'lishi kerak.

@@ -1,0 +1,100 @@
+name: Test botini joylash (Cloudflare)
+
+# Bot kodi, testlar o'zgarsa yoki har kuni ertalab (yangi savollar banki uchun) qayta joylanadi.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "bot/**"
+      - "testlar/**"
+      - ".github/workflows/bot-deploy.yml"
+  schedule:
+    - cron: "30 3 * * *" # 08:30 Toshkent
+  workflow_dispatch:
+
+concurrency:
+  group: bot-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Kalitlarni tekshirish
+        env:
+          CF: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          TG: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          [ -n "$CF" ] || { echo "::error::CLOUDFLARE_API_TOKEN secret qo'shilmagan — bot/README.md ga qarang"; exit 1; }
+          [ -n "$TG" ] || { echo "::error::TELEGRAM_TOKEN secret topilmadi"; exit 1; }
+
+      - name: Ma'lumotlarni yig'ish (testlar, savollar, materiallar)
+        run: python3 bot/build.py
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Paketlar
+        working-directory: bot
+        run: npm ci --no-audit --no-fund
+
+      - name: Cloudflare sozlash (akkaunt, KV, workers.dev)
+        env:
+          CF: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -e
+          api() { curl -s -H "Authorization: Bearer $CF" -H "Content-Type: application/json" "$@"; }
+          ACC=$(api https://api.cloudflare.com/client/v4/accounts | jq -r '.result[0].id // empty')
+          [ -n "$ACC" ] || { echo "::error::Cloudflare akkaunti topilmadi — token huquqlarini tekshiring"; exit 1; }
+          echo "CLOUDFLARE_ACCOUNT_ID=$ACC" >> "$GITHUB_ENV"
+          B=https://api.cloudflare.com/client/v4/accounts/$ACC
+          KV=$(api "$B/storage/kv/namespaces?per_page=100" | jq -r '.result[] | select(.title=="biokimyo-bot") | .id' | head -1)
+          if [ -z "$KV" ]; then
+            KV=$(api -X POST "$B/storage/kv/namespaces" -d '{"title":"biokimyo-bot"}' | jq -r '.result.id')
+          fi
+          [ -n "$KV" ] && [ "$KV" != "null" ] || { echo "::error::KV yaratilmadi"; exit 1; }
+          sed -i "s/KV_ID_BU_YERGA/$KV/" bot/wrangler.toml
+          SUB=$(api "$B/workers/subdomain" | jq -r '.result.subdomain // empty')
+          if [ -z "$SUB" ]; then
+            SUB="biokimyo-${ACC:0:6}"
+            api -X PUT "$B/workers/subdomain" -d "{\"subdomain\":\"$SUB\"}" | jq -e '.success' > /dev/null
+          fi
+          echo "SUB=$SUB" >> "$GITHUB_ENV"
+
+      - name: Joylash
+        working-directory: bot
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx wrangler deploy
+
+      - name: Maxfiy kalitlar va webhook
+        working-directory: bot
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          ADMIN: ${{ secrets.ADMIN_ID }}
+        run: |
+          set -e
+          TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+          SECRET=$(printf '%s' "$TOKEN" | sha256sum | cut -c1-48)
+          printf '%s' "$TOKEN" | npx wrangler secret put BOT_TOKEN
+          printf '%s' "$SECRET" | npx wrangler secret put WEBHOOK_SECRET
+          if [ -n "$ADMIN" ]; then printf '%s' "$ADMIN" | npx wrangler secret put ADMIN_ID; fi
+          URL="https://biokimyo-test-bot.$SUB.workers.dev/webhook"
+          for i in 1 2 3 4 5 6; do
+            R=$(curl -s "https://api.telegram.org/bot$TOKEN/setWebhook" \
+              --data-urlencode "url=$URL" -d "secret_token=$SECRET" \
+              --data-urlencode 'allowed_updates=["message","callback_query"]')
+            echo "$R" | jq -e '.ok' > /dev/null && break
+            echo "setWebhook qayta urinish: $R"; sleep 20
+          done
+          echo "$R" | jq -e '.ok' > /dev/null
+          curl -s "https://api.telegram.org/bot$TOKEN/setMyCommands" -H "Content-Type: application/json" \
+            -d '{"commands":[{"command":"start","description":"Menyu"}]}' > /dev/null
+          curl -s "https://api.telegram.org/bot$TOKEN/setMyDescription" --data-urlencode \
+            "description=🧪🧬 Kimyo va biologiya testlari: kunlik test, haftalik sertifikat testi, reyting va bepul qo'llanmalar. @kimyo_noldann va @biokimyoatm kanallari boti." > /dev/null
+          echo "Bot ishga tushdi: $URL"
+          curl -s "https://api.telegram.org/bot$TOKEN/getMe" | jq -r '"Bot: @" + .result.username'
