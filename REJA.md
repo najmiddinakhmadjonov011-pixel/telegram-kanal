@@ -46,3 +46,10 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
 - Haftalik test — milliy sertifikat formatida, o'sha hafta mavzusi bo'yicha: 32 ta yopiq test, 3 ta moslashtirish (33–35), 5 ta ochiq javobli (36–40), 3 ta yozma masala 25 balldan (41–43), 180 daqiqa. testlar/2026-12-13.json — namuna.
 - PDF: `python3 scripts/pdf_test.py testlar/SANA.json navbat/fayllar/haftalik-test-SANA.pdf` va `... navbat/fayllar/javoblar-SANA.pdf --javoblar`. Yakshanba 20:00 — javoblar PDF (hujjat), izohida 1-qism kaliti.
 - Push qilishdan oldin: `python3 scripts/tekshir.py` xatosiz o'tsin.
+
+## Kanallar
+
+Har bir post avtomatik ikkala kanalga chiqadi: @kimyo_noldann (asosiy) va @biokimyoatm
+(`.github/workflows/jadval.yml` dagi `QOSHIMCHA_KANALLAR`). Matnlarda doim `@kimyo_noldann` yoz —
+boshqa kanalda u o'sha kanal nomiga avtomatik almashtiriladi. Faqat bitta kanalga yuborish uchun
+postga `"kanallar": ["@biokimyoatm"]` qo'shiladi.
