@@ -67,55 +67,69 @@ def api(method, data=None, files=None):
     return javob
 
 
-def yubor(post):
+ASOSIY_IMZO = "@kimyo_noldann"
+
+
+def kanallar_royxati(post):
+    """Post qaysi kanallarga ketadi: post["kanallar"] bo'lsa o'sha, aks holda asosiy + qo'shimchalar."""
+    if post.get("kanallar"):
+        return post["kanallar"]
+    qosh = [k.strip() for k in os.environ.get("QOSHIMCHA_KANALLAR", "").split(",") if k.strip()]
+    return [CHAT_ID] + [k for k in qosh if k != CHAT_ID]
+
+
+def moslash(matn, chat):
+    # Boshqa kanalda imzo va havolalar o'sha kanalning o'ziga almashtiriladi
+    if chat != CHAT_ID and chat.startswith("@"):
+        return matn.replace(ASOSIY_IMZO, chat)
+    return matn
+
+
+def yubor(post, chat, holat):
+    """holat — shu kanal uchun yuborish holati (qayta urinishda davom ettirish uchun)."""
     tur = post["tur"]
+    m = lambda t: moslash(t, chat)
     if tur == "matn":
-        api("sendMessage", {"chat_id": CHAT_ID, "text": post["matn"], "parse_mode": "HTML",
+        api("sendMessage", {"chat_id": chat, "text": m(post["matn"]), "parse_mode": "HTML",
                             "disable_web_page_preview": True})
     elif tur == "quiz":
-        d = {"chat_id": CHAT_ID, "question": post["savol"], "type": "quiz",
+        d = {"chat_id": chat, "question": post["savol"], "type": "quiz",
              "options": [{"text": v} for v in post["variantlar"]],
              "correct_option_id": post["togri"], "is_anonymous": True}
         if post.get("izoh"):
             d["explanation"] = post["izoh"]
         if post.get("oldin_matn"):
-            api("sendMessage", {"chat_id": CHAT_ID, "text": post["oldin_matn"], "parse_mode": "HTML"})
+            api("sendMessage", {"chat_id": chat, "text": m(post["oldin_matn"]), "parse_mode": "HTML"})
         api("sendPoll", d)
     elif tur == "quizlar":
-        # Bir nechta quiz ketma-ket. Xato bo'lsa, qayerda to'xtagani faylga yoziladi
+        # Bir nechta quiz ketma-ket. Xato bo'lsa, qayerda to'xtagani holatga yoziladi
         # va keyingi urinishda o'sha joydan davom etadi.
-        boshla = post.get("_yuborildi", 0)
-        if not post.get("_kirish") and post.get("oldin_matn"):
-            api("sendMessage", {"chat_id": CHAT_ID, "text": post["oldin_matn"], "parse_mode": "HTML"})
-            post["_kirish"] = True
+        if not holat.get("kirish") and post.get("oldin_matn"):
+            api("sendMessage", {"chat_id": chat, "text": m(post["oldin_matn"]), "parse_mode": "HTML"})
+            holat["kirish"] = True
             time.sleep(2)
         jami = len(post["savollar"])
-        for i in range(boshla, jami):
+        for i in range(holat.get("n", 0), jami):
             q = post["savollar"][i]
-            d = {"chat_id": CHAT_ID, "question": f"{post.get('daraja', '')} {i + 1}/{jami}. {q['savol']}".strip(),
+            d = {"chat_id": chat, "question": f"{post.get('daraja', '')} {i + 1}/{jami}. {q['savol']}".strip(),
                  "type": "quiz", "options": [{"text": v} for v in q["variantlar"]],
                  "correct_option_id": q["togri"], "is_anonymous": True}
             if q.get("izoh"):
                 d["explanation"] = q["izoh"]
-            try:
-                api("sendPoll", d)
-            except Exception:
-                post["_yuborildi"] = i
-                raise
+            api("sendPoll", d)
+            holat["n"] = i + 1
             time.sleep(3)
     elif tur == "sorovnoma":
-        # Oddiy (viktorina emas) so'rovnoma
-        api("sendPoll", {"chat_id": CHAT_ID, "question": post["savol"],
+        api("sendPoll", {"chat_id": chat, "question": post["savol"],
                          "options": [{"text": v} for v in post["variantlar"]],
                          "is_anonymous": True,
                          "allows_multiple_answers": bool(post.get("kop_javob", False))})
     elif tur == "tahrir":
-        # Kanaldagi bot yuborgan xabarni tahrirlash
-        api("editMessageText", {"chat_id": CHAT_ID, "message_id": int(post["message_id"]),
-                                "text": post["matn"], "parse_mode": "HTML",
+        api("editMessageText", {"chat_id": chat, "message_id": int(post["message_id"]),
+                                "text": m(post["matn"]), "parse_mode": "HTML",
                                 "disable_web_page_preview": True})
     elif tur == "hujjat":
-        api("sendDocument", {"chat_id": CHAT_ID, "caption": post.get("matn", ""),
+        api("sendDocument", {"chat_id": chat, "caption": m(post.get("matn", "")),
                              "parse_mode": "HTML"}, files={"document": ROOT / post["fayl"]})
     else:
         raise ValueError(f"Noma'lum tur: {tur}")
@@ -137,25 +151,31 @@ def main():
     xatolar = 0
     YUBORILGAN.mkdir(exist_ok=True)
     for vaqt, f, p in postlar:
-        try:
+        tugadi = p.setdefault("_tugadi", [])
+        holatlar = p.setdefault("_holat", {})
+        hammasi = True
+        for chat in kanallar_royxati(p):
+            if chat in tugadi:
+                continue
             try:
-                yubor(p)
-            except Exception:
-                if "_yuborildi" in p or "_kirish" in p:
-                    f.write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
-                raise
-            print(f"OK  {f.name}")
+                yubor(p, chat, holatlar.setdefault(chat, {}))
+                tugadi.append(chat)
+                print(f"OK   {f.name} -> {chat}")
+            except Exception as e:  # bitta kanal yoki post xatosi qolganlarini to'xtatmasin
+                hammasi = False
+                xatolar += 1
+                print(f"XATO {f.name} -> {chat}: {e}")
+            time.sleep(2)
+        if hammasi:
             shutil.move(str(f), YUBORILGAN / f.name)
+            (YUBORILGAN / f.name).write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
             if p.get("tur") == "hujjat" and (ROOT / p["fayl"]).exists():
                 (YUBORILGAN / "fayllar").mkdir(exist_ok=True)
                 shutil.move(str(ROOT / p["fayl"]), YUBORILGAN / "fayllar" / Path(p["fayl"]).name)
-        except Exception as e:  # bitta xato qolganlarini to'xtatmasin
-            xatolar += 1
-            print(f"XATO {f.name}: {e}")
-        time.sleep(2)
+        else:
+            f.write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
     if xatolar:
         sys.exit(1)
-
 
 if __name__ == "__main__":
     main()

@@ -34,6 +34,8 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           OLDINDAN_DAQIQA: "10"
+          # Postlar shu kanallarga ham takrorlanadi (vergul bilan). Bot u yerda admin bo'lishi kerak.
+          QOSHIMCHA_KANALLAR: "@biokimyoatm"
           FAYL: ${{ inputs.fayl }}
         run: |
           if [ -n "$FAYL" ]; then
