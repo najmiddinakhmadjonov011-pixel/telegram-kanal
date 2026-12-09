@@ -9,10 +9,8 @@ yechimli sertifikat savollari shu kanal uchun alohida tayyorlanadi.
 | Vaqt  | Post | Manba |
 |-------|------|-------|
 | 08:00 | Dush, Chor, Jum — kimyo yangiligi; Sesh, Pay, Shan — 🧬 biologiya yangiligi | kimyo: nusxa; biologiya: shu kanal |
-| 12:00 | 🧬 Biologiya: 10 ta test (haftaning biologiya mavzusi) | shu kanal |
 | 16:00 | Mini-dars "qanday ishlash kerak": biologiya va kimyo navbatma-navbat | shu kanal |
 | 18:00 | 🏆 Sertifikat savollari yechimi: 1 ta biologiya + 1 ta kimyo, bosqichma-bosqich, yechim spoyler ichida | shu kanal |
-| 20:00 | 🧪 Kimyo: 10 ta test (shanba — sertifikat uslubida) | kimyo: nusxa |
 | Yakshanba 08:00 | Kimyo haftalik testi (milliy sertifikat formatida) | kimyo: nusxa |
 | Yakshanba 10:00 | 🧬 Biologiya haftalik testi PDF (20 savol) | shu kanal |
 | Yakshanba 16:00 | Hafta yakuni + keyingi hafta mavzulari | shu kanal |
@@ -53,7 +51,7 @@ Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-.
 
 - @kimyo_noldann qoidalari (REJA.md) shu yerda ham amal qiladi: o'zbek lotin yozuvi, HTML, Telegram cheklovlari, har bir fakt va hisobni tekshirish.
 - Imzo: `👉 @biokimyoatm`.
-- Biologiya testlari: 10 ta, oson → qiyin, maktab + abituriyent darajasi, javob o'rinlari aralash.
+- Bu kanalda QUIZ (viktorina) testlar YO'Q — foydalanuvchi so'rovi. Kimyo kanalining 20:00 quizlari bu kanalga nusxa qilinmaydi.
 - 18:00 yechimlar: savol + variantlar ochiq; "✅ Javob va yechim" `<tg-spoiler>` ichida; yechim har bir variant nega to'g'ri/noto'g'ri ekanini tushuntiradi; oxirida 1 qatorli "💡 Usul" — shunday savollarni qanday ishlash kerakligi. Biologiya savoli haftaning biologiya mavzusidan, kimyo savoli @kimyo_noldann haftasining mavzusidan.
 - Mini-darslar: "qanday ishlash kerak" — yodlash usullari, jadval/sxema, masala yechish algoritmi, testdagi tuzoqlar.
 - Biologiya haftalik testi: testlar/bio-SANA.json, `"format_nomi": "biologiya"`, 20 ta yopiq savol, izohlar bilan; PDF: `python3 scripts/pdf_test.py testlar/bio-SANA.json navbat/fayllar/bio-test-SANA.pdf` va `--javoblar`.

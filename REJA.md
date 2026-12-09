@@ -51,7 +51,6 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
 
 Postlar sukut bo'yicha faqat @kimyo_noldann ga chiqadi. Quyidagilar @biokimyoatm ga ham nusxa qilinadi —
 ularga `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]` qo'yiladi:
-- har kuni 20:00 dagi kimyo testi (quizlar);
 - dushanba, chorshanba, juma 08:00 dagi kimyo yangiligi;
 - yakshanba 08:00 haftalik test PDF va 20:00 javoblar.
 Matnlarda doim `@kimyo_noldann` yoz — @biokimyoatm da u avtomatik o'sha kanal nomiga almashadi.
