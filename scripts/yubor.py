@@ -137,6 +137,12 @@ def yubor(post, chat, holat):
         # Rasm + izoh (savol, variantlar, spoyler ichida javob). Izoh ≤ 1024 belgi.
         api("sendPhoto", {"chat_id": chat, "caption": m(post.get("matn", "")),
                           "parse_mode": "HTML"}, files={"photo": ROOT / post["fayl"]})
+    elif tur == "video":
+        # Video (reel) + izoh. Izoh ≤ 1024 belgi, video ≤ 50 MB.
+        api("sendVideo", {"chat_id": chat, "caption": m(post.get("matn", "")),
+                          "parse_mode": "HTML", "supports_streaming": "true",
+                          "width": post.get("eni", 720), "height": post.get("boyi", 1280)},
+            files={"video": ROOT / post["fayl"]})
     elif tur == "hujjat":
         api("sendDocument", {"chat_id": chat, "caption": m(post.get("matn", "")),
                              "parse_mode": "HTML"}, files={"document": ROOT / post["fayl"]})
@@ -178,7 +184,7 @@ def main():
         if hammasi:
             shutil.move(str(f), YUBORILGAN / f.name)
             (YUBORILGAN / f.name).write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
-            if p.get("tur") in ("hujjat", "rasm") and (ROOT / p["fayl"]).exists():
+            if p.get("tur") in ("hujjat", "rasm", "video") and (ROOT / p["fayl"]).exists():
                 (YUBORILGAN / "fayllar").mkdir(exist_ok=True)
                 shutil.move(str(ROOT / p["fayl"]), YUBORILGAN / "fayllar" / Path(p["fayl"]).name)
         else:
