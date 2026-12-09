@@ -94,7 +94,7 @@ def yubor(post, chat, holat):
         # @kimyo_noldann dan boshqa kanalga nusxa qilingan matn (kimyo yangiliklari) —
         # oxiriga asosiy kimyo kanali havolasi qo'shiladi
         if chat != CHAT_ID and CHAT_ID in post.get("kanallar", []):
-            matn += f'\n\n🧪 Kimyo bo‘yicha ko‘proq — <a href="https://t.me/{CHAT_ID.lstrip("@")}">{CHAT_ID}</a> kanalida'
+            matn += f"\n👉 {CHAT_ID}"
         api("sendMessage", {"chat_id": chat, "text": matn, "parse_mode": "HTML",
                             "disable_web_page_preview": True})
     elif tur == "quiz":
