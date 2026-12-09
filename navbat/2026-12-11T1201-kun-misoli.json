@@ -1,0 +1,10 @@
+{
+  "vaqt": "2026-12-11T12:01:00+05:00",
+  "kanallar": [
+    "@kimyo_noldann",
+    "@biokimyoatm"
+  ],
+  "tur": "rasm",
+  "fayl": "navbat/fayllar/kun-misoli-2026-12-11.png",
+  "matn": "🖼 <b>Kun misoli</b> · 🧪 Kimyo\n\nRasmda propen molekulasi berilgan.\na) Molekulada nechta σ- va π-bog‘ bor?\nb) C1, C2, C3 atomlari qanday gibridlangan?\n\nA) 9σ, 1π; sp², sp², sp³\nB) 8σ, 1π; sp, sp, sp³\nC) 8σ, 1π; sp², sp², sp³\nD) 7σ, 2π; sp², sp², sp²\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: C) 8σ, 1π; sp², sp², sp³\n\na) 6 ta C–H bog‘ + 2 ta C–C bog‘ = 8 ta σ; C1=C2 qo‘sh bog‘dagi ikkinchi bog‘ — 1 ta π.\nb) C1 va C2 qo‘sh bog‘da — 3 ta σ-bog‘ → sp²; C3 faqat oddiy bog‘lar — 4 ta σ → sp³.</tg-spoiler>\n\n💡 <b>Usul:</b> har bir bog‘ chizig‘i = 1 σ; qo‘sh bog‘ = 1σ + 1π. Atomdagi σ-bog‘lar soni 2/3/4 → sp/sp²/sp³.\n\n👉 @kimyo_noldann"
+}
