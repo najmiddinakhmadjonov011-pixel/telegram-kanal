@@ -49,19 +49,22 @@ def br(t):
 
 def bosh(d, el, javoblar=False):
     nom = "Javoblar va yechimlar" if javoblar else "Haftalik test"
-    el += [Paragraph(f"{nom} №{d['raqam']} · milliy sertifikat formatida", sarlavha),
-           Paragraph(f"{d['mavzu']} · {d['sana']} · @kimyo_noldann", kichik), Spacer(1, 3 * mm)]
+    fmt = d.get("format_nomi", "milliy sertifikat formatida")
+    el += [Paragraph(f"{nom} №{d['raqam']} · {fmt}", sarlavha),
+           Paragraph(f"{d['mavzu']} · {d['sana']} · {d.get('kanal', '@kimyo_noldann')}", kichik), Spacer(1, 3 * mm)]
 
 
 def test_pdf(d, el):
     bosh(d, el)
+    for k in ("moslashtirish", "ochiq", "yozma"):
+        d.setdefault(k, [])
     n1, n2, n3 = len(d["yopiq"]), len(d["moslashtirish"]), len(d["ochiq"])
     jami = n1 + n2 + n3 + len(d["yozma"])
     el += [Paragraph(f"F.I.Sh.: ______________________________   Sinf: ________   "
                      f"Vaqt: {d.get('vaqt', '180 daqiqa')}", var_s), Spacer(1, 2 * mm),
-           Paragraph(f"Jami {jami} ta topshiriq. 1–{n1}: bitta to‘g‘ri javobli test. "
-                     f"{n1 + 1}–{n1 + n2}: moslashtirish. {n1 + n2 + 1}–{n1 + n2 + n3}: javobni yozing. "
-                     f"{n1 + n2 + n3 + 1}–{jami}: yozma masalalar (to‘liq yechim bilan).", kichik),
+           Paragraph(f"Jami {jami} ta topshiriq. 1–{n1}: bitta to‘g‘ri javobli test." + (
+                     f" {n1 + 1}–{n1 + n2}: moslashtirish. {n1 + n2 + 1}–{n1 + n2 + n3}: javobni yozing. "
+                     f"{n1 + n2 + n3 + 1}–{jami}: yozma masalalar (to‘liq yechim bilan)." if jami > n1 else ""), kichik),
            Spacer(1, 4 * mm), Paragraph("1-qism. Bitta to‘g‘ri javobli testlar", bolim)]
     for i, q in enumerate(d["yopiq"], 1):
         v = [Paragraph(f"<b>{H[j]})</b> {x}", var_s) for j, x in enumerate(q["variantlar"])]
@@ -70,8 +73,10 @@ def test_pdf(d, el):
                                ("BOTTOMPADDING", (0, 0), (-1, -1), 1)]))
         el.append(KeepTogether([Paragraph(f"{i}. {br(q['savol'])}", savol_s), t, Spacer(1, 3 * mm)]))
 
-    el.append(Paragraph("2-qism. Moslashtirish", bolim))
-    el.append(Paragraph("Chap ustundagi har bir bandga o‘ng ustundan mos javobni tanlang "
+    if n2:
+        el.append(Paragraph("2-qism. Moslashtirish", bolim))
+    if n2:
+        el.append(Paragraph("Chap ustundagi har bir bandga o‘ng ustundan mos javobni tanlang "
                         "(javoblar takrorlanishi mumkin, ba’zilari ortiqcha).", kichik))
     el.append(Spacer(1, 2 * mm))
     for k, q in enumerate(d["moslashtirish"], n1 + 1):
@@ -87,17 +92,19 @@ def test_pdf(d, el):
         el.append(KeepTogether([Paragraph(f"{k}. {br(q['savol'])}", savol_s), t,
                                 Paragraph(f"Javob: {bandlar}", var_s), Spacer(1, 4 * mm)]))
 
-    el.append(Paragraph("3-qism. Javobni yozing", bolim))
+    if n3:
+        el.append(Paragraph("3-qism. Javobni yozing", bolim))
     for k, q in enumerate(d["ochiq"], n1 + n2 + 1):
         el.append(KeepTogether([Paragraph(f"{k}. {br(q['savol'])}", savol_s),
                                 Paragraph("Javob: ______________________", var_s), Spacer(1, 4 * mm)]))
 
-    el.append(PageBreak())
-    el.append(Paragraph("4-qism. Yozma masalalar", bolim))
-    for k, q in enumerate(d["yozma"], n1 + n2 + n3 + 1):
-        el.append(KeepTogether([Paragraph(f"{k}. ({q.get('ball', 25)} ball) {br(q['savol'])}", savol_s),
-                                Spacer(1, 4 * mm)]))
-    el.append(Paragraph("Yozma masalalarni alohida varaqda to‘liq yechim bilan bajaring.", kichik))
+    if d["yozma"]:
+        el.append(PageBreak())
+        el.append(Paragraph("4-qism. Yozma masalalar", bolim))
+        for k, q in enumerate(d["yozma"], n1 + n2 + n3 + 1):
+            el.append(KeepTogether([Paragraph(f"{k}. ({q.get('ball', 25)} ball) {br(q['savol'])}", savol_s),
+                                    Spacer(1, 4 * mm)]))
+        el.append(Paragraph("Yozma masalalarni alohida varaqda to‘liq yechim bilan bajaring.", kichik))
 
     # Javoblar varaqasi (1-qism uchun)
     el += [PageBreak(), Paragraph("Javoblar varaqasi (1-qism)", bolim),
@@ -118,6 +125,8 @@ def test_pdf(d, el):
 
 
 def javob_pdf(d, el):
+    for k in ("moslashtirish", "ochiq", "yozma"):
+        d.setdefault(k, [])
     bosh(d, el, javoblar=True)
     n1, n2, n3 = len(d["yopiq"]), len(d["moslashtirish"]), len(d["ochiq"])
     el.append(Paragraph("1-qism. Testlar kaliti", bolim))
@@ -138,13 +147,16 @@ def javob_pdf(d, el):
         el.append(Paragraph("Qisqa izohlar:", savol_s))
         for i, z in izohlar:
             el.append(Paragraph(f"<b>{i}.</b> {br(z)}", var_s))
-    el.append(Paragraph("2-qism. Moslashtirish", bolim))
+    if n2:
+        el.append(Paragraph("2-qism. Moslashtirish", bolim))
     for k, q in enumerate(d["moslashtirish"], n1 + 1):
         el.append(Paragraph(f"<b>{k}.</b> {q['javob']}", var_s))
-    el.append(Paragraph("3-qism. Javobni yozing", bolim))
+    if n3:
+        el.append(Paragraph("3-qism. Javobni yozing", bolim))
     for k, q in enumerate(d["ochiq"], n1 + n2 + 1):
         el.append(Paragraph(f"<b>{k}.</b> {br(q['javob'])}", var_s))
-    el += [PageBreak(), Paragraph("4-qism. Yozma masalalar yechimi", bolim)]
+    if d["yozma"]:
+        el += [PageBreak(), Paragraph("4-qism. Yozma masalalar yechimi", bolim)]
     for k, q in enumerate(d["yozma"], n1 + n2 + n3 + 1):
         blok = [Paragraph(f"{k}. {br(q['savol'])}", savol_s),
                 Paragraph(f"<b>Yechim:</b><br/>{br(q['yechim'])}", var_s)]

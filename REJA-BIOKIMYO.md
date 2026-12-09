@@ -1,0 +1,59 @@
+# @biokimyoatm — biologiya + kimyo kanali: reja va qoidalar
+
+Umumiy kanal: maktab o'quvchilari, abituriyentlar (DTM kimyo-biologiya bloki), milliy sertifikat
+(biologiya va kimyo), tibbiyotga kiruvchilar. Kimyo qismi @kimyo_noldann dan olinadi, biologiya va
+yechimli sertifikat savollari shu kanal uchun alohida tayyorlanadi.
+
+## Kunlik jadval (Toshkent vaqti)
+
+| Vaqt  | Post | Manba |
+|-------|------|-------|
+| 08:00 | Dush, Chor, Jum — kimyo yangiligi; Sesh, Pay, Shan — 🧬 biologiya yangiligi | kimyo: nusxa; biologiya: shu kanal |
+| 12:00 | 🧬 Biologiya: 10 ta test (haftaning biologiya mavzusi) | shu kanal |
+| 16:00 | Mini-dars "qanday ishlash kerak": biologiya va kimyo navbatma-navbat | shu kanal |
+| 18:00 | 🏆 Sertifikat savollari yechimi: 1 ta biologiya + 1 ta kimyo, bosqichma-bosqich, yechim spoyler ichida | shu kanal |
+| 20:00 | 🧪 Kimyo: 10 ta test (shanba — sertifikat uslubida) | kimyo: nusxa |
+| Yakshanba 08:00 | Kimyo haftalik testi (milliy sertifikat formatida) | kimyo: nusxa |
+| Yakshanba 10:00 | 🧬 Biologiya haftalik testi PDF (20 savol) | shu kanal |
+| Yakshanba 16:00 | Hafta yakuni + keyingi hafta mavzulari | shu kanal |
+| Yakshanba 20:00 / 20:01 | Kimyo javoblari (nusxa) / biologiya javoblari PDF | ikkalasi |
+| Juma 16:01 | So'rovnoma | shu kanal |
+| Juma 19:59 | "Do'stingizni taklif qiling" | shu kanal |
+
+Nusxa: @kimyo_noldann postiga `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]` qo'yiladi.
+Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-....json`.
+
+## Biologiya mavzulari ketma-ketligi (botanikadan boshlab)
+
+1. O'simlik hujayrasi va to'qimalari (10–13 dekabr) ✅
+2. Ildiz va poya: tuzilishi, shakl o'zgarishlari
+3. Barg va fotosintez, o'simliklarning nafas olishi
+4. Gul, to'pgul, changlanish, urug'lanish; meva va urug'
+5. Suvo'tlar, moxlar, qirqquloqsimonlar
+6. Ochiq urug'lilar; yopiq urug'lilar, bir va ikki pallalilar oilalari
+7. Bakteriyalar, zamburug'lar, lishayniklar, viruslar
+8. Zoologiya: bir hujayralilar, bo'shliqichlilar, chuvalchanglar
+9. Mollyuskalar, bo'g'imoyoqlilar
+10. Baliqlar, suvda hamda quruqlikda yashovchilar, sudralib yuruvchilar
+11. Qushlar, sutemizuvchilar
+12. Odam: to'qimalar, tayanch-harakat sistemasi
+13. Qon, qon aylanishi, immunitet
+14. Nafas olish, hazm qilish, moddalar almashinuvi
+15. Ayirish, teri, endokrin sistema
+16. Nerv sistemasi, oliy nerv faoliyati, sezgi a'zolari
+17. Sitologiya: hujayra kimyoviy tarkibi va tuzilishi
+18. Hujayrada moddalar va energiya almashinuvi, oqsil biosintezi
+19. Ko'payish va individual rivojlanish
+20. Genetika: Mendel qonunlari, masalalar
+21. Genetika: jins genetikasi, irsiyat va o'zgaruvchanlik
+22. Evolyutsiya
+23. Ekologiya va biosfera
+
+## Qoidalar
+
+- @kimyo_noldann qoidalari (REJA.md) shu yerda ham amal qiladi: o'zbek lotin yozuvi, HTML, Telegram cheklovlari, har bir fakt va hisobni tekshirish.
+- Imzo: `👉 @biokimyoatm`.
+- Biologiya testlari: 10 ta, oson → qiyin, maktab + abituriyent darajasi, javob o'rinlari aralash.
+- 18:00 yechimlar: savol + variantlar ochiq; "✅ Javob va yechim" `<tg-spoiler>` ichida; yechim har bir variant nega to'g'ri/noto'g'ri ekanini tushuntiradi; oxirida 1 qatorli "💡 Usul" — shunday savollarni qanday ishlash kerakligi. Biologiya savoli haftaning biologiya mavzusidan, kimyo savoli @kimyo_noldann haftasining mavzusidan.
+- Mini-darslar: "qanday ishlash kerak" — yodlash usullari, jadval/sxema, masala yechish algoritmi, testdagi tuzoqlar.
+- Biologiya haftalik testi: testlar/bio-SANA.json, `"format_nomi": "biologiya"`, 20 ta yopiq savol, izohlar bilan; PDF: `python3 scripts/pdf_test.py testlar/bio-SANA.json navbat/fayllar/bio-test-SANA.pdf` va `--javoblar`.
