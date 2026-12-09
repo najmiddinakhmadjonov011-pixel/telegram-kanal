@@ -7,6 +7,9 @@ name: Jadval bo'yicha yuborish
 on:
   schedule:
     - cron: "55 2,6,10,14 * * *"
+    # Zaxira: GitHub ba'zan rejalashtirilgan ishni kechiktiradi yoki tashlab ketadi.
+    # Har soatda vaqti o'tgan, yuborilmay qolgan postlarni tekshiradi.
+    - cron: "25 3-16 * * *"
   workflow_dispatch:
     inputs:
       fayl:

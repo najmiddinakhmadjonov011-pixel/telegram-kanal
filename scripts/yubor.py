@@ -46,11 +46,22 @@ def api(method, data=None, files=None):
     else:
         req = urllib.request.Request(url, data=json.dumps(data).encode(),
                                      headers={"Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            javob = json.load(r)
-    except urllib.error.HTTPError as e:
-        javob = json.load(e)
+    for urinish in range(4):  # tarmoq uzilsa qayta urinadi
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                javob = json.load(r)
+            break
+        except urllib.error.HTTPError as e:
+            javob = json.load(e)
+            if e.code == 429:  # juda tez yuborildi — Telegram aytgan vaqtcha kutamiz
+                time.sleep(javob.get("parameters", {}).get("retry_after", 5) + 1)
+                continue
+            break
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+            if urinish == 3:
+                raise
+            print(f"Tarmoq xatosi ({e}), {5 * (urinish + 1)} s dan keyin qayta urinish")
+            time.sleep(5 * (urinish + 1))
     if not javob.get("ok"):
         raise RuntimeError(f"{method}: {javob}")
     return javob
