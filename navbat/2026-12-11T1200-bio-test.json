@@ -1,0 +1,121 @@
+{
+  "vaqt": "2026-12-11T12:00:00+05:00",
+  "kanallar": [
+    "@biokimyoatm"
+  ],
+  "tur": "quizlar",
+  "daraja": "🧬",
+  "oldin_matn": "🧬 <b>Biologiya: 10 ta test</b>\nMavzu: O‘simlik to‘qimalari\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "O‘simlikning uzunasiga o‘sishini ta’minlaydigan hosil qiluvchi to‘qima qayerda joylashgan?",
+      "variantlar": [
+        "Ildiz va poya uchida",
+        "Barg plastinkasida",
+        "Po‘stloqda",
+        "Meva etida"
+      ],
+      "togri": 0,
+      "izoh": "Uchki (apikal) meristema ildiz va novda uchida bo‘lib, uzunasiga o‘sishni ta’minlaydi."
+    },
+    {
+      "savol": "Kambiy o‘simlikning qanday o‘sishini ta’minlaydi?",
+      "variantlar": [
+        "Uzunasiga",
+        "Eniga (yo‘g‘onlashishini)",
+        "Faqat ildiz o‘sishini",
+        "Faqat gullashini"
+      ],
+      "togri": 1,
+      "izoh": "Kambiy — yon meristema, u poya va ildizning yo‘g‘onlashishini ta’minlaydi."
+    },
+    {
+      "savol": "Suv va mineral moddalarni ildizdan yuqoriga o‘tkazadigan naylar qaysi?",
+      "variantlar": [
+        "Elak naylari",
+        "Plazmodesmalar",
+        "Traxeyalar (yog‘ochlik naylari)",
+        "Og‘izchalar"
+      ],
+      "togri": 2,
+      "izoh": "Suv va mineral tuzlar yog‘ochlik (ksilema) naylari orqali yuqoriga ko‘tariladi."
+    },
+    {
+      "savol": "Organik moddalarni bargdan boshqa organlarga o‘tkazadigan to‘qima qaysi?",
+      "variantlar": [
+        "Yog‘ochlik (ksilema)",
+        "Elak naylari (floema)",
+        "Kambiy",
+        "Epidermis"
+      ],
+      "togri": 1,
+      "izoh": "Fotosintezda hosil bo‘lgan organik moddalar lub (floema) dagi elak naylari orqali tashiladi."
+    },
+    {
+      "savol": "Bargni ustidan qoplab turadigan qoplovchi to‘qima qaysi?",
+      "variantlar": [
+        "Parenxima",
+        "Kambiy",
+        "Sklerenxima",
+        "Epidermis (po‘st)"
+      ],
+      "togri": 3,
+      "izoh": "Epidermis — bir qavatli qoplovchi to‘qima, unda og‘izchalar joylashgan."
+    },
+    {
+      "savol": "Gaz almashinuvi va suv bug‘lanishi bargning qaysi tuzilmasi orqali boradi?",
+      "variantlar": [
+        "Og‘izchalar",
+        "Plazmodesmalar",
+        "Ildiz tukchalari",
+        "Kambiy"
+      ],
+      "togri": 0,
+      "izoh": "Og‘izchalar orqali CO₂ kiradi, O₂ va suv bug‘i chiqadi."
+    },
+    {
+      "savol": "Ko‘p yillik poyadagi po‘kak qaysi to‘qimalar guruhiga kiradi?",
+      "variantlar": [
+        "Hosil qiluvchi",
+        "O‘tkazuvchi",
+        "Qoplovchi",
+        "Asosiy"
+      ],
+      "togri": 2,
+      "izoh": "Po‘kak (periderma) — ikkilamchi qoplovchi to‘qima, epidermis o‘rnini egallaydi."
+    },
+    {
+      "savol": "Bargda fotosintez qiladigan asosiy to‘qima qaysi?",
+      "variantlar": [
+        "Sklerenxima",
+        "Xlorenxima (ustunsimon va bulutsimon parenxima)",
+        "Kollenxima",
+        "Floema"
+      ],
+      "togri": 1,
+      "izoh": "Barg mezofili xloroplastga boy asosiy to‘qima — xlorenximadan iborat."
+    },
+    {
+      "savol": "Hujayralari o‘lik, devori qalin va yog‘ochlashgan mexanik to‘qima qaysi?",
+      "variantlar": [
+        "Kollenxima",
+        "Epidermis",
+        "Meristema",
+        "Sklerenxima"
+      ],
+      "togri": 3,
+      "izoh": "Sklerenxima hujayralari yetilganda o‘ladi, qalin devori o‘simlikka mustahkamlik beradi."
+    },
+    {
+      "savol": "Hosil qiluvchi to‘qimaning boshqa nomi nima?",
+      "variantlar": [
+        "Meristema",
+        "Parenxima",
+        "Ksilema",
+        "Periderma"
+      ],
+      "togri": 0,
+      "izoh": "Hosil qiluvchi to‘qima — meristema: uning hujayralari doim bo‘linib turadi."
+    }
+  ]
+}

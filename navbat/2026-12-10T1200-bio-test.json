@@ -1,0 +1,121 @@
+{
+  "vaqt": "2026-12-10T12:00:00+05:00",
+  "kanallar": [
+    "@biokimyoatm"
+  ],
+  "tur": "quizlar",
+  "daraja": "🧬",
+  "oldin_matn": "🧬 <b>Biologiya: 10 ta test</b>\nMavzu: O‘simlik hujayrasi tuzilishi\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "savollar": [
+    {
+      "savol": "O‘simlik hujayrasini hayvon hujayrasidan ajratib turadigan tuzilma qaysi?",
+      "variantlar": [
+        "Mitoxondriya",
+        "Ribosoma",
+        "Sellyulozali hujayra devori",
+        "Yadro"
+      ],
+      "togri": 2,
+      "izoh": "Sellyulozali devor faqat o‘simlik hujayrasiga xos. Mitoxondriya, ribosoma va yadro ikkalasida ham bor."
+    },
+    {
+      "savol": "Fotosintez hujayraning qaysi organoidida boradi?",
+      "variantlar": [
+        "Xloroplast",
+        "Mitoxondriya",
+        "Lizosoma",
+        "Golji apparati"
+      ],
+      "togri": 0,
+      "izoh": "Xloroplastda xlorofill bor, u yorug‘lik energiyasini yutadi."
+    },
+    {
+      "savol": "Hujayraning «energiya stansiyasi» deb qaysi organoid ataladi?",
+      "variantlar": [
+        "Ribosoma",
+        "Mitoxondriya",
+        "Vakuola",
+        "Yadro"
+      ],
+      "togri": 1,
+      "izoh": "Mitoxondriyada ATF sintezlanadi — hujayra energiyasining asosiy manbai."
+    },
+    {
+      "savol": "O‘simlik hujayrasidagi yirik vakuola ichidagi suyuqlik qanday ataladi?",
+      "variantlar": [
+        "Sitoplazma",
+        "Qon plazmasi",
+        "Limfa",
+        "Hujayra shirasi"
+      ],
+      "togri": 3,
+      "izoh": "Vakuolada hujayra shirasi bo‘ladi: unda suv, tuzlar, qandlar va pigmentlar erigan."
+    },
+    {
+      "savol": "Gul tojbarglari va mevalarga sariq-qizil rang beradigan plastidalar qaysi?",
+      "variantlar": [
+        "Xloroplastlar",
+        "Leykoplastlar",
+        "Xromoplastlar",
+        "Ribosomalar"
+      ],
+      "togri": 2,
+      "izoh": "Xromoplastlarda karotinoidlar bor — ular sariq, to‘q sariq va qizil rang beradi."
+    },
+    {
+      "savol": "Kartoshka tuganagida kraxmal to‘playdigan plastidalar qaysi?",
+      "variantlar": [
+        "Leykoplastlar",
+        "Xromoplastlar",
+        "Xloroplastlar",
+        "Mitoxondriyalar"
+      ],
+      "togri": 0,
+      "izoh": "Leykoplastlar rangsiz bo‘lib, zaxira moddalarni (kraxmalni) to‘playdi."
+    },
+    {
+      "savol": "Hujayrani birinchi bo‘lib ko‘rgan va uni «hujayra» deb atagan olim kim?",
+      "variantlar": [
+        "Levenguk",
+        "Robert Guk",
+        "Shvann",
+        "Mendel"
+      ],
+      "togri": 1,
+      "izoh": "Robert Guk 1665-yilda po‘kak kesmasini mikroskopda ko‘rib, «hujayra» atamasini kiritgan."
+    },
+    {
+      "savol": "Oqsil sintezi hujayraning qaysi organoidida boradi?",
+      "variantlar": [
+        "Lizosoma",
+        "Vakuola",
+        "Xloroplast",
+        "Ribosoma"
+      ],
+      "togri": 3,
+      "izoh": "Ribosomalarda aminokislotalardan oqsil zanjiri yig‘iladi."
+    },
+    {
+      "savol": "Qo‘shni o‘simlik hujayralarini bog‘lab turadigan sitoplazma iplari nima deb ataladi?",
+      "variantlar": [
+        "Desmosomalar",
+        "Sinapslar",
+        "Plazmodesmalar",
+        "Kiprikchalar"
+      ],
+      "togri": 2,
+      "izoh": "Plazmodesmalar hujayra devoridagi teshikchalar orqali o‘tib, hujayralar orasida moddalar almashinuvini ta’minlaydi."
+    },
+    {
+      "savol": "Xloroplastga yashil rang beradigan pigment qaysi?",
+      "variantlar": [
+        "Karotin",
+        "Xlorofill",
+        "Antotsian",
+        "Gemoglobin"
+      ],
+      "togri": 1,
+      "izoh": "Xlorofill yashil rangli pigment. Karotin sariq-to‘q sariq, antotsian ko‘k-qizil rang beradi."
+    }
+  ]
+}

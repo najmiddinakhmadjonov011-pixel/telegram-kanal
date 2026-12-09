@@ -1,0 +1,230 @@
+{
+ "raqam": 1,
+ "sana": "13-dekabr 2026",
+ "mavzu": "O‘simlik hujayrasi, to‘qimalar, barg",
+ "vaqt": "30 daqiqa",
+ "format_nomi": "biologiya",
+ "kanal": "@biokimyoatm",
+ "yopiq": [
+  {
+   "savol": "Sellyulozali hujayra devori qaysi organizmlarga xos?",
+   "variantlar": [
+    "o‘simliklar",
+    "hayvonlar",
+    "zamburug‘lar",
+    "bakteriyalar"
+   ],
+   "togri": 0,
+   "izoh": "Zamburug‘ devori — xitin, bakteriyalarniki — murein; hayvon hujayrasida devor yo‘q."
+  },
+  {
+   "savol": "Xloroplastdagi tilakoidlar to‘plami qanday ataladi?",
+   "variantlar": [
+    "krista",
+    "grana",
+    "stroma",
+    "matriks"
+   ],
+   "togri": 1,
+   "izoh": "Grana — tilakoidlar ustuni; kristalar mitoxondriyada bo‘ladi."
+  },
+  {
+   "savol": "Mitoxondriya ichki membranasining burmalari qanday ataladi?",
+   "variantlar": [
+    "grana",
+    "tilakoidlar",
+    "kristalar",
+    "vakuolalar"
+   ],
+   "togri": 2,
+   "izoh": "Kristalar ichki membrana yuzasini oshiradi, unda ATF sintezlanadi."
+  },
+  {
+   "savol": "Xromoplastlarda qaysi pigmentlar to‘planadi?",
+   "variantlar": [
+    "xlorofill",
+    "karotinoidlar",
+    "gemoglobin",
+    "melanin"
+   ],
+   "togri": 1,
+   "izoh": "Karotinoidlar sariq, to‘q sariq va qizil rang beradi."
+  },
+  {
+   "savol": "Leykoplastlar qanday rangda bo‘ladi?",
+   "variantlar": [
+    "yashil",
+    "qizil",
+    "rangsiz",
+    "sariq"
+   ],
+   "togri": 2,
+   "izoh": "Leykoplastlar rangsiz, zaxira moddalarni to‘playdi."
+  },
+  {
+   "savol": "Hujayra shirasidagi antotsian pigmenti qanday rang beradi?",
+   "variantlar": [
+    "faqat yashil",
+    "faqat oq",
+    "faqat sariq",
+    "ko‘k, binafsha yoki qizil"
+   ],
+   "togri": 3,
+   "izoh": "Antotsian vakuolada erigan holda bo‘lib, muhitga qarab ko‘k, binafsha yoki qizil rang beradi."
+  },
+  {
+   "savol": "Turgor nima?",
+   "variantlar": [
+    "hujayra shirasining devorga bosimi",
+    "hujayraning bo‘linishi",
+    "moddalar sintezi",
+    "hujayraning o‘lishi"
+   ],
+   "togri": 0,
+   "izoh": "Turgor hujayrani tarang tutadi; suv kamaysa o‘simlik so‘liydi."
+  },
+  {
+   "savol": "Plazmoliz qanday eritmada kuzatiladi?",
+   "variantlar": [
+    "gipotonik (toza suv)",
+    "gipertonik (konsentrlangan tuz eritmasi)",
+    "izotonik",
+    "har qanday eritmada"
+   ],
+   "togri": 1,
+   "izoh": "Gipertonik eritmada suv hujayradan chiqadi va sitoplazma devordan ajraladi."
+  },
+  {
+   "savol": "Uchki (apikal) meristema qayerda joylashgan?",
+   "variantlar": [
+    "poya po‘stlog‘ida",
+    "barg bandida",
+    "ildiz va novda uchida",
+    "gulda"
+   ],
+   "togri": 2,
+   "izoh": "Uchki meristema uzunasiga o‘sishni ta’minlaydi."
+  },
+  {
+   "savol": "Bug‘doy poyasining bo‘g‘im oraliqlari asosida o‘sishni qaysi meristema ta’minlaydi?",
+   "variantlar": [
+    "apikal",
+    "lateral",
+    "yara meristemasi",
+    "interkalyar (oraliq)"
+   ],
+   "togri": 3,
+   "izoh": "Boshoqlilarda oraliq meristema bo‘g‘im oraliqlari asosida joylashadi."
+  },
+  {
+   "savol": "Yetilgan ksilema naylari (traxeyalar) hujayralari qanday bo‘ladi?",
+   "variantlar": [
+    "tirik",
+    "o‘lik",
+    "yarim tirik",
+    "faqat yozda tirik"
+   ],
+   "togri": 1,
+   "izoh": "Traxeyalar o‘lik hujayralardan iborat bo‘shliq naylar."
+  },
+  {
+   "savol": "Elak naylari hujayralari qanday tuzilgan?",
+   "variantlar": [
+    "tirik, yadrosiz, yo‘ldosh hujayralar bilan",
+    "o‘lik, qalin devorli",
+    "tirik, ko‘p yadroli",
+    "o‘lik, bo‘sh"
+   ],
+   "togri": 0,
+   "izoh": "Elak nayi hujayralari tirik, lekin yadrosiz; ularning faoliyatini yo‘ldosh hujayralar ta’minlaydi."
+  },
+  {
+   "savol": "Kollenxima qayerda ko‘p uchraydi?",
+   "variantlar": [
+    "yog‘ochlikda",
+    "urug‘ po‘stida",
+    "yosh poya va barg bandlarida",
+    "ildiz tukchalarida"
+   ],
+   "togri": 2,
+   "izoh": "Kollenxima tirik mexanik to‘qima, o‘sayotgan organlarga mustahkamlik beradi."
+  },
+  {
+   "savol": "Yasmiqchalar qaysi qoplovchi to‘qimada bo‘ladi?",
+   "variantlar": [
+    "epidermis",
+    "periderma (po‘kak)",
+    "floema",
+    "meristema"
+   ],
+   "togri": 1,
+   "izoh": "Yasmiqchalar po‘kakda gaz almashinuvini ta’minlaydi."
+  },
+  {
+   "savol": "Barg mezofili qaysi to‘qimadan iborat?",
+   "variantlar": [
+    "o‘tkazuvchi",
+    "mexanik",
+    "hosil qiluvchi",
+    "asosiy (assimilyatsion)"
+   ],
+   "togri": 3,
+   "izoh": "Mezofil — fotosintez qiluvchi asosiy to‘qima (xlorenxima)."
+  },
+  {
+   "savol": "Barg tomirlari tarkibida qaysi to‘qimalar bor?",
+   "variantlar": [
+    "ksilema va floema",
+    "faqat epidermis",
+    "faqat meristema",
+    "faqat parenxima"
+   ],
+   "togri": 0,
+   "izoh": "Tomir — o‘tkazuvchi bog‘lam: ksilema suvni, floema organik moddalarni tashiydi."
+  },
+  {
+   "savol": "Ignabarglilarning barglari qanday moslashgan?",
+   "variantlar": [
+    "keng va yupqa",
+    "ignasimon, qalin kutikulali — suv kam bug‘lanadi",
+    "suvda suzuvchi",
+    "bargi umuman yo‘q"
+   ],
+   "togri": 1,
+   "izoh": "Kichik yuza va qalin kutikula qishda suv yo‘qotishni kamaytiradi."
+  },
+  {
+   "savol": "Bargning eng ko‘p fotosintez qiluvchi qatlami qaysi?",
+   "variantlar": [
+    "bulutsimon parenxima",
+    "epidermis",
+    "ustunsimon parenxima",
+    "tomirlar"
+   ],
+   "togri": 2,
+   "izoh": "Ustunsimon parenximada xloroplastlar eng ko‘p bo‘ladi."
+  },
+  {
+   "savol": "Fotosintez mahsulotlari qaysilar?",
+   "variantlar": [
+    "glyukoza va kislorod",
+    "CO₂ va suv",
+    "kraxmal va CO₂",
+    "oqsil va suv"
+   ],
+   "togri": 0,
+   "izoh": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+  },
+  {
+   "savol": "Kechasi o‘simlik barglarida qaysi jarayon boradi?",
+   "variantlar": [
+    "faqat fotosintez",
+    "fotosintez va nafas olish",
+    "hech qanday jarayon",
+    "faqat nafas olish"
+   ],
+   "togri": 3,
+   "izoh": "Fotosintez uchun yorug‘lik kerak; nafas olish esa kecha-kunduz davom etadi."
+  }
+ ]
+}
