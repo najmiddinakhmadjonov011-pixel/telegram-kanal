@@ -7,6 +7,10 @@
     "@biokimyoatm"
   ],
   "_tugadi": [
-    "@kimyo_noldann"
-  ]
+    "@kimyo_noldann",
+    "@biokimyoatm"
+  ],
+  "_holat": {
+    "@biokimyoatm": {}
+  }
 }
