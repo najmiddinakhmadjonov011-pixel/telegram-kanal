@@ -1,0 +1,7305 @@
+[
+{
+"s": "Title",
+"t": "KIMYO"
+},
+{
+"s": "Normal",
+"t": "NAZARIY QISM"
+},
+{
+"s": "Normal",
+"t": "I QISM. UMUMIY KIMYO"
+},
+{
+"s": "Normal",
+"t": "O‘quvchilar va abituriyentlar uchun to‘liq qo‘llanma"
+},
+{
+"s": "Normal",
+"t": "Qanday foydalanish kerak: har bir mavzu qisqa tushuntirishdan boshlanadi (kursiv matn), keyin asosiy qoidalar va formulalar beriladi. Sariq Oddiy qilib aytganda bo‘limida mavzu hayotiy misollar bilan sodda tilda tushuntirilgan (7-sinf o‘quvchilari uchun ham), rasm va grafiklar mavzuni ko‘z bilan ko‘rishga yordam beradi. Misol qismida masala yechib ko‘rsatilgan, Eslab qoling qismida esa eng muhim fikr berilgan. Qo‘llanma uch qismdan iborat: umumiy kimyo, anorganik kimyo va organik kimyo; oxirida ma’lumotnoma jadvallari (ilovalar) berilgan. Manbalar: B. Abdusattorov, “Kimyo fanidan qo‘llanma” (Zar Suvi – AZUMIS, 2010) va “Kimyodan qo‘llanma” (GREAT TEACHERS o‘quv markazi, 2022)."
+},
+{
+"s": "Heading 1",
+"t": "MUNDARIJA"
+},
+{
+"s": "Normal",
+"t": "I QISM. UMUMIY KIMYO\t3"
+},
+{
+"s": "Normal",
+"t": "1-bob. Kimyo fani va asosiy tushunchalar\t3"
+},
+{
+"s": "Normal",
+"t": "2-bob. Atom-molekulyar ta’limot. Element, oddiy va murakkab modda\t6"
+},
+{
+"s": "Normal",
+"t": "3-bob. Valentlik, oksidlanish darajasi va formula tuzish\t8"
+},
+{
+"s": "Normal",
+"t": "4-bob. Kimyoning asosiy qonunlari\t11"
+},
+{
+"s": "Normal",
+"t": "5-bob. Mol. Molyar massa. Avogadro soni\t14"
+},
+{
+"s": "Normal",
+"t": "6-bob. Gaz qonunlari. Molyar hajm. Gazlarning zichligi\t15"
+},
+{
+"s": "Normal",
+"t": "7-bob. Ekvivalent va ekvivalentlar qonuni\t24"
+},
+{
+"s": "Normal",
+"t": "8-bob. Anorganik birikmalarning sinflari. Oksidlar\t25"
+},
+{
+"s": "Normal",
+"t": "9-bob. Asoslar\t27"
+},
+{
+"s": "Normal",
+"t": "10-bob. Kislotalar\t29"
+},
+{
+"s": "Normal",
+"t": "11-bob. Tuzlar. Anorganik birikmalar orasidagi genetik bog‘lanish\t31"
+},
+{
+"s": "Normal",
+"t": "12-bob. Kimyoviy reaksiyalar va ular bo‘yicha hisoblashlar\t32"
+},
+{
+"s": "Normal",
+"t": "13-bob. Atom tuzilishi. Izotoplar\t36"
+},
+{
+"s": "Normal",
+"t": "14-bob. Elektron konfiguratsiya va kvant sonlar\t41"
+},
+{
+"s": "Normal",
+"t": "15-bob. Radioaktivlik va yadro reaksiyalari\t49"
+},
+{
+"s": "Normal",
+"t": "16-bob. Davriy qonun va davriy sistema\t53"
+},
+{
+"s": "Normal",
+"t": "17-bob. Kimyoviy bog‘lanish\t56"
+},
+{
+"s": "Normal",
+"t": "18-bob. Gibridlanish va kristall panjaralar\t58"
+},
+{
+"s": "Normal",
+"t": "19-bob. Oksidlanish darajasi. Oksidlanish-qaytarilish reaksiyalari\t61"
+},
+{
+"s": "Normal",
+"t": "20-bob. Termokimyo. Reaksiyalarning issiqlik effekti\t66"
+},
+{
+"s": "Normal",
+"t": "21-bob. Kimyoviy reaksiya tezligi. Kataliz\t67"
+},
+{
+"s": "Normal",
+"t": "22-bob. Kimyoviy muvozanat\t71"
+},
+{
+"s": "Normal",
+"t": "23-bob. Eritmalar. Eruvchanlik\t73"
+},
+{
+"s": "Normal",
+"t": "24-bob. Eritma konsentratsiyasini ifodalash usullari. Kristallogidratlar\t78"
+},
+{
+"s": "Normal",
+"t": "25-bob. Dispers sistemalar\t83"
+},
+{
+"s": "Normal",
+"t": "26-bob. Elektrolitik dissotsiatsiya. Ion almashinish reaksiyalari\t84"
+},
+{
+"s": "Normal",
+"t": "27-bob. Suvning dissotsilanishi. pH. Indikatorlar\t86"
+},
+{
+"s": "Normal",
+"t": "28-bob. Tuzlar gidrolizi\t87"
+},
+{
+"s": "Normal",
+"t": "29-bob. Elektroliz. Faradey qonunlari. Galvanik elementlar\t88"
+},
+{
+"s": "Normal",
+"t": "30-bob. Korroziya va metallarni himoyalash\t91"
+},
+{
+"s": "Normal",
+"t": "31-bob. Kompleks birikmalar\t92"
+},
+{
+"s": "Heading 1",
+"t": "I QISM. UMUMIY KIMYO"
+},
+{
+"s": "Heading 2",
+"t": "1-bob. Kimyo fani va asosiy tushunchalar"
+},
+{
+"s": "Normal",
+"t": "Kimyo – moddalar, ularning tarkibi, tuzilishi, xossalari va bir moddaning boshqa moddaga aylanishini o‘rganadigan fan. Biz yeydigan non, ichadigan suv, kiyimimiz, telefonimiz, dori-darmonlar – hammasi kimyoviy moddalardan iborat. Shuning uchun kimyoni bilgan odam atrofidagi dunyoni yaxshiroq tushunadi."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Atrofimizdagi hamma narsa moddalardan tuzilgan: stakan – shishadan, qoshiq – temirdan, non – kraxmaldan. Kimyo moddalar nimadan tuzilganini, ular qanday o‘zgarishini va bir moddadan boshqasini qanday olish mumkinligini o‘rgatadi. Masalan, temir mix nam joyda zanglaydi – bu kimyoviy o‘zgarish."
+},
+{
+"s": "Heading 3",
+"t": "Modda va jism"
+},
+{
+"s": "List Bullet",
+"t": "Jism – shakl va hajmga ega bo‘lgan har qanday buyum: mix, stakan, sim, qoshiq, tanga."
+},
+{
+"s": "List Bullet",
+"t": "Modda – jism nimadan yasalgan bo‘lsa, o‘sha: temir, shisha, mis, suv, plastmassa."
+},
+{
+"s": "List Bullet",
+"t": "Bitta moddadan har xil jismlar yasash mumkin: temirdan mix, kalit, sim. Bitta jism bir necha moddadan iborat bo‘lishi ham mumkin: qalam yog‘och va grafitdan iborat."
+},
+{
+"s": "List Bullet",
+"t": "Hozir bir necha yuz ming anorganik va o‘nlab million organik modda ma’lum."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Jism (buyum)",
+"Qanday moddadan",
+"Shu moddadan yana nima yasaladi"
+],
+[
+"mix",
+"temir",
+"qozon, rels, ko‘prik"
+],
+[
+"stakan",
+"shisha",
+"deraza oynasi, butilka"
+],
+[
+"daftar",
+"sellyuloza (qog‘oz)",
+"kitob, karton quti"
+],
+[
+"sim",
+"mis",
+"qozon, tanga"
+]
+]
+},
+{
+"s": "Heading 3",
+"t": "Moddaning xossalari"
+},
+{
+"s": "List Bullet",
+"t": "Fizik xossalar: agregat holati, rangi, hidi, ta’mi, zichligi, qattiqligi, suyuqlanish va qaynash harorati, eruvchanligi, issiqlik va elektr o‘tkazuvchanligi."
+},
+{
+"s": "List Bullet",
+"t": "Kimyoviy xossalar – moddaning boshqa moddalar bilan reaksiyaga kirishish qobiliyati: yonuvchanlik, kislota bilan reaksiya, parchalanish va hokazo."
+},
+{
+"s": "List Bullet",
+"t": "Moddaning uch asosiy agregat holati: qattiq, suyuq, gaz. To‘rtinchi holat – plazma (yulduzlarda)."
+},
+{
+"s": "List Bullet",
+"t": "Odatdagi sharoitda suyuq bo‘lgan yagona metall – simob (Hg), yagona metallmas – brom (Br₂)."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"O‘tish",
+"Nomi",
+"Misol"
+],
+[
+"qattiq → suyuq",
+"suyuqlanish",
+"muzning erishi"
+],
+[
+"suyuq → qattiq",
+"kristallanish (qotish)",
+"suvning muzlashi"
+],
+[
+"suyuq → gaz",
+"bug‘lanish (qaynash)",
+"suvning qaynashi"
+],
+[
+"gaz → suyuq",
+"kondensatsiya",
+"shudring tushishi"
+],
+[
+"qattiq → gaz",
+"sublimatsiya (qattiq holatdan to‘g‘ridan-to‘g‘ri bug‘ga o‘tish)",
+"yod, quruq muz (qattiq CO₂)"
+],
+[
+"gaz → qattiq",
+"desublimatsiya",
+"qirov hosil bo‘lishi"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Zichlik: ρ =  (g/sm³, g/ml yoki kg/m³). Suvning zichligi 1 g/ml."
+},
+{
+"s": "Normal",
+"t": "Misol. 20 sm³ alyuminiy bo‘lagining massasi 54 g. ρ =  = 2,7 g/sm³. 200 g spirt (ρ = 0,8 g/ml) hajmi: V =  = 250 ml."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "1-rasm. Moddaning uch holatida zarrachalar qanday joylashadi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Muz, suv va bug‘ – bitta modda (H₂O), faqat zarrachalari turlicha joylashgan. Muzda zarrachalar “saf tortgan askarlar”dek joyida turadi, suvda “bozordagi odamlar”dek bir-birining yonidan o‘tib yuradi, bug‘da esa “maydonda yugurayotgan bolalar”dek har tomonga tarqaladi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "2-grafik. Muz qizdirilganda harorat o‘zgarishi. Gorizontal o‘q – vaqt, vertikal o‘q – harorat"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Grafikni o‘qiymiz: muz eriyotganda va suv qaynayotganda harorat o‘zgarmaydi (chiziq gorizontal). Chunki bu paytda issiqlik haroratni oshirishga emas, holatni o‘zgartirishga sarflanadi."
+},
+{
+"s": "Heading 3",
+"t": "Fizik va kimyoviy hodisalar"
+},
+{
+"s": "List Bullet",
+"t": "Fizik hodisa – moddaning tarkibi o‘zgarmaydi, faqat shakli, o‘lchami yoki agregat holati o‘zgaradi: muzning erishi, suvning qaynashi, shishaning sinishi, simning egilishi, qandning suvda erishi, yodning sublimatlanishi."
+},
+{
+"s": "List Bullet",
+"t": "Kimyoviy hodisa (kimyoviy reaksiya) – bir moddadan boshqa yangi modda hosil bo‘ladi: yonish, zanglash, sutning achishi, xamirning bijg‘ishi, go‘shtning chirishi, mis simning qizdirilganda qorayishi."
+},
+{
+"s": "List Bullet",
+"t": "Kimyoviy reaksiya belgilari: gaz ajralishi, cho‘kma tushishi, rang o‘zgarishi, hid paydo bo‘lishi, issiqlik va yorug‘lik chiqishi yoki yutilishi."
+},
+{
+"s": "List Bullet",
+"t": "Kimyoviy reaksiyada atomlar yo‘qolmaydi va paydo bo‘lmaydi, ular faqat qayta guruhlanadi. Shuning uchun atomlarning turi va umumiy soni o‘zgarmaydi."
+},
+{
+"s": "List Bullet",
+"t": "Ko‘p jarayonlarda ikkalasi birga bo‘ladi: sham yonganda mumning erishi – fizik, mumning yonishi – kimyoviy hodisa."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Hodisa kimyoviymi yoki fizikmi – shuni bilish uchun so‘raymiz: “Yangi modda hosil bo‘ldimi?” Qog‘ozni yirtsak – u baribir qog‘oz (fizik). Qog‘ozni yoqsak – kul, tutun va suv bug‘i hosil bo‘ladi (kimyoviy). Kimyoviy hodisa belgilari: rang o‘zgarishi, gaz ajralishi, cho‘kma tushishi, hid paydo bo‘lishi, issiqlik yoki yorug‘lik chiqishi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Hodisa",
+"Turi",
+"Nima uchun"
+],
+[
+"shakarning choyda erishi",
+"fizik",
+"shakar yo‘qolmadi, choy shirin bo‘ldi"
+],
+[
+"sutning achishi",
+"kimyoviy",
+"yangi modda – sut kislota hosil bo‘ldi (nordon ta’m)"
+],
+[
+"suvning muzlashi",
+"fizik",
+"faqat holati o‘zgardi"
+],
+[
+"gugurtning yonishi",
+"kimyoviy",
+"yorug‘lik, issiqlik va yangi moddalar"
+],
+[
+"olmaning kesilgan joyi qorayishi",
+"kimyoviy",
+"rang o‘zgardi – yangi modda"
+],
+[
+"shishaning sinishi",
+"fizik",
+"faqat shakli o‘zgardi"
+]
+]
+},
+{
+"s": "Heading 3",
+"t": "Sof modda va aralashma"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Belgi",
+"Sof (murakkab) modda",
+"Aralashma"
+],
+[
+"Tarkibi",
+"doimiy",
+"o‘zgaruvchan"
+],
+[
+"Tarkibiy qismlar xossasi",
+"saqlanmaydi",
+"saqlanadi"
+],
+[
+"Hosil bo‘lishi",
+"reaksiya belgilari kuzatiladi",
+"reaksiya belgilari kuzatilmaydi"
+],
+[
+"Ajratish",
+"faqat kimyoviy yo‘l bilan",
+"fizik usullar bilan"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Aralashmalar bir jinsli (gomogen: havo, shakarli suv) va ko‘p jinsli (geterogen: loyli suv, qum va temir kukuni) bo‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Ajratish usullari: tindirish va filtrlash (qum + suv), bug‘latish (tuzli suvdan tuz), distillash yoki haydash (suv va spirt), magnit bilan ajratish (temir kukuni + oltingugurt), ajratgich voronka (suv + o‘simlik moyi), xromatografiya (bo‘yoqlar aralashmasi)."
+},
+{
+"s": "List Bullet",
+"t": "Aralashmadagi massa ulushi: ω =  · 100%."
+},
+{
+"s": "Normal",
+"t": "Misol. 50 g aralashmada 15 g temir kukuni bor. ω(Fe) =  · 100% = 30%."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "3-rasm. Moddalarning tasnifi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Choy – aralashma (suv, choy moddalari, shakar). Distillangan suv – sof modda. Aralashmani tarkibiy qismlarga ajratish mumkin: qumli suvni filtrlaymiz (qum qog‘ozda qoladi), tuzli suvni bug‘latamiz (tuz qoladi)."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Modda – nimadan, jism – nima. Fizik hodisada yangi modda hosil bo‘lmaydi, kimyoviy hodisada hosil bo‘ladi."
+},
+{
+"s": "Heading 2",
+"t": "2-bob. Atom-molekulyar ta’limot. Element, oddiy va murakkab modda"
+},
+{
+"s": "Normal",
+"t": "Barcha moddalar ko‘zga ko‘rinmaydigan darajada mayda zarrachalar – atom, molekula va ionlardan tuzilgan. Bu zarrachalar to‘xtovsiz harakatda bo‘ladi va bir-biriga tortiladi. Bu fikrlar atom-molekulyar ta’limot deyiladi (M. V. Lomonosov, J. Dalton)."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Atom – moddaning eng kichik “g‘ishtchasi”. Xuddi 33 ta harfdan millionlab so‘z tuzilgani kabi, 118 ta element atomlaridan millionlab moddalar tuziladi. Atomlar birikib molekula hosil qiladi: ikki vodorod atomi va bitta kislorod atomi – suv molekulasi H₂O."
+},
+{
+"s": "Heading 3",
+"t": "Asosiy tushunchalar"
+},
+{
+"s": "List Bullet",
+"t": "Atom – kimyoviy elementning eng kichik, kimyoviy yo‘l bilan bo‘linmaydigan zarrachasi. Atom musbat zaryadli yadro va manfiy zaryadli elektronlardan iborat, umuman olganda elektroneytral."
+},
+{
+"s": "List Bullet",
+"t": "Molekula – moddaning kimyoviy xossalarini o‘zida saqlovchi eng kichik zarracha (H₂O, O₂, CO₂)."
+},
+{
+"s": "List Bullet",
+"t": "Ion – elektron bergan yoki olgan atom yoki atomlar guruhi: Na⁺, Cl⁻, SO₄²⁻."
+},
+{
+"s": "List Bullet",
+"t": "Kimyoviy element – yadro zaryadi bir xil bo‘lgan atomlar turi. Hozir 118 ta element ma’lum."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Element (xossalari)",
+"Atom (xossalari)",
+"Oddiy modda (xossalari)"
+],
+[
+"tartib raqami",
+"yadro zaryadi",
+"qaynash va suyuqlanish harorati"
+],
+[
+"oksidlanish darajasi",
+"protonlar, neytronlar soni",
+"agregat holati, rangi, hidi"
+],
+[
+"valentlik",
+"elektronlar, elektron qavatlar soni",
+"zichligi, eruvchanligi"
+]
+]
+},
+{
+"s": "Heading 3",
+"t": "Oddiy va murakkab moddalar"
+},
+{
+"s": "List Bullet",
+"t": "Oddiy modda bitta element atomlaridan tuzilgan: O₂, O₃, Fe, N₂, S, Cl₂."
+},
+{
+"s": "List Bullet",
+"t": "Murakkab modda har xil element atomlaridan tuzilgan: H₂O, CO₂, NaCl, H₂SO₄."
+},
+{
+"s": "List Bullet",
+"t": "Element va oddiy modda bir xil emas: “kislorod suv tarkibiga kiradi” desak – element haqida; “kislorod nafas olish uchun kerak” desak – oddiy modda (O₂) haqida gapiryapmiz."
+},
+{
+"s": "Heading 3",
+"t": "Allotropiya"
+},
+{
+"s": "List Bullet",
+"t": "Allotropiya – bitta elementning bir necha oddiy modda hosil qilishi. Bu oddiy moddalar allotropik shakl o‘zgarishlar (modifikatsiyalar) deyiladi."
+},
+{
+"s": "List Bullet",
+"t": "Sabablari ikkita: 1) molekuladagi atomlar soni har xil bo‘lishi (O₂ va O₃); 2) kristall panjaraning har xil bo‘lishi (olmos va grafit)."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Element",
+"Allotropik shakllari"
+],
+[
+"Kislorod",
+"kislorod O₂, ozon O₃"
+],
+[
+"Uglerod",
+"olmos, grafit, karbin, fulleren C₆₀"
+],
+[
+"Fosfor",
+"oq, qizil, qora fosfor"
+],
+[
+"Oltingugurt",
+"rombik, monoklinik, plastik"
+],
+[
+"Qalay",
+"oq qalay, kulrang qalay"
+]
+]
+},
+{
+"s": "Heading 3",
+"t": "Kimyoviy formulalar turlari"
+},
+{
+"s": "List Bullet",
+"t": "Molekulyar formula – molekuladagi atomlar soni: H₂SO₄, C₂H₆O."
+},
+{
+"s": "List Bullet",
+"t": "Eng oddiy (empirik) formula – atomlarning eng kichik butun sonli nisbati: benzol C₆H₆ uchun CH."
+},
+{
+"s": "List Bullet",
+"t": "Struktur (grafik) formula – atomlarning qanday tartibda bog‘langanini chiziqchalar bilan ko‘rsatadi: H–O–H."
+},
+{
+"s": "List Bullet",
+"t": "Elektron formula – umumiy elektron juftlari va taqsimlanmagan elektronlarni nuqtalar bilan ko‘rsatadi."
+},
+{
+"s": "List Bullet",
+"t": "Formula yonidagi katta raqam – koeffitsiyent (molekulalar soni), kichik pastki raqam – indeks (molekuladagi atomlar soni). 3H₂O – 3 ta suv molekulasi, jami 6 ta H va 3 ta O atomi."
+},
+{
+"s": "Heading 3",
+"t": "Nisbiy atom va molekulyar massa"
+},
+{
+"s": "List Bullet",
+"t": "Atom massasi juda kichik (vodorod atomi ≈ 1,67·10⁻²⁴ g). Shuning uchun massa atom birligi ishlatiladi: 1 m.a.b. = uglerod-12 atomi massasining  qismi = 1,66·10⁻²⁴ g."
+},
+{
+"s": "List Bullet",
+"t": "Ar – nisbiy atom massa (davriy jadvaldan olinadi, yaxlitlanadi). Mr – nisbiy molekulyar massa = molekuladagi barcha atomlar Ar larining yig‘indisi. Ikkalasi ham o‘lchov birligiga ega emas."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Element",
+"H",
+"He",
+"C",
+"N",
+"O",
+"Na",
+"Mg",
+"Al"
+],
+[
+"Ar",
+"1",
+"4",
+"12",
+"14",
+"16",
+"23",
+"24",
+"27"
+],
+[
+"Mr (oddiy modda)",
+"H₂ = 2",
+"He = 4",
+"C = 12",
+"N₂ = 28",
+"O₂ = 32",
+"Na = 23",
+"Mg = 24",
+"Al = 27"
+]
+]
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Element",
+"Si",
+"P",
+"S",
+"Cl",
+"K",
+"Ca",
+"Cr",
+"Mn"
+],
+[
+"Ar",
+"28",
+"31",
+"32",
+"35,5",
+"39",
+"40",
+"52",
+"55"
+],
+[
+"Mr (oddiy modda)",
+"Si = 28",
+"P₄ = 124",
+"S = 32",
+"Cl₂ = 71",
+"K = 39",
+"Ca = 40",
+"Cr = 52",
+"Mn = 55"
+]
+]
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Element",
+"Fe",
+"Cu",
+"Zn",
+"Br",
+"Ag",
+"I",
+"Ba",
+"Pb"
+],
+[
+"Ar",
+"56",
+"64",
+"65",
+"80",
+"108",
+"127",
+"137",
+"207"
+],
+[
+"Mr (oddiy modda)",
+"Fe = 56",
+"Cu = 64",
+"Zn = 65",
+"Br₂ = 160",
+"Ag = 108",
+"I₂ = 254",
+"Ba = 137",
+"Pb = 207"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Jadvaldan ko‘rinadiki, ikki atomli gazlar va galogenlarda (H₂, N₂, O₂, Cl₂, Br₂, I₂) Mr Ar dan 2 marta katta, oq fosforda (P₄) 4 marta katta. Metallar, inert gazlar, uglerod va kremniy formulasi bitta atom bilan yoziladi, shuning uchun ularda Mr = Ar."
+},
+{
+"s": "Heading 3",
+"t": "Ar va Mr ning farqi"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Belgi",
+"Ar – nisbiy atom massa",
+"Mr – nisbiy molekulyar massa"
+],
+[
+"Nimaning massasi",
+"bitta atomning",
+"butun molekulaning (yoki formula birligining)"
+],
+[
+"Qayerdan olinadi",
+"davriy jadvaldan tayyor olinadi",
+"formula bo‘yicha hisoblanadi"
+],
+[
+"Qanday topiladi",
+"–",
+"Mr = barcha atomlar Ar larining yig‘indisi (indeks hisobga olinadi)"
+],
+[
+"Kimga tegishli",
+"elementga: Ar(O) = 16",
+"moddaga: Mr(O₂) = 32, Mr(H₂O) = 18"
+],
+[
+"Birligi",
+"yo‘q (o‘lchovsiz son)",
+"yo‘q (o‘lchovsiz son)"
+],
+[
+"Molyar massa bilan bog‘lanishi",
+"M(O) = 16 g/mol",
+"M(H₂O) = 18 g/mol (son jihatdan Mr ga teng)"
+]
+]
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Ar – bitta atom massasi, Mr – butun molekula massasi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Ar – bitta “g‘isht”ning og‘irligi, Mr – shu g‘ishtlardan qurilgan butun “uy”ning og‘irligi. Kislorod atomi uchun Ar = 16, lekin kislorod gazi ikki atomdan iborat (O₂), shuning uchun Mr(O₂) = 16 · 2 = 32. Diqqat: “kislorodning massasi” deyilganda atom (Ar = 16) yoki molekula (Mr = 32) nazarda tutilganini doim aniqlang!"
+},
+{
+"s": "Normal",
+"t": "Misol. Mr ni bosqichma-bosqich hisoblash: Mr(Al₂(SO₄)₃). 1) Atomlarni sanaymiz: Al – 2 ta, S – 1·3 = 3 ta, O – 4·3 = 12 ta. 2) Ar larni ko‘paytiramiz: 2·27 = 54; 3·32 = 96; 12·16 = 192. 3) Qo‘shamiz: 54 + 96 + 192 = 342."
+},
+{
+"s": "Normal",
+"t": "Misol. Mr(H₂SO₄) = 2·1 + 32 + 4·16 = 98. Mr(Ca₃(PO₄)₂) = 3·40 + 2·31 + 8·16 = 310. Mr(CuSO₄·5H₂O) = 160 + 5·18 = 250."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Oddiy modda – bitta element atomlari, murakkab – bir necha element atomlari. O₂ va O₃, olmos va grafit – allotropik shakllar."
+},
+{
+"s": "Heading 2",
+"t": "3-bob. Valentlik, oksidlanish darajasi va formula tuzish"
+},
+{
+"s": "Normal",
+"t": "Valentlik – atomning nechta “qo‘li” borligini ko‘rsatadi, ya’ni u boshqa atomlar bilan nechta bog‘ hosil qila olishini. Vodorodning bitta qo‘li bor, kislorodning ikkita."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Valentlikni atomning “qo‘llari” soni deb tasavvur qiling. Vodorodning bitta “qo‘li” bor (I), kislorodning ikkita (II), azotning uchta (III), uglerodning to‘rtta (IV). Molekulada barcha “qo‘llar” bir-birini ushlab turishi kerak: kislorod ikki qo‘li bilan ikki vodorodni ushlaydi – H₂O."
+},
+{
+"s": "Heading 3",
+"t": "Valentlik"
+},
+{
+"s": "List Bullet",
+"t": "Vodorod doim I valentli, kislorod odatda II valentli. Shuning uchun boshqa elementlarning valentligi ular orqali aniqlanadi."
+},
+{
+"s": "List Bullet",
+"t": "Valentlikni davriy jadvaldagi guruh raqamidan bilish mumkin. A guruh elementlarining kislorod bilan eng yuqori valentligi guruh raqamiga teng. Metallmaslarning vodorod bilan valentligi esa 8 − guruh raqami ga teng."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Valentlikni guruh raqamidan aniqlash (qizil – eng yuqori valentlik, ko‘k – vodorod bilan, yashil – mumkin bo‘lgan valentliklar)"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Guruh",
+"Elementlar",
+"Mumkin bo‘lgan valentliklar",
+"Yuqori oksid",
+"Valentlik (H bilan)",
+"Vodorodli birikma"
+],
+[
+"IA",
+"H, Li, Na, K",
+"I",
+"Na₂O, K₂O",
+"—",
+"NaH (gidrid)"
+],
+[
+"IIA",
+"Be, Mg, Ca, Ba",
+"II",
+"MgO, CaO",
+"—",
+"CaH₂ (gidrid)"
+],
+[
+"IIIA",
+"B, Al",
+"III",
+"B₂O₃, Al₂O₃",
+"—",
+"—"
+],
+[
+"IVA",
+"C, Si",
+"II, IV (CO, CO₂)",
+"CO₂, SiO₂",
+"8 − 4 = IV",
+"CH₄, SiH₄"
+],
+[
+"VA",
+"N, P",
+"III, V (P₂O₃, P₂O₅)",
+"N₂O₅, P₂O₅",
+"8 − 5 = III",
+"NH₃, PH₃"
+],
+[
+"VIA",
+"O, S",
+"II, IV, VI (H₂S, SO₂, SO₃)",
+"SO₃",
+"8 − 6 = II",
+"H₂O, H₂S"
+],
+[
+"VIIA",
+"F, Cl, Br, I",
+"I, III, V, VII (Cl₂O, Cl₂O₃, Cl₂O₅, Cl₂O₇)",
+"Cl₂O₇",
+"8 − 7 = I",
+"HF, HCl, HBr, HI"
+],
+[
+"VIIIA",
+"He, Ne, Ar, Kr, Xe",
+"II, IV, VI, VIII (faqat Kr, Xe birikmalarida)",
+"XeO₄",
+"—",
+"—"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Guruh raqami – atomning tashqi qavatidagi elektronlar soni. Atom shu elektronlarning hammasini bersa, eng yuqori valentlikka ega bo‘ladi (Na – 1 ta, Mg – 2 ta, Al – 3 ta). Metallmas atomi esa qavatini 8 tagacha “to‘ldirish” uchun yetishmagan elektronlarni oladi: azotda 5 ta bor, 3 tasi yetishmaydi – shuning uchun NH₃ da azot III valentli; kislorodda 6 ta bor, 2 tasi yetishmaydi – H₂O da II valentli."
+},
+{
+"s": "List Bullet",
+"t": "Mumkin bo‘lgan valentliklar qoidasi: IVA guruhdan boshlab elementlar bir nechta valentlik namoyon qiladi. Ular guruh raqamidan boshlab 2 tadan kamayib boradi: IVA – IV, II; VA – V, III; VIA – VI, IV, II; VIIA – VII, V, III, I; VIIIA – VIII, VI, IV, II. Juft guruhlarda valentliklar juft, toq guruhlarda toq bo‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Istisnolar: kislorod odatda faqat II valentli (VI emas), ftor faqat I valentli (VII emas). Mis, kumush, temir kabi B guruh elementlarini alohida eslab qolish kerak."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Valentlik",
+"Doimiy valentli elementlar"
+],
+[
+"I",
+"H, F, Li, Na, K, Rb, Cs, Ag"
+],
+[
+"II",
+"O, Be, Mg, Ca, Sr, Ba, Zn"
+],
+[
+"III",
+"B, Al"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "O‘zgaruvchan valentli elementlar: Fe (II, III), Cu (I, II), Cr (II, III, VI), Mn (II, IV, VI, VII), S (II, IV, VI), N (I–V), C (II, IV), P (III, V), Cl (I, III, V, VII)."
+},
+{
+"s": "List Bullet",
+"t": "Ikki elementli birikmada: valentlik × indeks ikkala element uchun teng bo‘ladi."
+},
+{
+"s": "Heading 3",
+"t": "Formula tuzish tartibi"
+},
+{
+"s": "List Bullet",
+"t": "1) Elementlarning belgilarini yozib, ustiga valentligini qo‘yamiz. 2) Valentliklarning eng kichik umumiy karralisini (EKUK) topamiz. 3) EKUK ni har bir element valentligiga bo‘lib, indeksni topamiz."
+},
+{
+"s": "Normal",
+"t": "Misol. Al (III) va O (II): EKUK = 6; Al uchun  = 2, O uchun  = 3 → Al₂O₃. P (V) va O (II): EKUK = 10 → P₂O₅."
+},
+{
+"s": "Normal",
+"t": "Misol. Fe₂O₃ da temirning valentligi: kislorodning jami valentligi 3·2 = 6, uni temir atomlari soniga bo‘lamiz:  = III."
+},
+{
+"s": "Heading 3",
+"t": "Kislota qoldiqlari valentligi"
+},
+{
+"s": "List Bullet",
+"t": "Kislota qoldig‘ining valentligi kislotadagi vodorod atomlari soniga teng: Cl (I), NO₃ (I), SO₄ (II), CO₃ (II), PO₄ (III)."
+},
+{
+"s": "Normal",
+"t": "Misol. Kalsiy fosfat: Ca (II) va PO₄ (III), EKUK = 6 → Ca₃(PO₄)₂. Alyuminiy sulfat: Al (III) va SO₄ (II) → Al₂(SO₄)₃."
+},
+{
+"s": "Heading 3",
+"t": "Massa ulushi va formulani aniqlash"
+},
+{
+"s": "List Bullet",
+"t": "Elementning massa ulushi: ω(E) =  · 100%, n – formuladagi shu element atomlari soni."
+},
+{
+"s": "List Bullet",
+"t": "Moddadagi element massasi: m(E) = m(modda) · ω(E)."
+},
+{
+"s": "List Bullet",
+"t": "Formulani topish: har bir elementning massa ulushi (yoki massasi) o‘zining Ar iga bo‘linadi, natijalar eng kichigiga bo‘linib, butun sonlar nisbatiga keltiriladi."
+},
+{
+"s": "Normal",
+"t": "Misol. Moddada 40% S va 60% O bor. S:  = 1,25; O:  = 3,75. Eng kichigiga bo‘lamiz: 1 : 3 → SO₃."
+},
+{
+"s": "Normal",
+"t": "Misol. Moddada 2,4% H, 39,1% S, 58,5% O. H:  = 2,4; S:  = 1,22; O:  = 3,66. Nisbat 2 : 1 : 3 → H₂SO₃."
+},
+{
+"s": "List Bullet",
+"t": "Agar molyar massa ham berilsa, eng oddiy formula molekulyar formulaga keltiriladi:  = karrali son."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Formula tuzishda: birinchi element valentligi × indeksi = ikkinchi element valentligi × indeksi."
+},
+{
+"s": "Heading 2",
+"t": "4-bob. Kimyoning asosiy qonunlari"
+},
+{
+"s": "Normal",
+"t": "Kimyo aniq fan: moddalar ixtiyoriy miqdorda emas, qat’iy qonunlar asosida reaksiyaga kirishadi. Bu qonunlar barcha hisoblashlarning asosidir."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Reaksiyada atomlar yo‘qolmaydi va yo‘qdan paydo bo‘lmaydi, ular faqat “sherigini almashtiradi”. Shuning uchun reaksiyadan oldingi moddalar massasi reaksiyadan keyingi moddalar massasiga teng. Masalan, 4 g vodorod 32 g kislorod bilan yonsa, aniq 36 g suv hosil bo‘ladi."
+},
+{
+"s": "Heading 3",
+"t": "Massaning saqlanish qonuni"
+},
+{
+"s": "List Bullet",
+"t": "M. V. Lomonosov (1748–1756) va A. Lavuazye (1789): reaksiyaga kirishgan moddalar massasi reaksiyada hosil bo‘lgan moddalar massasiga teng."
+},
+{
+"s": "List Bullet",
+"t": "Sababi: reaksiyada atomlar yo‘qolmaydi, faqat qayta guruhlanadi."
+},
+{
+"s": "List Bullet",
+"t": "A. Eynshteyn bo‘yicha massa va energiya bog‘langan: E = mc². Kimyoviy reaksiyalarda massa o‘zgarishi juda kichik, uni sezib bo‘lmaydi."
+},
+{
+"s": "Normal",
+"t": "Misol. 5,6 g temir 3,2 g oltingugurt bilan reaksiyaga kirishdi. Hosil bo‘lgan FeS massasi: 5,6 + 3,2 = 8,8 g."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Massaning saqlanish qonuni: atomlar soni ham, massa ham o‘zgarmaydi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Rasmdagi “tarozi”ga qarang: reaksiyadan oldin 4 g vodorod va 32 g kislorod bor edi, reaksiyadan keyin 36 g suv hosil bo‘ldi. Atomlar yo‘qolmadi – faqat boshqa “sherik” bilan birikdi."
+},
+{
+"s": "Heading 3",
+"t": "Tarkibning doimiylik qonuni"
+},
+{
+"s": "List Bullet",
+"t": "J. Prust (1801–1808): har qanday toza modda qanday usulda olinmasin, o‘zgarmas sifat va miqdoriy tarkibga ega."
+},
+{
+"s": "List Bullet",
+"t": "Masalan, suvni vodorodni yoqib ham, asosni kislota bilan neytrallab ham olish mumkin, lekin ikkala holda ham massalar nisbati m(H) : m(O) = 1 : 8."
+},
+{
+"s": "List Bullet",
+"t": "Bu qonun molekulyar tuzilishli moddalar uchun to‘liq bajariladi. O‘zgaruvchan tarkibli moddalar ham bor (ba’zi oksid va sulfidlar) – ular bertollidlar, doimiy tarkiblilar esa daltonidlar deyiladi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Tarkibning doimiylik qonuni: suv qayerdan olinmasin, tarkibi bir xil"
+},
+{
+"s": "Heading 3",
+"t": "Karrali nisbatlar qonuni"
+},
+{
+"s": "List Bullet",
+"t": "J. Dalton (1803): agar ikki element o‘zaro bir necha birikma hosil qilsa, birinchi elementning bir xil massasiga to‘g‘ri keladigan ikkinchi element massalari kichik butun sonlar kabi nisbatda bo‘ladi."
+},
+{
+"s": "Normal",
+"t": "Misol. CO va CO₂ da 12 g uglerodga 16 g va 32 g kislorod to‘g‘ri keladi: 16 : 32 = 1 : 2. Azot oksidlari N₂O, NO, N₂O₃, NO₂, N₂O₅ da 28 g azotga 16, 32, 48, 64, 80 g kislorod – nisbat 1 : 2 : 3 : 4 : 5."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Karrali nisbatlar qonuni: CO va CO₂ misolida"
+},
+{
+"s": "Heading 3",
+"t": "Hajmiy nisbatlar qonuni"
+},
+{
+"s": "List Bullet",
+"t": "Gey-Lyussak (1808): reaksiyaga kirishayotgan va hosil bo‘layotgan gazlar hajmlari (bir xil sharoitda) kichik butun sonlar kabi nisbatda bo‘ladi."
+},
+{
+"s": "Normal",
+"t": "Misol. H₂ + Cl₂ = 2HCl: 1 hajm vodorod + 1 hajm xlor = 2 hajm vodorod xlorid.\nN₂ + 3H₂ = 2NH₃: hajmlar nisbati 1 : 3 : 2."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Hajmiy nisbatlar qonuni: gazlar hajmlari kichik butun sonlar kabi nisbatda bo‘ladi"
+},
+{
+"s": "Heading 3",
+"t": "Avogadro qonuni"
+},
+{
+"s": "List Bullet",
+"t": "A. Avogadro (1811): bir xil sharoitda (harorat va bosim bir xil) teng hajmdagi turli gazlarda molekulalar soni teng bo‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Natijalari: 1) n.sh. da 1 mol har qanday gaz 22,4 l hajm egallaydi; 2) gazlarning massalari nisbati ularning molyar massalari nisbatiga teng (nisbiy zichlik)."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Avogadro qonuni: bir xil hajmdagi turli gazlarda molekulalar soni teng"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Uchta bir xil “quti”da (har biri 22,4 l) molekulalar soni bir xil – 1 mol. Lekin massasi har xil, chunki molekulalarning o‘zi har xil og‘irlikda: vodorod molekulasi yengil, CO₂ molekulasi og‘ir."
+},
+{
+"s": "Heading 3",
+"t": "Ekvivalentlar qonuni"
+},
+{
+"s": "List Bullet",
+"t": "I. Rixter: moddalar bir-biri bilan o‘z ekvivalentlariga proporsional massalarda reaksiyaga kirishadi:  = . Bu qonun keyingi boblarda batafsil ko‘riladi."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Atomlar yo‘qolmaydi – massa saqlanadi. Toza modda tarkibi doim bir xil."
+},
+{
+"s": "Heading 2",
+"t": "5-bob. Mol. Molyar massa. Avogadro soni"
+},
+{
+"s": "Normal",
+"t": "Atomlar juda mayda, ularni donalab sanab bo‘lmaydi. Shuning uchun kimyogarlar ularni “mol” bilan sanaydi, xuddi qog‘ozni “pachka” bilan, tuxumni “o‘nlik” bilan sanaganimiz kabi. Bitta molda esa 602 000 000 000 000 000 000 000 ta (6,02·10²³ ta) zarracha bor."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Do‘konda tuxumni “o‘ntalab”, qog‘ozni “pachkalab” sotishadi. Kimyogarlar ham atomlarni “mol”lab sanaydi. Farqi shundaki, bitta “mol”da juda ko‘p zarracha bor – 6,02·10²³ ta. Qulay tomoni: 1 mol moddaning massasi grammda uning molekulyar massasiga teng. 1 mol suv = 18 g, ya’ni bir osh qoshiqcha suv."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Modda",
+"1 mol massasi",
+"Taqqoslash"
+],
+[
+"H₂O (suv)",
+"18 g",
+"bir osh qoshiq suv"
+],
+[
+"NaCl (osh tuzi)",
+"58,5 g",
+"uch osh qoshiq tuz"
+],
+[
+"C₁₂H₂₂O₁₁ (shakar)",
+"342 g",
+"bir stakandan ko‘proq shakar"
+],
+[
+"Fe (temir)",
+"56 g",
+"o‘rtacha kattalikdagi mix to‘plami"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Mol – tarkibida 6,02·10²³ ta struktur zarracha (atom, molekula, ion) bo‘lgan modda miqdori. Mol – modda miqdorining o‘lchov birligi, belgisi n (yoki ν)."
+},
+{
+"s": "List Bullet",
+"t": "Avogadro doimiysi: Nₐ = 6,02·10²³ mol⁻¹."
+},
+{
+"s": "List Bullet",
+"t": "Molyar massa M – 1 mol moddaning massasi (g/mol). Son jihatdan Mr ga teng: Mr(H₂O) = 18, M(H₂O) = 18 g/mol."
+},
+{
+"s": "List Bullet",
+"t": "Bitta molekulaning (atomning) absolut massasi: m₀ = . Masalan, bitta suv molekulasi  ≈ 3·10⁻²³ g."
+},
+{
+"s": "Heading 3",
+"t": "Asosiy formulalar"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Topiladigan kattalik",
+"Formula"
+],
+[
+"modda miqdori",
+"n =  =  ="
+],
+[
+"massa",
+"m = n · M"
+],
+[
+"zarrachalar soni",
+"N = n · Nₐ"
+],
+[
+"molyar massa",
+"M ="
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Murakkab moddadagi atomlar miqdori = modda miqdori × indeks. 1 mol H₂SO₄ da 2 mol H, 1 mol S, 4 mol O – jami 7 mol atom."
+},
+{
+"s": "List Bullet",
+"t": "Ionlar soni ham shunday: 1 mol Al₂(SO₄)₃ da 2 mol Al³⁺ va 3 mol SO₄²⁻ ioni."
+},
+{
+"s": "List Bullet",
+"t": "Elektron, proton soni: 1 ta H₂O molekulasida 10 ta elektron bor (H: 1+1, O: 8), demak 1 mol suvda 10 mol elektron."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Zarrachalar soni",
+"6,02·10²²",
+"1,505·10²³",
+"3,01·10²³",
+"6,02·10²³",
+"12,04·10²³",
+"18,06·10²³"
+],
+[
+"Modda miqdori",
+"0,1 mol",
+"0,25 mol",
+"0,5 mol",
+"1 mol",
+"2 mol",
+"3 mol"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Misol. 88 g CO₂ da: n =  = 2 mol; molekulalar soni N = 2 · 6,02·10²³ = 12,04·10²³; atomlar soni 3 baravar ko‘p: 36,12·10²³."
+},
+{
+"s": "Normal",
+"t": "Misol. 0,5 mol H₂SO₄ ning massasi: m = 0,5 · 98 = 49 g. Unda kislorod atomlari: 0,5 · 4 = 2 mol, ya’ni 12,04·10²³ ta."
+},
+{
+"s": "Normal",
+"t": "Misol. 3,01·10²³ ta molekulasining massasi 16 g bo‘lgan gaz: n = 0,5 mol, M =  = 32 g/mol – kislorod."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: n =  =  = . Hamma masala shu uchta “ko‘prik” orqali yechiladi."
+},
+{
+"s": "Heading 2",
+"t": "6-bob. Gaz qonunlari. Molyar hajm. Gazlarning zichligi"
+},
+{
+"s": "Normal",
+"t": "Gaz molekulalari bir-biridan juda uzoqda joylashgan, ular orasidagi masofa molekulalarning o‘zidan ancha katta. Shuning uchun gazning hajmi molekula turiga emas, ularning soniga, harorat va bosimga bog‘liq."
+},
+{
+"s": "Heading 3",
+"t": "Normal sharoit va molyar hajm"
+},
+{
+"s": "List Bullet",
+"t": "Normal sharoit (n.sh.): t = 0 °C (T = 273 K), P = 101,325 kPa = 1 atm = 760 mm sim. ust."
+},
+{
+"s": "List Bullet",
+"t": "N.sh. da har qanday gazning 1 moli 22,4 l hajmni egallaydi – bu molyar hajm (Vm)."
+},
+{
+"s": "List Bullet",
+"t": "V = n · 22,4,  n = ."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Hajm (n.sh.)",
+"2,24 l",
+"5,6 l",
+"11,2 l",
+"22,4 l",
+"33,6 l",
+"44,8 l",
+"67,2 l"
+],
+[
+"Modda miqdori",
+"0,1 mol",
+"0,25 mol",
+"0,5 mol",
+"1 mol",
+"1,5 mol",
+"2 mol",
+"3 mol"
+],
+[
+"Molekulalar soni (N = n · Nₐ)",
+"6,02·10²²",
+"1,505·10²³",
+"3,01·10²³",
+"6,02·10²³",
+"9,03·10²³",
+"1,204·10²⁴",
+"1,806·10²⁴"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Jadvalni qanday o‘qiymiz: masalan, 11,2 l har qanday gaz (n.sh.) – bu 0,5 mol, ya’ni 3,01·10²³ ta molekula. Hajm necha marta ortsa, modda miqdori ham, molekulalar soni ham shuncha marta ortadi."
+},
+{
+"s": "List Bullet",
+"t": "Hajm birliklari: 1 m³ = 1000 l; 1 l = 1 dm³ = 1000 ml; 1 ml = 1 sm³."
+},
+{
+"s": "Heading 3",
+"t": "Gazlarning zichligi va nisbiy zichligi"
+},
+{
+"s": "List Bullet",
+"t": "N.sh. dagi absolut zichlik: ρ =  (g/l). Masalan, ρ(O₂) =  = 1,43 g/l."
+},
+{
+"s": "List Bullet",
+"t": "Nisbiy zichlik – bir gaz ikkinchisidan necha marta og‘irligi: D = ."
+},
+{
+"s": "List Bullet",
+"t": "Demak: M = 2·D(H₂) = 4·D(He) = 29·D(havo) = 32·D(O₂). Havoning o‘rtacha molyar massasi 29 g/mol."
+},
+{
+"s": "List Bullet",
+"t": "M < 29 bo‘lgan gazlar havodan yengil (H₂, He, CH₄, NH₃, N₂), M > 29 bo‘lganlar og‘ir (O₂, CO₂, Cl₂, SO₂)."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Absolut zichlik: 22,4 l gazning massasi qancha bo‘lsa, 1 l ning massasi shuning 22,4 dan bir qismi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Zichlik – 1 litr gazning necha gramm kelishi. Bir xil 22,4 litrli “qutilar”ga turli gazlar to‘ldirilsa, ularning massasi molyar massaga teng bo‘ladi (vodorod – 2 g, CO₂ – 44 g). Massani hajmga bo‘lsak, zichlik chiqadi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Nisbiy zichlik: gazlar havoga nisbatan. Yashil chiziqdan pastdagilar yengil, yuqoridagilar og‘ir"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Grafikni o‘qiymiz: yashil chiziq – havo (M = 29). Vodorod va geliy chiziqdan ancha pastda – ular bilan to‘ldirilgan shar yuqoriga uchadi. CO₂ chiziqdan yuqorida – u havodan og‘ir, shuning uchun yerto‘la va quduqlar tubida to‘planadi. D = 1,52 degani: CO₂ havodan 1,52 marta og‘ir."
+},
+{
+"s": "Normal",
+"t": "Misol. Gazning vodorodga nisbatan zichligi 22: M = 2 · 22 = 44 g/mol (CO₂, N₂O yoki C₃H₈ bo‘lishi mumkin)."
+},
+{
+"s": "Normal",
+"t": "Misol. 8 g kislorodning n.sh. dagi hajmi: n =  = 0,25 mol; V = 0,25 · 22,4 = 5,6 l."
+},
+{
+"s": "Heading 3",
+"t": "Ideal gaz qonunlari"
+},
+{
+"s": "List Bullet",
+"t": "Absolut harorat: T (K) = t (°C) + 273. Gaz masalalarida harorat doim kelvinda olinadi!"
+},
+{
+"s": "List Bullet",
+"t": "Gaz holatini uchta kattalik belgilaydi: bosim (P), hajm (V) va harorat (T). Har bir qonunda ulardan bittasi o‘zgarmas qoladi, qolgan ikkitasi bir-biriga bog‘liq o‘zgaradi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Qonun",
+"Nima o‘zgarmaydi",
+"Formula",
+"Ma’nosi"
+],
+[
+"Boyl–Mariott",
+"T",
+"P₁V₁ = P₂V₂",
+"bosim oshsa, hajm shuncha marta kamayadi"
+],
+[
+"Gey-Lyussak",
+"P",
+"=",
+"qizdirilsa, gaz kengayadi"
+],
+[
+"Sharl",
+"V",
+"=",
+"yopiq idishda qizdirilsa, bosim oshadi"
+],
+[
+"Birlashgan qonun",
+"m",
+"=",
+"hamma kattalik o‘zgarganda"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "1. Boyl–Mariott qonuni (T = const). Harorat o‘zgarmasa, gaz bosimi va hajmi teskari proporsional: hajm 2 marta kamaysa, bosim 2 marta ortadi. Grafigi – egri chiziq (giperbola): V katta bo‘lsa P kichik va aksincha."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "4-grafik. Boyl–Mariott qonuni: porshen bilan siqilgan gaz va P – V grafigi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Velosiped nasosining teshigini barmoq bilan berkitib porshenni bossangiz, havo hajmi kichrayadi va bosim ortadi – havo barmog‘ingizni kuchliroq itaradi. Zarrachalar soni o‘zgarmadi, faqat ular torroq joyga siqildi va devorga tez-tez urila boshladi."
+},
+{
+"s": "Normal",
+"t": "Misol. 10 l gaz 1 atm bosimda. Uni 5 l gacha siqsak: P₂ =  =  = 2 atm."
+},
+{
+"s": "List Bullet",
+"t": "2. Gey-Lyussak qonuni (P = const). Bosim o‘zgarmasa, gaz hajmi absolut haroratga to‘g‘ri proporsional: T 2 marta ortsa, V ham 2 marta ortadi. Grafigi – koordinata boshidan (0 K) chiqadigan to‘g‘ri chiziq."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Gey-Lyussak qonuni: qizdirilgan gaz kengayib porshenni ko‘taradi; V – T grafigi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Shishirilgan sharni quyoshda qoldirsangiz u kattalashadi, muzlatkichga qo‘ysangiz kichrayadi. Issiqda zarrachalar tezroq harakat qiladi va sharning devorini kuchliroq itarib uni kengaytiradi."
+},
+{
+"s": "Normal",
+"t": "Misol. 300 K da 10 l gaz 600 K gacha qizdirildi: V₂ =  =  = 20 l."
+},
+{
+"s": "List Bullet",
+"t": "3. Sharl qonuni (V = const). Hajm o‘zgarmasa (idish yopiq va qattiq bo‘lsa), gaz bosimi absolut haroratga to‘g‘ri proporsional: T 2 marta ortsa, P ham 2 marta ortadi. Grafigi – bu ham koordinata boshidan chiqadigan to‘g‘ri chiziq."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Sharl qonuni: yopiq idishda qizdirilgan gazning bosimi ortadi; P – T grafigi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Yozda quyosh ostida turgan mashina g‘ildiragida bosim ortadi. Bo‘sh deb o‘ylangan yopiq aerozol balonchasini olovga tashlash mumkin emas – ichidagi gaz qizib, bosimi shunchalik ortadiki, balloncha portlaydi."
+},
+{
+"s": "Normal",
+"t": "Misol. 300 K da bosimi 1 atm bo‘lgan yopiq idish 600 K gacha qizdirildi: P₂ =  =  = 2 atm."
+},
+{
+"s": "List Bullet",
+"t": "4. Birlashgan gaz qonuni. Uchala kattalik ham o‘zgarsa,  =  ishlatiladi. Undan qaysi kattalik o‘zgarmasa, o‘sha harfni “qisqartirib” yuborsak, yuqoridagi uchta qonun kelib chiqadi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Birlashgan gaz qonuni – uchala qonunning “onasi”"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Uchta qonunni alohida yodlash shart emas: birlashgan formulani bilsangiz kifoya. Masalan, harorat o‘zgarmasa, T₁ = T₂ bo‘ladi, ular qisqarib ketadi va P₁V₁ = P₂V₂ qoladi."
+},
+{
+"s": "List Bullet",
+"t": "5. Mendeleyev–Klapeyron tenglamasi: PV = nRT = (m/M)·RT. Bu tenglama bitta holatdagi gaz uchun: P, V, T, m yoki M dan birini topishga yordam beradi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Mendeleyev–Klapeyron tenglamasi: har bir harf nimani bildiradi"
+},
+{
+"s": "List Bullet",
+"t": "R qiymatlari: 8,314 (P – kPa, V – l); 0,082 (P – atm, V – l); 62 400 (P – mm sim. ust., V – ml)."
+},
+{
+"s": "List Bullet",
+"t": "Ixtiyoriy sharoitdagi zichlik: ρ = ."
+},
+{
+"s": "Normal",
+"t": "Misol. 300 K va 83,1 kPa da 1 mol gaz hajmi: V =  = 30 l. Shuni eslab qolish foydali."
+},
+{
+"s": "Normal",
+"t": "Misol. Gaz 27 °C dan 327 °C gacha (bosim o‘zgarmas) qizdirildi: T 300 K dan 600 K ga ortdi, demak hajm 2 marta ortadi. Agar haroratni °C da olsak, 12 marta degan noto‘g‘ri javob chiqadi."
+},
+{
+"s": "Heading 3",
+"t": "Gaz aralashmalari"
+},
+{
+"s": "List Bullet",
+"t": "Hajmiy ulush: φ = . Gazlar uchun hajmiy ulush mol ulushiga teng."
+},
+{
+"s": "List Bullet",
+"t": "O‘rtacha molyar massa: M(o‘rt) =  = φ₁·M₁ + φ₂·M₂ + … U har doim eng yengil va eng og‘ir gaz molyar massalari orasida bo‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Ikki gaz tarkibini topish (M₁ < M₂): φ₁ = ."
+},
+{
+"s": "List Bullet",
+"t": "Gazning massa ulushi hajmiy ulushga teng emas: ω = ."
+},
+{
+"s": "List Bullet",
+"t": "Dalton qonuni: aralashmaning umumiy bosimi gazlar parsial bosimlarining yig‘indisiga teng; p(gaz) = φ · P(umumiy)."
+},
+{
+"s": "List Bullet",
+"t": "Havo tarkibi (hajm bo‘yicha): 78% N₂, 21% O₂, 0,9% Ar, 0,03–0,04% CO₂."
+},
+{
+"s": "Normal",
+"t": "Misol. 25% H₂ va 75% O₂ dan iborat aralashma: M(o‘rt) = 0,25 · 2 + 0,75 · 32 = 24,5 g/mol."
+},
+{
+"s": "Normal",
+"t": "Misol. N₂ va CO₂ aralashmasining M(o‘rt) = 36: φ(N₂) =  = 0,5, ya’ni 50%. Bunda CO₂ ning massa ulushi  = 61%."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: N.sh. da 1 mol gaz = 22,4 l. Havo = 29. Gaz masalalarida harorat – faqat kelvinda."
+},
+{
+"s": "Heading 3",
+"t": "Gaz aralashmalariga doir masalalarni yechish usullari"
+},
+{
+"s": "Normal",
+"t": "Masalada nima berilganiga qarab yo‘l tanlanadi. Lekin oltin qoida bitta: qaysi kattalik berilsa ham, avval har bir gazning mol sonini toping. Mol topilgach, hajmiy ulush, o‘rtacha molyar massa va massa ulushi oson hisoblanadi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Gaz aralashmasi masalalari: berilgan kattalikdan molga, moldan esa so‘ralgan kattalikka"
+},
+{
+"s": "List Bullet",
+"t": "1-holat. Gazlarning hajmlari berilgan. Har bir hajmni 22,4 ga bo‘lib, mol topiladi. Hajmiy ulushni esa to‘g‘ridan-to‘g‘ri hajmlardan ham topsa bo‘ladi."
+},
+{
+"s": "Normal",
+"t": "Misol. 2,24 l H₂ va 6,72 l O₂ (n.sh.) aralashtirildi. n(H₂) =  = 0,1 mol; n(O₂) =  = 0,3 mol; jami 0,4 mol. φ(H₂) =  = 25%. Massa: 0,1·2 + 0,3·32 = 9,8 g. M(o‘rt) =  = 24,5 g/mol. ω(H₂) =  = 2% – hajmi 25% bo‘lsa ham, massasi juda kichik!"
+},
+{
+"s": "List Bullet",
+"t": "2-holat. Gazlarning mol miqdorlari berilgan. Eng oson holat: mollarni qo‘shib, ulushlarni topamiz."
+},
+{
+"s": "Normal",
+"t": "Misol. 0,2 mol CO₂ va 0,3 mol N₂: φ(CO₂) =  = 40%. m = 0,2·44 + 0,3·28 = 8,8 + 8,4 = 17,2 g. M(o‘rt) =  = 34,4 g/mol. ω(CO₂) =  = 51,2%."
+},
+{
+"s": "List Bullet",
+"t": "3-holat. Gazlarning massalari berilgan. Har bir massani o‘z molyar massasiga bo‘lib, mol topiladi. Massalarni to‘g‘ridan-to‘g‘ri bo‘lish mumkin emas!"
+},
+{
+"s": "Normal",
+"t": "Misol. 8 g O₂ va 14 g N₂: n(O₂) =  = 0,25 mol; n(N₂) =  = 0,5 mol; jami 0,75 mol. φ(O₂) =  = 33,3%. Hajmlar: V(O₂) = 0,25·22,4 = 5,6 l; V(N₂) = 11,2 l. M(o‘rt) =  = 29,3 g/mol."
+},
+{
+"s": "List Bullet",
+"t": "4-holat. Gazlarning massalari teng. Massalar teng bo‘lsa, yengil gazning moli ko‘p bo‘ladi:  = . Ikkala molyar massaga bo‘linadigan qulay massani (masalan, ularning ko‘paytmasini yoki EKUK ni) olib hisoblash qulay. Ikki gaz uchun: M(o‘rt) = ."
+},
+{
+"s": "Normal",
+"t": "Misol. CH₄ va O₂ teng massada aralashtirildi. Har biridan 32 g olamiz: n(CH₄) =  = 2 mol; n(O₂) =  = 1 mol. φ(CH₄) =  = 66,7%, φ(O₂) = 33,3%. M(o‘rt) =  = 21,3 g/mol (formula bo‘yicha:  = 21,3)."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Bir xil og‘irlikdagi paxta va temir: paxta ko‘p joy egallaydi. Gazlarda ham shunday – massa teng bo‘lsa, yengil gazning zarrachalari (mollari) ko‘p bo‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "5-holat. Gazlarning hajmlari (yoki mollari) teng. Unda φ₁ = φ₂ = 50%, o‘rtacha molyar massa esa oddiy o‘rta arifmetik: M(o‘rt) = ."
+},
+{
+"s": "Normal",
+"t": "Misol. N₂ va CO₂ teng hajmda: M(o‘rt) =  = 36 g/mol. ω(CO₂) =  = 61,1%."
+},
+{
+"s": "List Bullet",
+"t": "6-holat. Hajmiy (mol) ulushlar berilgan. Aralashmani 100 mol (yoki 100 l) deb olamiz – foizlar to‘g‘ridan-to‘g‘ri mol bo‘lib qoladi."
+},
+{
+"s": "Normal",
+"t": "Misol. Hajm bo‘yicha 20% CH₄ va 80% O₂. 100 mol olamiz: m(CH₄) = 20·16 = 320 g; m(O₂) = 80·32 = 2560 g; jami 2880 g. M(o‘rt) =  = 28,8 g/mol. ω(CH₄) =  = 11,1%."
+},
+{
+"s": "List Bullet",
+"t": "7-holat. Massa ulushlari berilgan. Aralashmani 100 g deb olamiz – foizlar gramm bo‘lib qoladi, keyin molga o‘tamiz."
+},
+{
+"s": "Normal",
+"t": "Misol. Massa bo‘yicha 20% H₂ va 80% O₂. 100 g olamiz: n(H₂) =  = 10 mol; n(O₂) =  = 2,5 mol; jami 12,5 mol. φ(H₂) =  = 80%. M(o‘rt) =  = 8 g/mol."
+},
+{
+"s": "List Bullet",
+"t": "8-holat. Aralashmaning zichligi berilgan. Avval M(o‘rt) topiladi: vodorodga nisbatan bo‘lsa M(o‘rt) = D·2, havoga nisbatan bo‘lsa M(o‘rt) = D·29. Keyin ikki gaz ulushi formula yoki tenglama bilan topiladi."
+},
+{
+"s": "Normal",
+"t": "Misol. CO va CO₂ aralashmasining havoga nisbatan zichligi 1,2. M(o‘rt) = 1,2·29 = 34,8 g/mol. φ(CO) =  =  = 57,5%, φ(CO₂) = 42,5%."
+},
+{
+"s": "Normal",
+"t": "Misol. Tenglama usuli (o‘sha masala): CO ning mol ulushi x bo‘lsin. 28x + 44(1 − x) = 34,8 → 16x = 9,2 → x = 0,575. Javob bir xil chiqdi."
+},
+{
+"s": "List Bullet",
+"t": "9-holat. Aralashmaning umumiy hajmi va umumiy massasi berilgan. Ikki noma’lumli tenglamalar sistemasi tuziladi: biri mollar yig‘indisi, ikkinchisi massalar yig‘indisi uchun."
+},
+{
+"s": "Normal",
+"t": "Misol. 11,2 l (n.sh.) CO va CO₂ aralashmasining massasi 18 g. n(umumiy) =  = 0,5 mol. CO – x mol, CO₂ – y mol: x + y = 0,5 va 28x + 44y = 18. Birinchisini 28 ga ko‘paytirib ayiramiz: 16y = 4, y = 0,25; x = 0,25. Har bir gaz hajmi 5,6 l. (Qisqa yo‘l: M(o‘rt) =  = 36 = , demak hajmlar teng.)"
+},
+{
+"s": "List Bullet",
+"t": "10-holat. Aralashmaga gaz qo‘shilsa yoki undan gaz chiqib ketsa. Har bir gazning yangi hajmini (molini) alohida hisoblab, yangi umumiy hajmga bo‘lamiz."
+},
+{
+"s": "Normal",
+"t": "Misol. 30% O₂ va 70% N₂ dan iborat 10 l aralashmaga 5 l O₂ qo‘shildi. V(O₂) = 3 + 5 = 8 l; V(umumiy) = 10 + 5 = 15 l. Yangi φ(O₂) =  = 53,3%."
+},
+{
+"s": "Heading 3",
+"t": "Diagonal (konvert) usuli"
+},
+{
+"s": "Normal",
+"t": "Ikki narsa aralashtirilganda (ikki gaz, ikki eritma, ikki izotop) aralashmaning o‘rtacha qiymati ma’lum bo‘lsa, ular qanday nisbatda olinganini tenglama tuzmasdan, bir daqiqada topish mumkin. Bu usul sxemasi xatjildga (konvertga) o‘xshagani uchun “konvert usuli” ham deyiladi."
+},
+{
+"s": "List Bullet",
+"t": "1-qadam. Chap tomonga ikki moddaning qiymatini ustma-ust yozamiz: tepaga – kattasini, pastga – kichigini (gazlarda – molyar massa M, eritmalarda – foiz ω)."
+},
+{
+"s": "List Bullet",
+"t": "2-qadam. O‘rtaga aralashmaning qiymatini yozamiz (M(o‘rt) yoki hosil bo‘lgan eritma foizi)."
+},
+{
+"s": "List Bullet",
+"t": "3-qadam. Diagonal (qiya chiziq) bo‘yicha kattadan kichikni ayiramiz: o‘ng tepaga o‘rtacha − kichik, o‘ng pastga katta − o‘rtacha yoziladi. Manfiy son hech qachon chiqmaydi."
+},
+{
+"s": "List Bullet",
+"t": "4-qadam. O‘ngdagi har bir son o‘zi turgan qatordagi moddaning qismlar soni. Gazlarda bu – hajm (mol) nisbati, eritmalarda – massa nisbati. Ulushga o‘tish: φ = o‘z  yig‘indisi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Diagonal (konvert) usuli: umumiy sxema, gaz aralashmasi va eritmalar uchun misollar"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Vannaga 80 °C li issiq va 20 °C li sovuq suvdan 40 °C li suv tayyorlamoqchisiz. Diagonal: issiq suvdan 40 − 20 = 20 qism, sovuq suvdan 80 − 40 = 40 qism, ya’ni 1 : 2. Bir chelak issiq suvga ikki chelak sovuq suv qo‘shsangiz bo‘ldi. Kimyoda ham xuddi shunday “aralashtiramiz”."
+},
+{
+"s": "Normal",
+"t": "Misol. H₂ va O₂ aralashmasida M(o‘rt) = 24,5. O₂ dan: 24,5 − 2 = 22,5 qism; H₂ dan: 32 − 24,5 = 7,5 qism. Jami 30 qism. φ(H₂) =  = 25%, φ(O₂) = 75%."
+},
+{
+"s": "Normal",
+"t": "Misol. CH₄ va O₂ aralashmasida M(o‘rt) = 28,8. O₂ dan: 28,8 − 16 = 12,8 qism; CH₄ dan: 32 − 28,8 = 3,2 qism. CH₄ : O₂ = 3,2 : 12,8 = 1 : 4, ya’ni φ(CH₄) = 20%."
+},
+{
+"s": "Normal",
+"t": "Misol. 33,6 l (n.sh.) N₂ va CO₂ aralashmasining vodorodga nisbatan zichligi 17. M(o‘rt) = 17·2 = 34. CO₂ dan: 34 − 28 = 6 qism; N₂ dan: 44 − 34 = 10 qism; jami 16 qism. V(N₂) =  = 21 l; V(CO₂) =  = 12,6 l."
+},
+{
+"s": "Normal",
+"t": "Misol. Xlorning ikki izotopi bor: ³⁵Cl va ³⁷Cl, o‘rtacha Ar(Cl) = 35,5. ³⁷Cl dan: 35,5 − 35 = 0,5 qism; ³⁵Cl dan: 37 − 35,5 = 1,5 qism. ³⁵Cl : ³⁷Cl = 1,5 : 0,5 = 3 : 1, ya’ni ³⁵Cl – 75%."
+},
+{
+"s": "List Bullet",
+"t": "Eritmalarni aralashtirish, suyultirish va eritmaga toza modda qo‘shish masalalari ham shu usulda yechiladi (24-bob, “Massa ulushi” mavzusida ko‘ring): suv uchun ω = 0, toza modda uchun ω = 100%."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Diagonal usul faqat ikki komponentli aralashma uchun ishlaydi va o‘rtacha qiymat albatta ikki son orasida bo‘lishi kerak. Gazlarda olingan nisbat – hajm (mol) nisbati, eritmalarda – massa nisbati."
+},
+{
+"s": "List Bullet",
+"t": "Qisqa xulosa jadvali (masala yechishdan oldin shu jadvalga qarang):"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Nima berilgan",
+"Birinchi qadam",
+"Keyin"
+],
+[
+"Hajmlar (V)",
+"n =",
+"φ, M(o‘rt), ω"
+],
+[
+"Massalar (m)",
+"n =",
+"φ, M(o‘rt)"
+],
+[
+"Mollar (n)",
+"to‘g‘ridan-to‘g‘ri",
+"φ ="
+],
+[
+"Hajmiy (mol) ulush φ",
+"100 mol aralashma deb olamiz",
+"m = n·M, ω"
+],
+[
+"Massa ulushi ω",
+"100 g aralashma deb olamiz",
+"n = , φ"
+],
+[
+"Zichlik D",
+"M(o‘rt) = D·M",
+"φ₁ ="
+],
+[
+"Massalar teng",
+"qulay massani olamiz",
+"="
+],
+[
+"Hajmlar (mollar) teng",
+"φ₁ = φ₂ = 0,5",
+"M(o‘rt) ="
+],
+[
+"Ikki gaz, M(o‘rt) ma’lum",
+"diagonal (konvert) usuli",
+"qismlar nisbati → φ"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Gazlar molyar massalari teng bo‘lsa (masalan, CO va N₂ – ikkalasi 28), massa ulushi hajmiy ulushga teng bo‘ladi: ω = φ."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: M(o‘rt) doim eng yengil va eng og‘ir gaz molyar massalari orasida bo‘ladi. Javob shu oraliqdan chiqsa – xato bor!"
+},
+{
+"s": "Heading 2",
+"t": "7-bob. Ekvivalent va ekvivalentlar qonuni"
+},
+{
+"s": "Normal",
+"t": "Moddalar bir-biri bilan “teng qiymatli” ulushlarda reaksiyaga kirishadi. Masalan, 1 g vodorod o‘rnini 9 g alyuminiy yoki 12 g magniy egallay oladi. Mana shu “teng qiymatli” massa ekvivalent massa deyiladi."
+},
+{
+"s": "List Bullet",
+"t": "Ekvivalent – 1 mol vodorod atomi (1 g H) yoki 0,5 mol kislorod atomi (8 g O) bilan birika oladigan yoki ularning o‘rnini oladigan modda miqdori. E(H) = 1, E(O) = 8."
+},
+{
+"s": "Heading 3",
+"t": "Ekvivalent massani hisoblash"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Modda",
+"Formula",
+"Misol"
+],
+[
+"Element",
+"E =",
+"E(Al) =  = 9; E(Mg) =  = 12"
+],
+[
+"Oksid",
+"E =",
+"E(Al₂O₃) =  = 17"
+],
+[
+"Kislota",
+"E =  (H soni)",
+"E(H₂SO₄) =  = 49"
+],
+[
+"Asos",
+"E =  guruhlar soni",
+"E(Ca(OH)₂) =  = 37"
+],
+[
+"Tuz",
+"E =",
+"E(Al₂(SO₄)₃) =  = 57"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Qulay qoidalar:\nE(oksid) = E(element) + 8\nE(gidroksid) = E(metall) + 17\nE(xlorid) = E(metall) + 35,5\nE(sulfat) = E(metall) + 48."
+},
+{
+"s": "List Bullet",
+"t": "Reaksiyada kislota yoki asos to‘liq almashinmasa, ekvivalent reaksiyaga qarab topiladi: NaOH + H₂SO₄ = NaHSO₄ + H₂O reaksiyada E(H₂SO₄) = 98."
+},
+{
+"s": "List Bullet",
+"t": "Ekvivalent hajm (n.sh.): vodorod uchun 11,2 l, kislorod uchun 5,6 l."
+},
+{
+"s": "Heading 3",
+"t": "Ekvivalentlar qonuni"
+},
+{
+"s": "List Bullet",
+"t": "=  yoki ekvivalentlar soni teng: m₁/E₁ = m₂/E₂."
+},
+{
+"s": "List Bullet",
+"t": "Gaz uchun:  = ."
+},
+{
+"s": "Normal",
+"t": "Misol. 2,4 g metall 1,6 g kislorod bilan birikdi. E(Me) =  = 12. Valentlik II bo‘lsa, Ar = 24 – bu magniy."
+},
+{
+"s": "Normal",
+"t": "Misol. 5,4 g metall kislotadan 6,72 l (n.sh.) vodorod siqib chiqardi. E =  = 9 → valentlik III bo‘lsa, Ar = 27 – alyuminiy."
+},
+{
+"s": "Normal",
+"t": "Misol. Metall oksidida metallning massa ulushi 60%. 100 g oksidda 60 g metall va 40 g kislorod: E(Me) =  = 12 (Mg)."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Ekvivalent = molyar massa / “almashinadigan zaryadlar soni”. Kislorod uchun 8, vodorod uchun 1."
+},
+{
+"s": "Heading 2",
+"t": "8-bob. Anorganik birikmalarning sinflari. Oksidlar"
+},
+{
+"s": "Normal",
+"t": "Anorganik moddalarning aksariyati to‘rt asosiy sinfga bo‘linadi: oksidlar, asoslar, kislotalar va tuzlar. Ularni formulaga qarab tanib olish oson: ikki element, biri O – oksid; metall + OH – asos; H + kislota qoldig‘i – kislota; metall + kislota qoldig‘i – tuz."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "5-rasm. Anorganik moddalarning asosiy sinflari"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Barcha anorganik moddalarni to‘rt “oila”ga ajratish mumkin. Formulaga qarab tanish oson: oxirida O bo‘lsa va faqat ikki element bo‘lsa – oksid (CaO); oxirida OH bo‘lsa – asos (NaOH); boshida H bo‘lsa – kislota (HCl); metall va kislota qoldig‘i bo‘lsa – tuz (NaCl)."
+},
+{
+"s": "Heading 3",
+"t": "Oksid tushunchasi"
+},
+{
+"s": "List Bullet",
+"t": "Oksid – ikki elementdan iborat bo‘lib, ulardan biri o.d. −2 bo‘lgan kislorod bo‘lgan murakkab modda: CaO, CO₂, Fe₂O₃, P₂O₅."
+},
+{
+"s": "List Bullet",
+"t": "Peroksidlar (H₂O₂, Na₂O₂, BaO₂ – kislorod −1) va OF₂ oksid hisoblanmaydi."
+},
+{
+"s": "List Bullet",
+"t": "Nomlanishi: element nomi + “oksid”, o‘zgaruvchan valentlilarda valentligi qavsda: FeO – temir(II) oksid, Fe₂O₃ – temir(III) oksid. Trivial nomlar: CO₂ – karbonat angidrid, SO₂ – sulfit angidrid, SO₃ – sulfat angidrid, CaO – so‘ndirilmagan ohak, SiO₂ – qum, kremnezyom."
+},
+{
+"s": "Heading 3",
+"t": "Oksidlarning tasnifi"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Turi",
+"Kimning oksidi",
+"Misollar",
+"Gidrati"
+],
+[
+"Asosli",
+"ko‘pchilik metallar (o.d. +1, +2)",
+"Li₂O, Na₂O, K₂O, CaO, BaO, MgO, CuO, FeO, MnO, CrO",
+"asos"
+],
+[
+"Kislotali",
+"metallmaslar; o.d. +5 … +7 dagi metallar",
+"CO₂, SO₂, SO₃, N₂O₃, N₂O₅, P₂O₅, SiO₂, Cl₂O₇, CrO₃, Mn₂O₇",
+"kislota"
+],
+[
+"Amfoter",
+"Be, Zn, Al, Cr(III), Fe(III), Mn(IV), Pb, Sn",
+"BeO, ZnO, Al₂O₃, Cr₂O₃, Fe₂O₃, PbO, SnO, MnO₂",
+"amfoter gidroksid"
+],
+[
+"Befarq (tuz hosil qilmaydigan)",
+"ba’zi metallmaslar",
+"CO, NO, N₂O, SiO",
+"yo‘q"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Bitta metallning o.d. ortishi bilan oksid xossasi o‘zgaradi:\nCrO (asosli) → Cr₂O₃ (amfoter) → CrO₃ (kislotali)\nMnO → MnO₂ → Mn₂O₇."
+},
+{
+"s": "List Bullet",
+"t": "Tuzsimon (aralash) oksidlar: Fe₃O₄ = FeO·Fe₂O₃, Pb₃O₄ = 2PbO·PbO₂."
+},
+{
+"s": "Heading 3",
+"t": "Olinishi"
+},
+{
+"s": "List Bullet",
+"t": "Oddiy moddalarning yonishi:\n4Al + 3O₂ = 2Al₂O₃\nS + O₂ = SO₂."
+},
+{
+"s": "List Bullet",
+"t": "Murakkab moddalarning yonishi:\nCH₄ + 2O₂ = CO₂ + 2H₂O\n4FeS₂ + 11O₂ = 2Fe₂O₃ + 8SO₂."
+},
+{
+"s": "List Bullet",
+"t": "Erimaydigan asoslarning parchalanishi: Cu(OH)₂ → CuO + H₂O."
+},
+{
+"s": "List Bullet",
+"t": "Kislotalarning parchalanishi:\nH₂SiO₃ → SiO₂ + H₂O\nH₂CO₃ → CO₂ + H₂O."
+},
+{
+"s": "List Bullet",
+"t": "Tuzlarning parchalanishi:\nCaCO₃ → CaO + CO₂\n2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂."
+},
+{
+"s": "Heading 3",
+"t": "Kimyoviy xossalari"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Asosli oksidlar",
+"Kislotali oksidlar"
+],
+[
+"faol metall oksidlari suv bilan → ishqor: Na₂O + H₂O = 2NaOH",
+"ko‘pchiligi suv bilan → kislota: SO₃ + H₂O = H₂SO₄ (SiO₂ dan tashqari)"
+],
+[
+"kislota bilan → tuz + suv: CuO + 2HCl = CuCl₂ + H₂O",
+"ishqor bilan → tuz + suv: CO₂ + 2NaOH = Na₂CO₃ + H₂O"
+],
+[
+"kislotali oksid bilan → tuz: CaO + CO₂ = CaCO₃",
+"asosli oksid bilan → tuz: SiO₂ + CaO = CaSiO₃"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Amfoter oksidlar ham kislota, ham ishqor bilan reaksiyaga kirishadi:\nZnO + 2HCl = ZnCl₂ + H₂O\nZnO + 2NaOH + H₂O = Na₂[Zn(OH)₄] (eritmada)\nZnO + 2NaOH → Na₂ZnO₂ + H₂O (suyuqlanmada)."
+},
+{
+"s": "List Bullet",
+"t": "Oddiy sharoitda suv bilan reaksiyaga kirishadigan asosli oksidlar: Li₂O, Na₂O, K₂O, Rb₂O, Cs₂O, CaO, SrO, BaO."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Kislotali oksid",
+"CO₂",
+"SO₂",
+"SO₃",
+"N₂O₃",
+"N₂O₅",
+"P₂O₅",
+"SiO₂",
+"Cl₂O₇",
+"Mn₂O₇",
+"CrO₃"
+],
+[
+"Mos kislota",
+"H₂CO₃",
+"H₂SO₃",
+"H₂SO₄",
+"HNO₂",
+"HNO₃",
+"H₃PO₄",
+"H₂SiO₃",
+"HClO₄",
+"HMnO₄",
+"H₂CrO₄"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "NO₂ suv bilan ikki kislota beradi: 2NO₂ + H₂O = HNO₃ + HNO₂ (shuning uchun aralash angidrid)."
+},
+{
+"s": "Normal",
+"t": "Misol. 5,6 g CaO ni neytrallash uchun HCl: CaO + 2HCl = CaCl₂ + H₂O; n(CaO) = 0,1 mol → n(HCl) = 0,2 mol, m = 7,3 g."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Metall oksidi odatda asosli, metallmas oksidi kislotali, Al, Zn, Be oksidlari amfoter."
+},
+{
+"s": "Heading 2",
+"t": "9-bob. Asoslar"
+},
+{
+"s": "Normal",
+"t": "Asos – metall atomi va bir yoki bir necha gidroksoguruh (OH) dan iborat murakkab modda. Ishqorlar terini kuydiradi, ular bilan ishlaganda ko‘zoynak va qo‘lqop kerak."
+},
+{
+"s": "List Bullet",
+"t": "Gidroksoguruh OH I valentli (zaryadi −1). Asosning kislotaliligi = OH guruhlar soni: NaOH – bir kislotali, Ca(OH)₂ – ikki, Fe(OH)₃ – uch kislotali."
+},
+{
+"s": "List Bullet",
+"t": "Nomlanishi: metall nomi + “gidroksid”: Fe(OH)₂ – temir(II) gidroksid. Trivial: NaOH – o‘yuvchi natriy (kaustik soda), KOH – o‘yuvchi kaliy, Ca(OH)₂ – so‘ndirilgan ohak (eritmasi ohakli suv, suspenziyasi ohak suti)."
+},
+{
+"s": "Heading 3",
+"t": "Tasnifi"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Turi",
+"Misollar",
+"Xossasi"
+],
+[
+"Ishqorlar (suvda eriydigan)",
+"LiOH, NaOH, KOH, RbOH, CsOH, Ca(OH)₂, Sr(OH)₂, Ba(OH)₂",
+"kuchli asoslar, indikator rangini o‘zgartiradi"
+],
+[
+"Erimaydigan asoslar",
+"Cu(OH)₂ – ko‘k; Fe(OH)₂ – oq-yashil; Fe(OH)₃ – qo‘ng‘ir; Mg(OH)₂, Mn(OH)₂ – oq",
+"qizdirilganda parchalanadi"
+],
+[
+"Amfoter gidroksidlar",
+"Be(OH)₂, Zn(OH)₂, Al(OH)₃, Cr(OH)₃, Pb(OH)₂, Sn(OH)₂",
+"kislota bilan ham, ishqor bilan ham reaksiyaga kirishadi"
+],
+[
+"Kuchsiz eruvchan asos",
+"NH₃·H₂O (ammoniy gidroksid)",
+"kuchsiz asos"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Ishqor eritmasida: lakmus – ko‘k, fenolftalein – pushti, metiloranj – sariq."
+},
+{
+"s": "Heading 3",
+"t": "Olinishi"
+},
+{
+"s": "List Bullet",
+"t": "Faol metall + suv:\n2Na + 2H₂O = 2NaOH + H₂↑\nCa + 2H₂O = Ca(OH)₂ + H₂↑."
+},
+{
+"s": "List Bullet",
+"t": "Faol metall oksidi + suv: CaO + H₂O = Ca(OH)₂ (ohakni so‘ndirish)."
+},
+{
+"s": "List Bullet",
+"t": "Tuz eritmasi elektrolizi: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂ (sanoatda)."
+},
+{
+"s": "List Bullet",
+"t": "Erimaydigan asoslar – tuz va ishqordan:\nCuSO₄ + 2NaOH = Cu(OH)₂↓ + Na₂SO₄\nFeCl₃ + 3NaOH = Fe(OH)₃↓ + 3NaCl."
+},
+{
+"s": "Heading 3",
+"t": "Kimyoviy xossalari"
+},
+{
+"s": "List Bullet",
+"t": "Kislota bilan – neytrallanish:\nNaOH + HCl = NaCl + H₂O\nCu(OH)₂ + H₂SO₄ = CuSO₄ + 2H₂O."
+},
+{
+"s": "List Bullet",
+"t": "Ishqor + kislotali oksid: Ca(OH)₂ + CO₂ = CaCO₃↓ + H₂O (ohakli suv loyqalanadi)."
+},
+{
+"s": "List Bullet",
+"t": "Ishqor + tuz eritmasi (cho‘kma yoki gaz hosil bo‘lsa):\n2KOH + CuCl₂ = Cu(OH)₂↓ + 2KCl\nNaOH + NH₄Cl = NaCl + NH₃↑ + H₂O."
+},
+{
+"s": "List Bullet",
+"t": "Ishqor + amfoter oksid/gidroksid: 2NaOH + Zn(OH)₂ = Na₂[Zn(OH)₄]."
+},
+{
+"s": "List Bullet",
+"t": "Ishqor + ba’zi metallmas va metallar:\nCl₂ + 2NaOH = NaCl + NaClO + H₂O\n2Al + 2NaOH + 6H₂O = 2Na[Al(OH)₄] + 3H₂↑."
+},
+{
+"s": "List Bullet",
+"t": "Erimaydigan asoslar qizdirilganda parchalanadi: 2Fe(OH)₃ → Fe₂O₃ + 3H₂O. NaOH, KOH qizdirilganda parchalanmaydi (LiOH va Ca(OH)₂ esa parchalanadi: Ca(OH)₂ → CaO + H₂O)."
+},
+{
+"s": "Normal",
+"t": "Misol. 4 g NaOH ni neytrallash uchun HCl: n(NaOH) = 0,1 mol → n(HCl) = 0,1 mol, m = 0,1 · 36,5 = 3,65 g."
+},
+{
+"s": "Normal",
+"t": "Misol. 9,8 g Cu(OH)₂ qizdirilganda: n = 0,1 mol → CuO = 0,1 · 80 = 8 g."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Ishqor + fenolftalein = pushti rang. Erimaydigan asos qizdirilsa – oksid + suv."
+},
+{
+"s": "Heading 2",
+"t": "10-bob. Kislotalar"
+},
+{
+"s": "Normal",
+"t": "Kislota – metallga almashina oladigan vodorod atomlari va kislota qoldig‘idan iborat murakkab modda. Limon, olma, qatiq, sirkaning nordon ta’mini kislotalar beradi. Kuchli kislotalar terini kuydiradi."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Kislotalarni ta’midan bilish mumkin edi (limon nordon), lekin laboratoriyada moddalarni tatib ko‘rish qat’iyan man etiladi! Buning uchun indikatorlar bor: kislota ko‘k lakmusni qizartiradi. Kislota bilan ishlaganda: ko‘zoynak, qo‘lqop va “avval suv, keyin kislota” qoidasi."
+},
+{
+"s": "Heading 3",
+"t": "Tasnifi"
+},
+{
+"s": "List Bullet",
+"t": "Tarkibida kislorod borligiga ko‘ra: kislorodsiz (HF, HCl, HBr, HI, H₂S, HCN) va kislorodli (HNO₃, H₂SO₄, H₃PO₄)."
+},
+{
+"s": "List Bullet",
+"t": "Asosligiga ko‘ra (metallga almashina oladigan H soni): bir asosli (HCl, HNO₃), ikki asosli (H₂SO₄, H₂CO₃), uch asosli (H₃PO₄). Diqqat: H₃PO₃ (fosfit kislota) – ikki asosli, H₃PO₂ (gipofosfit) – bir asosli, CH₃COOH – bir asosli."
+},
+{
+"s": "List Bullet",
+"t": "Kuchiga ko‘ra: kuchli (HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄, HMnO₄) va kuchsiz (H₂S, H₂CO₃, H₂SO₃, HF, HNO₂, H₂SiO₃, CH₃COOH)."
+},
+{
+"s": "List Bullet",
+"t": "Barqarorligiga ko‘ra: beqaror (H₂CO₃, H₂SO₃ – faqat eritmada, oson parchalanadi), barqaror (H₂SO₄, H₃PO₄)."
+},
+{
+"s": "List Bullet",
+"t": "Uchuvchanligiga ko‘ra: uchuvchan (HCl, HNO₃, H₂S), uchmaydigan (H₂SO₄, H₃PO₄)."
+},
+{
+"s": "Heading 3",
+"t": "Muhim kislotalar va tuzlarining nomlari"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Kislota",
+"Nomi",
+"Kislota qoldig‘i",
+"Tuzi"
+],
+[
+"HF",
+"ftorid (plavik) kislota",
+"F⁻",
+"ftorid"
+],
+[
+"HCl",
+"xlorid kislota",
+"Cl⁻",
+"xlorid"
+],
+[
+"HBr",
+"bromid kislota",
+"Br⁻",
+"bromid"
+],
+[
+"HI",
+"yodid kislota",
+"I⁻",
+"yodid"
+],
+[
+"H₂S",
+"sulfid kislota (vodorod sulfid)",
+"S²⁻",
+"sulfid"
+],
+[
+"HNO₃",
+"nitrat kislota",
+"NO₃⁻",
+"nitrat"
+],
+[
+"HNO₂",
+"nitrit kislota",
+"NO₂⁻",
+"nitrit"
+],
+[
+"H₂SO₄",
+"sulfat kislota",
+"SO₄²⁻",
+"sulfat"
+],
+[
+"H₂SO₃",
+"sulfit kislota",
+"SO₃²⁻",
+"sulfit"
+],
+[
+"H₂CO₃",
+"karbonat kislota",
+"CO₃²⁻",
+"karbonat"
+],
+[
+"H₂SiO₃",
+"silikat kislota",
+"SiO₃²⁻",
+"silikat"
+],
+[
+"H₃PO₄",
+"ortofosfat kislota",
+"PO₄³⁻",
+"fosfat"
+],
+[
+"HPO₃",
+"metafosfat kislota",
+"PO₃⁻",
+"metafosfat"
+],
+[
+"H₄P₂O₇",
+"pirofosfat kislota",
+"P₂O₇⁴⁻",
+"pirofosfat"
+],
+[
+"HClO",
+"gipoxlorit kislota",
+"ClO⁻",
+"gipoxlorit"
+],
+[
+"HClO₂",
+"xlorit kislota",
+"ClO₂⁻",
+"xlorit"
+],
+[
+"HClO₃",
+"xlorat kislota",
+"ClO₃⁻",
+"xlorat"
+],
+[
+"HClO₄",
+"perxlorat kislota",
+"ClO₄⁻",
+"perxlorat"
+],
+[
+"H₂CrO₄",
+"xromat kislota",
+"CrO₄²⁻",
+"xromat"
+],
+[
+"H₂Cr₂O₇",
+"dixromat kislota",
+"Cr₂O₇²⁻",
+"dixromat"
+],
+[
+"HMnO₄",
+"permanganat kislota",
+"MnO₄⁻",
+"permanganat"
+],
+[
+"H₂MnO₄",
+"manganat kislota",
+"MnO₄²⁻",
+"manganat"
+],
+[
+"HCN",
+"sianid kislota",
+"CN⁻",
+"sianid"
+],
+[
+"H₂S₂O₃",
+"tiosulfat kislota",
+"S₂O₃²⁻",
+"tiosulfat"
+],
+[
+"CH₃COOH",
+"sirka (atsetat) kislota",
+"CH₃COO⁻",
+"atsetat"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Kislorodli kislotalarda markaziy atom o.d. ortgan sari kislota kuchi ortadi: HClO < HClO₂ < HClO₃ < HClO₄."
+},
+{
+"s": "List Bullet",
+"t": "Kislota eritmasida: lakmus – qizil, metiloranj – qizil-pushti, fenolftalein – rangsiz."
+},
+{
+"s": "Heading 3",
+"t": "Olinishi"
+},
+{
+"s": "List Bullet",
+"t": "Kislotali oksid + suv:\nSO₃ + H₂O = H₂SO₄\nP₂O₅ + 3H₂O = 2H₃PO₄."
+},
+{
+"s": "List Bullet",
+"t": "Vodorod + metallmas (kislorodsiz kislotalar): H₂ + Cl₂ = 2HCl, so‘ng suvda eritiladi."
+},
+{
+"s": "List Bullet",
+"t": "Tuz + kuchliroq yoki uchmaydigan kislota:\nNaCl(q) + H₂SO₄(kons.) → NaHSO₄ + HCl↑\nNa₂SiO₃ + 2HCl = H₂SiO₃↓ + 2NaCl."
+},
+{
+"s": "Heading 3",
+"t": "Kimyoviy xossalari"
+},
+{
+"s": "List Bullet",
+"t": "Metall bilan (faollik qatorida vodoroddan chapda turgan): Zn + 2HCl = ZnCl₂ + H₂↑. Mis, simob, kumush, oltin suyultirilgan HCl va H₂SO₄ dan vodorod ajratmaydi. HNO₃ va kons. H₂SO₄ metallar bilan vodorod ajratmaydi (36- va 35-boblarga qarang)."
+},
+{
+"s": "List Bullet",
+"t": "Asosli oksid bilan: CuO + H₂SO₄ = CuSO₄ + H₂O."
+},
+{
+"s": "List Bullet",
+"t": "Asos bilan (neytrallanish):\nH₂SO₄ + 2NaOH = Na₂SO₄ + 2H₂O\nKislota ortiqcha bo‘lsa nordon tuz hosil bo‘ladi:\nH₂SO₄ + NaOH = NaHSO₄ + H₂O."
+},
+{
+"s": "List Bullet",
+"t": "Tuz bilan (cho‘kma, gaz yoki kuchsizroq kislota hosil bo‘lsa):\nNa₂CO₃ + 2HCl = 2NaCl + CO₂↑ + H₂O\nBaCl₂ + H₂SO₄ = BaSO₄↓ + 2HCl\nAgNO₃ + HCl = AgCl↓ + HNO₃."
+},
+{
+"s": "List Bullet",
+"t": "Kislotalarning kuch qatori (kuchlisi kuchsizini tuzidan siqib chiqaradi): HClO₄ > HI > HBr > HCl > H₂SO₄ > HNO₃ > H₃PO₄ > HF > HNO₂ > CH₃COOH > H₂CO₃ > H₂S > H₂SiO₃."
+},
+{
+"s": "Normal",
+"t": "Misol. 5,6 g temir mo‘l xlorid kislotada eritildi.\nFe + 2HCl = FeCl₂ + H₂↑\nn(Fe) = 0,1 mol → V(H₂) = 0,1 · 22,4 = 2,24 l."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Kislotaning nomi – qoldiq nomi: sulfat kislota → sulfat, nitrat kislota → nitrat."
+},
+{
+"s": "Heading 2",
+"t": "11-bob. Tuzlar. Anorganik birikmalar orasidagi genetik bog‘lanish"
+},
+{
+"s": "Normal",
+"t": "Tuz – metall atomi (yoki NH₄⁺) va kislota qoldig‘idan iborat murakkab modda. Osh tuzi NaCl, bo‘r CaCO₃, ichimlik sodasi NaHCO₃, gips CaSO₄·2H₂O, marganovka KMnO₄ – hammasi tuzlar."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Tuzni kislota va asosning “farzandi” deb tasavvur qiling: kislotadan qoldiq, asosdan metall oladi. HCl (kislota) + NaOH (asos) → NaCl (tuz) + H₂O. Shuning uchun tuz nomi ikki qismdan iborat: metall nomi + kislota qoldig‘i nomi (natriy xlorid)."
+},
+{
+"s": "Heading 3",
+"t": "Tuzlar tasnifi"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Turi",
+"Tarkibi",
+"Misollar",
+"Nomlanishi"
+],
+[
+"O‘rta (normal)",
+"metall + kislota qoldig‘i",
+"Na₂SO₄, CaCO₃, AlCl₃",
+"natriy sulfat"
+],
+[
+"Nordon",
+"metall + H + kislota qoldig‘i",
+"NaHCO₃, KHSO₄, KH₂PO₄, Ca(HCO₃)₂",
+"natriy gidrokarbonat, kaliy digidrofosfat"
+],
+[
+"Asosli",
+"metall + OH + kislota qoldig‘i",
+"MgOHCl, CuOHNO₃, (CuOH)₂CO₃",
+"magniy gidroksoxlorid"
+],
+[
+"Qo‘sh",
+"ikki xil metall + bitta qoldiq",
+"KAl(SO₄)₂, (NH₄)₂Fe(SO₄)₂ (Mor tuzi)",
+"kaliy-alyuminiy sulfat"
+],
+[
+"Aralash",
+"bitta metall + ikki xil qoldiq",
+"CaOCl₂ (xlorli ohak)",
+"kalsiy xlorid-gipoxlorit"
+],
+[
+"Kompleks",
+"kompleks ion tutadi",
+"K₄[Fe(CN)₆], Na[Al(OH)₄]",
+"kaliy geksatsianoferrat(II)"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Nordon tuzlar faqat ko‘p asosli kislotalardan, asosli tuzlar faqat ko‘p kislotali asoslardan hosil bo‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Nordon tuz ishqor bilan o‘rta tuzga aylanadi:\nNaHCO₃ + NaOH = Na₂CO₃ + H₂O"
+},
+{
+"s": "List Bullet",
+"t": "Asosli tuz kislota bilan o‘rta tuzga aylanadi:\nMgOHCl + HCl = MgCl₂ + H₂O"
+},
+{
+"s": "Heading 3",
+"t": "Eruvchanlik qoidalari"
+},
+{
+"s": "List Bullet",
+"t": "Barcha nitratlar va atsetatlar, Na⁺, K⁺, NH₄⁺ tuzlari eriydi."
+},
+{
+"s": "List Bullet",
+"t": "Xloridlar eriydi, lekin AgCl erimaydi, PbCl₂ kam eriydi."
+},
+{
+"s": "List Bullet",
+"t": "Sulfatlar eriydi, lekin BaSO₄, PbSO₄, SrSO₄ erimaydi, CaSO₄ kam eriydi."
+},
+{
+"s": "List Bullet",
+"t": "Karbonatlar, fosfatlar, silikatlar, sulfidlar asosan erimaydi (Na⁺, K⁺, NH₄⁺ tuzlaridan tashqari)."
+},
+{
+"s": "Heading 3",
+"t": "Olinishi (asosiy usullar)"
+},
+{
+"s": "List Bullet",
+"t": "Metall + metallmas: 2Na + Cl₂ = 2NaCl"
+},
+{
+"s": "List Bullet",
+"t": "Metall + kislota: Mg + 2HCl = MgCl₂ + H₂"
+},
+{
+"s": "List Bullet",
+"t": "Metall + tuz: Fe + CuSO₄ = FeSO₄ + Cu"
+},
+{
+"s": "List Bullet",
+"t": "Asosli oksid + kislotali oksid: CaO + SiO₂ = CaSiO₃"
+},
+{
+"s": "List Bullet",
+"t": "Asos + kislota; asosli oksid + kislota; kislotali oksid + ishqor; tuz + tuz; tuz + kislota; tuz + ishqor."
+},
+{
+"s": "Heading 3",
+"t": "Kimyoviy xossalari"
+},
+{
+"s": "List Bullet",
+"t": "Tuz + metall: faolroq metall kamroq faolini uning tuzi eritmasidan siqib chiqaradi (Li, Na, K, Ca, Ba kabi juda faol metallardan tashqari, chunki ular avval suv bilan reaksiyaga kirishadi): Zn + CuSO₄ = ZnSO₄ + Cu."
+},
+{
+"s": "List Bullet",
+"t": "Tuz + ishqor: FeCl₃ + 3NaOH = Fe(OH)₃↓ + 3NaCl"
+},
+{
+"s": "List Bullet",
+"t": "Tuz + kislota: CaCO₃ + 2HCl = CaCl₂ + CO₂↑ + H₂O"
+},
+{
+"s": "List Bullet",
+"t": "Tuz + tuz (ikkalasi eruvchan, mahsulotlardan biri cho‘kma): AgNO₃ + NaCl = AgCl↓ + NaNO₃."
+},
+{
+"s": "List Bullet",
+"t": "Qizdirilganda parchalanish:\nCaCO₃ → CaO + CO₂\n2KNO₃ → 2KNO₂ + O₂\nNH₄Cl → NH₃ + HCl\n2KMnO₄ → K₂MnO₄ + MnO₂ + O₂."
+},
+{
+"s": "Heading 3",
+"t": "Genetik bog‘lanish"
+},
+{
+"s": "List Bullet",
+"t": "Metall → asosli oksid → asos → tuz: Ca → CaO → Ca(OH)₂ → CaCO₃ → CaCl₂."
+},
+{
+"s": "List Bullet",
+"t": "Metallmas → kislotali oksid → kislota → tuz: S → SO₂ → SO₃ → H₂SO₄ → Na₂SO₄ → BaSO₄."
+},
+{
+"s": "List Bullet",
+"t": "Amfoter metall: Al → Al₂O₃ → AlCl₃ → Al(OH)₃ → Na[Al(OH)₄]."
+},
+{
+"s": "Normal",
+"t": "Misol. P → P₂O₅ → H₃PO₄ → Ca₃(PO₄)₂:\n4P + 5O₂ = 2P₂O₅\nP₂O₅ + 3H₂O = 2H₃PO₄\n2H₃PO₄ + 3Ca(OH)₂ = Ca₃(PO₄)₂↓ + 6H₂O."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Barcha sinflar zanjir bilan bog‘langan: bir sinfdan ikkinchisini olish mumkin."
+},
+{
+"s": "Heading 2",
+"t": "12-bob. Kimyoviy reaksiyalar va ular bo‘yicha hisoblashlar"
+},
+{
+"s": "Normal",
+"t": "Kimyoviy tenglama – reaksiyaning “retsepti”. U qaysi moddalardan, qancha miqdorda olinishi va nima hosil bo‘lishini ko‘rsatadi."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Kimyoviy tenglama – reaksiyaning “retsepti”. Masalan, 2H₂ + O₂ = 2H₂O degani: 2 molekula vodorod va 1 molekula kislorod olsak, 2 molekula suv tayyor bo‘ladi. Tenglamadagi koeffitsiyentlar – retseptdagi miqdorlar. Chap va o‘ng tomonda har bir element atomlari soni teng bo‘lishi shart."
+},
+{
+"s": "Heading 3",
+"t": "Reaksiyalarning turlari"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Belgi",
+"Turlari",
+"Misol"
+],
+[
+"Moddalar soni va tarkibi",
+"birikish: A + B = AB",
+"2H₂ + O₂ = 2H₂O"
+],
+[
+"",
+"parchalanish: AB = A + B",
+"CaCO₃ = CaO + CO₂"
+],
+[
+"",
+"o‘rin olish: A + BC = AC + B",
+"Zn + 2HCl = ZnCl₂ + H₂"
+],
+[
+"",
+"almashinish: AB + CD = AD + CB",
+"NaOH + HCl = NaCl + H₂O"
+],
+[
+"Issiqlik",
+"ekzotermik (issiqlik chiqadi)",
+"C + O₂ = CO₂ + Q"
+],
+[
+"",
+"endotermik (issiqlik yutiladi)",
+"N₂ + O₂ = 2NO − Q"
+],
+[
+"Yo‘nalishi",
+"qaytar (⇄)",
+"N₂ + 3H₂ ⇄ 2NH₃"
+],
+[
+"",
+"qaytmas (→)",
+"2Na + 2H₂O → 2NaOH + H₂"
+],
+[
+"Oksidlanish darajasi",
+"oksidlanish-qaytarilish",
+"Fe + CuSO₄ = FeSO₄ + Cu"
+],
+[
+"",
+"o.d. o‘zgarmaydigan",
+"BaCl₂ + Na₂SO₄ = BaSO₄ + 2NaCl"
+],
+[
+"Katalizator",
+"katalitik / katalizatorsiz",
+"2SO₂ + O₂ ⇄ 2SO₃ (V₂O₅)"
+],
+[
+"Fazalar",
+"gomogen (hamma modda bir fazada)",
+"H₂(g) + Cl₂(g) = 2HCl(g); NaOH(e) + HCl(e) = NaCl(e) + H₂O(s)"
+],
+[
+"",
+"geterogen (moddalar har xil fazada)",
+"C(q) + O₂(g) = CO₂(g); Zn(q) + 2HCl(e) = ZnCl₂(e) + H₂(g)"
+]
+]
+},
+{
+"s": "Heading 3",
+"t": "Reaksiya tenglamalarida agregat holatni ko‘rsatish"
+},
+{
+"s": "List Bullet",
+"t": "Har bir modda formulasining yoniga qavs ichida uning agregat holati yoziladi. Shunda reaksiya gomogenmi yoki geterogenmi, gaz chiqadimi yoki cho‘kma tushadimi – bir qarashda ko‘rinadi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Belgi",
+"Ma’nosi",
+"Misol"
+],
+[
+"(q)",
+"qattiq modda",
+"Fe(q), CaCO₃(q), C(q)"
+],
+[
+"(s)",
+"suyuq modda",
+"H₂O(s), Br₂(s), Hg(s)"
+],
+[
+"(g)",
+"gaz",
+"O₂(g), CO₂(g), NH₃(g)"
+],
+[
+"(e)",
+"suvdagi eritma",
+"HCl(e), NaCl(e), CuSO₄(e)"
+],
+[
+"↑",
+"reaksiyada gaz ajralib chiqadi",
+"Zn + 2HCl = ZnCl₂ + H₂↑"
+],
+[
+"↓",
+"reaksiyada cho‘kma tushadi",
+"BaCl₂ + Na₂SO₄ = BaSO₄↓ + 2NaCl"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Gomogen reaksiya – barcha moddalar bitta fazada (hammasi gaz yoki hammasi eritmada). Reaksiya butun hajmda boradi."
+},
+{
+"s": "List Bullet",
+"t": "Geterogen reaksiya – moddalar har xil fazada (qattiq + gaz, qattiq + eritma, suyuq + gaz). Reaksiya faqat fazalar chegarasida (sirtda) boradi, shuning uchun qattiq modda maydalansa tezlashadi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Gomogen va geterogen reaksiyalar: moddalarning agregat holati bo‘yicha"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Reaksiya",
+"Agregat holatlar bilan",
+"Turi"
+],
+[
+"Vodorodning yonishi",
+"2H₂(g) + O₂(g) = 2H₂O(g)",
+"gomogen"
+],
+[
+"Neytrallanish",
+"NaOH(e) + HCl(e) = NaCl(e) + H₂O(s)",
+"gomogen"
+],
+[
+"Ammiak sintezi",
+"N₂(g) + 3H₂(g) ⇄ 2NH₃(g)",
+"gomogen"
+],
+[
+"Ko‘mirning yonishi",
+"C(q) + O₂(g) = CO₂(g)",
+"geterogen"
+],
+[
+"Ruxning kislotada erishi",
+"Zn(q) + 2HCl(e) = ZnCl₂(e) + H₂(g)↑",
+"geterogen"
+],
+[
+"Ohaktoshning parchalanishi",
+"CaCO₃(q) = CaO(q) + CO₂(g)↑",
+"geterogen"
+],
+[
+"Cho‘kma hosil bo‘lishi",
+"BaCl₂(e) + Na₂SO₄(e) = BaSO₄(q)↓ + 2NaCl(e)",
+"boshlanishi gomogen, cho‘kma tushadi"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Shakar choyda eriganda hammasi bitta suyuqlik bo‘lib ketadi – bu “bir faza”ga o‘xshaydi. Gulxanda esa qattiq o‘tin va havodagi gaz uchrashadi – ikki xil faza. Shuning uchun o‘tinni mayda cho‘plarga bo‘lsangiz, havo bilan tegishadigan sirt ko‘payadi va olov tezroq yonadi."
+},
+{
+"s": "Heading 3",
+"t": "Tenglamani tenglashtirish"
+},
+{
+"s": "List Bullet",
+"t": "Tenglamaning ikki tomonida har bir element atomlari soni teng bo‘lishi kerak. Avval metallar, keyin metallmaslar, so‘ng vodorod va oxirida kislorod sanaladi."
+},
+{
+"s": "List Bullet",
+"t": "Koeffitsiyentlar moddalarning mol (molekulalar soni) nisbatini ko‘rsatadi: 2H₂ + O₂ = 2H₂O da n(H₂) : n(O₂) : n(H₂O) = 2 : 1 : 2."
+},
+{
+"s": "Heading 3",
+"t": "Masala yechish tartibi"
+},
+{
+"s": "List Bullet",
+"t": "1) Tenglamani yozib, tenglashtiramiz. 2) Berilgan massa yoki hajmni molga aylantiramiz. 3) Koeffitsiyentlar bo‘yicha izlangan moddaning molini topamiz. 4) Molni massa yoki hajmga aylantiramiz."
+},
+{
+"s": "Normal",
+"t": "Misol. Mol usuli. 13 g rux xlorid kislota bilan reaksiyaga kirishdi. Zn + 2HCl = ZnCl₂ + H₂. n(Zn) =  = 0,2 mol → n(ZnCl₂) = 0,2 mol, m = 0,2 · 136 = 27,2 g; n(H₂) = 0,2 mol, V = 0,2 · 22,4 = 4,48 l."
+},
+{
+"s": "List Bullet",
+"t": "Proporsiya usuli (tepa-past usuli). Ko‘pchilik o‘quvchilar uchun eng qulay yo‘l:"
+},
+{
+"s": "List Bullet",
+"t": "1-qadam. Tenglamani yozib, tenglashtiramiz."
+},
+{
+"s": "List Bullet",
+"t": "2-qadam. Reaksiya tepasiga – masalada berilgan son (13 g) va izlanayotgan noma’lum (x g, y l) yoziladi."
+},
+{
+"s": "List Bullet",
+"t": "3-qadam. Reaksiya pastiga – tenglama bo‘yicha qiymatlar yoziladi: koeffitsiyent × molyar massa (gramm uchun) yoki koeffitsiyent × 22,4 (litr uchun). Tepada gramm bo‘lsa – pastda ham gramm, tepada litr bo‘lsa – pastda ham litr bo‘lishi shart."
+},
+{
+"s": "List Bullet",
+"t": "4-qadam. Proporsiya tuzamiz:  = , ya’ni  = . “Ayqash ko‘paytirib” x topiladi."
+},
+{
+"s": "Normal",
+"t": "Misol. 13 g Zn: tepaga 13 g, x g, y l; pastga 65 g, 136 g, 22,4 l.  =  → x =  = 27,2 g ZnCl₂.  =  → y =  = 4,48 l H₂. Javob mol usuli bilan bir xil chiqdi."
+},
+{
+"s": "Normal",
+"t": "Misol. 8 g vodorod yondi: 2H₂ + O₂ = 2H₂O. Pastga koeffitsiyentni hisobga olib yozamiz: 2·2 = 4 g H₂ va 2·18 = 36 g H₂O.  =  → x =  = 72 g suv."
+},
+{
+"s": "Normal",
+"t": "Misol. 5,6 l (n.sh.) kislorod bilan qancha magniy reaksiyaga kirishadi? 2Mg + O₂ = 2MgO. Tepaga: x g Mg, 5,6 l O₂; pastga: 2·24 = 48 g Mg, 1·22,4 = 22,4 l O₂.  =  → x =  = 12 g Mg."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Proporsiya usuli: berilgan va izlanayotgan – reaksiya tepasida, tenglama bo‘yicha qiymatlar – pastida"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Proporsiya – oddiy “narx” masalasiga o‘xshaydi: 2 ta non 4 000 so‘m tursa, 6 ta non qancha turadi?  =  → x = 12 000 so‘m. Kimyoda “non” o‘rnida modda, “so‘m” o‘rnida gramm yoki litr turadi."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Koeffitsiyentni unutmang! 2H₂ uchun pastga 2 g emas, 2·2 = 4 g yoziladi. Har bir ustunda birliklar bir xil bo‘lsin (g va g, l va l)."
+},
+{
+"s": "Heading 3",
+"t": "Ortiqcha va kam modda"
+},
+{
+"s": "List Bullet",
+"t": "Ikkala boshlang‘ich modda miqdori berilsa, har birining molini o‘z koeffitsiyentiga bo‘lamiz. Kichik chiqqani – kam (to‘liq sarflanadigan) modda. Mahsulot faqat kam modda bo‘yicha hisoblanadi."
+},
+{
+"s": "Normal",
+"t": "Misol. 4 g H₂ va 40 g O₂ portlatildi. n(H₂) = 2 mol →  = 1; n(O₂) = 1,25 mol →  = 1,25. Vodorod kam. n(H₂O) = 2 mol, m = 36 g; 1,25 − 1 = 0,25 mol (8 g) O₂ ortib qoladi."
+},
+{
+"s": "Heading 3",
+"t": "Reaksiya unumi va qo‘shimchali moddalar"
+},
+{
+"s": "List Bullet",
+"t": "Hayotda reaksiya hech qachon 100% bermaydi. Nazariy massa – tenglama bo‘yicha hisoblangan, amaliy massa – haqiqatda olingan."
+},
+{
+"s": "List Bullet",
+"t": "Unum: η =  · 100% (hajm yoki mol uchun ham shunday)."
+},
+{
+"s": "List Bullet",
+"t": "Mahsulotni topish: m(amaliy) = m(nazariy) · η. Boshlang‘ich moddani topish: avval m(nazariy) = ."
+},
+{
+"s": "List Bullet",
+"t": "Ketma-ket bosqichlarda: η(umumiy) = η₁ · η₂ · …"
+},
+{
+"s": "List Bullet",
+"t": "Qo‘shimchali modda: m(toza) = m(namuna) · ω(toza). Tenglamaga faqat toza modda qo‘yiladi."
+},
+{
+"s": "Normal",
+"t": "Misol. 100 g CaCO₃ qizdirilganda nazariy 56 g CaO chiqishi kerak edi, amalda 42 g olindi: η =  · 100% = 75%."
+},
+{
+"s": "Normal",
+"t": "Misol. 20% qo‘shimchasi bor 125 g ohaktosh qizdirildi. Toza CaCO₃ = 125 · 0,8 = 100 g = 1 mol → CO₂ = 1 mol = 22,4 l."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Har doim avval molga o‘tamiz, keyin koeffitsiyentlar bo‘yicha hisoblaymiz."
+},
+{
+"s": "Heading 2",
+"t": "13-bob. Atom tuzilishi. Izotoplar"
+},
+{
+"s": "Normal",
+"t": "Atomni kichkina Quyosh tizimiga o‘xshatish mumkin: o‘rtada og‘ir yadro (Quyosh kabi), atrofida esa yengil elektronlar harakatlanadi. Atomning deyarli butun massasi yadroda, lekin yadro atomdan taxminan 100 000 marta kichik."
+},
+{
+"s": "Heading 3",
+"t": "Atom tuzilishi haqidagi tasavvurlar"
+},
+{
+"s": "Normal",
+"t": "Atom juda kichik: 1 mm uzunlikka taxminan 10 million atom ketma-ket terilib sig‘adi. Uni oddiy ko‘z bilan ham, oddiy mikroskop bilan ham ko‘rib bo‘lmaydi. Shuning uchun olimlar atomni “ko‘rmasdan”, tajriba natijalariga qarab uning ichida nima borligini taxmin qilishgan. Har bir yangi tajriba eski modelning kamchiligini ochib bergan va yangi, aniqroq model paydo bo‘lgan. Bu yo‘l 120 yildan ortiq davom etgan."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Atom haqidagi tasavvurlar qanday o‘zgarib borgan: besh model"
+},
+{
+"s": "List Bullet",
+"t": "1. Dalton modeli (1803). Ingliz olimi J. Dalton atomni bo‘linmaydigan, ichi to‘la, qattiq sharcha deb hisoblagan. Har bir elementning atomlari bir xil, turli elementlarniki esa massasi bilan farq qiladi."
+},
+{
+"s": "List Bullet",
+"t": "Kamchiligi: atom ichida zaryadli zarrachalar borligini bilmagan. Shu sababli ishqalanganda jismlarning elektrlanishini, eritmalardan tok o‘tishini tushuntira olmagan."
+},
+{
+"s": "List Bullet",
+"t": "2. Tomson modeli (1897). J. Tomson havosi so‘rib olingan shisha naycha ichiga ikki elektrod joylab, ularga yuqori kuchlanish berdi. Manfiy elektroddan (katoddan) nur chiqdi – katod nurlari. Bu nur magnit va elektr maydonida musbat qutb tomonga og‘di, demak u manfiy zaryadli zarrachalardan iborat. Elektrod qaysi metalldan yasalmasin, natija bir xil chiqdi. Bundan Tomson hamma atomlar tarkibida bir xil manfiy zarracha – elektron bor, degan xulosaga keldi. Elektron eng yengil atom – vodoroddan ham taxminan 1836 marta yengil."
+},
+{
+"s": "List Bullet",
+"t": "Atom umuman olganda neytral, demak unda elektronlarning manfiy zaryadini “yopadigan” musbat zaryad ham bo‘lishi kerak. Tomson atomni musbat zaryadli “xamir” ichiga manfiy elektronlar mayizdek botirilgan pishiriq deb tasavvur qildi."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Tomson modelini tarvuzga o‘xshatish mumkin: qizil eti – musbat zaryad, ichiga sochilgan urug‘lari – elektronlar. Tomson bo‘yicha atomning hamma joyi “to‘la”, bo‘sh joy yo‘q."
+},
+{
+"s": "List Bullet",
+"t": "3. Rezerford modeli (1911). E. Rezerford Tomson modelini tekshirish uchun juda yupqa (atigi bir necha ming atom qalinlikdagi) oltin plastinkani musbat zaryadli og‘ir α-zarrachalar bilan “o‘qqa tutdi”. Plastinka atrofiga zarracha tekkanda chaqnaydigan ekran qo‘yildi."
+},
+{
+"s": "List Bullet",
+"t": "Agar Tomson haq bo‘lsa, α-zarrachalar “yumshoq xamir”dan deyarli to‘g‘ri o‘tib ketishi kerak edi. Natija esa hayratlanarli chiqdi: ko‘pchilik zarrachalar to‘g‘ri o‘tdi, ozginasi biroz og‘di, taxminan 8 000 tadan bittasi esa orqaga qaytdi! Rezerfordning o‘zi aytganidek, bu “qog‘ozga qarata otilgan snaryadning qaytib kelib, sizga tegishi” kabi kutilmagan hodisa edi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Rezerford tajribasi: α-zarrachalarning oltin plastinkadan o‘tishi va buning sababi"
+},
+{
+"s": "List Bullet",
+"t": "Xulosalar: 1) Atomning deyarli butun hajmi bo‘shliq – shuning uchun zarrachalarning ko‘pi to‘g‘ri o‘tadi. 2) Atom markazida juda kichik, ammo og‘ir va musbat zaryadli yadro bor – unga yaqin kelgan α-zarracha itarilib og‘adi, to‘g‘ri urilgani esa orqaga qaytadi. 3) Atom massasining 99,9% dan ortig‘i yadroda, yadro esa atomdan taxminan 100 000 marta kichik. 4) Elektronlar yadro atrofida, xuddi sayyoralar Quyosh atrofida aylangandek harakatlanadi – shuning uchun bu model planetar model deyiladi."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Agar atomni futbol stadionicha kattalashtirsak, yadro markazdagi bitta no‘xatcha bo‘ladi, elektronlar esa eng chekka tribunalar atrofida uchib yuradi. Qolgan butun stadion – bo‘m-bo‘sh! Biz qattiq deb biladigan stol, tosh, temir ham aslida asosan bo‘shliqdan iborat."
+},
+{
+"s": "List Bullet",
+"t": "Kamchiligi: fizika qonunlariga ko‘ra, aylanayotgan elektron energiya yo‘qotib, sekin-asta yadroga “qulab” tushishi kerak edi. Unda atomlar bir zumda yemirilib ketardi. Lekin atomlar barqaror – Rezerford modeli buni tushuntira olmadi."
+},
+{
+"s": "List Bullet",
+"t": "4. Bor modeli (1913). Daniyalik olim N. Bor Rezerford modelini quyidagi ikki qoida (postulat) bilan to‘ldirdi:"
+},
+{
+"s": "List Bullet",
+"t": "1) Elektron yadro atrofida istalgan yo‘ldan emas, faqat ma’lum (ruxsat etilgan) orbitalardan aylanadi. Bunday orbitada aylanganda u energiya yo‘qotmaydi, shuning uchun yadroga qulamaydi. Orbitalar n = 1, 2, 3 … raqamlar bilan belgilanadi; yadrodan uzoqlashgan sari energiya ortadi."
+},
+{
+"s": "List Bullet",
+"t": "2) Elektron bir orbitadan ikkinchisiga “sakrab” o‘tishi mumkin. Yuqori orbitadan pastkisiga o‘tganda energiya yorug‘lik (foton) sifatida chiqadi, pastdan yuqoriga o‘tishi uchun esa energiya yutadi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Bor modeli: elektron faqat ma’lum energiya pog‘onalarida bo‘ladi, sakraganda yorug‘lik chiqaradi"
+},
+{
+"s": "List Bullet",
+"t": "Dalili: qizdirilgan vodorod gazi hamma rangdagi emas, faqat bir necha aniq rangdagi yorug‘lik chiqaradi (chiziqli spektr). Bor bu ranglarni hisoblab, tajriba bilan aniq mos tushirdi. Alangaga tuz sepilganda rang berishi ham shunga asoslangan: Na – sariq, K – binafsha, Cu – yashil, Sr – qizil. Mushakbozlik (salyut) ranglari ana shu tuzlardan olinadi."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Bor modelini zinapoyaga o‘xshatish mumkin: siz zinaning istalgan pog‘onasida tura olasiz, lekin ikki pog‘ona oralig‘ida havoda “osilib” turolmaysiz. Elektron ham faqat “pog‘onalarda” bo‘ladi. Pastga sakraganda ortiqcha energiyani yorug‘lik qilib chiqaradi."
+},
+{
+"s": "List Bullet",
+"t": "Kamchiligi: Bor modeli faqat bitta elektronli vodorod atomi uchun aniq natija berdi. Ko‘p elektronli atomlarning spektrlari va xossalarini to‘liq tushuntira olmadi."
+},
+{
+"s": "List Bullet",
+"t": "5. Hozirgi kvant-mexanik model (1924–1926). L. de Broyl, E. Shryodinger, V. Geyzenberg kabi olimlar elektronning ham zarracha, ham to‘lqin xossasiga ega ekanini isbotladilar. Bunday zarrachaning aniq yo‘lini (orbitasini) chizib bo‘lmaydi: biz faqat elektron qayerda ko‘proq bo‘lishi ehtimolini bilamiz. Elektron ko‘p bo‘ladigan soha elektron bulut yoki orbital deyiladi (14-bobda batafsil)."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Tez aylanayotgan ventilyatorga qarang: alohida parraklarni ko‘rmaysiz, faqat xira “disk” ko‘rinadi. Har bir lahzada parrak qayerdadir shu disk ichida, lekin aniq qayerdaligini aytib bo‘lmaydi. Elektron bulut ham shunday – elektron juda tez harakatlanib, yadro atrofida “bulut” hosil qiladi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Model",
+"Yili",
+"Asosiy dalil",
+"Atom qanday tasavvur qilingan",
+"Kamchiligi"
+],
+[
+"Dalton",
+"1803",
+"moddalarning doimiy nisbatda birikishi",
+"bo‘linmas qattiq shar",
+"zaryadlarni bilmagan"
+],
+[
+"Tomson",
+"1897",
+"katod nurlari – elektron kashfiyoti",
+"musbat “xamir” + elektronlar",
+"yadroni bilmagan"
+],
+[
+"Rezerford",
+"1911",
+"α-zarrachalarning oltindan o‘tishi",
+"kichik musbat yadro + elektronlar, asosan bo‘shliq",
+"elektron yadroga qulashi kerak edi"
+],
+[
+"Bor",
+"1913",
+"vodorodning chiziqli spektri",
+"elektronlar ma’lum orbitalarda",
+"faqat vodorod uchun aniq"
+],
+[
+"Kvant-mexanik",
+"1926",
+"elektronning to‘lqin xossasi",
+"yadro + elektron bulutlar (orbitallar)",
+"hozirgi kunda eng to‘g‘ri model"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Nega bular g‘alati tuyuladi? Chunki atom dunyosi biz kundalik ko‘radigan narsalarga o‘xshamaydi. Ammo bu modellar minglab tajribalarda tasdiqlangan: bugun skanerlovchi tunnel mikroskopda (1981 yildan) alohida atomlarni suratga olish mumkin. Atom elektr stansiyalari, lazerlar, LED lampalar, telefon ekranlari va rentgen apparatlari ham aynan shu nazariyaga asoslanib ishlaydi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "6-rasm. Natriy atomining tuzilishi (soddalashtirilgan model)"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Atomni Quyosh sistemasiga o‘xshatish mumkin: markazda og‘ir “Quyosh” – yadro, atrofida “sayyoralar” – elektronlar. Agar atom futbol stadionidek katta bo‘lsa, yadro uning markazida turgan no‘xatdek bo‘lardi. Demak, atomning deyarli hamma joyi bo‘shliq, massasi esa yadroda to‘plangan."
+},
+{
+"s": "Heading 3",
+"t": "Elementar zarrachalar"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Zarracha",
+"Belgisi",
+"Zaryadi",
+"Massasi (m.a.b.)",
+"Joyi",
+"Kashf etgan"
+],
+[
+"Proton",
+"p⁺",
+"+1",
+"1,007",
+"yadroda",
+"Rezerford, 1919"
+],
+[
+"Neytron",
+"n⁰",
+"0",
+"1,009",
+"yadroda",
+"Chedvik, 1932"
+],
+[
+"Elektron",
+"e⁻",
+"−1",
+"",
+"yadro atrofida",
+"Tomson, 1897"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Z – tartib raqami = yadro zaryadi = protonlar soni = elektronlar soni (neytral atomda)."
+},
+{
+"s": "List Bullet",
+"t": "A – massa soni = protonlar + neytronlar (nuklonlar). Neytronlar soni: N = A − Z."
+},
+{
+"s": "List Bullet",
+"t": "Belgilanishi: element belgisining chap tomonida yuqorida massa soni (A), pastda tartib raqami (Z) yoziladi: ²³₁₁Na – 11 p, 11 e, 12 n."
+},
+{
+"s": "Heading 3",
+"t": "Ionlardagi zarrachalar"
+},
+{
+"s": "List Bullet",
+"t": "Ion hosil bo‘lganda faqat elektronlar soni o‘zgaradi, yadro o‘zgarmaydi."
+},
+{
+"s": "List Bullet",
+"t": "Kation (musbat ion): elektronlar = Z − zaryad. Na⁺: 11 − 1 = 10 e; Fe³⁺: 26 − 3 = 23 e."
+},
+{
+"s": "List Bullet",
+"t": "Anion (manfiy ion): elektronlar = Z + zaryad. Cl⁻: 17 + 1 = 18 e; S²⁻: 16 + 2 = 18 e."
+},
+{
+"s": "List Bullet",
+"t": "Murakkab ionlarda: SO₄²⁻ da protonlar 16 + 4·8 = 48, elektronlar 48 + 2 = 50."
+},
+{
+"s": "List Bullet",
+"t": "Elektronlar soni bir xil bo‘lgan zarrachalar izoelektron deyiladi: Na⁺, Mg²⁺, Ne, F⁻, O²⁻ – hammasida 10 tadan elektron."
+},
+{
+"s": "Heading 3",
+"t": "Izotoplar, izobarlar, izotonlar"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Tushuncha",
+"Nimasi teng",
+"Misol"
+],
+[
+"Izotoplar",
+"protonlar soni (Z)",
+"¹H (H – protiy), ²H (D – deyteriy), ³H (T – tritiy); ³⁵Cl va ³⁷Cl; ¹²C va ¹⁴C"
+],
+[
+"Izobarlar",
+"massa soni (A)",
+"⁴⁰Ar, ⁴⁰K, ⁴⁰Ca"
+],
+[
+"Izotonlar",
+"neytronlar soni (N)",
+"³⁹K va ⁴⁰Ca (20 tadan n)"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Vodorod izotoplari: protiy ¹H, deyteriy ²H (D), tritiy ³H (T, radioaktiv). D₂O – “og‘ir suv”."
+},
+{
+"s": "List Bullet",
+"t": "Izotoplarning kimyoviy xossalari deyarli bir xil, chunki elektronlar soni bir xil."
+},
+{
+"s": "List Bullet",
+"t": "O‘rtacha nisbiy atom massa: Ar = A₁·ω₁ + A₂·ω₂ (ω – izotopning tabiatdagi ulushi). Shuning uchun Ar lar kasr son bo‘ladi."
+},
+{
+"s": "Normal",
+"t": "Misol. Xlor: 75% ³⁵Cl va 25% ³⁷Cl. Ar = 35 · 0,75 + 37 · 0,25 = 35,5."
+},
+{
+"s": "Normal",
+"t": "Misol. Mis (Ar = 63,5) ⁶³Cu va ⁶⁵Cu dan iborat. x – ⁶³Cu ulushi: 63x + 65(1 − x) = 63,5 → x = 0,75."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Izotop – protoni teng, izobar – massa soni teng, izoton – neytroni teng."
+},
+{
+"s": "Heading 2",
+"t": "14-bob. Elektron konfiguratsiya va kvant sonlar"
+},
+{
+"s": "Normal",
+"t": "Elektronlar yadro atrofida tartibsiz emas, “qavatlar” (energetik pog‘onalar), “kvartiralar” (pog‘onachalar) va “xonalar” (orbitallar) bo‘yicha joylashadi. Har bir “xonada” ko‘pi bilan 2 ta elektron yashaydi."
+},
+{
+"s": "Heading 3",
+"t": "Pog‘ona, pog‘onacha, orbital"
+},
+{
+"s": "List Bullet",
+"t": "Bu uch tushunchani farqlashning eng oson yo‘li – atomni ko‘p qavatli mehmonxona deb tasavvur qilish:"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Mehmonxonada",
+"Atomda",
+"Belgisi",
+"Qancha bo‘ladi"
+],
+[
+"Qavat",
+"pog‘ona (energetik qavat)",
+"n = 1, 2, 3, 4 …",
+"1-qavat yadroga eng yaqin"
+],
+[
+"Qavatdagi bo‘lim (yo‘lak)",
+"pog‘onacha",
+"s, p, d, f",
+"n-qavatda n ta bo‘lim"
+],
+[
+"Bo‘limdagi xona",
+"orbital",
+"□ (katakcha)",
+"s – 1, p – 3, d – 5, f – 7 xona"
+],
+[
+"Xonadagi mehmon",
+"elektron",
+"↑ yoki ↓",
+"bir xonada ko‘pi bilan 2 ta"
+]
+]
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Atom – “mehmonxona”: qavat – pog‘ona, bo‘lim – pog‘onacha, xona – orbital, mehmon – elektron"
+},
+{
+"s": "List Bullet",
+"t": "Yozuvni o‘qishni o‘rganamiz. Masalan, 3p⁴ yozuvi: 3 – qavat raqami (3-pog‘ona); p – bo‘lim nomi (p-pog‘onacha, unda 3 ta xona – 3 ta orbital); ⁴ (yuqoridagi kichik raqam) – shu bo‘limdagi mehmonlar soni (4 ta elektron)."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Yozuv",
+"Pog‘ona (qavat)",
+"Pog‘onacha (bo‘lim)",
+"Orbitallar (xonalar) soni",
+"Elektronlar (mehmonlar)"
+],
+[
+"1s²",
+"1",
+"s",
+"1",
+"2"
+],
+[
+"2p⁵",
+"2",
+"p",
+"3",
+"5"
+],
+[
+"3d⁶",
+"3",
+"d",
+"5",
+"6"
+],
+[
+"4s¹",
+"4",
+"s",
+"1",
+"1"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Uchta oddiy qoida: 1) n-qavatda n ta bo‘lim bor: 1-qavatda faqat s; 2-qavatda s va p; 3-qavatda s, p, d; 4-qavatda s, p, d, f. Shuning uchun 1p, 2d, 3f bo‘lmaydi! 2) n-qavatdagi xonalar soni n² (1, 4, 9, 16). 3) Har bir xonada 2 tadan mehmon, demak qavatdagi eng ko‘p elektron 2n² (2, 8, 18, 32)."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Xatoga yo‘l qo‘ymaslik uchun savol bering: “Qaysi qavat?” – bu raqam (pog‘ona). “Qaysi bo‘lim?” – bu harf (pog‘onacha). “Nechta xona?” – harfga qarab: s – 1, p – 3, d – 5, f – 7 (orbital). “Nechta mehmon?” – yuqoridagi kichik raqam (elektronlar)."
+},
+{
+"s": "Normal",
+"t": "Misol. Kislorod: 1s² 2s² 2p⁴. Unda 2 ta pog‘ona (1 va 2), 3 ta pog‘onacha (1s, 2s, 2p), 5 ta orbital (1 + 1 + 3), 8 ta elektron (2 + 2 + 4). Shundan 2p dagi 3 ta orbitaldan bittasida 2 ta, ikkitasida 1 tadan elektron bor (2 ta toq elektron)."
+},
+{
+"s": "List Bullet",
+"t": "Orbital – yadro atrofida elektronning bo‘lish ehtimoli eng katta bo‘lgan fazo qismi."
+},
+{
+"s": "List Bullet",
+"t": "n-pog‘onada: pog‘onachalar soni n, orbitallar soni n², eng ko‘p elektronlar soni 2n² (2, 8, 18, 32)."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Pog‘onacha",
+"s",
+"p",
+"d",
+"f"
+],
+[
+"Orbital shakli",
+"shar",
+"gantel (hajmiy sakkizlik)",
+"murakkab",
+"murakkab"
+],
+[
+"Orbitallar soni",
+"1",
+"3",
+"5",
+"7"
+],
+[
+"Eng ko‘p elektron",
+"2",
+"6",
+"10",
+"14"
+],
+[
+"l qiymati",
+"0",
+"1",
+"2",
+"3"
+]
+]
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "s, p va d orbitallarning x, y, z koordinata o‘qlaridagi shakli"
+},
+{
+"s": "List Bullet",
+"t": "s-orbital – yadro markazda turgan shar. U hamma tomonga bir xil, shuning uchun bitta (yo‘nalishi yo‘q)."
+},
+{
+"s": "List Bullet",
+"t": "p-orbital – yadroning ikki tomonida joylashgan ikki “pufak”dan iborat gantel (hajmiy sakkizlik). Ular uchta o‘q bo‘ylab yo‘nalgan: px – x o‘qi, py – y o‘qi, pz – z o‘qi bo‘ylab. Shuning uchun p-orbitallar 3 ta."
+},
+{
+"s": "List Bullet",
+"t": "d-orbital – to‘rt yaproqli “gul” shaklida. dxy, dxz, dyz yaproqlari o‘qlar orasida, dx²–y² yaproqlari o‘qlar ustida yotadi; dz² esa z o‘qi bo‘ylab gantel va uning belidagi “halqa”dan iborat. Jami 5 ta."
+},
+{
+"s": "List Bullet",
+"t": "f-orbital – shakli eng murakkab: ko‘pchiligida 6 yoki 8 ta “yaproq” bo‘ladi (fz³ va fxz², fyz² larda esa yaproqlar va “halqalar”). Jami 7 ta, ularga 14 ta elektron sig‘adi. f-orbitallar 4-pog‘onadan boshlab paydo bo‘ladi (4f, 5f) va lantanoidlar hamda aktinoidlarda to‘ladi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Yettita f-orbitalning x, y, z koordinata o‘qlaridagi shakli"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Orbitalni elektronning “uyi” deb tasavvur qiling: s – dumaloq koptok, p – ikki tomonga cho‘zilgan havo shari (gantel), d – to‘rt bargli gul, f – olti-sakkiz bargli murakkab gul. Bir orbitalda ko‘pi bilan 2 ta elektron yashaydi."
+},
+{
+"s": "Heading 3",
+"t": "To‘lib borish qoidalari"
+},
+{
+"s": "List Bullet",
+"t": "Kam energiya prinsipi va Klechkovskiy qoidasi: orbitallar (n + l) yig‘indisi ortib borishi tartibida to‘ladi; yig‘indi teng bo‘lsa, n kichigi avval to‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Tartib: 1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p → 5s → 4d → 5p → 6s → 4f → 5d → 6p → 7s."
+},
+{
+"s": "List Bullet",
+"t": "Pauli prinsipi: bitta orbitalda spinlari qarama-qarshi bo‘lgan ko‘pi bilan 2 ta elektron bo‘ladi (atomda to‘rtala kvant soni bir xil bo‘lgan ikki elektron bo‘lmaydi)."
+},
+{
+"s": "List Bullet",
+"t": "Hund qoidasi: bir pog‘onacha orbitallari avval bittadan (spinlari bir xil), keyin juftlab to‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Spin nima? Elektron o‘z o‘qi atrofida “pirildoq” kabi aylanadi deb tasavvur qilinadi. Aylanish ikki yo‘nalishda bo‘lishi mumkin: soat strelkasi bo‘yicha va unga teskari. Katakchada ular ↑ va ↓ strelkalar bilan ko‘rsatiladi. Bir orbitaldagi ikki elektron doim qarama-qarshi spinli bo‘ladi (↑↓) – bular juftlashgan elektronlar; orbitalda yolg‘iz qolgan elektron (↑) – toq (juftlashmagan) elektron."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Pauli prinsipi va Hund qoidasi: to‘g‘ri (yashil) va noto‘g‘ri (qizil) to‘ldirilgan katakchalar"
+},
+{
+"s": "List Bullet",
+"t": "Pauli prinsipini qanday tekshiramiz: har bir katakchaga qarang – unda 2 tadan ortiq strelka bo‘lmasin va ikkala strelka bir tomonga qaramasin. Shu sababli s-pog‘onachaga 2 ta, p ga 3·2 = 6 ta, d ga 5·2 = 10 ta, f ga 7·2 = 14 ta elektron sig‘adi."
+},
+{
+"s": "List Bullet",
+"t": "Hund qoidasini qanday qo‘llaymiz: pog‘onachadagi barcha katakchalarga avval bittadan ↑ qo‘yib chiqamiz; elektron ortib qolsa, ikkinchi aylanada chapdan boshlab ↓ qo‘shamiz. Natijada toq elektronlar soni eng ko‘p bo‘ladi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Element",
+"2p da elektron",
+"2p katakchalari",
+"Toq elektronlar"
+],
+[
+"B (bor)",
+"1",
+"[↑][  ][  ]",
+"1"
+],
+[
+"C (uglerod)",
+"2",
+"[↑][↑][  ]",
+"2"
+],
+[
+"N (azot)",
+"3",
+"[↑][↑][↑]",
+"3"
+],
+[
+"O (kislorod)",
+"4",
+"[↑↓][↑][↑]",
+"2"
+],
+[
+"F (ftor)",
+"5",
+"[↑↓][↑↓][↑]",
+"1"
+],
+[
+"Ne (neon)",
+"6",
+"[↑↓][↑↓][↑↓]",
+"0"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Avtobusga 4 kishi chiqdi, 3 ta ikki kishilik o‘rindiq bo‘sh. Hech kim notanish odam yoniga o‘tirishni xohlamaydi: avval uch kishi uchta o‘rindiqqa yakka-yakka o‘tiradi, faqat to‘rtinchi kishi kimningdir yoniga o‘tirishga majbur. Elektronlar ham bir-birini itaradi, shuning uchun avval alohida “o‘rindiqlarni” egallaydi – bu Hund qoidasi. O‘rindiqqa esa ikki kishidan ortiq sig‘maydi – bu Pauli prinsipi."
+},
+{
+"s": "Normal",
+"t": "Misol. Uglerodda nechta toq elektron bor? C: 1s² 2s² 2p². 2p dagi 2 ta elektron Hund qoidasiga ko‘ra ikki xil katakchaga bittadan joylashadi: [↑][↑][  ]. Demak, 2 ta toq elektron bor (asosiy holatda uglerod II valentli)."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "7-rasm. Pog‘onachalarning to‘lish tartibi va kislorod atomining elektron katakchalari"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Elektronlarni ko‘p qavatli uydagi xonalarga joylashayotgan odamlar deb tasavvur qiling. Ular avval pastki (energiyasi kam) qavatlarni egallaydi. Har bir xonada (orbitalda) ko‘pi bilan 2 kishi yashaydi va ular “qarama-qarshi qarab” turadi (↑↓). Bir xil xonalar bo‘lsa, avval har biriga bittadan joylashadi, keyin juftlashadi."
+},
+{
+"s": "Heading 3",
+"t": "Elektron formulalar"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Element",
+"Z",
+"Elektron formula",
+"Juftlashmagan e⁻"
+],
+[
+"H",
+"1",
+"1s¹",
+"1"
+],
+[
+"C",
+"6",
+"1s² 2s² 2p²",
+"2"
+],
+[
+"N",
+"7",
+"1s² 2s² 2p³",
+"3"
+],
+[
+"O",
+"8",
+"1s² 2s² 2p⁴",
+"2"
+],
+[
+"Na",
+"11",
+"1s² 2s² 2p⁶ 3s¹ = [Ne]3s¹",
+"1"
+],
+[
+"S",
+"16",
+"[Ne]3s² 3p⁴",
+"2"
+],
+[
+"K",
+"19",
+"[Ar]4s¹",
+"1"
+],
+[
+"Fe",
+"26",
+"[Ar]3d⁶ 4s²",
+"4"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Istisnolar – elektron “sakrashi” (proskok). d-pog‘onacha yarim to‘lgan (d⁵) yoki to‘liq to‘lgan (d¹⁰) holatda ayniqsa barqaror. Shunga “yetish” uchun s-pog‘onachadagi elektron d-pog‘onachaga sakraydi. Bunday sakrash 10 ta d-elementda kuzatiladi:"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Element",
+"Z",
+"Kutilgan formula",
+"Haqiqiy formula",
+"Nechta elektron sakraydi"
+],
+[
+"Cr (xrom)",
+"24",
+"[Ar]3d⁴4s²",
+"[Ar]3d⁵4s¹",
+"1"
+],
+[
+"Cu (mis)",
+"29",
+"[Ar]3d⁹4s²",
+"[Ar]3d¹⁰4s¹",
+"1"
+],
+[
+"Nb (niobiy)",
+"41",
+"[Kr]4d³5s²",
+"[Kr]4d⁴5s¹",
+"1"
+],
+[
+"Mo (molibden)",
+"42",
+"[Kr]4d⁴5s²",
+"[Kr]4d⁵5s¹",
+"1"
+],
+[
+"Ru (ruteniy)",
+"44",
+"[Kr]4d⁶5s²",
+"[Kr]4d⁷5s¹",
+"1"
+],
+[
+"Rh (rodiy)",
+"45",
+"[Kr]4d⁷5s²",
+"[Kr]4d⁸5s¹",
+"1"
+],
+[
+"Pd (palladiy)",
+"46",
+"[Kr]4d⁸5s²",
+"[Kr]4d¹⁰5s⁰",
+"2 (!)"
+],
+[
+"Ag (kumush)",
+"47",
+"[Kr]4d⁹5s²",
+"[Kr]4d¹⁰5s¹",
+"1"
+],
+[
+"Pt (platina)",
+"78",
+"[Xe]4f¹⁴5d⁸6s²",
+"[Xe]4f¹⁴5d⁹6s¹",
+"1"
+],
+[
+"Au (oltin)",
+"79",
+"[Xe]4f¹⁴5d⁹6s²",
+"[Xe]4f¹⁴5d¹⁰6s¹",
+"1"
+]
+]
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Elektron “sakrashi” katakchalarda: Cr va Cu da 1 ta, Pd da 2 ta elektron sakraydi"
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Palladiy (Pd) – yagona element, unda 2 ta elektron sakraydi: 5s dagi ikkala elektron 4d ga o‘tib, 4d¹⁰ to‘liq to‘ladi, 5s esa butunlay bo‘sh qoladi (5s⁰). Qolgan 9 ta elementda 1 tadan elektron sakraydi."
+},
+{
+"s": "List Bullet",
+"t": "d-elementlar ion hosil qilganda avval 4s elektronlarini beradi: Fe²⁺ – [Ar]3d⁶; Fe³⁺ – [Ar]3d⁵; Cu²⁺ – [Ar]3d⁹."
+},
+{
+"s": "List Bullet",
+"t": "Qo‘zg‘algan holat. Atomga energiya berilganda (masalan, reaksiya vaqtida) juftlashgan elektronlardan biri shu pog‘onadagi bo‘sh katakchaga o‘tadi. Natijada toq elektronlar soni ortadi va element ko‘proq bog‘ hosil qila oladi – valentligi oshadi. Qo‘zg‘algan atom yulduzcha bilan belgilanadi: C*, S*, S."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Qo‘zg‘algan holat katakchalarda: uglerod (II → IV) va oltingugurt (II → IV → VI)"
+},
+{
+"s": "List Bullet",
+"t": "Uglerod: asosiy holat 2s²2p² – 2 ta toq elektron (II). C* – 2s¹2p³ – 4 ta toq elektron, shuning uchun organik birikmalarda uglerod doim IV valentli."
+},
+{
+"s": "List Bullet",
+"t": "Oltingugurt: asosiy holat 3s²3p⁴ – II valentli (H₂S). S* – 3s²3p³3d¹ – IV valentli (SO₂). S – 3s¹3p³3d² – VI valentli (SO₃, H₂SO₄)."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Ikkinchi davr elementlarida (N, O, F) d-pog‘onacha yo‘q, shuning uchun ular bunday qo‘zg‘ala olmaydi: azotning eng yuqori valentligi IV, kislorodniki II, ftorniki I. Uchinchi davrdagi o‘xshashlari (P, S, Cl) esa bo‘sh 3d hisobiga V, VI, VII valentli bo‘la oladi."
+},
+{
+"s": "Heading 3",
+"t": "Kvant sonlar"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Kvant son",
+"Belgisi",
+"Nimani ko‘rsatadi",
+"Qiymatlari"
+],
+[
+"Bosh",
+"n",
+"energetik pog‘ona, orbital o‘lchami",
+"1, 2, 3 … 7"
+],
+[
+"Orbital",
+"l",
+"orbital shakli (pog‘onacha)",
+"0 dan n − 1 gacha"
+],
+[
+"Magnit",
+"mₗ",
+"orbitalning fazodagi yo‘nalishi",
+"−l … 0 … +l (2l + 1 ta)"
+],
+[
+"Spin",
+"mₛ",
+"elektronning o‘z o‘qi atrofida aylanishi",
+"+½ va −½"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Oxirgi elektronning kvant sonlarini katakcha yordamida topish – 4 qadam:"
+},
+{
+"s": "List Bullet",
+"t": "1-qadam (n). Elektron formulaning oxirgi qismini olamiz, masalan 2p⁴. Undagi raqam – n (bu yerda n = 2)."
+},
+{
+"s": "List Bullet",
+"t": "2-qadam (l). Harfga qarab: s → l = 0, p → l = 1, d → l = 2, f → l = 3 (bu yerda l = 1)."
+},
+{
+"s": "List Bullet",
+"t": "3-qadam (mₗ). Pog‘onacha katakchalarini chizamiz va ularning tagiga chapdan o‘ngga −l … 0 … +l qiymatlarni yozamiz: s – [0]; p – [−1][0][+1]; d – [−2][−1][0][+1][+2]. Elektronlarni Hund qoidasi bo‘yicha joylaymiz: avval hamma katakka ↑, keyin yana chapdan ↓. Oxirgi qo‘yilgan strelka turgan katak tagidagi son – mₗ."
+},
+{
+"s": "List Bullet",
+"t": "4-qadam (mₛ). Oxirgi strelka ↑ bo‘lsa mₛ = +½, ↓ bo‘lsa mₛ = −½."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Oxirgi elektronning to‘rtta kvant sonini katakchalar orqali topish (sariq katak – oxirgi elektron)"
+},
+{
+"s": "Normal",
+"t": "Misol. Oltingugurt S: …3p⁴. n = 3; p → l = 1. Katakchalar [−1][0][+1]: ↑, ↑, ↑ qo‘yiladi, 4-elektron ↓ bo‘lib birinchi katakka (−1) tushadi: [↑↓][↑][↑]. Javob: n = 3, l = 1, mₗ = −1, mₛ = −½."
+},
+{
+"s": "Normal",
+"t": "Misol. Teskari masala: oxirgi elektroni n = 2, l = 1, mₗ = 0, mₛ = −½ bo‘lgan elementni toping. n = 2 va l = 1 → 2p. mₛ = −½ – demak ↓, ya’ni katakchalar ikkinchi aylanada to‘lyapti: [↑↓][↑↓][↑] – oxirgi ↓ o‘rta katakda (0). 2p da 5 ta elektron: 1s²2s²2p⁵ → jami 9 elektron, bu – ftor (F)."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Katakchalarni kinoteatrdagi bir qator o‘rindiqlar deb tasavvur qiling: o‘rindiq raqamlari −1, 0, +1. n – qavat, l – zal turi, mₗ – o‘rindiq raqami, mₛ – tomoshabin qaysi tomonga qarab o‘tirgani (↑ yoki ↓). To‘rt son birga – elektronning to‘liq “chiptasi”: bitta atomda ikkita bir xil chipta bo‘lmaydi (Pauli prinsipi)."
+},
+{
+"s": "Heading 3",
+"t": "Elementlar oilalari"
+},
+{
+"s": "List Bullet",
+"t": "s-elementlar: oxirgi elektroni s-pog‘onachaga tushadi (IA, IIA guruhlar, H, He)."
+},
+{
+"s": "List Bullet",
+"t": "p-elementlar: IIIA–VIIIA guruhlar. d-elementlar: yonaki (B) guruhlar. f-elementlar: lantanoidlar va aktinoidlar."
+},
+{
+"s": "Normal",
+"t": "Misol. P (Z = 15): 1s² 2s² 2p⁶ 3s² 3p³. Valent elektronlar 3s²3p³ (5 ta), juftlashmagan – 3 ta. Oxirgi elektron uchun n = 3, l = 1."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Avval 4s, keyin 3d to‘ladi; lekin ion hosil bo‘lganda avval 4s bo‘shaydi."
+},
+{
+"s": "Heading 2",
+"t": "15-bob. Radioaktivlik va yadro reaksiyalari"
+},
+{
+"s": "Normal",
+"t": "Ba’zi atomlarning yadrosi beqaror bo‘ladi va o‘z-o‘zidan nur chiqarib, boshqa element yadrosiga aylanadi. Bu hodisani A. Bekkerel 1896-yilda uran tuzlarida kashf etgan. Mariya va Pyer Kyuri poloniy va radiy elementlarini topgan."
+},
+{
+"s": "Heading 3",
+"t": "Nurlanish turlari"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Nur",
+"Tarkibi",
+"Zaryadi",
+"O‘tuvchanligi"
+],
+[
+"α (alfa)",
+"geliy yadrosi ⁴₂He",
+"+2",
+"kichik (qog‘oz to‘xtatadi)"
+],
+[
+"β (beta)",
+"elektron ⁰₋₁e",
+"−1",
+"o‘rtacha (alyuminiy plastinka)"
+],
+[
+"β⁺ (pozitron)",
+"pozitron ⁰₊₁e (elektronning “musbat egizagi”)",
+"+1",
+"o‘rtacha"
+],
+[
+"γ (gamma)",
+"elektromagnit to‘lqin (foton)",
+"0",
+"juda katta (qo‘rg‘oshin, beton)"
+],
+[
+"n (neytron nurlari)",
+"neytron ¹₀n",
+"0",
+"juda katta (suv, beton, parafin to‘xtatadi)"
+],
+[
+"p (proton nurlari)",
+"proton ¹₁p (vodorod yadrosi ¹₁H)",
+"+1",
+"kichik"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Yadro reaksiyalarida uchraydigan zarrachalar (belgisi: yuqorida – massa soni A, pastda – zaryad Z):"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Zarracha",
+"Belgisi",
+"Massa soni (A)",
+"Zaryadi (Z)",
+"Element jadvalda siljishi"
+],
+[
+"α-zarracha",
+"⁴₂He (yoki α)",
+"4",
+"+2",
+"2 katak chapga"
+],
+[
+"β-zarracha (elektron)",
+"⁰₋₁e (yoki β⁻)",
+"0",
+"−1",
+"1 katak o‘ngga"
+],
+[
+"Pozitron",
+"⁰₊₁e (yoki β⁺)",
+"0",
+"+1",
+"1 katak chapga"
+],
+[
+"Proton",
+"¹₁p (yoki ¹₁H)",
+"1",
+"+1",
+"–"
+],
+[
+"Neytron",
+"¹₀n",
+"1",
+"0",
+"–"
+],
+[
+"Deyteriy (yadrosi – deytron)",
+"²₁H (yoki ²₁D)",
+"2",
+"+1",
+"–"
+],
+[
+"Tritiy (yadrosi – triton)",
+"³₁H (yoki ³₁T)",
+"3",
+"+1",
+"–"
+],
+[
+"γ-kvant",
+"⁰₀γ",
+"0",
+"0",
+"siljimaydi"
+],
+[
+"K-qamrov (elektron qamrab olish)",
+"yadro ⁰₋₁e ni yutadi",
+"0",
+"−1 (yutiladi)",
+"1 katak chapga"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Yadro reaksiyasida ikki tomonda massa sonlari yig‘indisi ham, zaryadlar yig‘indisi ham teng bo‘ladi. Masalan: ¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁p (14 + 4 = 17 + 1; 7 + 2 = 8 + 1)."
+},
+{
+"s": "Heading 3",
+"t": "Siljish qoidalari (Soddi–Fayans)"
+},
+{
+"s": "List Bullet",
+"t": "α-yemirilish: massa soni 4 ga, yadro zaryadi 2 ga kamayadi – element davriy jadvalda 2 katak chapga siljiydi. ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He."
+},
+{
+"s": "List Bullet",
+"t": "β⁻-yemirilish: massa soni o‘zgarmaydi, zaryad 1 ga ortadi – element 1 katak o‘ngga siljiydi. Yadroda neytron protonga aylanadi: n → p + e⁻. ¹⁴₆C → ¹⁴₇N + ⁰₋₁e."
+},
+{
+"s": "List Bullet",
+"t": "Pozitron (β⁺) yemirilish va K-qamrov: zaryad 1 ga kamayadi (1 katak chapga)."
+},
+{
+"s": "List Bullet",
+"t": "γ-nurlanishda element o‘zgarmaydi."
+},
+{
+"s": "Heading 3",
+"t": "Yadro reaksiyalari"
+},
+{
+"s": "List Bullet",
+"t": "Tenglamaning ikki tomonida massa sonlari yig‘indisi ham, zaryadlar yig‘indisi ham teng bo‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Zarrachalar: proton ¹₁p (¹₁H), neytron ¹₀n, deytron ²₁H, α – ⁴₂He, elektron ⁰₋₁e, pozitron ⁰₊₁e."
+},
+{
+"s": "List Bullet",
+"t": "Birinchi sun’iy yadro reaksiyasi (Rezerford, 1919): ¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁H."
+},
+{
+"s": "List Bullet",
+"t": "Neytronning kashf etilishi (Chedvik, 1932): ⁹₄Be + ⁴₂He → ¹²₆C + ¹₀n."
+},
+{
+"s": "List Bullet",
+"t": "Og‘ir yadrolarning bo‘linishi (atom elektr stansiyalarida): ²³⁵U + ¹n → ¹⁴¹Ba + ⁹²Kr + 3¹n. Yengil yadrolarning qo‘shilishi (Quyoshda): ²H + ³H → ⁴He + ¹n – termoyadro sintezi."
+},
+{
+"s": "Heading 3",
+"t": "Yarim yemirilish davri"
+},
+{
+"s": "List Bullet",
+"t": "Yarim yemirilish davri (T½) – radioaktiv modda massasining (yadrolar sonining) yarmi yemirilishi uchun ketadigan vaqt. U har bir izotop uchun o‘zgarmas: ¹³¹I uchun 8 kun, ¹⁴C uchun 5730 yil, ²³⁸U uchun 4,5 mlrd yil."
+},
+{
+"s": "List Bullet",
+"t": "Muhim: T½ o‘tgach modda tugab qolmaydi, faqat yarmi qoladi. Keyingi T½ da qolganining yana yarmi yemiriladi va hokazo."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "8-grafik. Radioaktiv moddaning vaqt o‘tishi bilan kamayishi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Har bir yarim yemirilish davri o‘tganda modda yarmiga kamayadi: 100 g → 50 g → 25 g → 12,5 g. Bu xuddi har kuni qo‘ldagi pulning yarmini sarflashga o‘xshaydi – pul kamayib boradi, lekin hech qachon to‘liq nolga tushmaydi."
+},
+{
+"s": "Heading 3",
+"t": "Qolgan massa formulasi qanday kelib chiqadi?"
+},
+{
+"s": "List Bullet",
+"t": "Boshlang‘ich massa – m₀. Har bir T½ da massa 2 ga bo‘linadi. Qadamma-qadam yozamiz:"
+},
+{
+"s": "Normal",
+"t": "Misol. 1 ta davrdan keyin: m = \n2 ta davrdan keyin: m = () : 2 =  = \n3 ta davrdan keyin: m = () : 2 =  = \nn ta davrdan keyin: m ="
+},
+{
+"s": "List Bullet",
+"t": "Bu yerda n – o‘tgan vaqt ichiga nechta yarim yemirilish davri sig‘ishi: n = . Masalan, T½ = 5 kun bo‘lsa, 15 kunga  = 3 ta davr sig‘adi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"O‘tgan vaqt",
+"1T",
+"2T",
+"3T",
+"4T",
+"5T"
+],
+[
+"Qolgan qism",
+"(50%)",
+"(25%)",
+"(12,5%)",
+"(6,25%)",
+"(3,125%)"
+],
+[
+"Yemirilgan qism",
+"(50%)",
+"(75%)",
+"(87,5%)",
+"(93,75%)",
+"(96,9%)"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Yemirilgan massa = m₀ − m. Qolgan foiz = ."
+},
+{
+"s": "List Bullet",
+"t": "Formuladan qolgan kattaliklarni topish:"
+},
+{
+"s": "List Bullet",
+"t": "m₀ ni topish: m₀ = m ·  (qolgan massani 2 ga n marta ko‘paytiramiz)."
+},
+{
+"s": "List Bullet",
+"t": "n ni topish:  =  →  soni 2 ning nechanchi darajasi ekanini topamiz (2, 4, 8, 16, 32, 64 …)."
+},
+{
+"s": "List Bullet",
+"t": "T½ ni topish: T½ = ; vaqtni topish: t = n · T½."
+},
+{
+"s": "Normal",
+"t": "Misol. 80 g izotopning T½ = 5 kun. 15 kundan keyin qancha qoladi?\nn =  = 3\nm =  =  = 10 g qoladi; yemiriladi: 80 − 10 = 70 g."
+},
+{
+"s": "Normal",
+"t": "Misol. 64 g izotopdan 20 kunda 4 g qoldi. T½ ni toping.\n =  = 16 = 2⁴ → n = 4\nT½ =  = 5 kun."
+},
+{
+"s": "Normal",
+"t": "Misol. T½ = 8 kun bo‘lgan ¹³¹I dan 24 kundan keyin 5 g qoldi. Boshida qancha edi?\nn =  = 3\nm₀ = 5 · 2³ = 5 · 8 = 40 g."
+},
+{
+"s": "Heading 3",
+"t": "α va β⁻ yemirilishlar sonini topish formulalari qanday kelib chiqadi?"
+},
+{
+"s": "List Bullet",
+"t": "Masala: bir izotop bir necha marta α va β⁻ yemirilib, boshqa izotopga aylandi. Nechta α va nechta β⁻ yemirilish bo‘ldi?"
+},
+{
+"s": "List Bullet",
+"t": "1-qadam – massa soni (A) bo‘yicha. α-yemirilish massa sonini 4 ga kamaytiradi, β⁻-yemirilish esa massa sonini o‘zgartirmaydi. Demak, massa sonining butun kamayishi faqat α lar hisobiga:"
+},
+{
+"s": "Normal",
+"t": "Misol. A₁ − A₂ = 4·α  →  α soni ="
+},
+{
+"s": "List Bullet",
+"t": "2-qadam – zaryad (Z) bo‘yicha. Har bir α zaryadni 2 ga kamaytiradi, har bir β⁻ esa 1 ga oshiradi. Shuning uchun:"
+},
+{
+"s": "Normal",
+"t": "Misol. Z₂ = Z₁ − 2·α + β⁻  →  β⁻ soni = Z₂ − Z₁ + 2·α"
+},
+{
+"s": "List Bullet",
+"t": "3-qadam – tekshirish. Topilgan α va β⁻ ni qo‘yib, A va Z boshlang‘ich izotopdan oxirgisiga kelishini tekshiramiz."
+},
+{
+"s": "Normal",
+"t": "Misol. ²³⁸₉₂U → ²⁰⁶₈₂Pb. Nechta α va β⁻ yemirilish bo‘lgan?\nα =  =  = 8\n8 ta α zaryadni 8·2 = 16 ga kamaytiradi: 92 − 16 = 76. Lekin qo‘rg‘oshinda Z = 82, demak zaryad yana 82 − 76 = 6 ga oshgan – bu β⁻ lar hisobiga.\nFormula bo‘yicha: β⁻ = 82 − 92 + 2·8 = 6\nTekshirish: A = 238 − 8·4 = 206 ✓; Z = 92 − 16 + 6 = 82 ✓."
+},
+{
+"s": "Normal",
+"t": "Misol. ²³²₉₀Th → ²⁰⁸₈₂Pb.\nα =  = 6\nβ⁻ = 82 − 90 + 2·6 = 4."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: α – massa soni 4 ga, zaryad 2 ga kamayadi; β⁻ – massa soni o‘zgarmaydi, zaryad 1 ga ortadi. Avval doim α ni (massa sonidan), keyin β⁻ ni (zaryaddan) topamiz."
+},
+{
+"s": "Heading 2",
+"t": "16-bob. Davriy qonun va davriy sistema"
+},
+{
+"s": "Normal",
+"t": "D. I. Mendeleyev 1869-yilda o‘sha vaqtda ma’lum bo‘lgan 63 ta elementni atom massalari bo‘yicha joylashtirib, ularning xossalari davriy takrorlanishini payqadi. U hali topilmagan elementlar (ekabor – skandiy, ekaalyuminiy – galliy, ekasilitsiy – germaniy) uchun bo‘sh joy qoldirib, xossalarini oldindan aytib bergan."
+},
+{
+"s": "Heading 3",
+"t": "Davriy qonun"
+},
+{
+"s": "List Bullet",
+"t": "Mendeleyev ta’rifi: elementlarning xossalari ularning atom massalariga davriy bog‘liq."
+},
+{
+"s": "List Bullet",
+"t": "Hozirgi ta’rif: elementlar va ular hosil qilgan birikmalarning xossalari atom yadrosi zaryadiga davriy bog‘liq."
+},
+{
+"s": "List Bullet",
+"t": "Davriylikning sababi – tashqi elektron qavat tuzilishining davriy takrorlanishi."
+},
+{
+"s": "Heading 3",
+"t": "Davriy sistemaning tuzilishi"
+},
+{
+"s": "List Bullet",
+"t": "Davr – ishqoriy metall (1-davrda vodorod) bilan boshlanib, inert gaz bilan tugaydigan gorizontal qator. 7 ta davr: 1, 2, 3 – kichik (2, 8, 8 ta element), 4, 5, 6, 7 – katta (18, 18, 32, 32 ta)."
+},
+{
+"s": "List Bullet",
+"t": "Guruh – vertikal ustun. Har bir guruh bosh (A) va yonaki (B) guruhchaga bo‘linadi. Bosh guruhchada s- va p-elementlar, yonakisida d-elementlar."
+},
+{
+"s": "List Bullet",
+"t": "Davr raqami = energetik pog‘onalar soni. Bosh guruh raqami = tashqi qavatdagi elektronlar soni = eng yuqori valentlik (O, F va inert gazlardan tashqari)."
+},
+{
+"s": "Heading 3",
+"t": "Yuqori oksidlar va vodorodli birikmalar"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Guruh",
+"I",
+"II",
+"III",
+"IV",
+"V",
+"VI",
+"VII"
+],
+[
+"Yuqori oksid",
+"R₂O",
+"RO",
+"R₂O₃",
+"RO₂",
+"R₂O₅",
+"RO₃",
+"R₂O₇"
+],
+[
+"Gidroksid/kislota",
+"ROH",
+"R(OH)₂",
+"R(OH)₃",
+"H₂RO₃",
+"HRO₃, H₃RO₄",
+"H₂RO₄",
+"HRO₄"
+],
+[
+"Uchuvchan vodorodli birikma",
+"—",
+"—",
+"—",
+"RH₄",
+"RH₃",
+"H₂R",
+"HR"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Metallmaslarning vodorod bo‘yicha valentligi = 8 − guruh raqami."
+},
+{
+"s": "Heading 3",
+"t": "Xossalarning davriy o‘zgarishi"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Xossa",
+"Davrda chapdan o‘ngga (→)",
+"Bosh guruhda yuqoridan pastga (↓)"
+],
+[
+"Yadro zaryadi",
+"↑ ortadi",
+"↑ ortadi"
+],
+[
+"Atom radiusi",
+"↓ kamayadi",
+"↑ ortadi"
+],
+[
+"Ion radiusi",
+"↓ kamayadi (Na⁺ > Mg²⁺ > Al³⁺)",
+"↑ ortadi (F⁻ < Cl⁻ < Br⁻ < I⁻)"
+],
+[
+"Ionlanish energiyasi",
+"↑ ortadi",
+"↓ kamayadi"
+],
+[
+"Elektronga moyillik",
+"↑ ortadi",
+"↓ kamayadi"
+],
+[
+"Elektromanfiylik",
+"↑ ortadi",
+"↓ kamayadi"
+],
+[
+"Metallik (qaytaruvchilik)",
+"↓ kamayadi",
+"↑ ortadi"
+],
+[
+"Metallmaslik (oksidlovchilik)",
+"↑ ortadi",
+"↓ kamayadi"
+],
+[
+"Oksid va gidroksidlar",
+"asosli → amfoter → kislotali",
+"↑ asosli xossa kuchayadi"
+],
+[
+"Vodorodli birikmalar kislotaligi",
+"↑ ortadi (H₂O < HF)",
+"↑ ortadi (HF < HCl < HBr < HI)"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Jadvalda: ↑ – ortadi (kuchayadi), ↓ – kamayadi (susayadi)."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "9-rasm. Davriy sistemada xossalar o‘zgarishining yo‘nalishi"
+},
+{
+"s": "List Bullet",
+"t": "Xossalarning ta’riflari:"
+},
+{
+"s": "List Bullet",
+"t": "Yadro zaryadi (Z) – yadrodagi protonlar soni; elementning tartib raqamiga teng."
+},
+{
+"s": "List Bullet",
+"t": "Atom radiusi – yadro markazidan tashqi elektron qavatgacha bo‘lgan masofa (atomning “o‘lchami”)."
+},
+{
+"s": "List Bullet",
+"t": "Ion radiusi – ionning o‘lchami. Atom elektron berib kation hosil qilsa, radius kichrayadi (Na > Na⁺); elektron olib anion hosil qilsa, radius kattalashadi (Cl < Cl⁻). Elektronlar soni bir xil ionlarda (izoelektron ionlar) yadro zaryadi qancha katta bo‘lsa, radius shuncha kichik: O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺."
+},
+{
+"s": "List Bullet",
+"t": "Ionlanish energiyasi – atomdan bitta elektronni uzib olish uchun kerak bo‘lgan energiya. Qancha kichik bo‘lsa, atom elektronni shuncha oson beradi (metall xossasi kuchli)."
+},
+{
+"s": "List Bullet",
+"t": "Elektronga moyillik – atom elektron biriktirganda ajraladigan energiya. Qancha katta bo‘lsa, atom elektronni shuncha oson oladi (metallmas xossasi kuchli)."
+},
+{
+"s": "List Bullet",
+"t": "Elektromanfiylik – atomning kimyoviy bog‘dagi umumiy elektronlarni o‘ziga tortish qobiliyati."
+},
+{
+"s": "List Bullet",
+"t": "Poling shkalasi bo‘yicha: F (4,0) > O (3,5) > N, Cl (3,0) > Br > I, S, C > H (2,1) > … > Cs (0,7)."
+},
+{
+"s": "List Bullet",
+"t": "Metallik (qaytaruvchilik) – atomning reaksiyada elektron berish qobiliyati."
+},
+{
+"s": "List Bullet",
+"t": "Metallmaslik (oksidlovchilik) – atomning reaksiyada elektron olish qobiliyati."
+},
+{
+"s": "List Bullet",
+"t": "Oksid va gidroksidlarning xossasi – ular asos kabi (kislota bilan reaksiyaga kirishadi), kislota kabi (ishqor bilan) yoki ikkalasi kabi (amfoter) bo‘lishi. Davrda: Na₂O (asosli) → Al₂O₃ (amfoter) → SO₃, Cl₂O₇ (kislotali)."
+},
+{
+"s": "List Bullet",
+"t": "Vodorodli birikmalar kislotaligi – suvdagi eritmasining H⁺ ionini qanchalik oson ajratishi. Davrda: CH₄ < NH₃ < H₂O < HF; guruhda: HF < HCl < HBr < HI."
+},
+{
+"s": "List Bullet",
+"t": "Eng kuchli metall – fransiy (Fr), amalda seziy (Cs)."
+},
+{
+"s": "List Bullet",
+"t": "Eng kuchli metallmas – ftor (F)."
+},
+{
+"s": "List Bullet",
+"t": "Diagonal o‘xshashlik – jadvalda qiya (diagonal) joylashgan elementlar xossalari o‘xshash:"
+},
+{
+"s": "List Bullet",
+"t": "Li – Mg"
+},
+{
+"s": "List Bullet",
+"t": "Be – Al"
+},
+{
+"s": "List Bullet",
+"t": "B – Si"
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "10-grafik. Atom radiusining davr va guruh bo‘yicha o‘zgarishi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Davr bo‘ylab chapdan o‘ngga yadro zaryadi ortadi va u elektronlarni o‘ziga kuchliroq tortadi – atom “siqiladi”, radius kichrayadi. Guruhda pastga yangi elektron qavatlari qo‘shiladi – atom “piyozning qatlamlari” kabi kattalashadi."
+},
+{
+"s": "Heading 3",
+"t": "Tabiiy oilalar"
+},
+{
+"s": "List Bullet",
+"t": "IA – ishqoriy metallar; IIA – ishqoriy-yer metallar (Ca, Sr, Ba, Ra); VIA – xalkogenlar; VIIA – galogenlar; VIIIA – inert (nodir) gazlar."
+},
+{
+"s": "Normal",
+"t": "Misol. Elementning yuqori oksidi RO₃, unda kislorod 60%. M =  = 80 → Ar(R) = 80 − 48 = 32 → oltingugurt."
+},
+{
+"s": "Normal",
+"t": "Misol. Uchuvchan vodorodli birikmasi RH₃ bo‘lgan elementda vodorod 17,65%. M =  = 17 → Ar = 14 → azot."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Davrda o‘ngga – metallmaslik ortadi; guruhda pastga – metallik ortadi."
+},
+{
+"s": "Heading 2",
+"t": "17-bob. Kimyoviy bog‘lanish"
+},
+{
+"s": "Normal",
+"t": "Atomlar yakka holda emas, birlashib yashashni “yaxshi ko‘radi”. Ular tashqi pog‘onasini inert gazlardagidek barqaror holatga (odatda 8 ta, vodorodda 2 ta elektronga) yetkazish uchun elektronlarni bo‘lishadi yoki bir-biriga beradi. Shu birikish kimyoviy bog‘ deyiladi."
+},
+{
+"s": "Heading 3",
+"t": "Bog‘ turlari"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Bog‘ turi",
+"Qanday atomlar orasida",
+"Mexanizmi",
+"Misol"
+],
+[
+"Kovalent qutbsiz",
+"bir xil metallmaslar",
+"umumiy elektron jufti o‘rtada",
+"H₂, O₂, N₂, Cl₂, olmos"
+],
+[
+"Kovalent qutbli",
+"har xil metallmaslar",
+"juft elektromanfiyroq atomga siljigan",
+"HCl, H₂O, NH₃, CO₂"
+],
+[
+"Ion",
+"tipik metall va tipik metallmas",
+"elektron to‘liq o‘tadi, ionlar tortiladi",
+"NaCl, KF, CaO, CsF"
+],
+[
+"Metall",
+"metall atomlari",
+"ionlar va erkin “elektron gazi”",
+"Fe, Cu, Na"
+],
+[
+"Vodorod",
+"H va F, O, N atomlari orasida",
+"elektrostatik tortishuv",
+"H₂O, HF, NH₃, spirtlar"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Elektromanfiyliklar farqi (ΔEM): 0 – qutbsiz; 0 dan 1,7 gacha – qutbli kovalent; 1,7 dan katta – ion bog‘."
+},
+{
+"s": "List Bullet",
+"t": "Donor-akseptor bog‘ – kovalent bog‘ning bir turi: bir atom tayyor elektron juftini (donor), ikkinchisi bo‘sh orbitalini (akseptor) beradi:\nNH₃ + H⁺ → NH₄⁺\nH₂O + H⁺ → H₃O⁺\nCO molekulasida ham bor."
+},
+{
+"s": "List Bullet",
+"t": "Vodorod bog‘ suvning yuqori qaynash haroratini, muzning suvdan yengilligini, HF ning kuchsiz kislotaligini tushuntiradi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "11-rasm. Ion bog‘ (elektron beriladi) va kovalent bog‘ (elektron jufti umumlashadi)"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Ion bog‘da bir atom elektronini “sovg‘a qiladi” (Na → Cl), natijada musbat va manfiy ionlar magnitdek tortishadi. Kovalent bog‘da esa atomlar elektronlarini “birgalikda ishlatadi” – xuddi ikki do‘st bitta to‘pni birga o‘ynagandek. Metall bog‘da elektronlar butun metall bo‘ylab “umumiy” bo‘ladi."
+},
+{
+"s": "Heading 3",
+"t": "Kovalent bog‘ning xossalari"
+},
+{
+"s": "List Bullet",
+"t": "To‘yinuvchanlik – atom ma’lum sondagi bog‘ hosil qiladi. Yo‘naluvchanlik – bog‘lar fazoda ma’lum burchak ostida joylashadi. Qutblanuvchanlik."
+},
+{
+"s": "List Bullet",
+"t": "Bog‘ uzunligi – yadrolar orasidagi masofa. Bog‘ energiyasi – bog‘ni uzish uchun kerakli energiya. Karralik ortgan sari bog‘ qisqaradi va mustahkamlanadi: C–C > C=C > C≡C (uzunlik bo‘yicha)."
+},
+{
+"s": "Heading 3",
+"t": "σ- va π-bog‘lar"
+},
+{
+"s": "List Bullet",
+"t": "σ (sigma) bog‘ – orbitallar yadrolarni tutashtiruvchi chiziq bo‘ylab qoplanadi; har qanday bog‘ning birinchisi σ."
+},
+{
+"s": "List Bullet",
+"t": "π (pi) bog‘ – p-orbitallar yon tomondan qoplanadi; σ dan kuchsizroq."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Bog‘",
+"Tarkibi",
+"Misol"
+],
+[
+"yakka",
+"1σ",
+"H–H, C–C, Cl–Cl"
+],
+[
+"qo‘sh",
+"1σ + 1π",
+"O=O, C=C"
+],
+[
+"uch",
+"1σ + 2π",
+"N≡N, C≡C"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Misol. CO₂ (O=C=O): 2σ, 2π. C₂H₄: 4 ta C–H va 1 ta C=C → 5σ, 1π. H₂SO₄: 6σ, 2π. C₂H₂: 3σ, 2π."
+},
+{
+"s": "Heading 3",
+"t": "Molekulaning qutbliligi"
+},
+{
+"s": "List Bullet",
+"t": "Avval ikki tushunchani farqlaymiz:"
+},
+{
+"s": "List Bullet",
+"t": "Qutbli bog‘ – bitta bog‘ ichida umumiy elektron jufti elektromanfiyroq atom tomonga siljigan bo‘ladi (masalan, H–Cl da Cl tomonga). Shu atomda qisman manfiy (δ−), ikkinchisida qisman musbat (δ+) zaryad paydo bo‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Qutbli molekula – butun molekulaning bir uchi manfiyroq, ikkinchi uchi musbatroq bo‘lishi. Bu faqat bog‘larga emas, molekula shakliga ham bog‘liq."
+},
+{
+"s": "List Bullet",
+"t": "Qanday aniqlaymiz – 3 qadam:"
+},
+{
+"s": "List Bullet",
+"t": "1-qadam. Har bir bog‘ qutblimi? Atomlar bir xil bo‘lsa (H₂, O₂, Cl₂) – bog‘ qutbsiz, demak molekula ham qutbsiz."
+},
+{
+"s": "List Bullet",
+"t": "2-qadam. Har bir qutbli bog‘ni elektronni elektromanfiyroq atom tomonga “tortuvchi” strelka deb tasavvur qilamiz."
+},
+{
+"s": "List Bullet",
+"t": "3-qadam. Molekula shakliga qarab strelkalarni qo‘shamiz: bir-birini yo‘qotsa – molekula qutbsiz; natija qolsa – molekula qutbli."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Molekula qutbliligi: bog‘lardagi “tortishlar” bir-birini yo‘qotadimi yoki qo‘shiladimi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Arqon tortish o‘yinini eslang. Ikki tomondan teng kuchli bolalar qarama-qarshi tortsa, arqon joyidan qimirlamaydi – CO₂ da shunday: ikkala O teng kuch bilan ikki tomonga tortadi, natija nol, molekula qutbsiz. H₂O da esa ikkala H “bir tomonda”, O esa ularning elektronlarini o‘ziga tortadi – kuchlar qo‘shiladi, molekula qutbli."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Molekula",
+"Shakli",
+"Bog‘lar",
+"Tortishlar",
+"Molekula"
+],
+[
+"H₂, O₂, Cl₂, N₂",
+"chiziqli",
+"qutbsiz",
+"yo‘q",
+"qutbsiz"
+],
+[
+"CO₂",
+"chiziqli",
+"qutbli",
+"yo‘qotadi",
+"qutbsiz"
+],
+[
+"BF₃, SO₃",
+"yassi uchburchak",
+"qutbli",
+"yo‘qotadi",
+"qutbsiz"
+],
+[
+"CH₄, CCl₄",
+"tetraedr",
+"qutbli",
+"yo‘qotadi",
+"qutbsiz"
+],
+[
+"HCl, HF",
+"chiziqli (2 atom)",
+"qutbli",
+"bitta – yo‘qotolmaydi",
+"qutbli"
+],
+[
+"H₂O, SO₂",
+"burchakli",
+"qutbli",
+"qo‘shiladi",
+"qutbli"
+],
+[
+"NH₃",
+"piramida",
+"qutbli",
+"qo‘shiladi",
+"qutbli"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Nima uchun bu muhim? “O‘xshash o‘xshashda eriydi”: qutbli moddalar (shakar, spirt, HCl, NH₃) suvda yaxshi eriydi, qutbsiz moddalar (yog‘, benzin, yod) suvda erimaydi, lekin benzinda eriydi. Shuning uchun yog‘li dog‘ suv bilan emas, benzin yoki sovun bilan ketadi."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Kovalent – elektronlarni bo‘lishish, ion – berish va olish, metall – umumiy elektron “dengizi”."
+},
+{
+"s": "Heading 2",
+"t": "18-bob. Gibridlanish va kristall panjaralar"
+},
+{
+"s": "Normal",
+"t": "Uglerod atomida 2s va 2p elektronlari har xil, lekin metanda to‘rtala C–H bog‘i mutlaqo bir xil. Buni gibridlanish tushuntiradi: har xil orbitallar “aralashib”, bir xil shakl va energiyali yangi orbitallar hosil qiladi."
+},
+{
+"s": "Heading 3",
+"t": "Gibridlanish turlari"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Turi",
+"Qatnashgan orbitallar",
+"Burchak",
+"Shakl",
+"Misollar"
+],
+[
+"sp",
+"1s + 1p",
+"180°",
+"chiziqli",
+"BeCl₂, CO₂, C₂H₂"
+],
+[
+"sp²",
+"1s + 2p",
+"120°",
+"yassi uchburchak",
+"BF₃, BCl₃, SO₃, C₂H₄, benzol"
+],
+[
+"sp³",
+"1s + 3p",
+"109°28′",
+"tetraedr",
+"CH₄, CCl₄, SiH₄, NH₄⁺, olmos"
+],
+[
+"sp³d",
+"1s + 3p + 1d",
+"90°, 120°",
+"trigonal bipiramida",
+"PCl₅"
+],
+[
+"sp³d²",
+"1s + 3p + 2d",
+"90°",
+"oktaedr",
+"SF₆"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Nechta orbital aralashsa, shuncha gibrid orbital hosil bo‘ladi. Gibrid orbitallar faqat σ-bog‘ hosil qiladi."
+},
+{
+"s": "List Bullet",
+"t": "Taqsimlanmagan elektron jufti ko‘proq joy egallaydi va burchakni kichraytiradi: CH₄ – 109°28′ (tetraedr); NH₃ – 107° (trigonal piramida, 1 juft); H₂O – 104,5° (burchakli, 2 juft). Uchalasida ham markaziy atom sp³."
+},
+{
+"s": "List Bullet",
+"t": "Organik moddalarda: faqat yakka bog‘li uglerod – sp³; qo‘sh bog‘li – sp²; uch bog‘li yoki ikki qo‘sh bog‘ orasidagi (allen) – sp."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "12-rasm. Molekulalarning fazoviy shakli va gibridlanish turi"
+},
+{
+"s": "Heading 3",
+"t": "Kristall panjaralar"
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Kristall panjaralarning to‘rt turi"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Panjara turi",
+"Tugunlarida",
+"Bog‘",
+"Xossalari",
+"Misollar"
+],
+[
+"Atom",
+"atomlar",
+"kovalent",
+"juda qattiq, qiyin suyuqlanadi, erimaydi",
+"olmos, grafit, Si, SiO₂, SiC, B"
+],
+[
+"Molekulyar",
+"molekulalar",
+"molekulalararo kuchsiz",
+"yumshoq, oson suyuqlanadi, uchuvchan",
+"muz, I₂, CO₂ (quruq muz), S₈, P₄, shakar"
+],
+[
+"Ion",
+"kation va anionlar",
+"ion",
+"qattiq, mo‘rt, qiyin suyuqlanadi, suyuqlanmasi va eritmasi tok o‘tkazadi",
+"NaCl, KOH, CaO, tuzlar"
+],
+[
+"Metall",
+"metall ionlari va erkin elektronlar",
+"metall",
+"plastik, jilo, tok va issiqlik o‘tkazadi",
+"Fe, Cu, Al, Na"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Kristall panjarani “g‘isht devor”ga o‘xshatish mumkin: g‘ishtlar (zarrachalar) qat’iy tartibda teriladi. Farq – g‘ishtlar nimadan iborat va ularni nima ushlab turadi: atom panjarada – atomlar va kuchli kovalent bog‘ (olmos shuning uchun eng qattiq); molekulyar panjarada – molekulalar va kuchsiz tortishish (muz, yod oson eriydi, bug‘lanadi); ion panjarada – + va − ionlar (osh tuzi qattiq, lekin bolg‘a bilan ursangiz sinadi); metall panjarada – musbat ionlar va ular orasida erkin yuruvchi elektronlar (shuning uchun metall tok o‘tkazadi va bukiladi)."
+},
+{
+"s": "Heading 3",
+"t": "Kristall va amorf moddalar"
+},
+{
+"s": "List Bullet",
+"t": "Kristall moddalar – zarrachalari (atom, ion, molekula) fazoda qat’iy tartibda joylashgan, naqsh ko‘p marta takrorlanadi. Aniq suyuqlanish haroratiga ega, kristallari ma’lum shaklda (osh tuzi – kub, muz – olti burchakli qor parchasi)."
+},
+{
+"s": "List Bullet",
+"t": "Amorf moddalar (shisha, smola, plastmassa, sham, kahrabo) – zarrachalari tartibsiz joylashgan. Aniq suyuqlanish haroratiga ega emas, qizdirilganda asta-sekin yumshaydi; singanda notekis bo‘laklar hosil bo‘ladi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Kristall va amorf moddalarning tuzilishi va qizdirilgandagi farqi"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Belgi",
+"Kristall modda",
+"Amorf modda"
+],
+[
+"Zarrachalar joylashuvi",
+"qat’iy tartibda, naqsh takrorlanadi",
+"tartibsiz"
+],
+[
+"Suyuqlanish",
+"aniq haroratda (muz – 0 °C, NaCl – 801 °C)",
+"aniq harorat yo‘q, asta-sekin yumshaydi"
+],
+[
+"Qizdirish grafigi",
+"gorizontal qism bor",
+"gorizontal qism yo‘q"
+],
+[
+"Tashqi shakli",
+"muntazam kristallar (kub, prizma)",
+"ma’lum shakli yo‘q"
+],
+[
+"Sinishi",
+"tekis yuzalar bo‘yicha",
+"notekis, chig‘anoqsimon"
+],
+[
+"Misollar",
+"osh tuzi, shakar, kvars, olmos, muz, metallar",
+"shisha, smola, plastmassa, sham, kahrabo"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Bir moddaning o‘zi ham kristall, ham amorf bo‘lishi mumkin: kvars (SiO₂) – kristall, kvars shisha (o‘sha SiO₂) – amorf; shakar – kristall, eritib tez sovutilgan shakar (shaffof konfet, “xo‘rozcha” konfet) – amorf. Farq faqat zarrachalar tartibida."
+},
+{
+"s": "Normal",
+"t": "Misol. Nima uchun osh tuzi 801 °C da, muz esa 0 °C da suyuqlanadi? NaCl da ionlar kuchli ion bog‘ bilan, muzda esa molekulalar kuchsiz vodorod bog‘ bilan ushlab turiladi."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: sp – chiziq (180°), sp² – uchburchak (120°), sp³ – tetraedr (109°28′)."
+},
+{
+"s": "Heading 2",
+"t": "19-bob. Oksidlanish darajasi. Oksidlanish-qaytarilish reaksiyalari"
+},
+{
+"s": "Normal",
+"t": "Ko‘p reaksiyalarda elektronlar bir atomdan boshqasiga o‘tadi: temir zanglaganda, ko‘mir yonganda, akkumulyator ishlaganda, hatto biz nafas olganimizda ham. Kim elektron beradi, kim oladi – buni oksidlanish darajasi orqali kuzatamiz."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Oksidlanish-qaytarilishni “elektron savdosi” deb tushuning: kimdir elektron beradi (oksidlanadi), kimdir oladi (qaytariladi). Berish va olish doim bir vaqtda bo‘ladi. Eslab qolish uchun: “Bergan – oksidlandi, olgan – qaytarildi”. Temirning zanglashi, ko‘mirning yonishi, ovqatning hazm bo‘lishi – hammasi shunday reaksiyalar."
+},
+{
+"s": "Heading 3",
+"t": "Oksidlanish darajasi"
+},
+{
+"s": "List Bullet",
+"t": "Oksidlanish darajasi (o.d.) – atomning olgan yoki bergan elektronlari sonini ko‘rsatuvchi shartli elektr zaryad. Elektron bergan atomning o.d. musbat (+), olgan atomniki manfiy (−) bo‘ladi:\nNa⁰ − 1e → Na⁺¹\nCl⁰ + 1e → Cl⁻¹."
+},
+{
+"s": "List Bullet",
+"t": "Oksidlanish darajasini aniqlash qoidalari:"
+},
+{
+"s": "List Bullet",
+"t": "1) Oddiy moddalarda o.d. = 0 (Fe, O₂, Cl₂)."
+},
+{
+"s": "List Bullet",
+"t": "2) Molekulada barcha atomlar o.d. yig‘indisi 0 ga, ionda esa ion zaryadiga teng."
+},
+{
+"s": "List Bullet",
+"t": "3) Ftor doim −1."
+},
+{
+"s": "List Bullet",
+"t": "4) Ishqoriy metallar +1; Be, Mg, Ca, Ba, Zn +2; Al +3."
+},
+{
+"s": "List Bullet",
+"t": "5) Vodorod odatda +1 (metall gidridlarida – NaH, CaH₂ da −1)."
+},
+{
+"s": "List Bullet",
+"t": "6) Kislorod odatda −2 (peroksidlarda – H₂O₂, Na₂O₂ da −1, OF₂ da +2)."
+},
+{
+"s": "List Bullet",
+"t": "Eng yuqori o.d. odatda guruh raqamiga teng; eng quyi o.d. metallmaslar uchun = guruh raqami − 8."
+},
+{
+"s": "Normal",
+"t": "Misol. H₂SO₄: 2·(+1) + x + 4·(−2) = 0 → S = +6."
+},
+{
+"s": "Normal",
+"t": "Misol. KMnO₄: +1 + x − 8 = 0 → Mn = +7."
+},
+{
+"s": "Normal",
+"t": "Misol. K₂Cr₂O₇: 2 + 2x − 14 = 0 → Cr = +6."
+},
+{
+"s": "Normal",
+"t": "Misol. NH₄⁺: x + 4 = +1 → N = −3."
+},
+{
+"s": "Heading 3",
+"t": "Oksidlanish va qaytarilish"
+},
+{
+"s": "List Bullet",
+"t": "Oksidlanish – elektron berish, o.d. ortadi: Fe⁰ − 2e → Fe⁺²."
+},
+{
+"s": "List Bullet",
+"t": "Qaytarilish – elektron olish, o.d. kamayadi: Cl₂⁰ + 2e → 2Cl⁻."
+},
+{
+"s": "List Bullet",
+"t": "Elektron beruvchi zarracha – qaytaruvchi (o‘zi oksidlanadi); elektron oluvchi – oksidlovchi (o‘zi qaytariladi)."
+},
+{
+"s": "List Bullet",
+"t": "Muhim oksidlovchilar: F₂, O₂, O₃, Cl₂, KMnO₄, K₂Cr₂O₇, HNO₃, H₂SO₄ (kons.), H₂O₂, KClO₃, MnO₂."
+},
+{
+"s": "List Bullet",
+"t": "Muhim qaytaruvchilar: faol metallar, H₂, C, CO, H₂S, NH₃, HI, SO₂, Fe²⁺ tuzlari."
+},
+{
+"s": "List Bullet",
+"t": "Eng yuqori o.d. dagi atom faqat oksidlovchi (S⁺⁶, N⁺⁵, Mn⁺⁷); eng quyisidagi faqat qaytaruvchi (S⁻², N⁻³, I⁻); oraliq o.d. dagi esa ikkalasi ham bo‘la oladi (S⁺⁴ – SO₂, N⁺³ – HNO₂, O⁻¹ – H₂O₂)."
+},
+{
+"s": "Heading 3",
+"t": "OQR turlari"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Turi",
+"Ta’rifi",
+"Misol",
+"Ko‘paytuvchi qayerga"
+],
+[
+"Molekulalararo",
+"oksidlovchi va qaytaruvchi har xil moddalarda",
+"2Mg + O₂ = 2MgO",
+"chapdagi 2 moddaga alohida"
+],
+[
+"Ichki molekulyar",
+"ikkalasi bitta moddada, har xil elementlar",
+"2KClO₃ = 2KCl + 3O₂",
+"o‘ng tomondan boshlanadi"
+],
+[
+"Disproporsiyalanish",
+"bitta elementning o‘zi ham oksidlanadi, ham qaytariladi",
+"Cl₂ + 2NaOH = NaCl + NaClO + H₂O",
+"o‘ngdagi 2 mahsulotga"
+],
+[
+"Konproporsiyalanish (komproporsiya)",
+"bir element har xil o.d. dan bitta o.d. ga keladi",
+"2H₂S + SO₂ = 3S + 2H₂O",
+"chapdagi 2 moddaga"
+]
+]
+},
+{
+"s": "Heading 3",
+"t": "Elektron balans usuli"
+},
+{
+"s": "List Bullet",
+"t": "1-qadam. O.d. o‘zgargan atomlarni topamiz."
+},
+{
+"s": "List Bullet",
+"t": "2-qadam. Berilgan va olingan elektronlarni yozamiz."
+},
+{
+"s": "List Bullet",
+"t": "3-qadam. Berilgan elektronlar soni olinganlar soniga teng bo‘lishi uchun ko‘paytuvchilar topamiz."
+},
+{
+"s": "List Bullet",
+"t": "4-qadam. Koeffitsiyentlarni qo‘yib, qolgan atomlarni (oxirida H va O ni) tenglashtiramiz."
+},
+{
+"s": "Normal",
+"t": "Misol. Cu + HNO₃(suyul.) → Cu(NO₃)₂ + NO + H₂O\nCu⁰ − 2e → Cu⁺²   | ×3\nN⁺⁵ + 3e → N⁺²   | ×2\nNatija: 3Cu + 8HNO₃ = 3Cu(NO₃)₂ + 2NO + 4H₂O"
+},
+{
+"s": "Heading 3",
+"t": "OQR turi tenglashtirishda qanday yordam beradi?"
+},
+{
+"s": "List Bullet",
+"t": "Elektron balansdan ko‘paytuvchilarni (×2, ×3 …) topish oson."
+},
+{
+"s": "List Bullet",
+"t": "Asosiy qiyinchilik – ularni qaysi moddaning oldiga qo‘yishni bilish."
+},
+{
+"s": "List Bullet",
+"t": "Reaksiya turini aniqlasangiz, javob tayyor bo‘ladi:"
+},
+{
+"s": "List Bullet",
+"t": "1) Molekulalararo – ko‘paytuvchilar chapdagi ikki xil moddaga. Oksidlovchi ham, qaytaruvchi ham alohida modda, shuning uchun har biriga o‘z ko‘paytuvchisi qo‘yiladi."
+},
+{
+"s": "Normal",
+"t": "Misol. NH₃ + O₂ → NO + H₂O\nN⁻³ − 5e → N⁺²   | ×4\nO₂⁰ + 4e → 2O⁻²   | ×5\nNH₃ oldiga 4, O₂ oldiga 5 qo‘yamiz, keyin N va H ni tenglaymiz:\n4NH₃ + 5O₂ = 4NO + 6H₂O"
+},
+{
+"s": "List Bullet",
+"t": "2) Ichki molekulyar – ikkala element bitta moddada. Chapdagi bitta modda ham beradi, ham oladi, shuning uchun ko‘paytuvchilarni o‘ng tomondagi mahsulotlarga qo‘yib, keyin chapni tenglash qulay."
+},
+{
+"s": "Normal",
+"t": "Misol. KClO₃ → KCl + O₂\nCl⁺⁵ + 6e → Cl⁻   | ×2\n2O⁻² − 4e → O₂⁰   | ×3   (olingan va berilgan elektron: 12 = 12)\nKCl oldiga 2, O₂ oldiga 3, chapda 2KClO₃:\n2KClO₃ = 2KCl + 3O₂"
+},
+{
+"s": "List Bullet",
+"t": "3) Disproporsiyalanish – ko‘paytuvchilar o‘ngdagi ikki mahsulotga, chapdagi moddaga esa ularning yig‘indisi. Bitta element ikki yo‘lga ajraladi, shuning uchun elektron balansda u ikki marta yoziladi."
+},
+{
+"s": "Normal",
+"t": "Misol. Cl₂ + KOH (issiq) → KCl + KClO₃ + H₂O\nCl⁰ + 1e → Cl⁻   | ×5\nCl⁰ − 5e → Cl⁺⁵   | ×1\nO‘ngda: 5KCl va 1KClO₃. Chapda jami 5 + 1 = 6 ta Cl atomi, ya’ni 3Cl₂:\n3Cl₂ + 6KOH = 5KCl + KClO₃ + 3H₂O\nNega Cl₂ emas, Cl deb yozdik? Disproporsiyada bitta Cl₂ molekulasining ikki atomi har xil yo‘lga ketadi (biri Cl⁻ ga, boshqasi Cl⁺⁵ ga), shuning uchun balansni atomlar bo‘yicha yozish qulay. Cl₂ bilan yozsa ham bo‘ladi:\nCl₂⁰ + 2e → 2Cl⁻   | ×5\nCl₂⁰ − 10e → 2Cl⁺⁵   | ×1\nBunda 10KCl + 2KClO₃ va 6Cl₂ chiqadi – hammasini 2 ga qisqartirsak, yana o‘sha javob: 3Cl₂ + 6KOH = 5KCl + KClO₃ + 3H₂O."
+},
+{
+"s": "List Bullet",
+"t": "4) Konproporsiyalanish – ko‘paytuvchilar chapdagi ikki moddaga, o‘ngdagi moddaga esa ularning yig‘indisi. Ikki xil o.d. dagi atomlar bitta moddaga yig‘iladi."
+},
+{
+"s": "Normal",
+"t": "Misol. H₂S + SO₂ → S + H₂O\nS⁻² − 2e → S⁰   | ×2\nS⁺⁴ + 4e → S⁰   | ×1\nChapda 2H₂S va 1SO₂, o‘ngda 2 + 1 = 3 ta S:\n2H₂S + SO₂ = 3S + 2H₂O"
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Disproporsiyalanish (bittadan ikkiga ajraladi) va konproporsiyalanish (ikkitadan bittaga yig‘iladi) oksidlanish darajasi o‘qida"
+},
+{
+"s": "List Bullet",
+"t": "Turini aniqlamasdan tenglashtirsa nima bo‘ladi? Masalan, disproporsiyada ko‘paytuvchilarni chapdagi Cl₂ ga qo‘yib ko‘rsangiz (5Cl₂ va 1Cl₂ ?) – bitta modda uchun ikki xil son chiqib qoladi va tenglama “ishlamaydi”. Turini bilgan o‘quvchi esa sonlarni darhol o‘ng tomonga qo‘yadi."
+},
+{
+"s": "List Bullet",
+"t": "Mahsulotni oldindan aytish ham osonlashadi: oraliq o.d. dagi modda (Cl₂, H₂O₂, SO₂, NO₂) disproporsiyalanishga moyil; bir elementning yuqori va quyi o.d. dagi birikmalari (H₂S va SO₂) uchrashsa – konproporsiyalanish kutiladi."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Molekulalararo – ikki kishi o‘rtasidagi savdo; ichki molekulyar – bir oila ichida pul almashish; disproporsiyalanish – bir kishi pulining bir qismini berib, boshqa joydan oladi; konproporsiyalanish – boy va qarzdor kelishib, ikkalasi “o‘rtacha” holatga keladi."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Test savollarida ko‘pincha “qaysi reaksiya disproporsiyalanish?” deb so‘raladi: chapda bitta o.d. dagi element o‘ngda ikki xil o.d. ga ajralsa – disproporsiya; chapda ikki xil o.d. dagi element o‘ngda bitta o.d. ga birlashsa – konproporsiya."
+},
+{
+"s": "Heading 3",
+"t": "Muhitning ta’siri (KMnO₄ va K₂Cr₂O₇ misolida)"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Muhit",
+"Mahsulot",
+"Rang o‘zgarishi",
+"Qabul qilingan e⁻"
+],
+[
+"kislotali (H₂SO₄)",
+"Mn²⁺ (MnSO₄)",
+"binafsha → rangsiz",
+"5"
+],
+[
+"neytral (H₂O)",
+"MnO₂",
+"binafsha → qo‘ng‘ir cho‘kma",
+"3"
+],
+[
+"ishqoriy (KOH)",
+"MnO₄²⁻ (K₂MnO₄)",
+"binafsha → yashil",
+"1"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Bir xil oksidlovchi turli muhitda turlicha qaytariladi – mahsulot va eritma rangi muhitga bog‘liq. Rangiga qarab qaysi mahsulot hosil bo‘lganini bilib olish mumkin."
+},
+{
+"s": "Normal",
+"t": "Misol. KMnO₄ ning Na₂SO₃ bilan reaksiyalari:\nkislotali: 2KMnO₄ + 5Na₂SO₃ + 3H₂SO₄ = 2MnSO₄ + 5Na₂SO₄ + K₂SO₄ + 3H₂O\nneytral: 2KMnO₄ + 3Na₂SO₃ + H₂O = 2MnO₂↓ + 3Na₂SO₄ + 2KOH\nishqoriy: 2KMnO₄ + Na₂SO₃ + 2KOH = 2K₂MnO₄ + Na₂SO₄ + H₂O"
+},
+{
+"s": "List Bullet",
+"t": "Kaliy dixromat K₂Cr₂O₇ (Cr⁺⁶, to‘q sariq rang) ham kuchli oksidlovchi. Har qanday muhitda xrom Cr⁺⁶ → Cr⁺³ ga qaytariladi, ya’ni har bir Cr atomi 3 ta, Cr₂O₇²⁻ ioni esa 6 ta elektron oladi. Muhitga qarab faqat mahsulot shakli va rangi o‘zgaradi:"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Muhit",
+"Mahsulot",
+"Rang o‘zgarishi",
+"Qabul qilingan e⁻ (1 Cr uchun)"
+],
+[
+"kislotali (H₂SO₄)",
+"Cr³⁺ (Cr₂(SO₄)₃)",
+"to‘q sariq → yashil",
+"3"
+],
+[
+"neytral (H₂O)",
+"Cr(OH)₃↓",
+"to‘q sariq → kulrang-yashil cho‘kma",
+"3"
+],
+[
+"ishqoriy (KOH)",
+"[Cr(OH)₆]³⁻ (K₃[Cr(OH)₆])",
+"sariq (CrO₄²⁻) → yashil",
+"3"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Misol. K₂Cr₂O₇ ning reaksiyalari:\nkislotali: K₂Cr₂O₇ + 3Na₂SO₃ + 4H₂SO₄ = Cr₂(SO₄)₃ + 3Na₂SO₄ + K₂SO₄ + 4H₂O\nneytral: K₂Cr₂O₇ + 3(NH₄)₂S + H₂O = 2Cr(OH)₃↓ + 3S↓ + 6NH₃ + 2KOH\nishqoriy: 2K₂CrO₄ + 3(NH₄)₂S + 2KOH + 2H₂O = 2K₃[Cr(OH)₆] + 3S↓ + 6NH₃"
+},
+{
+"s": "List Bullet",
+"t": "Xromat ⇄ dixromat: ishqoriy muhitda dixromat sariq xromatga (CrO₄²⁻) aylanadi, kislotali muhitda esa yana to‘q sariq dixromatga qaytadi: 2CrO₄²⁻ (sariq) + 2H⁺ ⇄ Cr₂O₇²⁻ (to‘q sariq) + H₂O. Bu OQR emas – xromning o.d. +6 ligicha qoladi."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Ranglarni “svetofor”dek eslab qoling: KMnO₄ – binafsha; kislotada “o‘chadi” (rangsiz), suvda qo‘ng‘ir cho‘kma tushadi, ishqorda yashil bo‘ladi. Dixromat – to‘q sariq; qaytarilganda har doim yashilga o‘tadi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "KMnO₄ va K₂Cr₂O₇ ning turli muhitda qaytarilishi: eritma ranglari va mahsulotlar"
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: “Bergan oksidlanadi, olgan qaytariladi.” Qaytaruvchi – elektron beruvchi."
+},
+{
+"s": "Heading 2",
+"t": "20-bob. Termokimyo. Reaksiyalarning issiqlik effekti"
+},
+{
+"s": "Normal",
+"t": "Gaz plitada metan yonganda issiqlik chiqadi, ohaktoshni parchalash uchun esa uni kuchli qizdirish kerak. Reaksiyada chiqadigan yoki yutiladigan issiqlik miqdori issiqlik effekti deyiladi va kJ da o‘lchanadi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "13-grafik. Ekzotermik va endotermik reaksiyalarning energiya diagrammasi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Gaz plitasida metan yonganda issiqlik chiqadi – bu ekzotermik reaksiya (“ekzo” – tashqariga). Grafikda mahsulotlar energiyasi pastda: ortiqcha energiya issiqlik bo‘lib chiqib ketgan. Ohaktoshni parchalash uchun esa uni uzoq qizdirish kerak – bu endotermik reaksiya (“endo” – ichkariga), mahsulotlar energiyasi yuqorida."
+},
+{
+"s": "List Bullet",
+"t": "Ekzotermik reaksiya – issiqlik chiqadi: +Q, ΔH < 0. Masalan, yonish, neytrallanish, ko‘pchilik birikish reaksiyalari."
+},
+{
+"s": "List Bullet",
+"t": "Endotermik reaksiya – issiqlik yutiladi: −Q, ΔH > 0. Masalan, ko‘pchilik parchalanish reaksiyalari, N₂ + O₂ = 2NO, fotosintez."
+},
+{
+"s": "List Bullet",
+"t": "Issiqlik effekti va entalpiya o‘zgarishi qarama-qarshi ishorali: ΔH = −Q."
+},
+{
+"s": "Heading 3",
+"t": "Termokimyoviy tenglamalar"
+},
+{
+"s": "List Bullet",
+"t": "Issiqlik effekti va moddalarning agregat holati (q – qattiq, s – suyuq, g – gaz) ko‘rsatiladi: C(q) + O₂(g) = CO₂(g) + 394 kJ."
+},
+{
+"s": "List Bullet",
+"t": "Koeffitsiyentlar kasr bo‘lishi mumkin: H₂(g) + ½O₂(g) = H₂O(s) + 286 kJ."
+},
+{
+"s": "List Bullet",
+"t": "Issiqlik miqdori modda miqdoriga to‘g‘ri proporsional:  = ."
+},
+{
+"s": "Heading 3",
+"t": "Asosiy tushunchalar"
+},
+{
+"s": "List Bullet",
+"t": "Hosil bo‘lish issiqligi – 1 mol murakkab moddaning barqaror oddiy moddalardan hosil bo‘lishidagi issiqlik. Oddiy moddalarniki 0 ga teng."
+},
+{
+"s": "List Bullet",
+"t": "Yonish issiqligi – 1 mol moddaning kislorodda to‘liq yonishidagi issiqlik."
+},
+{
+"s": "List Bullet",
+"t": "Neytrallanish issiqligi – kuchli kislota va kuchli asosdan 1 mol suv hosil bo‘lishidagi issiqlik (≈ 57,3 kJ)."
+},
+{
+"s": "List Bullet",
+"t": "Erish issiqligi – 1 mol modda eriganda ajraladigan yoki yutiladigan issiqlik."
+},
+{
+"s": "Heading 3",
+"t": "Termokimyo qonunlari"
+},
+{
+"s": "List Bullet",
+"t": "Lavuazye–Laplas qonuni: moddaning parchalanish issiqligi uning hosil bo‘lish issiqligiga teng, ishorasi qarama-qarshi."
+},
+{
+"s": "List Bullet",
+"t": "Gess qonuni (1840): reaksiyaning issiqlik effekti faqat boshlang‘ich va oxirgi moddalarning holatiga bog‘liq, reaksiya qaysi yo‘l bilan (necha bosqichda) borishiga bog‘liq emas."
+},
+{
+"s": "List Bullet",
+"t": "Natija: Q(reaksiya) = ΣQ(hosil b.)(mahsulotlar) − ΣQ(hosil b.)(boshlang‘ich moddalar), koeffitsiyentlarga ko‘paytirib."
+},
+{
+"s": "List Bullet",
+"t": "Katalizator issiqlik effektini o‘zgartirmaydi."
+},
+{
+"s": "Normal",
+"t": "Misol. 6 g uglerod yonganda: n = 0,5 mol, Q = 0,5 · 394 = 197 kJ."
+},
+{
+"s": "Normal",
+"t": "Misol. 2H₂ + O₂ = 2H₂O + 572 kJ. 1144 kJ issiqlik ajralishi uchun 4 mol H₂, ya’ni 89,6 l (n.sh.) vodorod yonishi kerak."
+},
+{
+"s": "Normal",
+"t": "Misol. Q(h.b.) CaCO₃ = 1207, CaO = 635, CO₂ = 394 kJ/mol. CaCO₃ = CaO + CO₂ uchun Q = (635 + 394) − 1207 = −178 kJ (endotermik)."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Ekzo – issiqlik tashqariga chiqadi, endo – ichkariga yutiladi."
+},
+{
+"s": "Heading 2",
+"t": "21-bob. Kimyoviy reaksiya tezligi. Kataliz"
+},
+{
+"s": "Normal",
+"t": "Temir yillar davomida zanglaydi, porox esa bir lahzada yonadi. Reaksiya tezligi – vaqt birligida reaksiyaga kirishayotgan yoki hosil bo‘layotgan modda konsentratsiyasining o‘zgarishi."
+},
+{
+"s": "List Bullet",
+"t": "1-formula (konsentratsiya orqali): v = , mol/(l·s)."
+},
+{
+"s": "List Bullet",
+"t": "ΔC – konsentratsiyaning o‘zgarishi: ΔC = C₂ − C₁ (oxirgi minus boshlang‘ich), Δt = t₂ − t₁ – o‘tgan vaqt."
+},
+{
+"s": "List Bullet",
+"t": "ΔC qayerdan keladi? Molyar konsentratsiya C =  (1 litr eritma yoki gazda necha mol modda borligi). Hajm V o‘zgarmasa, faqat mol soni o‘zgaradi, shuning uchun ΔC = ."
+},
+{
+"s": "List Bullet",
+"t": "2-formula (mol soni orqali): ΔC ning o‘rniga  ni qo‘yamiz: v = , mol/(l·s)."
+},
+{
+"s": "List Bullet",
+"t": "“−” ishora boshlang‘ich modda uchun (uning miqdori kamayadi, ΔC manfiy), “+” mahsulot uchun (miqdori ortadi). Shu ishora tufayli tezlik doim musbat chiqadi."
+},
+{
+"s": "Normal",
+"t": "Misol. 2 l idishda 10 s davomida A moddaning miqdori 1 mol dan 0,4 mol gacha kamaydi.\n1-formula bilan: C₁ =  = 0,5 mol/l; C₂ =  = 0,2 mol/l; ΔC = 0,2 − 0,5 = −0,3 mol/l.\nv =  = 0,03 mol/(l·s).\n2-formula bilan: Δn = 0,4 − 1 = −0,6 mol; v =  = 0,03 mol/(l·s) – javob bir xil."
+},
+{
+"s": "List Bullet",
+"t": "Moddalar bo‘yicha tezliklar koeffitsiyentlarga proporsional: N₂ + 3H₂ = 2NH₃ da v(H₂) = 3·v(N₂), v(NH₃) = 2·v(N₂)."
+},
+{
+"s": "List Bullet",
+"t": "Gomogen reaksiya – barcha moddalar bir xil agregat holatda bo‘lib, ular orasida chegara (sirt) bo‘lmaydi. Reaksiya butun hajm bo‘ylab boradi:\n• gaz + gaz:\nH₂(g) + Cl₂(g) = 2HCl(g)\n2NO(g) + O₂(g) = 2NO₂(g)\n• eritma + eritma:\nNaOH(eritma) + HCl(eritma) = NaCl + H₂O."
+},
+{
+"s": "List Bullet",
+"t": "Geterogen reaksiya – moddalar har xil agregat holatda (yoki bir-biri bilan aralashmaydigan fazalarda) bo‘ladi va ular orasida chegara sirt bor. Reaksiya faqat shu sirtda boradi:\n• qattiq + gaz:\nC(q) + O₂(g) = CO₂(g)\n4Fe(q) + 3O₂(g) = 2Fe₂O₃(q)\n• qattiq + suyuq:\nZn(q) + 2HCl(eritma) = ZnCl₂ + H₂↑\nCaCO₃(q) + 2HCl = CaCl₂ + H₂O + CO₂↑."
+},
+{
+"s": "List Bullet",
+"t": "Geterogen reaksiyalar tezligi sirt yuzasiga ham bog‘liq: modda qancha mayda bo‘lsa, sirt shuncha katta va reaksiya tezroq boradi (kukun holidagi temir bo‘lak temirdan tez yonadi)."
+},
+{
+"s": "List Bullet",
+"t": "Geterogen reaksiyada tezlik qattiq modda sirt birligi (1 m²) ga hisoblanadi: v = , mol/(m²·s). Qattiq moddaning konsentratsiyasi o‘zgarmas deb olinadi."
+},
+{
+"s": "Heading 3",
+"t": "Tezlikka ta’sir qiluvchi omillar"
+},
+{
+"s": "List Bullet",
+"t": "Moddalar tabiati: kaliy suv bilan shiddatli, magniy esa sekin reaksiyaga kirishadi."
+},
+{
+"s": "List Bullet",
+"t": "Konsentratsiya – massalar ta’siri qonuni (Guldberg va Vaage): aA + bB → … uchun v = k··. k – tezlik konstantasi. Qattiq moddalar ifodaga yozilmaydi: C(q) + O₂ = CO₂ uchun v = k·[O₂]."
+},
+{
+"s": "List Bullet",
+"t": "Bosim (gazlar uchun): bosim n marta oshirilsa yoki hajm n marta kamaytirilsa, barcha gazlar konsentratsiyasi n marta ortadi."
+},
+{
+"s": "List Bullet",
+"t": "Harorat – Vant-Goff qoidasi: harorat har 10 °C ga oshganda tezlik 2–4 marta ortadi:  = , γ – harorat koeffitsienti."
+},
+{
+"s": "List Bullet",
+"t": "Sirt yuzasi: maydalangan ko‘mir bo‘lak ko‘mirdan, kukun holidagi temir mixdan tez reaksiyaga kirishadi."
+},
+{
+"s": "List Bullet",
+"t": "Katalizator."
+},
+{
+"s": "Normal",
+"t": "Misol. 2NO + O₂ = 2NO₂ uchun v = k[NO]²[O₂]. Bosim 3 marta oshirilsa, v 3² · 3 = 27 marta ortadi."
+},
+{
+"s": "Normal",
+"t": "Misol. γ = 3, harorat 20 °C dan 50 °C gacha oshirildi: 3³ = 27 marta tezlashadi. γ = 2 da 40 °C ga oshirilsa – 2⁴ = 16 marta."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "14-grafik. Harorat oshganda tezlikning ortishi va reaksiya davomida konsentratsiyaning o‘zgarishi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Shakar issiq choyda sovuq suvdagidan tezroq eriydi; maydalangan shakar butun bo‘lakdan tezroq eriydi; muzlatgichda ovqat sekin buziladi. Bularning hammasi tezlikka harorat, maydalik (sirt yuzasi) va boshqa omillar ta’sir qilishini ko‘rsatadi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Omil",
+"Hayotiy misol",
+"Tezlik"
+],
+[
+"harorat ortishi",
+"choy issiq suvda tez damlanadi",
+"ortadi"
+],
+[
+"harorat pasayishi",
+"muzlatgichda go‘sht buzilmaydi",
+"kamayadi"
+],
+[
+"maydalash",
+"yog‘och payraha tez yonadi, g‘o‘la sekin",
+"ortadi"
+],
+[
+"konsentratsiya ortishi",
+"sof kislorodda cho‘p alangalanib ketadi",
+"ortadi"
+],
+[
+"katalizator",
+"so‘lakdagi ferment nonni tez parchalaydi",
+"ortadi"
+]
+]
+},
+{
+"s": "Heading 3",
+"t": "Aktivlanish energiyasi va kataliz"
+},
+{
+"s": "List Bullet",
+"t": "Reaksiya borishi uchun to‘qnashayotgan zarrachalar yetarli energiyaga ega bo‘lishi kerak. Bu ortiqcha energiya aktivlanish energiyasi (Eₐ) deyiladi. Harorat oshsa, faol zarrachalar ko‘payadi."
+},
+{
+"s": "List Bullet",
+"t": "Katalizator – reaksiyani tezlashtiradigan, lekin o‘zi reaksiya oxirida o‘zgarmay qoladigan modda. U aktivlanish energiyasini kamaytiradi."
+},
+{
+"s": "Normal",
+"t": "Misol. Katalizatorga misollar:\n• 2H₂O₂ → 2H₂O + O₂↑ – MnO₂ qo‘shilsa, vodorod peroksid shiddat bilan parchalanadi;\n• 2KClO₃ → 2KCl + 3O₂↑ – MnO₂ ishtirokida (laboratoriyada kislorod olish);\n• N₂ + 3H₂ ⇄ 2NH₃ – Fe katalizatori (ammiak sintezi);\n• 2SO₂ + O₂ ⇄ 2SO₃ – V₂O₅ katalizatori (sulfat kislota ishlab chiqarish);\n• 4NH₃ + 5O₂ → 4NO + 6H₂O – Pt katalizatori (nitrat kislota ishlab chiqarish)."
+},
+{
+"s": "List Bullet",
+"t": "Ingibitor – reaksiyani sekinlashtiradigan modda. U katalizatorga teskari ishlaydi."
+},
+{
+"s": "Normal",
+"t": "Misol. Ingibitorlarga misollar:\n• Metallarni kislotada tozalashda kislotaga urotropin qo‘shiladi – kislota zangni eritadi, metallning o‘zini esa deyarli yemirmaydi;\n• Vodorod peroksid (H₂O₂) eritmasiga ozgina fosfat kislota qo‘shiladi – u o‘z-o‘zidan sekin parchalanadi;\n• Oziq-ovqat va yog‘larga antioksidantlar (masalan, C vitamini) qo‘shiladi – ular havo kislorodi bilan oksidlanishni sekinlashtiradi, mahsulot tez buzilmaydi."
+},
+{
+"s": "List Bullet",
+"t": "Promotor – o‘zi katalizator bo‘lmagan, lekin katalizator faolligini oshiradigan modda."
+},
+{
+"s": "Normal",
+"t": "Misol. Promotorga misol: ammiak sintezida temir (Fe) katalizatoriga ozgina K₂O va Al₂O₃ qo‘shiladi – temirning faolligi va ishlash muddati ancha ortadi."
+},
+{
+"s": "List Bullet",
+"t": "Katalitik zahar – katalizatorni “zaharlab”, uning faolligini kamaytiradigan yoki butunlay yo‘qotadigan modda."
+},
+{
+"s": "Normal",
+"t": "Misol. Katalitik zaharlarga misollar:\n• SO₂ ni SO₃ ga oksidlashda Pt katalizatorini mishyak (As) birikmalari zaharlaydi – shuning uchun gaz oldindan tozalanadi;\n• Ammiak sintezida temir katalizatorini oltingugurt birikmalari (H₂S) va CO zaharlaydi;\n• Avtomobil katalizatorini (Pt, Pd) qo‘rg‘oshin zaharlaydi – shuning uchun bunday mashinalarga qo‘rg‘oshinli benzin quyilmaydi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Modda",
+"Nima qiladi",
+"Misol"
+],
+[
+"Katalizator",
+"reaksiyani tezlashtiradi",
+"H₂O₂ parchalanishida MnO₂"
+],
+[
+"Ingibitor",
+"reaksiyani sekinlashtiradi",
+"kislotadagi urotropin"
+],
+[
+"Promotor",
+"katalizatorni kuchaytiradi",
+"Fe ga qo‘shilgan K₂O, Al₂O₃"
+],
+[
+"Katalitik zahar",
+"katalizatorni ishdan chiqaradi",
+"Pt uchun As, Fe uchun H₂S"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Gomogen kataliz – katalizator va moddalar bir fazada:\n2SO₂ + O₂ ⇄ 2SO₃ (NO ishtirokida)."
+},
+{
+"s": "List Bullet",
+"t": "Geterogen kataliz – katalizator va moddalar har xil fazada:\n2H₂O₂ → 2H₂O + O₂ (MnO₂ ishtirokida)\nN₂ + 3H₂ ⇄ 2NH₃ (Fe)."
+},
+{
+"s": "List Bullet",
+"t": "Fermentlar – tirik organizmdagi biologik katalizatorlar (oqsillar)."
+},
+{
+"s": "List Bullet",
+"t": "Katalizator kimyoviy muvozanatni siljitmaydi va issiqlik effektini o‘zgartirmaydi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "15-grafik. Aktivlanish energiyasi va katalizatorning ta’siri"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Reaksiya boshlanishi uchun molekulalar “tepalik”dan oshib o‘tishi kerak (aktivlanish energiyasi). Katalizator tepalikni pasaytirib, “aylanma yo‘l” ochib beradi – shuning uchun ko‘proq molekula o‘tadi va reaksiya tezlashadi. Katalizatorning o‘zi esa reaksiyadan keyin o‘zgarmay qoladi."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Hayotiy misol: muzlatgichda ovqat sekin buziladi – past harorat reaksiyalarni sekinlashtiradi."
+},
+{
+"s": "Heading 2",
+"t": "22-bob. Kimyoviy muvozanat"
+},
+{
+"s": "Normal",
+"t": "Ba’zi reaksiyalar ikki tomonga boradi: bir vaqtda mahsulot hosil bo‘ladi va qaytadan boshlang‘ich moddalarga parchalanadi. To‘g‘ri va teskari reaksiyalar tezligi tenglashganda tashqaridan qaraganda hech narsa o‘zgarmayotgandek ko‘rinadi – bu kimyoviy muvozanat."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "16-grafik. To‘g‘ri va teskari reaksiyalar tezligining tenglashishi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Muvozanatni eskalatorga o‘xshatish mumkin: bir kishi pastga tushayotgan eskalatorda yuqoriga xuddi shu tezlikda yursa, u joyida turgandek ko‘rinadi. Kimyoviy muvozanatda ham reaksiyalar to‘xtamaydi, lekin to‘g‘ri va teskari reaksiya tezligi teng bo‘lgani uchun moddalar miqdori o‘zgarmaydi."
+},
+{
+"s": "List Bullet",
+"t": "Qaytar reaksiya ⇄ belgisi bilan yoziladi. Kimyoviy muvozanat – v(to‘g‘ri) = v(teskari) bo‘lgan holat."
+},
+{
+"s": "List Bullet",
+"t": "Muvozanat dinamik: ikkala reaksiya to‘xtamaydi, lekin moddalar konsentratsiyasi o‘zgarmaydi."
+},
+{
+"s": "Heading 3",
+"t": "Muvozanat konstantasi"
+},
+{
+"s": "List Bullet",
+"t": "Umumiy ko‘rinishdagi reaksiya: aA + bB ⇄ cC + dD."
+},
+{
+"s": "List Bullet",
+"t": "Bu yerda A, B – boshlang‘ich moddalar, C, D – mahsulotlar. a, b, c, d – tenglamadagi koeffitsiyentlar (moddalar oldidagi sonlar)."
+},
+{
+"s": "List Bullet",
+"t": "[A], [B], [C], [D] – shu moddalarning muvozanat holatidagi konsentratsiyalari (mol/l). Kvadrat qavs “konsentratsiya” degani."
+},
+{
+"s": "List Bullet",
+"t": "Muvozanat konstantasi: K = ."
+},
+{
+"s": "List Bullet",
+"t": "Suratda (tepada) mahsulotlar, maxrajda (pastda) boshlang‘ich moddalar turadi. Har bir konsentratsiya o‘z koeffitsiyenti darajasiga ko‘tariladi: C oldida c turgani uchun , D oldida d turgani uchun ."
+},
+{
+"s": "Normal",
+"t": "Misol. N₂ + 3H₂ ⇄ 2NH₃ uchun: a = 1, b = 3, c = 2.\nK =  – NH₃ oldida 2 bor, shuning uchun kvadrat; H₂ oldida 3 bor, shuning uchun kub."
+},
+{
+"s": "List Bullet",
+"t": "Qattiq moddalar va suyuq suv ifodaga yozilmaydi: CaCO₃(q) ⇄ CaO(q) + CO₂(g) uchun K = [CO₂]."
+},
+{
+"s": "List Bullet",
+"t": "K faqat harorat va moddalar tabiatiga bog‘liq. K > 1 – muvozanat mahsulotlar tomonida."
+},
+{
+"s": "List Bullet",
+"t": "Muvozanat konsentratsiyalari: [boshlang‘ich modda]muv = [boshl.] − [sarflangan]; [mahsulot]muv = [hosil bo‘lgan]."
+},
+{
+"s": "Normal",
+"t": "Misol. H₂ + I₂ ⇄ 2HI. Boshlang‘ich [H₂] = [I₂] = 1 mol/l, muvozanatda [HI] = 1,6 mol/l. Sarflangan H₂ = I₂ = 0,8; qolgani 0,2. K =  = 64."
+},
+{
+"s": "Heading 3",
+"t": "Le Shatelye prinsipi"
+},
+{
+"s": "List Bullet",
+"t": "Muvozanatdagi sistemaga tashqaridan ta’sir ko‘rsatilsa, muvozanat shu ta’sirni kamaytiradigan tomonga siljiydi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Ta’sir",
+"Muvozanat siljiydi"
+],
+[
+"boshlang‘ich modda konsentratsiyasi oshirilsa",
+"o‘ngga (mahsulot tomonga)"
+],
+[
+"mahsulot chiqarib olinsa",
+"o‘ngga"
+],
+[
+"mahsulot konsentratsiyasi oshirilsa",
+"chapga"
+],
+[
+"harorat oshirilsa",
+"endotermik reaksiya tomonga"
+],
+[
+"harorat pasaytirilsa",
+"ekzotermik reaksiya tomonga"
+],
+[
+"bosim oshirilsa",
+"gaz molekulalari soni kam tomonga"
+],
+[
+"bosim kamaytirilsa",
+"gaz molekulalari soni ko‘p tomonga"
+],
+[
+"katalizator qo‘shilsa",
+"siljimaydi (muvozanat tezroq qaror topadi)"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Gaz molekulalari soni ikki tomonda teng bo‘lsa (H₂ + I₂ ⇄ 2HI, N₂ + O₂ ⇄ 2NO), bosim muvozanatga ta’sir qilmaydi."
+},
+{
+"s": "List Bullet",
+"t": "Inert gaz qo‘shilsa (hajm o‘zgarmas) muvozanat siljimaydi."
+},
+{
+"s": "Normal",
+"t": "Misol. N₂ + 3H₂ ⇄ 2NH₃ + Q. Ammiak unumini oshirish uchun: bosimni oshirish (4 mol gaz → 2 mol), haroratni pasaytirish (to‘g‘ri reaksiya ekzotermik), NH₃ ni chiqarib olish, N₂ yoki H₂ qo‘shish."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Muvozanat “qaysar”: nima qilsangiz, uning teskarisiga siljiydi."
+},
+{
+"s": "Heading 2",
+"t": "23-bob. Eritmalar. Eruvchanlik"
+},
+{
+"s": "Normal",
+"t": "Choyga shakar solsak, shakar ko‘zdan yo‘qoladi, lekin choy shirin bo‘ladi – bu eritma. Bu yerda suv – erituvchi, shakar – erigan modda. Dengiz suvi, havo, qon plazmasi, qotishmalar – hammasi eritmalar."
+},
+{
+"s": "Heading 3",
+"t": "Eritma nima?"
+},
+{
+"s": "List Bullet",
+"t": "Eritma – erituvchi, erigan modda va ularning o‘zaro ta’sir mahsulotlaridan iborat bir jinsli (gomogen) sistema."
+},
+{
+"s": "List Bullet",
+"t": "Erituvchi – eritmada ko‘p miqdorda bo‘lgan va o‘z agregat holatini saqlab qolgan modda (ko‘pincha suv)."
+},
+{
+"s": "List Bullet",
+"t": "Erigan modda – erituvchi ichida mayda zarrachalar (molekula yoki ion) holida tarqalgan modda."
+},
+{
+"s": "List Bullet",
+"t": "Eritma gomogen: uning istalgan joyidan tomchi olsak, tarkibi bir xil bo‘ladi. Erigan modda cho‘kmaydi va filtrdan o‘tib ketadi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Eritma qanday hosil bo‘ladi: suv + shakar → shirin suv (eritma)"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Shakar suvda “yo‘qolib qolmaydi”, u juda mayda – molekulalargacha bo‘linib, suv molekulalari orasiga tarqaladi. Shuning uchun uni ko‘z bilan ko‘rmaymiz, lekin ta’mini sezamiz."
+},
+{
+"s": "Heading 3",
+"t": "Eritmalarning turlari (agregat holatiga ko‘ra)"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Eritma turi",
+"Misol",
+"Erituvchi",
+"Erigan modda"
+],
+[
+"Gaz eritma",
+"havo",
+"azot (N₂, 78%)",
+"O₂, Ar, CO₂"
+],
+[
+"Suyuq eritma",
+"sho‘r suv, choy, sirka",
+"suv",
+"osh tuzi, shakar, sirka kislota"
+],
+[
+"Qattiq eritma",
+"bronza, latun, po‘lat",
+"mis (Cu), temir (Fe)",
+"qalay (Sn), rux (Zn), uglerod (C)"
+]
+]
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Gaz, suyuq va qattiq eritmalar: zarrachalar har birida tekis aralashgan"
+},
+{
+"s": "List Bullet",
+"t": "Gaz eritmada ham, qattiq eritmada ham zarrachalar xuddi suyuq eritmadagidek bir tekis aralashgan."
+},
+{
+"s": "List Bullet",
+"t": "Qattiq eritmada (bronza) mis atomlarining bir qismi o‘rnini qalay atomlari egallaydi – metall panjarasi saqlanadi."
+},
+{
+"s": "Heading 3",
+"t": "Erish – fizik-kimyoviy jarayon"
+},
+{
+"s": "List Bullet",
+"t": "D. I. Mendeleyevning gidrat nazariyasiga ko‘ra, erish ikki bosqichdan iborat."
+},
+{
+"s": "List Bullet",
+"t": "1-bosqich – fizik jarayon: suv molekulalari kristallni “tortib”, zarrachalarni bir-biridan ajratadi. Bog‘larni uzish uchun energiya kerak – issiqlik yutiladi (−Q)."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "1-bosqich: suv NaCl kristalidan ionlarni ajratib oladi – issiqlik yutiladi"
+},
+{
+"s": "List Bullet",
+"t": "2-bosqich – kimyoviy jarayon: ajralgan zarrachalar suv molekulalari bilan birikib gidratlar hosil qiladi. Yangi bog‘ hosil bo‘lganda – issiqlik ajraladi (+Q)."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "2-bosqich: suv molekulalari ionlarni o‘rab oladi (gidratlanish) – issiqlik ajraladi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Suv molekulasi kichik “magnit”ga o‘xshaydi: kislorod tomoni manfiy (−), vodorod tomoni musbat (+). Shuning uchun Na⁺ ionini suv kislorod tomoni bilan, Cl⁻ ionini esa vodorod tomoni bilan o‘rab oladi. Ion atrofida suv “po‘stini” hosil qiladi – bu gidrat qobig‘i."
+},
+{
+"s": "List Bullet",
+"t": "Gidratlar – erigan modda zarrachalarining suv bilan hosil qilgan birikmalari (gidro – suv)."
+},
+{
+"s": "List Bullet",
+"t": "Solvatlar – erigan modda zarrachalarining istalgan erituvchi bilan hosil qilgan birikmalari. Erituvchi suv bo‘lmasa, odatda u organik erituvchi bo‘ladi: spirt, benzol, aseton. Suyuq ammiak kabi noorganik erituvchilar ham bo‘lishi mumkin."
+},
+{
+"s": "List Bullet",
+"t": "Demak, gidrat – solvatning xususiy holi: erituvchi suv bo‘lsa – gidrat, boshqa erituvchi bo‘lsa – solvat."
+},
+{
+"s": "Normal",
+"t": "Misol. Yod (I₂) spirtda eritilsa, yod molekulalari spirt molekulalari bilan o‘ralib solvatlar hosil qiladi (yod nastoykasi). CuSO₄ suvda eritilsa, gidratlar hosil bo‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Erish kimyoviy jarayon ekanligining isbotlari (har biri quyidagi rasmda o‘z raqami bilan ko‘rsatilgan):"
+},
+{
+"s": "List Bullet",
+"t": "1) erishda issiqlik ajraladi yoki yutiladi (NaOH eriganda suv isiydi, NH₄NO₃ eriganda soviydi);"
+},
+{
+"s": "List Bullet",
+"t": "2) rang o‘zgaradi: oq CuSO₄ kukuni suvda eritilsa, ko‘k eritma hosil bo‘ladi (Cu²⁺ ionlari gidratlanadi);"
+},
+{
+"s": "List Bullet",
+"t": "3) ba’zi gidratlar kristall holida ajraladi – kristallogidratlar (CuSO₄·5H₂O – mis kuporosi)."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Erish kimyoviy jarayon ekanligining 3 ta isboti"
+},
+{
+"s": "Heading 3",
+"t": "Erishdagi issiqlik hodisalari"
+},
+{
+"s": "List Bullet",
+"t": "Eritmaning isishi yoki sovishi ikki issiqlikning qaysi biri katta ekaniga bog‘liq:"
+},
+{
+"s": "List Bullet",
+"t": "Q(gidratlanish) > Q(ajralish) – issiqlik ortib qoladi, eritma isiydi (ekzotermik erish): NaOH, KOH, H₂SO₄ (kons.), CaCl₂ (suvsiz)."
+},
+{
+"s": "List Bullet",
+"t": "Q(gidratlanish) < Q(ajralish) – issiqlik yetishmaydi, uni atrofdan oladi, eritma soviydi (endotermik erish): NH₄NO₃, KNO₃, NH₄Cl."
+},
+{
+"s": "List Bullet",
+"t": "Q(gidratlanish) ≈ Q(ajralish) – harorat deyarli o‘zgarmaydi: NaCl."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "Chapda – ikki issiqlikni solishtirish, o‘ngda – 20 °C dagi suvda moddalar eriganda harorat o‘zgarishi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Grafikni o‘qiymiz: hamma chiziqlar 20 °C dan boshlanadi. Yuqoriga ketgan chiziqlar (H₂SO₄, NaOH) – eritma qiziydi. Pastga ketganlari (NH₄NO₃, KNO₃) – eritma soviydi. NaCl chizig‘i deyarli to‘g‘ri – osh tuzi eriganda stakan iliq ham, sovuq ham bo‘lmaydi."
+},
+{
+"s": "Normal",
+"t": "Misol. Konsentrlangan H₂SO₄ suv bilan suyultirilganda juda ko‘p issiqlik ajraladi, suv qaynab sachrashi mumkin. Shuning uchun kislotani suvga ingichka oqim bilan quyiladi, aksincha emas!"
+},
+{
+"s": "Normal",
+"t": "Misol. NH₄NO₃ ning suvda erishida harorat 20 °C dan 0 °C gacha tushishi mumkin. Shundan sport jarohatlarida ishlatiladigan “sovuq kompress” paketlari tayyorlanadi."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Erish = fizik (ajralish, −Q) + kimyoviy (gidratlanish, +Q) jarayon. Qaysi issiqlik katta bo‘lsa, eritma shunga qarab isiydi yoki soviydi."
+},
+{
+"s": "Heading 3",
+"t": "Eruvchanlik"
+},
+{
+"s": "List Bullet",
+"t": "Suvda eruvchanligiga ko‘ra moddalar: yaxshi eriydigan (100 g suvda > 1 g: shakar, NaCl), kam eriydigan (0,01–1 g: CaSO₄, Ca(OH)₂), amalda erimaydigan (< 0,01 g: AgCl, BaSO₄, CaCO₃)."
+},
+{
+"s": "List Bullet",
+"t": "Eruvchanlik koeffitsienti (S) – ma’lum haroratda 100 g suvda erib, to‘yingan eritma hosil qiladigan modda massasi: S =  · 100."
+},
+{
+"s": "List Bullet",
+"t": "Eritmalar erigan modda miqdoriga ko‘ra uch xil bo‘ladi:"
+},
+{
+"s": "List Bullet",
+"t": "To‘yinmagan eritma – berilgan haroratda shu moddani yana eritishi mumkin bo‘lgan eritma. Unda erigan modda massasi eruvchanlikdan kam bo‘ladi. Masalan, 20 °C da 100 g suvda 10 g osh tuzi erigan eritmaga yana tuz solsak, u eriydi."
+},
+{
+"s": "List Bullet",
+"t": "To‘yingan eritma – berilgan haroratda shu moddani boshqa erita olmaydigan eritma. Unda erigan modda massasi eruvchanlikka teng. Ortiqcha solingan modda idish tubida erimay qoladi. Erimagan kristallar bilan eritma o‘rtasida dinamik muvozanat bo‘ladi: qancha modda erisa, shuncha modda kristall bo‘lib qaytadi."
+},
+{
+"s": "List Bullet",
+"t": "O‘ta to‘yingan eritma – berilgan haroratda eruvchanlikdan ko‘proq modda erigan eritma. U to‘yingan eritmani ehtiyotkorlik bilan, silkitmasdan sovitib olinadi. Bunday eritma beqaror: silkitilsa yoki unga bitta kristall tashlansa, ortiqcha modda tezda kristall holida cho‘kadi va eritma to‘yingan holga o‘tadi."
+},
+{
+"s": "Normal",
+"t": "Misol. 20 °C da KNO₃ ning eruvchanligi S = 32 g (100 g suvda).\n100 g suvda 20 g KNO₃ erigan – to‘yinmagan (20 < 32);\n100 g suvda 32 g KNO₃ erigan – to‘yingan (32 = 32);\n100 g suvda 50 g KNO₃ erigan (issiq eritma sekin sovitilgan) – o‘ta to‘yingan (50 > 32)."
+},
+{
+"s": "List Bullet",
+"t": "To‘yingan eritmada massa ulushi: ω = ."
+},
+{
+"s": "List Bullet",
+"t": "Qattiq moddalar eruvchanligi odatda harorat ortishi bilan ortadi (KNO₃ – keskin), NaCl niki deyarli o‘zgarmaydi, Ca(OH)₂ niki esa kamayadi."
+},
+{
+"s": "List Bullet",
+"t": "Gazlar eruvchanligi harorat ortganda kamayadi, bosim ortganda ortadi (Genri qonuni). Shuning uchun gazli suv ochilganda va isiganda gaz chiqib ketadi."
+},
+{
+"s": "List Bullet",
+"t": "“O‘xshash o‘xshashda eriydi”: qutbli moddalar suvda, qutbsiz moddalar (yog‘, yod) benzin, benzol kabi qutbsiz erituvchilarda yaxshi eriydi."
+},
+{
+"s": "Normal",
+"t": "Misol. 20 °C da S(KNO₃) = 32 g. To‘yingan eritmada ω =  · 100% ≈ 24,2%. 66 g to‘yingan eritmada 16 g tuz va 50 g suv bor."
+},
+{
+"s": "Normal",
+"t": "Misol. 80 °C da S = 169 g, 20 °C da 32 g. 269 g to‘yingan eritma 20 °C gacha sovutilsa: 100 g suvda 169 − 32 = 137 g KNO₃ cho‘kadi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "17-grafik. Eruvchanlik egri chiziqlari: x o‘qi – harorat, y o‘qi – 100 g suvda eriydigan modda massasi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Grafikni qanday o‘qiymiz: x o‘qidan haroratni topamiz (masalan, 60 °C), yuqoriga chiqib egri chiziqqa yetamiz, keyin chapga – y o‘qidan son o‘qiymiz (KNO₃ uchun 110 g). Demak, 60 °C da 100 g suvda 110 g KNO₃ eriydi. Osh tuzi (NaCl) chizig‘i deyarli gorizontal – uning eruvchanligi haroratga deyarli bog‘liq emas."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Gazlar esa aksincha: suv isiganda ular yomonroq eriydi. Shuning uchun ochilgan gazli suv issiqda tezroq “gazsizlanadi”, issiq yozda esa hovuzdagi baliqlarga kislorod yetishmaydi."
+},
+{
+"s": "Heading 3",
+"t": "Eritmalarning xossalari"
+},
+{
+"s": "List Bullet",
+"t": "Eritmaning qaynash harorati toza erituvchinikidan yuqori, muzlash harorati esa past bo‘ladi (Raul qonunlari). Shuning uchun qishda yo‘llarga tuz sepiladi, avtomobilga antifriz quyiladi."
+},
+{
+"s": "List Bullet",
+"t": "Osmos – erituvchining yarim o‘tkazgich parda orqali kuchsiz eritmadan kuchliroq eritmaga o‘tishi. O‘simlik va hayvon hujayralarida muhim ahamiyatga ega."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Gazli suv qizdirilsa gaz chiqib ketadi – gaz eruvchanligi kamayadi."
+},
+{
+"s": "Heading 2",
+"t": "24-bob. Eritma konsentratsiyasini ifodalash usullari. Kristallogidratlar"
+},
+{
+"s": "Normal",
+"t": "“10% li tuz eritmasi” degani – har 100 g eritmada 10 g tuz va 90 g suv bor degani. Konsentratsiya eritmaning “kuchini” ko‘rsatadi."
+},
+{
+"s": "Heading 3",
+"t": "Massa ulushi (foiz konsentratsiya)"
+},
+{
+"s": "List Bullet",
+"t": "ω =  · 100%. m(eritma) = m(modda) + m(suv) = ρ · V."
+},
+{
+"s": "List Bullet",
+"t": "Suyultirish va bug‘latishda erigan modda massasi o‘zgarmaydi: m₁·ω₁ = m₂·ω₂."
+},
+{
+"s": "List Bullet",
+"t": "Ikki eritmani aralashtirish: ω = ."
+},
+{
+"s": "List Bullet",
+"t": "“Konvert” (diagonal) qoidasi: m₁ : m₂ = (ω₂ − ω) : (ω − ω₁). Chapga ikki eritma foizini (tepaga kattasini), o‘rtaga hosil bo‘ladigan eritma foizini yozamiz va diagonal bo‘yicha kattadan kichikni ayiramiz – o‘ngdagi sonlar massalar nisbatini beradi (gaz aralashmalari mavzusidagi sxemaga qarang). Toza suv uchun ω = 0, toza modda uchun ω = 100%."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "“Konvert” (diagonal) qoidasi: chapda – boshlang‘ich foizlar, o‘rtada – kerakli foiz, o‘ngda – diagonal bo‘yicha ayirmalar (massalar nisbati)"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Qanday chizamiz: 1) chap tepaga katta foizni, chap pastga kichik foizni yozamiz; 2) o‘rtaga hosil bo‘lishi kerak bo‘lgan foizni yozamiz; 3) har bir diagonal bo‘yicha kattadan kichikni ayiramiz va javobni o‘ng burchakka yozamiz; 4) o‘ngdagi sonlar shu qatordagi moddadan necha qism olinishini ko‘rsatadi. Toza suv – 0%, toza modda – 100%."
+},
+{
+"s": "List Bullet",
+"t": "Suv bilan reaksiyaga kirishadigan modda eritilsa, eritmada yangi modda bo‘ladi:\nNa₂O → NaOH\nSO₃ → H₂SO₄\nNa → NaOH (+H₂↑). Gaz yoki cho‘kma chiqsa, eritma massasidan ayiriladi."
+},
+{
+"s": "Normal",
+"t": "Misol. 20 g tuz 180 g suvda eritildi: ω =  · 100% = 10%."
+},
+{
+"s": "Normal",
+"t": "Misol. 200 g 20% li eritmaga 200 g suv qo‘shildi: 200 · 0,2 = 400 · ω → ω = 10%."
+},
+{
+"s": "Normal",
+"t": "Misol. 30% va 10% li eritmalardan 15% li eritma olish uchun: m(30%) : m(10%) = (15 − 10) : (30 − 15) = 1 : 3."
+},
+{
+"s": "Normal",
+"t": "Misol. 200 g 40% li NaOH eritmasini 10% gacha suyultirish uchun qancha suv kerak? Diagonal: 40% li eritmadan 10 − 0 = 10 qism, suvdan (0%) 40 − 10 = 30 qism, ya’ni 1 : 3. Suv: 200·3 = 600 g."
+},
+{
+"s": "Normal",
+"t": "Misol. 300 g 10% li tuz eritmasiga qancha tuz qo‘shilsa, 25% li eritma hosil bo‘ladi? Toza tuz – 100%. Tuzdan: 25 − 10 = 15 qism; eritmadan: 100 − 25 = 75 qism, ya’ni tuz : eritma = 1 : 5. Tuz:  = 60 g. Tekshiramiz:  =  = 25%."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "18-rasm. 20% li tuz eritmasining tarkibi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: “20% li eritma” degani: har 100 g eritmada 20 g erigan modda va 80 g suv bor. 200 g shunday eritmada 40 g tuz, 50 g eritmada esa 10 g tuz bo‘ladi."
+},
+{
+"s": "Heading 3",
+"t": "Molyar konsentratsiya"
+},
+{
+"s": "List Bullet",
+"t": "Ta’rif: molyar konsentratsiya (C(M)) – 1 litr eritmada erigan moddaning mol soni."
+},
+{
+"s": "List Bullet",
+"t": "Formula: C(M) = , bunda n – erigan modda miqdori (mol), V – eritma hajmi (litrda)."
+},
+{
+"s": "List Bullet",
+"t": "n =  bo‘lgani uchun: C(M) =  (m – modda massasi, g; M – molyar massa, g/mol)."
+},
+{
+"s": "List Bullet",
+"t": "Birligi – mol/l. Qisqacha M harfi bilan yoziladi: 2M HCl – 1 l eritmada 2 mol HCl bor; 0,1M NaOH – 1 l eritmada 0,1 mol NaOH bor."
+},
+{
+"s": "List Bullet",
+"t": "Qoidalar:"
+},
+{
+"s": "List Bullet",
+"t": "1) Hajm doim litrga aylantiriladi: 500 ml = 0,5 l, 250 ml = 0,25 l."
+},
+{
+"s": "List Bullet",
+"t": "2) Eritmadan qancha qism olinmasin, uning konsentratsiyasi o‘zgarmaydi (1M eritmaning 10 ml i ham 1M)."
+},
+{
+"s": "List Bullet",
+"t": "3) Eritmadagi modda miqdori: n = C(M) · V."
+},
+{
+"s": "List Bullet",
+"t": "4) Suyultirishda modda miqdori o‘zgarmaydi: C₁·V₁ = C₂·V₂."
+},
+{
+"s": "List Bullet",
+"t": "5) Ionlar konsentratsiyasi tuzning formulasidagi indekslarga qarab topiladi: 0,1M Na₂SO₄ → [Na⁺] = 2·0,1 = 0,2M, [SO₄²⁻] = 0,1M."
+},
+{
+"s": "Normal",
+"t": "Misol. 250 ml eritmada 4 g NaOH erigan. C(M) = ?\nn =  = 0,1 mol; V = 250 ml = 0,25 l\nC(M) =  = 0,4 M."
+},
+{
+"s": "Normal",
+"t": "Misol. 2 l 0,5M H₂SO₄ eritmasini tayyorlash uchun qancha kislota kerak?\nn = 0,5 · 2 = 1 mol; m = 1 · 98 = 98 g."
+},
+{
+"s": "Heading 3",
+"t": "Normal (ekvivalent) konsentratsiya"
+},
+{
+"s": "List Bullet",
+"t": "Ta’rif: normal konsentratsiya (C(N)) – 1 litr eritmada erigan moddaning ekvivalentlar soni (g-ekv)."
+},
+{
+"s": "List Bullet",
+"t": "Formula: C(N) = , bunda n(ekv) =  (E – ekvivalent massa), V – litrda. Birligi – g-ekv/l, qisqacha N (2N HCl)."
+},
+{
+"s": "List Bullet",
+"t": "Ekvivalent massa: E = ."
+},
+{
+"s": "List Bullet",
+"t": "z ni topish qoidalari:"
+},
+{
+"s": "List Bullet",
+"t": "kislota uchun – H⁺ soni (asosliligi):\nHCl → z = 1\nH₂SO₄ → z = 2\nH₃PO₄ → z = 3;"
+},
+{
+"s": "List Bullet",
+"t": "asos uchun – OH⁻ soni (kislotaliligi):\nNaOH → z = 1\nCa(OH)₂ → z = 2\nAl(OH)₃ → z = 3;"
+},
+{
+"s": "List Bullet",
+"t": "tuz uchun – metall atomlari soni × metall valentligi:\nNaCl → z = 1\nNa₂SO₄ → z = 2·1 = 2\nAl₂(SO₄)₃ → z = 2·3 = 6."
+},
+{
+"s": "List Bullet",
+"t": "Normal va molyar konsentratsiya bog‘lanishi: C(N) = z · C(M). Masalan, 1M H₂SO₄ = 2N H₂SO₄; 1M HCl = 1N HCl (z = 1 bo‘lsa, ular teng)."
+},
+{
+"s": "List Bullet",
+"t": "Titrlash (neytrallash) qonuni: moddalar teng ekvivalentlarda reaksiyaga kirishadi, shuning uchun C(N)₁·V₁ = C(N)₂·V₂."
+},
+{
+"s": "Normal",
+"t": "Misol. 1 l eritmada 49 g H₂SO₄ bor. C(N) va C(M) = ?\nE =  = 49; n(ekv) =  = 1; C(N) = 1 N\nC(M) =  = 0,5 M (tekshiramiz: C(N) = 2·0,5 = 1 N)."
+},
+{
+"s": "Heading 3",
+"t": "Boshqa usullar"
+},
+{
+"s": "List Bullet",
+"t": "Molyal konsentratsiya: C(m) = , mol/kg."
+},
+{
+"s": "List Bullet",
+"t": "Mol ulush: χ = . Titr: T = ."
+},
+{
+"s": "Heading 3",
+"t": "Konsentratsiyalar orasidagi bog‘lanish"
+},
+{
+"s": "List Bullet",
+"t": "Bir konsentratsiyadan boshqasiga o‘tish uchun eritmaning zichligi (ρ, g/ml) va moddaning molyar massasi (M) yoki ekvivalent massasi (E) kerak bo‘ladi."
+},
+{
+"s": "List Bullet",
+"t": "Formula qanday kelib chiqadi (ω → C(M)):"
+},
+{
+"s": "List Bullet",
+"t": "1) 1 l = 1000 ml eritma olamiz. Uning massasi: m(eritma) = 1000·ρ."
+},
+{
+"s": "List Bullet",
+"t": "2) Undagi modda massasi: m(modda) =  = 10·ω·ρ (ω – foizda)."
+},
+{
+"s": "List Bullet",
+"t": "3) Modda miqdori: n = . Bu 1 litrdagi mol soni, ya’ni C(M) = ."
+},
+{
+"s": "List Bullet",
+"t": "Xuddi shunday M o‘rniga E qo‘yilsa – normal konsentratsiya chiqadi: C(N) = ."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Nimadan → nimaga",
+"Formula",
+"Izoh"
+],
+[
+"ω → C(M)",
+"C(M) =",
+"ω – foizda, ρ – g/ml"
+],
+[
+"C(M) → ω",
+"ω =",
+"yuqoridagining teskarisi"
+],
+[
+"ω → C(N)",
+"C(N) =",
+"E ="
+],
+[
+"C(N) → ω",
+"ω =",
+"yuqoridagining teskarisi"
+],
+[
+"C(M) → C(N)",
+"C(N) = z·C(M)",
+"z – asoslilik, kislotalilik yoki valentlik × atomlar soni"
+],
+[
+"C(N) → C(M)",
+"C(M) =",
+"normalni z ga bo‘lamiz"
+],
+[
+"C(M) → T",
+"T =",
+"1 ml dagi gramm"
+],
+[
+"C(N) → T",
+"T =",
+"1 ml dagi gramm"
+],
+[
+"T → ω",
+"ω =",
+"1 ml eritma massasi – ρ gramm"
+],
+[
+"ω → C(m)",
+"C(m) =",
+"100 g eritmada (100 − ω) g suv bor"
+],
+[
+"ω → χ",
+"χ =",
+"n(modda) = , n(suv) ="
+]
+]
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Eslab qolish: ω dan C(M) ga o‘tganda 10·ρ ga ko‘paytirib, M ga bo‘lamiz; C(M) dan ω ga qaytishda – aksincha, M ga ko‘paytirib, 10·ρ ga bo‘lamiz. Molyardan normalga – z ga ko‘paytiramiz, normaldan molyarga – z ga bo‘lamiz."
+},
+{
+"s": "Normal",
+"t": "Misol. 98% li H₂SO₄ (ρ = 1,84 g/ml, M = 98, z = 2, E = 49) eritmasining barcha konsentratsiyalari:\nC(M) =  = 18,4 M\nC(N) = 2·18,4 = 36,8 N\nT =  = 1,803 g/ml\nC(m) =  = 500 mol/kg"
+},
+{
+"s": "List Bullet",
+"t": "Suyultirish: C₁V₁ = C₂V₂. Aralashtirish: C = ."
+},
+{
+"s": "Normal",
+"t": "Misol. 500 ml eritmada 20 g NaOH: n = 0,5 mol; C(M) =  = 1 M."
+},
+{
+"s": "Normal",
+"t": "Misol. 20 ml 0,1 N NaOH ni neytrallash uchun 0,2 N HCl dan  = 10 ml kerak."
+},
+{
+"s": "Heading 3",
+"t": "Kristallogidratlar"
+},
+{
+"s": "List Bullet",
+"t": "Kristallogidrat – tarkibida ma’lum miqdorda kristallizatsiya suvi tutgan kristall modda. Masalan, ko‘k mis kuporosi CuSO₄·5H₂O qizdirilsa suvini yo‘qotib, oq CuSO₄ ga aylanadi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Nomi",
+"Formulasi",
+"M, g/mol"
+],
+[
+"Mis kuporosi",
+"CuSO₄·5H₂O",
+"250"
+],
+[
+"Temir kuporosi",
+"FeSO₄·7H₂O",
+"278"
+],
+[
+"Rux kuporosi",
+"ZnSO₄·7H₂O",
+"287"
+],
+[
+"Glauber tuzi",
+"Na₂SO₄·10H₂O",
+"322"
+],
+[
+"Kristall soda",
+"Na₂CO₃·10H₂O",
+"286"
+],
+[
+"Gips",
+"CaSO₄·2H₂O",
+"172"
+],
+[
+"Achchiqtosh (alyumokaliyli)",
+"KAl(SO₄)₂·12H₂O",
+"474"
+],
+[
+"Taxir tuz (achchiq tuz)",
+"MgSO₄·7H₂O",
+"246"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "M(kristallogidrat) = M(suvsiz tuz) + x · 18. CuSO₄·5H₂O da CuSO₄ ulushi  = 64%, suv 36%."
+},
+{
+"s": "List Bullet",
+"t": "Kristallogidrat eritilganda suvsiz tuz – erigan modda, kristallizatsiya suvi – erituvchiga qo‘shiladi."
+},
+{
+"s": "List Bullet",
+"t": "Formulani aniqlash: n(suvsiz tuz) : n(H₂O) = 1 : x. Qizdirilganda kamaygan massa – ajralgan suv massasi."
+},
+{
+"s": "Normal",
+"t": "Misol. 25 g CuSO₄·5H₂O 75 g suvda eritildi. CuSO₄ = 25 · 0,64 = 16 g; ω =  · 100% = 16%."
+},
+{
+"s": "Normal",
+"t": "Misol. 28,6 g Na₂CO₃·xH₂O qizdirilganda 10,6 g suvsiz soda qoldi. n(Na₂CO₃) = 0,1; n(H₂O) =  = 1 → x = 10."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Suv qo‘shganda erigan modda o‘zgarmaydi; kristallogidratdagi suv eritmaning suviga qo‘shiladi."
+},
+{
+"s": "Heading 2",
+"t": "25-bob. Dispers sistemalar"
+},
+{
+"s": "Normal",
+"t": "Sut, tuman, tutun, loyli suv, mayonez – bular eritma emas, lekin oddiy aralashma ham emas. Ular dispers sistemalar: bir modda ikkinchisi ichida mayda zarrachalar holida tarqalgan."
+},
+{
+"s": "List Bullet",
+"t": "Dispers sistema – biri ikkinchisida bir me’yorda tarqalgan moddalardan iborat sistema. Dispers faza – mayda zarrachalarga bo‘lingan modda; dispers muhit – ular tarqalgan modda."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Sistema",
+"Zarracha o‘lchami",
+"Belgilari",
+"Misollar"
+],
+[
+"Chin (haqiqiy) eritma",
+"< 1 nm (molekula, ion)",
+"tiniq, cho‘kmaydi, filtrdan o‘tadi",
+"shakarli suv, tuzli suv"
+],
+[
+"Kolloid eritma",
+"1–100 nm",
+"tiniq ko‘rinadi, yorug‘lik nurini sochadi (Tindal effekti)",
+"qon plazmasi, jele, kraxmal kleyi"
+],
+[
+"Dag‘al dispers",
+"> 100 nm",
+"loyqa, vaqt o‘tib cho‘kadi yoki ajraladi",
+"suspenziya, emulsiya, ko‘pik, tuman"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Suspenziya – suyuqlikda qattiq zarrachalar (loyli suv, ohak suti). Emulsiya – suyuqlikda boshqa suyuqlik tomchilari (sut, mayonez, suv + moy). Aerozol – gazda qattiq yoki suyuq zarrachalar (tutun, tuman, chang). Ko‘pik – suyuqlikda gaz pufakchalari."
+},
+{
+"s": "List Bullet",
+"t": "Koagulyatsiya – kolloid zarrachalarning yopishib yiriklashishi va cho‘kishi (qizdirish yoki elektrolit qo‘shish orqali)."
+},
+{
+"s": "List Bullet",
+"t": "Gel – kolloid eritmaning iviqsimon holatga o‘tishi (jele, marmelad, qotgan yelim)."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Kolloid eritmadan nur o‘tkazilsa, yorug‘ “yo‘lak” ko‘rinadi – Tindal effekti."
+},
+{
+"s": "Heading 2",
+"t": "26-bob. Elektrolitik dissotsiatsiya. Ion almashinish reaksiyalari"
+},
+{
+"s": "Normal",
+"t": "Toza distillangan suv tokni deyarli o‘tkazmaydi, osh tuzi eritmasi esa yaxshi o‘tkazadi. Sababi – tuz suvda zaryadli zarrachalar – ionlarga ajraladi. Bu nazariyani S. Arrenius (1887) yaratgan, I. A. Kablukov va V. A. Kistyakovskiy ionlarning gidratlanishini qo‘shgan."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Osh tuzini suvga solsak, kristall “yo‘qoladi” – u Na⁺ va Cl⁻ ionlariga ajralib, suv molekulalari orasida tarqaladi. Eritmada erkin ionlar bo‘lgani uchun tuzli suv elektr tokini o‘tkazadi, distillangan suv esa deyarli o‘tkazmaydi. Shuning uchun nam qo‘l bilan elektr asboblarini ushlash xavfli."
+},
+{
+"s": "List Bullet",
+"t": "Elektrolitlar – eritmasi yoki suyuqlanmasi elektr tokini o‘tkazadigan moddalar: kislotalar, asoslar, tuzlar (ion va kuchli qutbli kovalent bog‘li moddalar)."
+},
+{
+"s": "List Bullet",
+"t": "Noelektrolitlar – tok o‘tkazmaydi: shakar, glyukoza, spirt, benzol, O₂, N₂ (qutbsiz yoki kam qutbli moddalar)."
+},
+{
+"s": "List Bullet",
+"t": "Elektrolitik dissotsiatsiya – elektrolitning suv molekulalari ta’sirida ionlarga ajralishi. Ionlar eritmada gidratlangan holda bo‘ladi."
+},
+{
+"s": "Heading 3",
+"t": "Kislota, asos va tuzlarning dissotsilanishi"
+},
+{
+"s": "List Bullet",
+"t": "Kislotalar kation sifatida faqat H⁺ (aniqrog‘i H₃O⁺) hosil qiladi."
+},
+{
+"s": "List Bullet",
+"t": "Bir asosli kislotalar bir bosqichda, ko‘p asosli kislotalar esa bosqichli dissotsilanadi: har bosqichda bitta H⁺ ajraladi. Bosqichlar soni = H atomlari soni. Har bir keyingi bosqich kuchsizroq boradi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Kislota",
+"1-bosqich",
+"2-bosqich",
+"3-bosqich"
+],
+[
+"HCl",
+"HCl → H⁺ + Cl⁻",
+"–",
+"–"
+],
+[
+"H₂SO₄",
+"H₂SO₄ → H⁺ + HSO₄⁻",
+"HSO₄⁻ ⇄ H⁺ + SO₄²⁻",
+"–"
+],
+[
+"H₂CO₃",
+"H₂CO₃ ⇄ H⁺ + HCO₃⁻",
+"HCO₃⁻ ⇄ H⁺ + CO₃²⁻",
+"–"
+],
+[
+"H₃PO₄",
+"H₃PO₄ ⇄ H⁺ + H₂PO₄⁻",
+"H₂PO₄⁻ ⇄ H⁺ + HPO₄²⁻",
+"HPO₄²⁻ ⇄ H⁺ + PO₄³⁻"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Asoslar anion sifatida faqat OH⁻ hosil qiladi."
+},
+{
+"s": "List Bullet",
+"t": "Ko‘p kislotali asoslar ham bosqichli dissotsilanadi: har bosqichda bitta OH⁻ ajraladi. Bosqichlar soni = OH guruhlari soni."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Asos",
+"1-bosqich",
+"2-bosqich",
+"3-bosqich"
+],
+[
+"NaOH",
+"NaOH → Na⁺ + OH⁻",
+"–",
+"–"
+],
+[
+"Ba(OH)₂",
+"Ba(OH)₂ → BaOH⁺ + OH⁻",
+"BaOH⁺ → Ba²⁺ + OH⁻",
+"–"
+],
+[
+"Fe(OH)₂",
+"Fe(OH)₂ ⇄ FeOH⁺ + OH⁻",
+"FeOH⁺ ⇄ Fe²⁺ + OH⁻",
+"–"
+],
+[
+"Fe(OH)₃",
+"Fe(OH)₃ ⇄ Fe(OH)₂⁺ + OH⁻",
+"Fe(OH)₂⁺ ⇄ FeOH²⁺ + OH⁻",
+"FeOH²⁺ ⇄ Fe³⁺ + OH⁻"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Kuchli asoslar (ishqorlar) amalda to‘liq dissotsilanadi, shuning uchun umumiy tenglama ham yoziladi: Ba(OH)₂ → Ba²⁺ + 2OH⁻."
+},
+{
+"s": "List Bullet",
+"t": "Tuzlar metall (yoki NH₄⁺) kationi va kislota qoldig‘i anioniga ajraladi. O‘rta tuzlar bir bosqichda, nordon va asosli tuzlar esa bosqichli dissotsilanadi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Tuz turi",
+"Tuz",
+"Dissotsilanish"
+],
+[
+"O‘rta tuz",
+"NaCl",
+"NaCl → Na⁺ + Cl⁻"
+],
+[
+"O‘rta tuz",
+"Al₂(SO₄)₃",
+"Al₂(SO₄)₃ → 2Al³⁺ + 3SO₄²⁻"
+],
+[
+"Nordon tuz",
+"NaHCO₃",
+"1) NaHCO₃ → Na⁺ + HCO₃⁻\n2) HCO₃⁻ ⇄ H⁺ + CO₃²⁻ (juda kam)"
+],
+[
+"Asosli tuz",
+"MgOHCl",
+"1) MgOHCl → MgOH⁺ + Cl⁻\n2) MgOH⁺ ⇄ Mg²⁺ + OH⁻ (juda kam)"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Eritma elektroneytral: kationlar zaryadlari yig‘indisi anionlar zaryadlari yig‘indisiga teng."
+},
+{
+"s": "Heading 3",
+"t": "Dissotsilanish darajasi"
+},
+{
+"s": "List Bullet",
+"t": "α = , 0 dan 1 gacha (yoki foizda)."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Kuchli elektrolitlar (α ≈ 1)",
+"Kuchsiz elektrolitlar (α < 0,03)"
+],
+[
+"kislotalar: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄",
+"kislotalar: H₂S, H₂CO₃, HF, HNO₂, H₂SO₃, H₂SiO₃, CH₃COOH"
+],
+[
+"ishqorlar: LiOH, NaOH, KOH, Ca(OH)₂, Ba(OH)₂",
+"asoslar: NH₃·H₂O, erimaydigan gidroksidlar"
+],
+[
+"deyarli barcha eruvchan tuzlar",
+"suv H₂O"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "α ortadi: eritma suyultirilganda va qizdirilganda."
+},
+{
+"s": "List Bullet",
+"t": "H₃PO₄ o‘rtacha kuchli kislota hisoblanadi."
+},
+{
+"s": "Heading 3",
+"t": "Ion almashinish reaksiyalari"
+},
+{
+"s": "List Bullet",
+"t": "Elektrolit eritmalaridagi reaksiyalar ionlar orasida boradi. Ular oxirigacha boradi, agar: 1) cho‘kma (↓); 2) gaz (↑); 3) kuchsiz elektrolit (suv, kuchsiz kislota) hosil bo‘lsa."
+},
+{
+"s": "List Bullet",
+"t": "Yozish tartibi: molekulyar tenglama → to‘liq ionli tenglama (kuchli elektrolitlar ion holida, cho‘kma, gaz, kuchsiz elektrolitlar molekula holida) → qisqa ionli tenglama (ikki tomondagi bir xil ionlar qisqartiriladi)."
+},
+{
+"s": "Normal",
+"t": "Misol. Molekulyar: BaCl₂ + Na₂SO₄ = BaSO₄↓ + 2NaCl\nTo‘liq: Ba²⁺ + 2Cl⁻ + 2Na⁺ + SO₄²⁻ = BaSO₄↓ + 2Na⁺ + 2Cl⁻\nQisqa: Ba²⁺ + SO₄²⁻ = BaSO₄↓."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Qisqa ionli tenglama",
+"Nima hosil bo‘ladi"
+],
+[
+"Ag⁺ + Cl⁻ = AgCl↓",
+"oq cho‘kma"
+],
+[
+"Ba²⁺ + SO₄²⁻ = BaSO₄↓",
+"oq cho‘kma"
+],
+[
+"Cu²⁺ + 2OH⁻ = Cu(OH)₂↓",
+"ko‘k cho‘kma"
+],
+[
+"Fe³⁺ + 3OH⁻ = Fe(OH)₃↓",
+"qo‘ng‘ir cho‘kma"
+],
+[
+"H⁺ + OH⁻ = H₂O",
+"neytrallanish"
+],
+[
+"2H⁺ + CO₃²⁻ = CO₂↑ + H₂O",
+"gaz"
+],
+[
+"NH₄⁺ + OH⁻ = NH₃↑ + H₂O",
+"ammiak hidi"
+]
+]
+},
+{
+"s": "Normal",
+"t": "Misol. NaCl + KNO₃ – reaksiya bormaydi: cho‘kma, gaz yoki suv hosil bo‘lmaydi, eritmada shunchaki to‘rt xil ion bo‘ladi."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Ion reaksiyaning uch belgisi: cho‘kma ↓, gaz ↑, suv (kuchsiz elektrolit)."
+},
+{
+"s": "Heading 2",
+"t": "27-bob. Suvning dissotsilanishi. pH. Indikatorlar"
+},
+{
+"s": "Normal",
+"t": "pH – eritma qanchalik nordon yoki ishqoriy ekanini ko‘rsatuvchi son, odatda 0 dan 14 gacha. Limon sharbatining pH i ≈ 2, toza suvniki 7, sovunli suvniki ≈ 10, qonimizniki 7,4."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "19-rasm. pH shkalasi va kundalik hayotdagi moddalar"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: pH – eritma qanchalik nordon yoki ishqoriy ekanini ko‘rsatuvchi “o‘lchov chizg‘ichi” (0 dan 14 gacha). 7 – neytral (toza suv). 7 dan kichik – kislotali (limon, sirka, me’da shirasi). 7 dan katta – ishqoriy (sovunli suv, soda eritmasi). pH 1 birlikka o‘zgarsa, kislotalik 10 marta o‘zgaradi."
+},
+{
+"s": "List Bullet",
+"t": "Suv juda kuchsiz elektrolit: H₂O ⇄ H⁺ + OH⁻."
+},
+{
+"s": "List Bullet",
+"t": "Suvning ion ko‘paytmasi (25 °C): K(w) = [H⁺] · [OH⁻] = 10⁻¹⁴. Toza suvda [H⁺] = [OH⁻] = 10⁻⁷ mol/l."
+},
+{
+"s": "List Bullet",
+"t": "pH = −lg[H⁺]; pOH = −lg[OH⁻]; pH + pOH = 14."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Muhit",
+"[H⁺], mol/l",
+"pH"
+],
+[
+"kislotali",
+"> 10⁻⁷",
+"< 7"
+],
+[
+"neytral",
+"= 10⁻⁷",
+"= 7"
+],
+[
+"ishqoriy",
+"< 10⁻⁷",
+"> 7"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "pH 1 birlikka kamaysa, [H⁺] 10 marta ortadi."
+},
+{
+"s": "List Bullet",
+"t": "Kuchli kislota: [H⁺] = z·C (HCl uchun C, H₂SO₄ uchun 2C). Ishqor: [OH⁻] = z·C. Kuchsiz elektrolit: [H⁺] = α·C."
+},
+{
+"s": "List Bullet",
+"t": "Kuchli kislota 10 marta suyultirilsa, pH 1 ga ortadi (lekin hech qachon 7 dan oshmaydi)."
+},
+{
+"s": "List Bullet",
+"t": "Logarifmlar: lg2 = 0,3; lg3 = 0,48; lg5 = 0,7."
+},
+{
+"s": "Normal",
+"t": "Misol. 0,01 M HCl: [H⁺] = 10⁻² → pH = 2. 0,001 M NaOH: [OH⁻] = 10⁻³ → pOH = 3 → pH = 11. 0,005 M H₂SO₄: [H⁺] = 0,01 → pH = 2."
+},
+{
+"s": "Heading 3",
+"t": "Indikatorlar"
+},
+{
+"s": "List Bullet",
+"t": "Indikator – muhitga qarab rangini o‘zgartiradigan modda."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Indikator",
+"Kislotali muhit",
+"Neytral muhit",
+"Ishqoriy muhit"
+],
+[
+"Lakmus",
+"qizil",
+"binafsha",
+"ko‘k"
+],
+[
+"Fenolftalein",
+"rangsiz",
+"rangsiz",
+"to‘q pushti (malina)"
+],
+[
+"Metiloranj (metilzarg‘aldoq)",
+"qizil-pushti",
+"to‘q sariq",
+"sariq"
+],
+[
+"Universal indikator qog‘ozi",
+"qizil",
+"sariq-yashil",
+"ko‘k-binafsha"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "[H⁺], pH va pOH bog‘lanishi: [H⁺] =  bo‘lsa, pH = x bo‘ladi, pOH esa 14 − x. Jadvalda yuqori qatordan [H⁺] ni topsangiz, tagida pH, uning tagida pOH turadi."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "[H⁺] konsentratsiyasi, pH va pOH jadvali: har bir ustun bitta eritmani bildiradi"
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "20-rasm. Indikatorlarning turli muhitdagi rangi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Uyda ham indikator tayyorlash mumkin: qizil karam sharbatiga sirka tomizilsa – qizaradi, soda qo‘shilsa – yashil-ko‘k tusga kiradi. Qora choyga limon qo‘shsangiz rangi ochiladi – choy ham kuchsiz indikator."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Fenolftalein faqat ishqorni “sezadi”: ishqorda pushti, qolgan muhitlarda rangsiz."
+},
+{
+"s": "Heading 2",
+"t": "28-bob. Tuzlar gidrolizi"
+},
+{
+"s": "Normal",
+"t": "Tuz eritmasi doim ham neytral emas: soda eritmasi qo‘lga sovunga o‘xshab sirpanadi (ishqoriy), mis kuporosi eritmasi esa nordon. Sababi – tuz ionlari suv bilan reaksiyaga kirishadi."
+},
+{
+"s": "List Bullet",
+"t": "Gidroliz – tuz ionlarining suv molekulalari bilan almashinish reaksiyasi; natijada kuchsiz elektrolit hosil bo‘lib, muhit o‘zgaradi. Gidroliz qaytar va endotermik jarayon (neytrallanishga teskari)."
+},
+{
+"s": "List Bullet",
+"t": "Gidrolizga faqat kuchsiz kislota anioni yoki kuchsiz asos kationi uchraydi."
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Tuz qanday hosil bo‘lgan",
+"Misollar",
+"Gidroliz",
+"Muhit, pH"
+],
+[
+"kuchli asos + kuchsiz kislota",
+"Na₂CO₃, K₂S, CH₃COONa, Na₂SiO₃, K₃PO₄",
+"anion bo‘yicha",
+"ishqoriy, pH > 7"
+],
+[
+"kuchsiz asos + kuchli kislota",
+"NH₄Cl, ZnCl₂, CuSO₄, FeCl₃, AlCl₃",
+"kation bo‘yicha",
+"kislotali, pH < 7"
+],
+[
+"kuchli asos + kuchli kislota",
+"NaCl, KNO₃, Na₂SO₄, BaCl₂",
+"bormaydi",
+"neytral, pH = 7"
+],
+[
+"kuchsiz asos + kuchsiz kislota",
+"CH₃COONH₄, (NH₄)₂CO₃, Al₂S₃",
+"ham kation, ham anion bo‘yicha",
+"kuchliroq tomonga qarab, ko‘pincha neytralga yaqin"
+]
+]
+},
+{
+"s": "Heading 3",
+"t": "Gidroliz tenglamalari"
+},
+{
+"s": "List Bullet",
+"t": "Anion bo‘yicha:\nCO₃²⁻ + H₂O ⇄ HCO₃⁻ + OH⁻\nNa₂CO₃ + H₂O ⇄ NaHCO₃ + NaOH."
+},
+{
+"s": "List Bullet",
+"t": "Kation bo‘yicha:\nCu²⁺ + H₂O ⇄ CuOH⁺ + H⁺\nCuCl₂ + H₂O ⇄ CuOHCl + HCl."
+},
+{
+"s": "List Bullet",
+"t": "NH₄⁺ + H₂O ⇄ NH₃·H₂O + H⁺."
+},
+{
+"s": "List Bullet",
+"t": "Ko‘p zaryadli ionlar bosqichli gidrolizlanadi, odatdagi sharoitda asosan 1-bosqich boradi."
+},
+{
+"s": "List Bullet",
+"t": "To‘liq (qaytmas) gidroliz: kuchsiz asos va kuchsiz uchuvchan kislotadan hosil bo‘lgan ba’zi tuzlar suvda mavjud bo‘la olmaydi:\nAl₂S₃ + 6H₂O = 2Al(OH)₃↓ + 3H₂S↑\n2AlCl₃ + 3Na₂CO₃ + 3H₂O = 2Al(OH)₃↓ + 3CO₂↑ + 6NaCl\nEruvchanlik jadvalida bunday tuzlar o‘rnida chiziqcha turadi."
+},
+{
+"s": "Heading 3",
+"t": "Gidrolizga ta’sir"
+},
+{
+"s": "List Bullet",
+"t": "Kuchaytiradi: qizdirish, suyultirish, hosil bo‘lgan H⁺ yoki OH⁻ ionlarini bog‘lash."
+},
+{
+"s": "List Bullet",
+"t": "Susaytiradi: sovutish, kation gidrolizida kislota qo‘shish, anion gidrolizida ishqor qo‘shish."
+},
+{
+"s": "Normal",
+"t": "Misol. Uchta probirkada NaCl, Na₂CO₃ va ZnCl₂ eritmalari bor. Lakmus: NaCl da binafsha (neytral), Na₂CO₃ da ko‘k (ishqoriy), ZnCl₂ da qizil (kislotali)."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Muhitni “kuchli” sherik belgilaydi: kuchli asos – ishqoriy, kuchli kislota – kislotali."
+},
+{
+"s": "Heading 2",
+"t": "29-bob. Elektroliz. Faradey qonunlari. Galvanik elementlar"
+},
+{
+"s": "Normal",
+"t": "Elektroliz – elektr toki yordamida moddani parchalash. Alyuminiy, natriy, kaliy, magniy, xlor va o‘yuvchi natriy sanoatda shu usulda olinadi, metall buyumlar elektroliz yordamida mis, nikel, xrom yoki oltin bilan qoplanadi."
+},
+{
+"s": "List Bullet",
+"t": "Elektroliz – elektrolit eritmasi yoki suyuqlanmasidan o‘zgarmas tok o‘tganda elektrodlarda boradigan oksidlanish-qaytarilish jarayoni."
+},
+{
+"s": "List Bullet",
+"t": "Katod (−) – kationlar boradi va qaytariladi (elektron oladi). Anod (+) – anionlar boradi va oksidlanadi (elektron beradi)."
+},
+{
+"s": "Heading 3",
+"t": "Suyuqlanma elektrolizi"
+},
+{
+"s": "List Bullet",
+"t": "Katodda metall ajraladi, anodda anion oksidlanadi:"
+},
+{
+"s": "List Bullet",
+"t": "2NaCl → 2Na + Cl₂\nMgCl₂ → Mg + Cl₂\n2Al₂O₃ → 4Al + 3O₂ (kriolitda)\n4NaOH → 4Na + O₂ + 2H₂O."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "21-rasm. Elektroliz: ionlar elektrodlarga harakatlanadi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Elektrolizda tok manbai “nasos” vazifasini bajaradi: katodga (−) elektronlarni itaradi, anoddan (+) tortib oladi. Musbat ionlar (kationlar) katodga borib elektron oladi, manfiy ionlar (anionlar) anodga borib elektron beradi. Eslab qolish: “Kation – Katodga”."
+},
+{
+"s": "Heading 3",
+"t": "Eritma elektrolizi: katoddagi jarayonlar"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Metallning faollik qatoridagi o‘rni",
+"Katodda nima ajraladi"
+],
+[
+"Li, K, Ba, Ca, Na, Mg, Al (faol metallar)",
+"metall ajralmaydi, suv qaytariladi: 2H₂O + 2e → H₂ + 2OH⁻"
+],
+[
+"Mn, Zn, Cr, Fe, Ni, Sn, Pb (o‘rtacha faol)",
+"metall va qisman vodorod: Zn²⁺ + 2e → Zn"
+],
+[
+"Cu, Hg, Ag, Pt, Au (vodoroddan keyin)",
+"faqat metall: Cu²⁺ + 2e → Cu"
+],
+[
+"H⁺ (kislotalarda)",
+"vodorod: 2H⁺ + 2e → H₂"
+]
+]
+},
+{
+"s": "Heading 3",
+"t": "Eritma elektrolizi: inert anoddagi jarayonlar"
+},
+{
+"s": "TABLE",
+"rows": [
+[
+"Anion",
+"Anodda nima ajraladi"
+],
+[
+"kislorodsiz: S²⁻, I⁻, Br⁻, Cl⁻ (F⁻ dan tashqari)",
+"anion oksidlanadi: 2Cl⁻ − 2e → Cl₂"
+],
+[
+"kislorodli: SO₄²⁻, NO₃⁻, CO₃²⁻, PO₄³⁻ va F⁻",
+"suv oksidlanadi: 2H₂O − 4e → O₂ + 4H⁺"
+],
+[
+"OH⁻ (ishqorlarda)",
+"4OH⁻ − 4e → O₂ + 2H₂O"
+]
+]
+},
+{
+"s": "List Bullet",
+"t": "Eruvchan (aktiv) anodda (Cu, Ni, Zn) anodning o‘zi eriydi: Cu − 2e → Cu²⁺ (misni tozalash)."
+},
+{
+"s": "Heading 3",
+"t": "Umumiy tenglamalar"
+},
+{
+"s": "List Bullet",
+"t": "2NaCl + 2H₂O → H₂↑ (katod) + Cl₂↑ (anod) + 2NaOH (eritmada)."
+},
+{
+"s": "List Bullet",
+"t": "2CuSO₄ + 2H₂O → 2Cu (katod) + O₂↑ (anod) + 2H₂SO₄."
+},
+{
+"s": "List Bullet",
+"t": "CuCl₂ → Cu + Cl₂. Na₂SO₄, NaNO₃, NaOH, H₂SO₄ eritmalari elektrolizida faqat suv parchalanadi: 2H₂O → 2H₂ + O₂."
+},
+{
+"s": "Heading 3",
+"t": "Faradey qonunlari"
+},
+{
+"s": "List Bullet",
+"t": "1-qonun: elektrodda ajralgan modda massasi o‘tgan elektr miqdoriga (q = I·t) proporsional."
+},
+{
+"s": "List Bullet",
+"t": "2-qonun: bir xil elektr miqdori turli moddalardan ekvivalent miqdorda modda ajratadi."
+},
+{
+"s": "List Bullet",
+"t": "Umumiy formula: m =  = , F = 96 500 Kl/mol (t – sekundda). Agar t soatda bo‘lsa F = 26,8 A·soat; minutda – 1608 A·min."
+},
+{
+"s": "List Bullet",
+"t": "1 F (96 500 Kl) – 1 mol elektron: 1 g H₂ (11,2 l), 8 g O₂ (5,6 l), 35,5 g Cl₂ (11,2 l), 23 g Na, 9 g Al, 12 g Mg, 32 g Cu, 108 g Ag ajraladi."
+},
+{
+"s": "List Bullet",
+"t": "Ketma-ket ulangan elektrolizyorlardan bir xil elektr miqdori o‘tadi."
+},
+{
+"s": "Normal",
+"t": "Misol. CuSO₄ eritmasidan 2 F tok o‘tkazildi: 2 · 32 = 64 g mis va anodda 2 · 5,6 = 11,2 l O₂ ajraladi."
+},
+{
+"s": "Normal",
+"t": "Misol. NaCl eritmasidan 5 A tok 3860 s davomida o‘tkazildi: q = 19 300 Kl = 0,2 F → H₂ 0,1 mol (2,24 l), Cl₂ 0,1 mol (2,24 l)."
+},
+{
+"s": "Heading 3",
+"t": "Galvanik elementlar va akkumulyatorlar"
+},
+{
+"s": "List Bullet",
+"t": "Galvanik element – kimyoviy reaksiya energiyasini elektr energiyasiga aylantiruvchi qurilma (elektrolizga teskari)."
+},
+{
+"s": "List Bullet",
+"t": "Faolroq metall – manfiy elektrod (anod), u eriydi (oksidlanadi); kamroq faol metall – musbat elektrod (katod)."
+},
+{
+"s": "List Bullet",
+"t": "Daniel–Yakobi elementi: Zn | ZnSO₄ || CuSO₄ | Cu.\nAnod: Zn − 2e → Zn²⁺\nKatod: Cu²⁺ + 2e → Cu\nUmumiy: Zn + CuSO₄ = ZnSO₄ + Cu."
+},
+{
+"s": "List Bullet",
+"t": "Metallarning standart elektrod potensiali qatori faollik qatoriga mos keladi; potensiallar farqi qanchalik katta bo‘lsa, element kuchlanishi shuncha yuqori."
+},
+{
+"s": "List Bullet",
+"t": "Akkumulyator – qayta zaryadlanadigan galvanik element. Qo‘rg‘oshinli akkumulyator: Pb + PbO₂ + 2H₂SO₄ ⇄ 2PbSO₄ + 2H₂O."
+},
+{
+"s": "Normal",
+"t": "",
+"rasm": true
+},
+{
+"s": "Normal",
+"t": "22-rasm. Daniel–Yakobi galvanik elementi"
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Telefon batareyasi ham galvanik element: ichidagi kimyoviy reaksiya elektronlarni simdan o‘tishga majbur qiladi. Faolroq metall (rux) elektron beradi va asta eriydi, elektronlar sim orqali misga oqadi – zanjirda tok hosil bo‘ladi. Batareya “o‘tirib qolishi” – reaksiya uchun moddalar tugashi demakdir."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Katodga kationlar boradi va qaytariladi, anodga anionlar boradi va oksidlanadi."
+},
+{
+"s": "Heading 2",
+"t": "30-bob. Korroziya va metallarni himoyalash"
+},
+{
+"s": "Normal",
+"t": "Har yili ishlab chiqarilgan temirning qariyb to‘rtdan bir qismi zang tufayli yo‘qoladi. Korroziya – metallarning atrof-muhit ta’sirida o‘z-o‘zidan yemirilishi."
+},
+{
+"s": "Normal",
+"t": "Oddiy qilib aytganda: Temir velosiped yomg‘irda qolsa zanglaydi, bo‘yalgani esa uzoq saqlanadi. Korroziyaga qarshi kurashning asosiy g‘oyasi – metallni suv va havodan ajratish (bo‘yash, moylash) yoki unga “o‘zini qurbon qiluvchi” faolroq metall ulash."
+},
+{
+"s": "List Bullet",
+"t": "Kimyoviy korroziya – metallning quruq gazlar (O₂, Cl₂, SO₂) yoki noelektrolit suyuqliklar bilan bevosita reaksiyasi, tok hosil bo‘lmaydi. Masalan, yuqori haroratda temirning oksidlanishi."
+},
+{
+"s": "List Bullet",
+"t": "Elektrokimyoviy korroziya – metall elektrolit (nam havo, suv, tuproq, tuz eritmasi) bilan tutashganda kichik galvanik juftlar hosil bo‘lib yemiriladi. Eng keng tarqalgan tur."
+},
+{
+"s": "List Bullet",
+"t": "Temirning zanglashi: 4Fe + 3O₂ + 6H₂O = 4Fe(OH)₃ (zang – Fe₂O₃·nH₂O)."
+},
+{
+"s": "List Bullet",
+"t": "Ikki metall tutashganda faolrog‘i yemiriladi: temir mis bilan tutashsa, temir tezroq zanglaydi; temir rux bilan tutashsa, rux yemiriladi, temir saqlanadi."
+},
+{
+"s": "Heading 3",
+"t": "Himoyalash usullari"
+},
+{
+"s": "List Bullet",
+"t": "Qoplash: bo‘yoq, lak, emal, moy; boshqa metall bilan qoplash. Ruxlangan temir (rux faolroq – qoplama shikastlansa ham temirni himoya qiladi); qalaylangan temir – oq tunuka (qalay kamroq faol – shikastlansa temir tezroq zanglaydi); xromlash, nikellash."
+},
+{
+"s": "List Bullet",
+"t": "Qotishma tayyorlash: zanglamaydigan po‘lat (Fe + Cr + Ni)."
+},
+{
+"s": "List Bullet",
+"t": "Protektor himoya: himoyalanadigan buyumga faolroq metall (Zn, Mg) ulanadi, u o‘zi yemiriladi (kemalar, quvurlar)."
+},
+{
+"s": "List Bullet",
+"t": "Elektr (katod) himoya: buyum tok manbaining manfiy qutbiga ulanadi."
+},
+{
+"s": "List Bullet",
+"t": "Ingibitorlar – korroziyani sekinlashtiradigan moddalar; muhitdan kislorodni chiqarish."
+},
+{
+"s": "List Bullet",
+"t": "Passivlash: Al, Cr, Fe sirtida zich oksid parda hosil qilish (kons. HNO₃ yordamida)."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Tutashgan ikki metalldan doim faolrog‘i “o‘zini qurbon qiladi”."
+},
+{
+"s": "Heading 2",
+"t": "31-bob. Kompleks birikmalar"
+},
+{
+"s": "Normal",
+"t": "Ba’zi tuzlar oddiy tuzlarga o‘xshamaydi: masalan, sariq qon tuzi K₄[Fe(CN)₆] eritmasida Fe²⁺ ionlari deyarli yo‘q. Chunki temir ioni sianid ionlari bilan mustahkam kompleks ion hosil qilgan. Kompleks birikmalar nazariyasini A. Verner (1893) yaratgan."
+},
+{
+"s": "List Bullet",
+"t": "Kompleks birikma tarkibi: tashqi sfera va ichki sfera (kompleks ion, kvadrat qavsda yoziladi)."
+},
+{
+"s": "List Bullet",
+"t": "Ichki sferada: kompleks hosil qiluvchi (markaziy ion, ko‘pincha d-metall: Fe, Cu, Zn, Ag, Al, Cr, Co, Pt) va uning atrofidagi ligandlar (H₂O, NH₃, CN⁻, OH⁻, Cl⁻, F⁻)."
+},
+{
+"s": "List Bullet",
+"t": "Koordinatsion son – markaziy ion atrofidagi ligandlar soni (ko‘pincha 2, 4, 6): Ag⁺ – 2; Cu²⁺, Zn²⁺ – 4; Fe²⁺, Fe³⁺, Al³⁺, Cr³⁺ – 6. Ko‘p hollarda u markaziy ion zaryadining ikki baravariga teng, lekin har doim emas."
+},
+{
+"s": "Normal",
+"t": "Misol. K₄[Fe(CN)₆]: tashqi sfera – 4K⁺; markaziy ion – Fe²⁺; ligand – CN⁻; koordinatsion son – 6; kompleks ion zaryadi: +2 + 6·(−1) = −4."
+},
+{
+"s": "Heading 3",
+"t": "Nomlanishi"
+},
+{
+"s": "List Bullet",
+"t": "Avval kation, keyin anion. Ligandlar soni grekcha: di (2), tri (3), tetra (4), penta (5), geksa (6). Ligand nomlari: H₂O – akva, NH₃ – ammin, CN⁻ – siano, OH⁻ – gidrokso, Cl⁻ – xloro."
+},
+{
+"s": "List Bullet",
+"t": "Kompleks anionda markaziy atom nomiga “-at” qo‘shiladi: Na[Al(OH)₄] – natriy tetragidroksoalyuminat; K₄[Fe(CN)₆] – kaliy geksatsianoferrat(II) (sariq qon tuzi); K₃[Fe(CN)₆] – kaliy geksatsianoferrat(III) (qizil qon tuzi)."
+},
+{
+"s": "List Bullet",
+"t": "Kompleks kationda: [Cu(NH₃)₄]SO₄ – tetraamminmis(II) sulfat; [Ag(NH₃)₂]OH – diamminkumush(I) gidroksid (“kumush ko‘zgu” reaktivi)."
+},
+{
+"s": "Heading 3",
+"t": "Dissotsilanishi va ahamiyati"
+},
+{
+"s": "List Bullet",
+"t": "Kompleks birikma tashqi va ichki sfera orasida kuchli elektrolitdek to‘liq dissotsilanadi: K₄[Fe(CN)₆] → 4K⁺ + [Fe(CN)₆]⁴⁻. Kompleks ionning o‘zi juda kam parchalanadi."
+},
+{
+"s": "List Bullet",
+"t": "Sifat reaksiyalarida:\nFe³⁺ + K₄[Fe(CN)₆] → berlin lazuri (ko‘k cho‘kma)\nFe²⁺ + K₃[Fe(CN)₆] → turnbul ko‘ki."
+},
+{
+"s": "List Bullet",
+"t": "Tirik tabiatda: gemoglobin (Fe kompleksi), xlorofill (Mg kompleksi), B₁₂ vitamini (Co kompleksi)."
+},
+{
+"s": "Normal",
+"t": "Eslab qoling: Kvadrat qavs ichidagi – kompleks ion; uning zaryadi = markaziy ion zaryadi + ligandlar zaryadi."
+}
+]

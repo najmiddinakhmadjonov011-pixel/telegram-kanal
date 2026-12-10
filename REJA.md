@@ -25,6 +25,13 @@ Dushanba 10:00 — o'tgan yakshanba testining javoblari PDF (kalit + to'liq yech
 - Story Instagram'ga (@akhmadjonov_najmiddin) Metricool orqali 08:05 da chiqadi.
 - Yakshanba 08:00 — test e'loni rasmi (xuddi shu shablon, belgi "BUGUN · 20:00"), story ham.
 
+## 📖 Nazariya — kitobdan kunlik parcha (dushanba–shanba 10:30)
+
+- Manba: `kitob/umumiy-kimyo-1.json` (Najmiddinning kitobi), boshidan oxirigacha ketma-ket. Qayerda to'xtaganini `kitob/HOLAT.md` dan ol va har hafta yangila.
+- Post (`SANAT1030-nazariya.json`, `tur: matn`): "📖 <b>Nazariya · N-dars: Sarlavha</b>", bob nomi kursivda, kitob matni qisqa, sodda, ro'yxat va misollar bilan (≤ 1500 belgi), "💡" eslatma, oxirida `#nazariya`, `👉 @kimyo_noldann` va Instagram havolasi. Faqat @kimyo_noldann.
+- 10:31 va 10:32 — kanalning o'zida 1–2 ta QIYIN quiz (`tur: quiz`, `SANAT1031-nazariya-quiz.json`): o'sha parchaning o'quvchi adashadigan joyidan (tuzoq variantlar bilan), izohda nega to'g'ri.
+- Namuna: 2026-12-11 … 2026-12-19 dagi nazariya fayllari.
+
 ## Mavzular ketma-ketligi
 
 1. 7–13 dekabr: Atom tuzilishi, kimyoviy bog'lanish, modda miqdori ✅
