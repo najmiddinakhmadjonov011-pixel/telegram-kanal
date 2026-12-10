@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-15T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 5-dars: Qaysi biri ODDIY MODDANING xossasi?",
+  "savol": "🧠 5-dars: Qaysi qatorda faqat molekulyar tuzilishli moddalar keltirilgan?",
   "variantlar": [
-    "valentlik",
-    "tartib raqami",
-    "neytronlar soni",
-    "qaynash harorati"
+    "H2O, SiO2, I2, NH3",
+    "H2O, CO2, I2, NH3",
+    "H2O, CO2, Cu, NH3",
+    "NaCl, CO2, I2, NH3"
   ],
-  "togri": 3,
-  "izoh": "Qaynash harorati — moddaga xos. Valentlik va tartib raqami — elementga, neytronlar soni — atomga xos.",
+  "togri": 1,
+  "izoh": "SiO₂ — atom panjarali, Cu — metall, NaCl — ionli modda. H₂O, CO₂, I₂, NH₃ esa molekulalardan tuzilgan.",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-15-nazariya"
+  "tasdiq_id": "2026-12-15-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu, 11-savol"
 }

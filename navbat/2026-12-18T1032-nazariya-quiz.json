@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-18T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 8-dars: Mis kuporosi CuSO₄·5H₂O ning Mr qiymati qancha?",
+  "savol": "🧠 8-dars: E2O3 va ECl3 ning nisbiy molekulyar massalari farqi (Mr(ECl3) − Mr(E2O3)) 31,5 ga teng. E ning nisbiy atom massasini toping.",
   "variantlar": [
-    "160",
-    "178",
-    "250",
-    "240"
+    "27",
+    "52",
+    "56",
+    "11"
   ],
-  "togri": 2,
-  "izoh": "Mr(CuSO₄) = 64 + 32 + 64 = 160; 5H₂O = 5 · 18 = 90; jami 160 + 90 = 250.",
+  "togri": 0,
+  "izoh": "(E + 106,5) − (2E + 48) = 31,5 → 58,5 − E = 31,5 → E = 27 (alyuminiy).",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-18-nazariya"
+  "tasdiq_id": "2026-12-18-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu, 98-savol"
 }

@@ -2,117 +2,108 @@
   "vaqt": "2026-12-11T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🟢",
-  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Kimyoviy belgilar va mol\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 1, 2, 3, 13, 14, 15, 28, 29, 30, 43",
   "savollar": [
     {
-      "savol": "Bor elementining kimyoviy belgisi qaysi?",
+      "savol": "Quyidagilardan qaysi biri jism emas?",
       "variantlar": [
-        "B",
-        "Br",
-        "Be",
-        "Ba"
+        "alyuminiy",
+        "stakan",
+        "mix",
+        "qalam"
       ],
-      "togri": 0,
-      "izoh": "B — bor, Br — brom, Be — berilliy, Ba — bariy."
+      "togri": 0
     },
     {
-      "savol": "Na belgisi qaysi elementga tegishli?",
+      "savol": "Qaysi qatorda faqat moddalar keltirilgan?",
       "variantlar": [
-        "Azot",
-        "Natriy",
-        "Neon",
-        "Nikel"
+        "temir, ruchka, shisha, spirt",
+        "mis, qaychi, suv, tuz",
+        "stol, oltin, shakar, kislorod",
+        "oltin, shakar, kislorod, mis"
       ],
-      "togri": 1,
-      "izoh": "Na — natriy (lotincha Natrium). Azot — N, neon — Ne, nikel — Ni."
+      "togri": 3
     },
     {
-      "savol": "Fe belgisi qaysi elementga tegishli?",
+      "savol": "Quyidagi xossalardan qaysi biri kimyoviy xossa hisoblanadi?",
       "variantlar": [
-        "Ftor",
-        "Fosfor",
-        "Temir",
-        "Fransiy"
+        "zichlik",
+        "erish harorati",
+        "yonuvchanlik",
+        "agregat holat"
       ],
-      "togri": 2,
-      "izoh": "Fe — temir (lotincha Ferrum). Ftor — F, fosfor — P."
+      "togri": 2
     },
     {
-      "savol": "Kaliyning kimyoviy belgisi qaysi?",
+      "savol": "Quyidagilardan qaysi biri fizik hodisa?",
       "variantlar": [
-        "Ca",
-        "Kr",
-        "Co",
-        "K"
+        "muzning erishi",
+        "sutning achishi",
+        "shamning yonishi",
+        "temirning zanglashi"
       ],
-      "togri": 3,
-      "izoh": "K — kaliy (Kalium). Ca — kalsiy, Kr — kripton, Co — kobalt."
+      "togri": 0
     },
     {
-      "savol": "Suvning kimyoviy formulasi qaysi?",
+      "savol": "Quyidagilardan qaysi biri kimyoviy hodisa?",
       "variantlar": [
-        "H₂O₂",
-        "HO",
-        "H₂O",
-        "H₃O"
+        "tuzning suvda erishi",
+        "yodning sublimatsiyasi",
+        "yog‘ochning chirishi",
+        "suvning bug‘lanishi"
       ],
-      "togri": 2,
-      "izoh": "Suv molekulasi 2 ta vodorod va 1 ta kislorod atomidan iborat. H₂O₂ — vodorod peroksid."
+      "togri": 2
     },
     {
-      "savol": "Suvning molyar massasi qancha?",
+      "savol": "Quyidagilardan qaysi biri kimyoviy reaksiya sodir bo‘lganini bildirmaydi?",
       "variantlar": [
-        "16 g/mol",
-        "18 g/mol",
-        "20 g/mol",
-        "10 g/mol"
+        "gaz ajralishi",
+        "cho‘kma hosil bo‘lishi",
+        "rang o‘zgarishi",
+        "moddaning maydalanishi"
       ],
-      "togri": 1,
-      "izoh": "M(H₂O) = 2·1 + 16 = 18 g/mol."
+      "togri": 3
     },
     {
-      "savol": "1 mol moddada nechta zarracha bo‘ladi?",
+      "savol": "Quyidagilardan qaysi biri aralashma?",
       "variantlar": [
-        "1000",
-        "22,4",
-        "6,02·10²³",
-        "100"
+        "kislorod",
+        "distillangan suv",
+        "havo",
+        "olmos"
       ],
-      "togri": 2,
-      "izoh": "Bu Avogadro soni: Nₐ = 6,02·10²³. 22,4 l — 1 mol gazning hajmi (n.sh.)."
+      "togri": 2
     },
     {
-      "savol": "Kislorod molekulasining (O₂) molyar massasi qancha?",
+      "savol": "Quyidagilardan qaysi biri sof modda?",
       "variantlar": [
-        "16 g/mol",
-        "8 g/mol",
-        "64 g/mol",
-        "32 g/mol"
+        "tuproq",
+        "dengiz suvi",
+        "sut",
+        "distillangan suv"
       ],
-      "togri": 3,
-      "izoh": "M(O₂) = 2·16 = 32 g/mol."
+      "togri": 3
     },
     {
-      "savol": "n = m / M formulasida M nimani bildiradi?",
+      "savol": "Quyidagi aralashmalardan qaysi biri geterogen?",
       "variantlar": [
-        "Massani",
-        "Molyar massani",
-        "Molekulalar sonini",
-        "Hajmni"
+        "tuzning suvdagi eritmasi",
+        "suv va qum",
+        "havo",
+        "spirt va suv"
       ],
-      "togri": 1,
-      "izoh": "M — molyar massa (g/mol), m — massa (g), n — modda miqdori (mol)."
+      "togri": 1
     },
     {
-      "savol": "Ag belgisi qaysi elementga tegishli?",
+      "savol": "Qum va suv aralashmasini qanday ajratish mumkin?",
       "variantlar": [
-        "Oltin",
-        "Alyuminiy",
-        "Kumush",
-        "Argon"
+        "filtrlash",
+        "magnit yordamida",
+        "bug‘latish",
+        "sublimatsiya"
       ],
-      "togri": 2,
-      "izoh": "Ag — kumush (Argentum). Oltin — Au, alyuminiy — Al, argon — Ar."
+      "togri": 0
     }
   ]
 }

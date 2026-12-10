@@ -2,117 +2,108 @@
   "vaqt": "2026-12-19T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Sertifikat uslubidagi savollar: 10 ta</b>\nMavzu: haftaning barcha mavzulari — reaksiya turlari, tenglashtirish, termokimyo, hisoblar\n\nBu savollar milliy sertifikat darajasida — shoshilmang, qog‘ozda hisoblang. Omad! 👇",
+  "oldin_matn": "🔴 <b>Sertifikat uslubidagi savollar: 10 ta</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\nEng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda hisoblang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 50, 51, 52, 53, 54, 55, 64, 65, 66, 67",
   "savollar": [
     {
-      "savol": "Ikki valentli metallning 6 g i mo‘l xlorid kislota bilan reaksiyaga kirib, 5,6 l (n.sh.) H₂ ajratdi. Metallni aniqlang.",
+      "savol": "Birikmada C — 40%, H — 6,67%, O — 53,33%, nisbiy molekulyar massa 180. Molekulyar formulasini aniqlang.",
       "variantlar": [
-        "Mg",
-        "Ca",
-        "Zn",
-        "Fe"
+        "C5H10O5",
+        "CH2O",
+        "C12H22O11",
+        "C6H12O6"
       ],
-      "togri": 0,
-      "izoh": "M + 2HCl → MCl₂ + H₂. n(M) = n(H₂) = 0,25 mol → M = 6/0,25 = 24 g/mol — magniy."
+      "togri": 3
     },
     {
-      "savol": "Al₄C₃ + H₂O → Al(OH)₃ + CH₄ tenglamasi tenglashtirilganda koeffitsientlar yig‘indisi nechaga teng?",
+      "savol": "Uglevodorodda C — 85,71%, H — 14,29%, nisbiy molekulyar massa 56. Molekulyar formulasini aniqlang.",
       "variantlar": [
-        "20",
-        "18",
-        "16",
-        "22"
+        "C4H10",
+        "C2H4",
+        "C4H8",
+        "C3H6"
       ],
-      "togri": 0,
-      "izoh": "Al₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄: 1 + 12 + 4 + 3 = 20."
+      "togri": 2
     },
     {
-      "savol": "CH₄ + 2O₂ → CO₂ + 2H₂O + 890 kJ; 2H₂ + O₂ → 2H₂O + 572 kJ. 0,2 mol CH₄ va 0,3 mol H₂ aralashmasi yonganda qancha issiqlik ajraladi (kJ)?",
+      "savol": "Oksidda P — 43,66%, O — 56,34%, nisbiy molekulyar massa 284. Molekulyar formulasini aniqlang.",
       "variantlar": [
-        "349,6",
-        "263,8",
-        "178",
-        "235,2"
+        "P2O5",
+        "P4O10",
+        "P4O6",
+        "P2O3"
       ],
-      "togri": 1,
-      "izoh": "0,2·890 = 178 kJ; 0,3 mol H₂: 0,3·572/2 = 85,8 kJ. Jami 263,8 kJ."
+      "togri": 1
     },
     {
-      "savol": "2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O. NaHCO₃ qizdirilganda qattiq moddaning massasi 6,2 g ga kamaydi. Necha g NaHCO₃ parchalangan?",
+      "savol": "Tuzda Al — 15,79%, S — 28,07%, O — 56,14%. Formulasini aniqlang.",
       "variantlar": [
-        "8,4",
-        "16,8",
-        "33,6",
-        "12,6"
+        "Al2(SO4)3",
+        "Al2(SO3)3",
+        "AlSO4",
+        "Al2SO4"
       ],
-      "togri": 1,
-      "izoh": "2 mol NaHCO₃ (168 g) parchalanganda 62 g (CO₂ + H₂O) chiqib ketadi. 6,2 g → 0,2 mol → 16,8 g."
+      "togri": 0
     },
     {
-      "savol": "Teng mol miqdordagi Zn va Fe aralashmasi mo‘l xlorid kislota bilan 8,96 l (n.sh.) H₂ ajratdi. Aralashma massasini toping (g).",
+      "savol": "Azot oksidida azot va kislorodning massa nisbati 7 : 12. Oksid formulasini aniqlang.",
       "variantlar": [
-        "24,2",
-        "12,1",
-        "26",
-        "22,4"
+        "N2O5",
+        "NO2",
+        "NO",
+        "N2O3"
       ],
-      "togri": 0,
-      "izoh": "Har bir metall 1 mol H₂ beradi: 2x = 0,4 → x = 0,2 mol. m = 0,2·65 + 0,2·56 = 24,2 g."
+      "togri": 3
     },
     {
-      "savol": "2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O. 30 l etanni yondirish uchun necha litr kislorod kerak (bir xil sharoitda)?",
+      "savol": "Xlor oksidida xlor va kislorodning massa nisbati 71 : 112. Oksid formulasini aniqlang.",
       "variantlar": [
-        "60",
-        "70",
-        "105",
-        "210"
+        "Cl2O5",
+        "ClO2",
+        "Cl2O7",
+        "Cl2O3"
       ],
-      "togri": 2,
-      "izoh": "Gazlar hajmlari nisbati koeffitsientlar nisbatiga teng: V(O₂) = 30·7/2 = 105 l."
+      "togri": 2
     },
     {
-      "savol": "30 g CaCO₃ va CaO aralashmasi qizdirilganda 4,48 l (n.sh.) CO₂ ajraldi. Dastlabki aralashmadagi CaO ning massa ulushi (%)?",
+      "savol": "E2O tarkibli birikmada E elementining massa ulushi 74,19%. E elementning nisbiy atom massasini toping.",
       "variantlar": [
-        "66,7%",
-        "20%",
-        "33,3%",
-        "50%"
+        "7",
+        "23",
+        "39",
+        "46"
       ],
-      "togri": 2,
-      "izoh": "n(CaCO₃) = 0,2 mol = 20 g. CaO = 10 g → 10/30 = 33,3%."
+      "togri": 1
     },
     {
-      "savol": "Nechta reaksiya o‘rin olish reaksiyasi? 1) Fe + CuSO₄ → FeSO₄ + Cu; 2) CuO + H₂ → Cu + H₂O; 3) 2Na + 2H₂O → 2NaOH + H₂; 4) AgNO₃ + KCl → AgCl + KNO₃; 5) CaO + CO₂ → CaCO₃",
+      "savol": "E2O5 tarkibli birikmada kislorod elementining massa ulushi 56,34%. E elementning nisbiy atom massasini toping.",
       "variantlar": [
-        "2",
-        "3",
-        "4",
-        "1"
+        "75",
+        "62",
+        "14",
+        "31"
       ],
-      "togri": 1,
-      "izoh": "1, 2, 3 — o‘rin olish (oddiy modda + murakkab modda). 4 — almashinish, 5 — birikish."
+      "togri": 3
     },
     {
-      "savol": "20 ml H₂ va 20 ml O₂ aralashmasi portlatildi. Suv bug‘i kondensatlangandan keyin qanday gaz qoladi (bir xil sharoit)?",
+      "savol": "ECl2 tarkibli birikmada xlor elementining massa ulushi 63,96%. E elementning nisbiy atom massasini toping.",
       "variantlar": [
-        "10 ml H₂",
-        "20 ml O₂",
-        "Hech qanday gaz qolmaydi",
-        "10 ml O₂"
+        "64",
+        "56",
+        "40",
+        "24"
       ],
-      "togri": 3,
-      "izoh": "2H₂ + O₂ → 2H₂O. 20 ml H₂ uchun 10 ml O₂ sarflanadi, 10 ml O₂ ortib qoladi."
+      "togri": 2
     },
     {
-      "savol": "C + O₂ → CO₂ + 394 kJ. Tarkibida 20% yonmaydigan aralashma bo‘lgan ko‘mir yonganda 788 kJ issiqlik ajraldi. Ko‘mir massasi (g)?",
+      "savol": "E(OH)2 tarkibli birikmada E elementining massa ulushi 54,05%. E elementning nisbiy atom massasini toping.",
       "variantlar": [
         "24",
-        "28,8",
-        "20",
-        "30"
+        "40",
+        "65",
+        "56"
       ],
-      "togri": 3,
-      "izoh": "n(C) = 788/394 = 2 mol = 24 g. Bu ko‘mirning 80% i: 24/0,8 = 30 g."
+      "togri": 1
     }
   ]
 }

@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-14T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 4-dars: Suv va o‘simlik moyi aralashmasi qaysi usul bilan ajratiladi?",
+  "savol": "🧠 4-dars: Aralashma turini misol bilan moslang: a) tuman; b) kerosin va suv; c) loyqa suv; d) tuzning suvdagi eritmasi.\n1) suspenziya\n2) emulsiya\n3) aerozol\n4) gomogen aralashma",
   "variantlar": [
-    "ajratgich voronka",
-    "magnit",
-    "bug‘latish",
-    "xromatografiya"
+    "1-b, 2-d, 3-a, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-b, 3-a, 4-d"
   ],
-  "togri": 0,
-  "izoh": "Moy suvda erimaydi va ustida qatlam hosil qiladi — ajratgich voronkada pastki qatlam (suv) alohida quyib olinadi.",
+  "togri": 3,
+  "izoh": "Tuman — aerozol, kerosin + suv — emulsiya, loyqa suv — suspenziya, tuz eritmasi — gomogen: 1-c, 2-b, 3-a, 4-d.",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-14-nazariya"
+  "tasdiq_id": "2026-12-14-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 40-savol"
 }

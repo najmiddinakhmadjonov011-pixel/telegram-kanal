@@ -37,6 +37,18 @@ Dushanba 10:00 — o'tgan yakshanba testining javoblari PDF (kalit + to'liq yech
   Tugmalar getUpdates orqali o'qiladi: bot webhook'i (bot/ Cloudflare) yoqilsa, bu qismni worker'ga ko'chirish kerak.
 - Namuna: 2026-12-11 … 2026-12-19 dagi nazariya fayllari.
 
+## 📚 Test savollari manbai — Najmiddinning testlar to'plami (doimiy qoida)
+
+- `kitob/testlar-2-qism.json` — "Kimyo. Mavzulashtirilgan testlar to'plami, 2-qism" (58 mavzu, 5941 savol, javob kaliti bilan).
+  Tuzilishi: `mavzular["N"]` → `nom`, `savollar[]` (`n`, `bolim`, `daraja` 1–3, `savol`, `qosh` — qo'shimcha qatorlar, `variantlar` A–D, `javob`, `rasm`).
+- BARCHA quizlar (12:00 🟢 — 1–2-daraja, 20:00 🔴 — 2–3-daraja, shanba 20:00 — 3-daraja), nazariya quizlari (3-daraja, o'sha bo'lim) va
+  🖼 Kun misoli (3-daraja, kitobda 4-daraja yo'q) shu to'plamdan olinadi, mavzular tartibida (1-mavzudan). Savol so'zma-so'z, javob kitob kalitidan —
+  lekin har birini o'zing yechib tekshir; kalit xato bo'lsa, savolni olma. Rasmli/jadvalli yoki Telegram cheklovidan uzun savollarni o'tkazib yubor.
+  Postga `"manba": "kitob/testlar-2-qism.json, M-mavzu: n1, n2, ..."` yoz — bir savol ikki marta ishlatilmasin (oldingi `manba`larni tekshir).
+- Kun misoli rasmi: `scripts/story.py post "KUN MISOLI · 3-DARAJA" "<savol>" "A) ..\nB) ..\nC) ..\nD) .." "" navbat/fayllar/kun-misoli-SANA.png`;
+  izohda savol, variantlar, `<tg-spoiler>` ichida javob va bosqichma-bosqich yechim, "💡 Usul". Namuna: 2026-12-14T1201-kun-misoli.json.
+- Ishlatilganlar: 1-mavzu — 10–13-dek, 2-mavzu — 14–16-dek, 3-mavzu — 17–20-dek. Keyingi hafta 3-mavzu qoldig'i va 4-mavzudan davom et.
+
 ## Mavzular ketma-ketligi
 
 1. 7–13 dekabr: Atom tuzilishi, kimyoviy bog'lanish, modda miqdori ✅

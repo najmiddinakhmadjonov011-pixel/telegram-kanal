@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-14T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 4-dars: Qaysi biri bir jinsli (gomogen) aralashma?",
+  "savol": "🧠 4-dars: Temir qipig‘i, qum va osh tuzi aralashmasini ajratishning to‘g‘ri tartibini toping.",
   "variantlar": [
-    "loyli suv",
-    "qum va temir kukuni",
-    "havo",
-    "suv va o‘simlik moyi"
+    "suvda eritish → magnit → bug‘latish → filtrlash",
+    "magnit → suvda eritish → filtrlash → filtratni bug‘latish",
+    "filtrlash → magnit → suvda eritish → bug‘latish",
+    "bug‘latish → magnit → suvda eritish → filtrlash"
   ],
-  "togri": 2,
-  "izoh": "Havoda tarkibiy qismlarni ko‘z bilan ham, mikroskop bilan ham ajratib bo‘lmaydi — u gomogen.",
+  "togri": 1,
+  "izoh": "Avval magnit temirni oladi, so‘ng tuz suvda eritiladi, qum filtrda qoladi, filtrat bug‘latilsa tuz qoladi.",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-14-nazariya"
+  "tasdiq_id": "2026-12-14-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 54-savol"
 }

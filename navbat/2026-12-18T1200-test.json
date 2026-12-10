@@ -2,117 +2,108 @@
   "vaqt": "2026-12-18T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🟢",
-  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Tenglama bo‘yicha oddiy hisoblashlar\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 27, 28, 29, 30, 31, 32, 33, 34, 35, 44",
   "savollar": [
     {
-      "savol": "2H₂ + O₂ → 2H₂O. 2 mol vodorod yonganda necha mol suv hosil bo‘ladi?",
+      "savol": "Al4C3 tarkibidagi alyuminiyning massa ulushini (%) toping.",
       "variantlar": [
-        "1",
-        "2",
-        "4",
-        "3"
+        "25",
+        "37,5",
+        "75",
+        "18,8"
       ],
-      "togri": 1,
-      "izoh": "n(H₂) : n(H₂O) = 2 : 2 = 1 : 1."
+      "togri": 2
     },
     {
-      "savol": "C + O₂ → CO₂. 3 mol uglerod yonganda necha mol CO₂ hosil bo‘ladi?",
+      "savol": "NaOH tarkibidagi natriyning massa ulushini (%) toping.",
       "variantlar": [
-        "1",
-        "3",
-        "6",
-        "1,5"
+        "42,5",
+        "57,5",
+        "67,5",
+        "28,8"
       ],
-      "togri": 1,
-      "izoh": "n(C) : n(CO₂) = 1 : 1."
+      "togri": 1
     },
     {
-      "savol": "2Mg + O₂ → 2MgO. 1 mol kislorod bilan necha mol magniy reaksiyaga kirishadi?",
+      "savol": "Al2O3 tarkibidagi alyuminiyning massa ulushini (%) toping.",
       "variantlar": [
-        "2",
-        "1",
-        "0,5",
-        "4"
+        "52,9",
+        "26,5",
+        "105,8",
+        "47,1"
       ],
-      "togri": 0,
-      "izoh": "n(Mg) : n(O₂) = 2 : 1."
+      "togri": 0
     },
     {
-      "savol": "N₂ + 3H₂ → 2NH₃. 2 mol azotdan necha mol ammiak hosil bo‘ladi?",
+      "savol": "H2SO4 tarkibidagi oltingugurtning massa ulushini (%) toping.",
       "variantlar": [
-        "2",
-        "6",
-        "4",
-        "3"
+        "67,3",
+        "42,7",
+        "16,3",
+        "32,7"
       ],
-      "togri": 2,
-      "izoh": "n(N₂) : n(NH₃) = 1 : 2 → 2·2 = 4 mol."
+      "togri": 3
     },
     {
-      "savol": "C + O₂ → CO₂. 12 g uglerod yonganda necha g CO₂ hosil bo‘ladi?",
+      "savol": "CO(NH2)2 tarkibidagi azotning massa ulushini (%) toping.",
       "variantlar": [
-        "12",
-        "32",
-        "22",
-        "44"
+        "23,3",
+        "53,3",
+        "46,7",
+        "93,4"
       ],
-      "togri": 3,
-      "izoh": "n(C) = 12/12 = 1 mol → 1 mol CO₂ = 44 g."
+      "togri": 2
     },
     {
-      "savol": "Zn + 2HCl → ZnCl₂ + H₂. 0,5 mol rux reaksiyaga kirsa, necha mol H₂ ajraladi?",
+      "savol": "CuSO4·5H2O kristallogidratidagi suvning massa ulushini (%) toping.",
       "variantlar": [
-        "1",
-        "0,25",
-        "2",
-        "0,5"
+        "9",
+        "36",
+        "18",
+        "64"
       ],
-      "togri": 3,
-      "izoh": "n(Zn) : n(H₂) = 1 : 1."
+      "togri": 1
     },
     {
-      "savol": "2H₂ + O₂ → 2H₂O. 3 mol kislorod yetarli vodorod bilan reaksiyaga kirsa, necha mol suv hosil bo‘ladi?",
+      "savol": "KAl(SO4)2·12H2O da kristallizatsion suvning massa ulushini (%) toping.",
       "variantlar": [
-        "3",
-        "1,5",
-        "6",
-        "9"
+        "45",
+        "45,6",
+        "51,2",
+        "37,8"
       ],
-      "togri": 2,
-      "izoh": "n(O₂) : n(H₂O) = 1 : 2 → 3·2 = 6 mol."
+      "togri": 1
     },
     {
-      "savol": "CaCO₃ → CaO + CO₂. 100 g CaCO₃ parchalanganda necha g CaO hosil bo‘ladi?",
+      "savol": "FeO, Fe2O3, Fe3O4, FeS2 birikmalari orasida temirning eng katta massa ulushini (%) toping.",
       "variantlar": [
-        "56",
-        "44",
-        "100",
-        "28"
+        "72,4",
+        "46,7",
+        "77,8",
+        "70"
       ],
-      "togri": 0,
-      "izoh": "1 mol CaCO₃ (100 g) → 1 mol CaO (56 g)."
+      "togri": 2
     },
     {
-      "savol": "S + O₂ → SO₂. 32 g oltingugurt yonganda necha litr SO₂ (n.sh.) hosil bo‘ladi?",
+      "savol": "BeO, MgO, Al2O3, Li2O oksidlardan qaysi birida kislorodning massa ulushi eng katta?",
       "variantlar": [
-        "22,4",
-        "11,2",
-        "44,8",
-        "32"
+        "BeO",
+        "MgO",
+        "Al2O3",
+        "Li2O"
       ],
-      "togri": 0,
-      "izoh": "n(S) = 1 mol → n(SO₂) = 1 mol → 22,4 l."
+      "togri": 0
     },
     {
-      "savol": "2H₂O → 2H₂ + O₂. 36 g suv parchalanganda necha g kislorod hosil bo‘ladi?",
+      "savol": "Tuzda Ca — 40%, C — 12%, O — 48%. Formulasini aniqlang.",
       "variantlar": [
-        "16",
-        "32",
-        "64",
-        "4"
+        "CaCO2",
+        "CaCO3",
+        "CaC2O4",
+        "Ca2CO3"
       ],
-      "togri": 1,
-      "izoh": "n(H₂O) = 2 mol → n(O₂) = 1 mol → 32 g."
+      "togri": 1
     }
   ]
 }

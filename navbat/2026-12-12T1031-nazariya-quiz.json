@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-12T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 3-dars: Qaysi biri KIMYOVIY hodisa?",
+  "savol": "🧠 3-dars: Quyidagi jarayonlarning qaysi birida fizik va kimyoviy hodisalar ketma-ket sodir bo‘ladi?",
   "variantlar": [
-    "qandning choyda erishi",
-    "yodning sublimatlanishi",
-    "olma kesilgan joyining qorayishi",
-    "mis simning egilishi"
+    "tuzning erishi va keyin kristallanishi",
+    "shamning erishi va keyin yonishi",
+    "suvning muzlashi va keyin erishi",
+    "yodning sublimatsiyasi va keyin desublimatsiyasi"
   ],
-  "togri": 2,
-  "izoh": "Olma qorayganda yangi modda hosil bo‘ladi (rang o‘zgaradi). Qolganlarida tarkib o‘zgarmaydi.",
+  "togri": 1,
+  "izoh": "Shamning erishi — fizik (holat o‘zgaradi), keyin yonishi — kimyoviy (CO₂ va suv hosil bo‘ladi). Qolganlarida faqat fizik hodisalar.",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-12-nazariya"
+  "tasdiq_id": "2026-12-12-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 26-savol"
 }

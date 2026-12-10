@@ -2,117 +2,108 @@
   "vaqt": "2026-12-18T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Ortiqcha va yetishmaydigan modda, unum, aralashmalar\n\nQog‘oz va qalam tayyorlang. Javobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 15, 16, 17, 18, 36, 37, 38, 39, 48, 49",
   "savollar": [
     {
-      "savol": "4 g H₂ va 16 g O₂ aralashmasi portlatildi. Necha g suv hosil bo‘ldi?",
+      "savol": "Quyidagi birikmalarning nechtasida azot, fosfor yoki xlorning valentligi V ga teng: N2O5, P2O5, NH3, HNO3, PH3, Cl2O5?",
       "variantlar": [
-        "20",
-        "18",
-        "36",
-        "9"
-      ],
-      "togri": 1,
-      "izoh": "n(H₂) = 2 mol, n(O₂) = 0,5 mol. O₂ yetishmaydi: 0,5 mol O₂ → 1 mol H₂O = 18 g."
-    },
-    {
-      "savol": "5,6 g temir va 4,0 g oltingugurt qizdirildi (Fe + S → FeS). Qaysi modda ortib qoladi va necha gramm?",
-      "variantlar": [
-        "Oltingugurt, 0,8 g",
-        "Temir, 0,8 g",
-        "Oltingugurt, 1,6 g",
-        "Hech biri ortib qolmaydi"
-      ],
-      "togri": 0,
-      "izoh": "n(Fe) = 0,1 mol, n(S) = 0,125 mol. 0,025 mol S ortadi: 0,025·32 = 0,8 g."
-    },
-    {
-      "savol": "20 g CaCO₃ parchalanganda 3,36 l (n.sh.) CO₂ olindi. Reaksiya unumi necha foiz?",
-      "variantlar": [
-        "50%",
-        "80%",
-        "75%",
-        "60%"
-      ],
-      "togri": 2,
-      "izoh": "Nazariy: 0,2 mol = 4,48 l. Unum = 3,36/4,48 = 0,75 → 75%."
-    },
-    {
-      "savol": "N₂ + 3H₂ → 2NH₃. 6 g vodoroddan 25% unum bilan necha g ammiak olinadi?",
-      "variantlar": [
-        "34",
-        "8,5",
-        "17",
-        "4,25"
-      ],
-      "togri": 1,
-      "izoh": "n(H₂) = 3 mol → nazariy n(NH₃) = 2 mol = 34 g. 25%: 34·0,25 = 8,5 g."
-    },
-    {
-      "savol": "13 g rux 0,3 mol HCl bo‘lgan eritma bilan reaksiyaga kirdi. Necha litr H₂ (n.sh.) ajraladi?",
-      "variantlar": [
-        "4,48",
-        "2,24",
-        "6,72",
-        "3,36"
-      ],
-      "togri": 3,
-      "izoh": "Zn + 2HCl → ZnCl₂ + H₂. 0,2 mol Zn uchun 0,4 mol HCl kerak, bor-yo‘g‘i 0,3 mol. H₂ = 0,15 mol = 3,36 l."
-    },
-    {
-      "savol": "2SO₂ + O₂ → 2SO₃. 44,8 l SO₂ va 11,2 l O₂ (n.sh.) to‘liq reaksiyaga kirishsa, necha mol SO₃ hosil bo‘ladi?",
-      "variantlar": [
-        "1",
         "2",
-        "0,5",
-        "1,5"
+        "4",
+        "5",
+        "3"
       ],
-      "togri": 0,
-      "izoh": "n(SO₂) = 2 mol, n(O₂) = 0,5 mol. O₂ yetishmaydi: 0,5·2 = 1 mol SO₃."
+      "togri": 1
     },
     {
-      "savol": "Mg + 2HCl → MgCl₂ + H₂. 7,2 g magniy bilan to‘liq reaksiyaga kirishish uchun necha g HCl kerak?",
+      "savol": "Qaysi qatorda elementlarning oksidlardagi valentligi ortib boradi?",
       "variantlar": [
-        "10,95",
-        "43,8",
-        "14,6",
-        "21,9"
+        "Na2O, Al2O3, SiO2, P2O5",
+        "P2O5, Na2O, SiO2, Al2O3",
+        "Al2O3, Na2O, SiO2, P2O5",
+        "SO3, P2O5, SiO2, Al2O3"
       ],
-      "togri": 3,
-      "izoh": "n(Mg) = 0,3 mol → n(HCl) = 0,6 mol → 0,6·36,5 = 21,9 g."
+      "togri": 0
     },
     {
-      "savol": "2Al + 6HCl → 2AlCl₃ + 3H₂. 5,4 g alyuminiydan necha litr H₂ (n.sh.) ajraladi?",
+      "savol": "Oksidida va vodorodli birikmasida valentliklar yig‘indisi 8 ga teng bo‘lgan, oksididagi valentligi VI bo‘lgan element qaysi?",
       "variantlar": [
-        "6,72",
-        "4,48",
-        "3,36",
-        "13,44"
+        "fosfor",
+        "xlor",
+        "kremniy",
+        "oltingugurt"
       ],
-      "togri": 0,
-      "izoh": "n(Al) = 0,2 mol → n(H₂) = 0,3 mol → 6,72 l."
+      "togri": 3
     },
     {
-      "savol": "10 g Mg va Cu aralashmasi mo‘l xlorid kislotaga solinganda 4,48 l H₂ (n.sh.) ajraldi. Aralashmadagi misning massa ulushi (%)?",
+      "savol": "(NH4)3PO4 tarkibidagi ammoniy va fosfat guruhlarining valentliklarini ko‘rsating.",
       "variantlar": [
-        "48%",
-        "52%",
-        "24%",
-        "76%"
+        "ammoniy — III, fosfat — V",
+        "ammoniy — III, fosfat — I",
+        "ammoniy — I, fosfat — III",
+        "ammoniy — I, fosfat — V"
       ],
-      "togri": 1,
-      "izoh": "Mis HCl bilan reaksiyaga kirishmaydi. n(Mg) = n(H₂) = 0,2 mol = 4,8 g. Cu = 5,2 g → 52%."
+      "togri": 2
     },
     {
-      "savol": "2KMnO₄ → K₂MnO₄ + MnO₂ + O₂. 31,6 g KMnO₄ to‘liq parchalanganda necha litr O₂ (n.sh.) ajraladi?",
+      "savol": "Ca(H2PO4)2 tarkibidagi kislorodning massa ulushini (%) toping.",
       "variantlar": [
-        "4,48",
-        "1,12",
-        "2,24",
-        "3,36"
+        "45,3",
+        "6,8",
+        "27,4",
+        "54,7"
       ],
-      "togri": 2,
-      "izoh": "n(KMnO₄) = 31,6/158 = 0,2 mol → n(O₂) = 0,1 mol → 2,24 l."
+      "togri": 3
+    },
+    {
+      "savol": "BaSO4 tarkibidagi bariyning massa ulushini (%) toping.",
+      "variantlar": [
+        "68,8",
+        "29,4",
+        "58,8",
+        "41,2"
+      ],
+      "togri": 2
+    },
+    {
+      "savol": "MgCO3, CaCO3, FeCO3, ZnCO3 tuzlardan qaysi birida karbonat guruhi (CO3) ning massa ulushi eng katta?",
+      "variantlar": [
+        "FeCO3",
+        "CaCO3",
+        "ZnCO3",
+        "MgCO3"
+      ],
+      "togri": 3
+    },
+    {
+      "savol": "FeO, Fe2O3, Fe3O4 qatorida temirning massa ulushi qanday o‘zgaradi?",
+      "variantlar": [
+        "Fe3O4 > FeO > Fe2O3",
+        "FeO > Fe3O4 > Fe2O3",
+        "Fe2O3 > Fe3O4 > FeO",
+        "FeO > Fe2O3 > Fe3O4"
+      ],
+      "togri": 1
+    },
+    {
+      "savol": "Tuzda K — 24,68%, Mn — 34,81%, O — 40,51%. Formulasini aniqlang.",
+      "variantlar": [
+        "K2Mn2O7",
+        "K2MnO4",
+        "KMnO4",
+        "KMnO3"
+      ],
+      "togri": 2
+    },
+    {
+      "savol": "Uglevodorodda C — 92,3%, H — 7,7%, nisbiy molekulyar massa 78. Molekulyar formulasini aniqlang.",
+      "variantlar": [
+        "C6H6",
+        "C2H2",
+        "C6H12",
+        "C7H8"
+      ],
+      "togri": 0
     }
   ]
 }

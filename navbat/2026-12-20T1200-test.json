@@ -2,117 +2,108 @@
   "vaqt": "2026-12-20T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🟢",
-  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Hafta takrori\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 20, 21, 40, 41, 94, 95, 96, 97, 98, 99",
   "savollar": [
     {
-      "savol": "Reaksiya natijasida hosil bo‘lgan moddalar nima deyiladi?",
+      "savol": "CuSO4 tarkibidagi misning massa ulushini (%) toping.",
       "variantlar": [
-        "Reagentlar",
-        "Mahsulotlar",
-        "Katalizatorlar",
-        "Indikatorlar"
+        "50",
+        "40",
+        "20",
+        "60"
       ],
-      "togri": 1,
-      "izoh": "Reaksiyaga kirgan moddalar — reagentlar (boshlang‘ich moddalar), hosil bo‘lganlari — mahsulotlar."
+      "togri": 1
     },
     {
-      "savol": "Qaysi belgi kimyoviy reaksiya borganini ko‘rsatadi?",
+      "savol": "CaCO3 tarkibidagi uglerodning massa ulushini (%) toping.",
       "variantlar": [
-        "Shaklning o‘zgarishi",
-        "Bo‘laklarga bo‘linishi",
-        "Agregat holatning o‘zgarishi",
-        "Yorug‘lik va issiqlik chiqishi"
+        "6",
+        "12",
+        "88",
+        "22"
       ],
-      "togri": 3,
-      "izoh": "Yorug‘lik va issiqlik chiqishi — yonish kabi reaksiyalarning belgisi. Qolganlari fizik o‘zgarishlar."
+      "togri": 1
     },
     {
-      "savol": "2Na + 2H₂O → 2NaOH + H₂↑ reaksiyasi qaysi turga kiradi?",
+      "savol": "Birikmada temirning massa ulushi 70%, kislorodniki 30%. Birikma formulasini aniqlang.",
       "variantlar": [
-        "Birikish",
-        "Parchalanish",
-        "O‘rin olish",
-        "Almashinish"
+        "Fe2O3",
+        "Fe3O4",
+        "FeO",
+        "FeO2"
       ],
-      "togri": 2,
-      "izoh": "Natriy suvdagi bitta vodorod atomining o‘rnini oladi."
+      "togri": 0
     },
     {
-      "savol": "SO₃ + H₂O → H₂SO₄ reaksiyasi qaysi turga kiradi?",
+      "savol": "Oltingugurt oksidida oltingugurtning massa ulushi 40%, kislorodniki 60%. Formulasini aniqlang.",
       "variantlar": [
-        "Birikish",
-        "Parchalanish",
-        "O‘rin olish",
-        "Almashinish"
+        "SO3",
+        "S2O3",
+        "SO4",
+        "SO2"
       ],
-      "togri": 0,
-      "izoh": "Ikki moddadan bitta modda — sulfat kislota hosil bo‘ldi."
+      "togri": 0
     },
     {
-      "savol": "2HgO → 2Hg + O₂ reaksiyasi qaysi turga kiradi?",
+      "savol": "Quyidagi birikmalardan qaysi birida elementlar massa nisbati 3 : 8?",
       "variantlar": [
-        "Birikish",
-        "O‘rin olish",
-        "Almashinish",
-        "Parchalanish"
+        "CO2",
+        "CO",
+        "NO2",
+        "SO2"
       ],
-      "togri": 3,
-      "izoh": "Simob(II) oksidi qizdirilganda simob va kislorodga parchalanadi."
+      "togri": 0
     },
     {
-      "savol": "_Fe + 3O₂ → 2Fe₂O₃. Temir oldidagi koeffitsientni toping.",
+      "savol": "N2O3 da azot va kislorodning massa nisbati qanday?",
       "variantlar": [
-        "4",
-        "2",
-        "3",
-        "6"
+        "7 : 16",
+        "7 : 20",
+        "7 : 8",
+        "7 : 12"
       ],
-      "togri": 0,
-      "izoh": "2Fe₂O₃ da 4 ta Fe atomi bor: 4Fe + 3O₂ → 2Fe₂O₃."
+      "togri": 3
     },
     {
-      "savol": "P₂O₅ + _H₂O → 2H₃PO₄. Suv oldidagi koeffitsientni toping.",
+      "savol": "Kislorodning massa ulushi eng kichik bo‘lgan oksidni toping.",
       "variantlar": [
-        "2",
-        "4",
-        "3",
-        "5"
+        "CuO",
+        "Cu2O",
+        "MgO",
+        "CaO"
       ],
-      "togri": 2,
-      "izoh": "2H₃PO₄ da 6 ta H atomi bor → 3H₂O."
+      "togri": 1
     },
     {
-      "savol": "Quyidagilardan qaysi biri ekzotermik reaksiya?",
+      "savol": "Quyidagi fikrlardan qaysi biri noto‘g‘ri?",
       "variantlar": [
-        "CaCO₃ ning parchalanishi",
-        "Metanning yonishi",
-        "Suvning elektrolizi",
-        "Cu(OH)₂ ning parchalanishi"
+        "valentlik doim faqat bitta qiymatga ega",
+        "kislorodning valentligi odatda II",
+        "vodorodning valentligi I",
+        "temir o‘zgaruvchan valentlikka ega"
       ],
-      "togri": 1,
-      "izoh": "CH₄ + 2O₂ → CO₂ + 2H₂O + 890 kJ. Yonishda issiqlik ajraladi."
+      "togri": 0
     },
     {
-      "savol": "2Ca + O₂ → 2CaO. 4 g kalsiy yonganda necha g CaO hosil bo‘ladi?",
+      "savol": "Oksid tarkibida 72,73% kislorod bor. Bu qaysi oksid?",
       "variantlar": [
-        "5,6",
-        "4,8",
-        "2,8",
-        "11,2"
+        "SO2",
+        "CO2",
+        "CO",
+        "NO2"
       ],
-      "togri": 0,
-      "izoh": "n(Ca) = 4/40 = 0,1 mol → n(CaO) = 0,1 mol → 0,1·56 = 5,6 g."
+      "togri": 1
     },
     {
-      "savol": "Tenglamadagi «t°» belgisi nimani bildiradi?",
+      "savol": "Ikki valentli metall sulfatida metallning massa ulushi 20%. Metallni toping.",
       "variantlar": [
-        "Katalizator ishlatiladi",
-        "Reaksiya qizdirilganda boradi",
-        "Reaksiya qaytar",
-        "Gaz ajraladi"
+        "Zn",
+        "Ca",
+        "Cu",
+        "Mg"
       ],
-      "togri": 1,
-      "izoh": "Masalan: CaCO₃ → CaO + CO₂ (t°)."
+      "togri": 3
     }
   ]
 }

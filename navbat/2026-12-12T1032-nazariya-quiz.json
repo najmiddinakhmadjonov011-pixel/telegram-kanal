@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-12T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 3-dars: Sham yonayotganda mumning erishi va mumning yonishi qanday hodisalar?",
+  "savol": "🧠 3-dars: Nechta fikr to‘g‘ri?\n1) fizik hodisada yangi moddalar hosil bo‘lmaydi; 2) kimyoviy hodisada moddaning tarkibi o‘zgaradi; 3) suvning qaynashi — kimyoviy hodisa; 4) temirning zanglashi — fizik hodisa; 5) kimyoviy reaksiyalarda atomlar yo‘qolmaydi",
   "variantlar": [
-    "ikkalasi ham fizik",
-    "erishi — kimyoviy, yonishi — fizik",
-    "ikkalasi ham kimyoviy",
-    "erishi — fizik, yonishi — kimyoviy"
+    "2",
+    "3",
+    "4",
+    "1"
   ],
-  "togri": 3,
-  "izoh": "Erishda faqat agregat holat o‘zgaradi (fizik). Yonishda CO₂ va suv hosil bo‘ladi (kimyoviy).",
+  "togri": 1,
+  "izoh": "To‘g‘ri: 1, 2, 5. Suvning qaynashi — fizik, temirning zanglashi — kimyoviy hodisa.",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-12-nazariya"
+  "tasdiq_id": "2026-12-12-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 24-savol"
 }

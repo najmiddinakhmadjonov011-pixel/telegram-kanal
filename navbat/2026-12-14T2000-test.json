@@ -2,117 +2,108 @@
   "vaqt": "2026-12-14T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Massaning saqlanish qonuni, tenglama bo‘yicha oddiy hisob\n\nQog‘oz va qalam tayyorlang. Javobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 4, 5, 6, 7, 8, 9, 17, 18, 19, 20",
   "savollar": [
     {
-      "savol": "Massaning saqlanish qonuniga ko‘ra reaksiyada nima o‘zgarmaydi?",
+      "savol": "Qaysi modda molekulyar tuzilishga ega emas?",
       "variantlar": [
-        "Molekulalarning umumiy soni",
-        "Atomlarning turi va umumiy soni",
-        "Moddalarning agregat holati",
-        "Moddalarning rangi"
+        "O2",
+        "NaCl",
+        "CO2",
+        "H2O"
       ],
-      "togri": 1,
-      "izoh": "Reaksiyada atomlar faqat qayta guruhlanadi. Molekulalar soni esa o‘zgarishi mumkin: 2H₂ + O₂ → 2H₂O (3 → 2)."
+      "togri": 1
     },
     {
-      "savol": "2H₂ + O₂ → 2H₂O tenglamasining chap tomonida jami nechta atom bor?",
+      "savol": "Moddaning agregat holati o‘zgarganda (masalan, suv bug‘langanda) nima o‘zgaradi?",
       "variantlar": [
-        "5",
+        "molekuladagi atomlar turi",
+        "molekuladagi atomlar soni",
+        "molekulaning tarkibi",
+        "molekulalar orasidagi masofa va harakat xarakteri"
+      ],
+      "togri": 3
+    },
+    {
+      "savol": "Kimyoviy reaksiya jarayonida molekula va atomlar haqida qaysi fikr to‘g‘ri?",
+      "variantlar": [
+        "molekulalar parchalanadi, atomlar saqlanadi",
+        "atomlar parchalanadi, molekulalar saqlanadi",
+        "ham atomlar, ham molekulalar saqlanadi",
+        "ham atomlar, ham molekulalar parchalanadi"
+      ],
+      "togri": 0
+    },
+    {
+      "savol": "Quyidagi fikrlardan qaysi biri noto‘g‘ri?",
+      "variantlar": [
+        "molekulalar uzluksiz harakatda bo‘ladi",
+        "molekulalar orasida bo‘shliqlar bor",
+        "molekulalar kimyoviy reaksiyalarda o‘zgarmay saqlanadi",
+        "bir xil moddaning molekulalari bir xil"
+      ],
+      "togri": 2
+    },
+    {
+      "savol": "Diffuziya hodisasi nimani isbotlaydi?",
+      "variantlar": [
+        "molekulalarning parchalanishini",
+        "zarrachalarning uzluksiz harakatda ekanligini",
+        "moddalarning o‘zaro birikishini",
+        "atomlarning bo‘linishini"
+      ],
+      "togri": 1
+    },
+    {
+      "savol": "Quyidagi jarayonlarning qaysi birida molekulalarning tarkibi o‘zgaradi?",
+      "variantlar": [
+        "vodorod peroksidning parchalanishi",
+        "spirtning suvda erishi",
+        "yodning sublimatsiyasi",
+        "suvning bug‘lanishi"
+      ],
+      "togri": 0
+    },
+    {
+      "savol": "Quyidagilardan nechtasi oddiy modda: O2, H2O, Fe, CO2, O3, NaCl, S8, N2, HCl?",
+      "variantlar": [
         "3",
         "4",
+        "5",
         "6"
       ],
-      "togri": 3,
-      "izoh": "2H₂ da 4 ta H atomi, O₂ da 2 ta O atomi: 4 + 2 = 6. O‘ngda ham 2H₂O = 6 atom."
+      "togri": 2
     },
     {
-      "savol": "10 g CaCO₃ qizdirilganda 5,6 g CaO hosil bo‘ldi. Necha g CO₂ ajralgan?",
+      "savol": "Quyidagilardan nechtasi murakkab modda: H2, CuO, Cl2, KMnO4, P4, Al, H2O2?",
       "variantlar": [
-        "4,4",
-        "15,6",
-        "5,6",
-        "2,2"
-      ],
-      "togri": 0,
-      "izoh": "CaCO₃ → CaO + CO₂. m(CO₂) = 10 − 5,6 = 4,4 g."
-    },
-    {
-      "savol": "2,4 g magniy yonganda 4,0 g MgO hosil bo‘ldi. Necha g kislorod sarflangan?",
-      "variantlar": [
-        "6,4",
-        "0,8",
-        "1,6",
-        "3,2"
-      ],
-      "togri": 2,
-      "izoh": "m(O₂) = 4,0 − 2,4 = 1,6 g."
-    },
-    {
-      "savol": "5,6 g temir 3,2 g oltingugurt bilan to‘liq reaksiyaga kirdi (Fe + S → FeS). Necha g FeS hosil bo‘ldi?",
-      "variantlar": [
-        "2,4",
-        "8,8",
-        "5,6",
-        "9,6"
-      ],
-      "togri": 1,
-      "izoh": "m(FeS) = 5,6 + 3,2 = 8,8 g."
-    },
-    {
-      "savol": "Ochiq idishda yog‘och yonib bo‘lgach, kul massasi yog‘och massasidan ancha kam. Sababi nima?",
-      "variantlar": [
-        "Reaksiyada massa yo‘qoladi",
-        "Atomlar yonib yo‘q bo‘ladi",
-        "Kul havodan yengil bo‘ladi",
-        "Gaz mahsulotlar (CO₂, H₂O) havoga chiqib ketadi"
-      ],
-      "togri": 3,
-      "izoh": "Massa saqlanadi, lekin yonish mahsulotlarining ko‘p qismi gaz holida idishdan chiqib ketadi."
-    },
-    {
-      "savol": "Temir mix zanglaganda uning massasi qanday o‘zgaradi?",
-      "variantlar": [
-        "Ortadi",
-        "Kamayadi",
-        "O‘zgarmaydi",
-        "Avval kamayib, keyin ortadi"
-      ],
-      "togri": 0,
-      "izoh": "Temirga havodagi kislorod va suv birikadi, shuning uchun zang massasi temirnikidan katta."
-    },
-    {
-      "savol": "2H₂ + O₂ → 2H₂O. 4 mol vodorod bilan necha mol kislorod reaksiyaga kirishadi?",
-      "variantlar": [
+        "3",
         "2",
-        "1",
         "4",
-        "8"
+        "5"
       ],
-      "togri": 0,
-      "izoh": "n(H₂) : n(O₂) = 2 : 1. 4 mol H₂ uchun 2 mol O₂ kerak."
+      "togri": 0
     },
     {
-      "savol": "CH₄ + 2O₂ → CO₂ + 2H₂O. 16 g metan to‘liq yonganda necha g CO₂ hosil bo‘ladi?",
+      "savol": "Quyidagilardan qaysi biri uglerodning allotropik shakli emas?",
       "variantlar": [
-        "22",
-        "44",
-        "88",
-        "16"
+        "grafit",
+        "karbonat angidrid",
+        "olmos",
+        "fulleren"
       ],
-      "togri": 1,
-      "izoh": "n(CH₄) = 16/16 = 1 mol → n(CO₂) = 1 mol → 44 g."
+      "togri": 1
     },
     {
-      "savol": "2KClO₃ → 2KCl + 3O₂. 24,5 g KClO₃ to‘liq parchalanganda necha g O₂ ajraladi?",
+      "savol": "Qaysi juftlik allotropik modifikatsiyalar emas?",
       "variantlar": [
-        "4,8",
-        "6,4",
-        "9,6",
-        "14,9"
+        "oq va qizil fosfor",
+        "kislorod va ozon",
+        "olmos va grafit",
+        "suv va vodorod peroksid"
       ],
-      "togri": 2,
-      "izoh": "n(KClO₃) = 24,5/122,5 = 0,2 mol → n(O₂) = 0,3 mol → 0,3·32 = 9,6 g."
+      "togri": 3
     }
   ]
 }

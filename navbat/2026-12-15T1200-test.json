@@ -2,117 +2,108 @@
   "vaqt": "2026-12-15T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🟢",
-  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Kimyoviy reaksiyalar turlari\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 44, 75, 89, 90, 91, 21, 22, 23, 24, 30",
   "savollar": [
     {
-      "savol": "A + B → AB sxemasi qaysi reaksiya turiga mos keladi?",
+      "savol": "Ca(OH)2 ning nisbiy molekulyar massasini toping.",
       "variantlar": [
-        "Birikish",
-        "Parchalanish",
-        "O‘rin olish",
-        "Almashinish"
+        "57",
+        "74",
+        "76",
+        "72"
       ],
-      "togri": 0,
-      "izoh": "Ikki yoki undan ortiq moddadan bitta murakkab modda hosil bo‘lsa — birikish reaksiyasi."
+      "togri": 1
     },
     {
-      "savol": "AB → A + B sxemasi qaysi reaksiya turiga mos keladi?",
+      "savol": "Magniy atomining massasi uglerod (12C) atomi massasidan necha marta og‘ir?",
       "variantlar": [
-        "Birikish",
-        "Parchalanish",
-        "O‘rin olish",
-        "Almashinish"
+        "12",
+        "1,5",
+        "2",
+        "24"
       ],
-      "togri": 1,
-      "izoh": "Bitta murakkab moddadan ikki yoki undan ortiq modda hosil bo‘lsa — parchalanish."
+      "togri": 2
     },
     {
-      "savol": "Zn + 2HCl → ZnCl₂ + H₂↑ reaksiyasi qaysi turga kiradi?",
+      "savol": "Qaysi juftlikning nisbiy molekulyar massalari teng?",
       "variantlar": [
-        "Birikish",
-        "Parchalanish",
-        "Almashinish",
-        "O‘rin olish"
+        "NaOH va KOH",
+        "HNO3 va H2CO3",
+        "H2SO4 va H3PO4",
+        "Na2SO4 va K2SO4"
       ],
-      "togri": 3,
-      "izoh": "Oddiy modda (Zn) murakkab moddadagi vodorod o‘rnini egalladi — o‘rin olish."
+      "togri": 2
     },
     {
-      "savol": "NaOH + HCl → NaCl + H₂O reaksiyasi qaysi turga kiradi?",
+      "savol": "NaX tuzining nisbiy molekulyar massasi 58,5. X elementni aniqlang.",
       "variantlar": [
-        "Birikish",
-        "Parchalanish",
-        "Almashinish",
-        "O‘rin olish"
+        "Br",
+        "Cl",
+        "I",
+        "F"
       ],
-      "togri": 2,
-      "izoh": "Ikki murakkab modda tarkibiy qismlarini almashtirdi. Bu neytrallanish reaksiyasi ham deyiladi."
+      "togri": 1
     },
     {
-      "savol": "CaO + H₂O → Ca(OH)₂ reaksiyasi qaysi turga kiradi?",
+      "savol": "Glyukoza C6H12O6 molekulasidagi jami atomlar sonini toping.",
       "variantlar": [
-        "Parchalanish",
-        "Birikish",
-        "O‘rin olish",
-        "Almashinish"
+        "24",
+        "6",
+        "18",
+        "12"
       ],
-      "togri": 1,
-      "izoh": "Ikki moddadan bitta modda — so‘ndirilgan ohak hosil bo‘ldi."
+      "togri": 0
     },
     {
-      "savol": "Suvning elektr toki ta’sirida H₂ va O₂ ga ajralishi qaysi turdagi reaksiya?",
+      "savol": "Allotropiya hodisasining sabablari qaysi javobda to‘g‘ri berilgan?",
       "variantlar": [
-        "Parchalanish",
-        "Birikish",
-        "O‘rin olish",
-        "Almashinish"
+        "elektronlar soni va neytronlar sonining har xilligi",
+        "yadro zaryadining har xilligi",
+        "atom massasining har xilligi",
+        "molekuladagi atomlar soni yoki kristall panjara tuzilishining har xilligi"
       ],
-      "togri": 0,
-      "izoh": "2H₂O → 2H₂ + O₂. Bitta moddadan ikki modda hosil bo‘ldi."
+      "togri": 3
     },
     {
-      "savol": "Fe + CuSO₄ → FeSO₄ + Cu reaksiyasi qaysi turga kiradi?",
+      "savol": "Fosforning allotropik shakllari soni nechta: oq fosfor, qizil fosfor, qora fosfor, fosfin, fosfor(V) oksid?",
       "variantlar": [
-        "Almashinish",
-        "Birikish",
-        "O‘rin olish",
-        "Parchalanish"
+        "4",
+        "2",
+        "3",
+        "5"
       ],
-      "togri": 2,
-      "izoh": "Faolroq temir tuz tarkibidagi misni siqib chiqaradi."
+      "togri": 2
     },
     {
-      "savol": "Qaysi reaksiya parchalanish reaksiyasi?",
+      "savol": "Oltingugurtning allotropik shakllari qaysi qatorda to‘g‘ri berilgan?",
       "variantlar": [
-        "C + O₂ → CO₂",
-        "CaCO₃ → CaO + CO₂",
-        "Zn + H₂SO₄ → ZnSO₄ + H₂",
-        "BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl"
+        "rombik, monoklin, plastik",
+        "oq, qizil, qora",
+        "rombik, qizil, qora",
+        "olmos, grafit, karbin"
       ],
-      "togri": 1,
-      "izoh": "Ohaktosh qizdirilganda ikki moddaga — CaO va CO₂ ga parchalanadi."
+      "togri": 0
     },
     {
-      "savol": "O‘rin olish reaksiyasida qanday moddalar ishtirok etadi?",
+      "savol": "Kislorod va ozon bir-biridan nimasi bilan farq qiladi?",
       "variantlar": [
-        "Faqat ikki murakkab modda",
-        "Faqat bitta murakkab modda",
-        "Faqat oddiy moddalar",
-        "Oddiy va murakkab modda"
+        "faqat agregat holati bilan",
+        "molekulasidagi atomlar soni bilan",
+        "element tarkibi bilan",
+        "atomlarning yadro zaryadi bilan"
       ],
-      "togri": 3,
-      "izoh": "O‘rin olish: oddiy modda + murakkab modda → yangi oddiy modda + yangi murakkab modda."
+      "togri": 1
     },
     {
-      "savol": "Kislota va asos o‘rtasidagi neytrallanish reaksiyasi qaysi turga kiradi?",
+      "savol": "Borning ikki izotopi: 10B (20%) va 11B (80%). Borning o‘rtacha nisbiy atom massasini toping.",
       "variantlar": [
-        "Almashinish",
-        "Birikish",
-        "O‘rin olish",
-        "Parchalanish"
+        "10,8",
+        "11",
+        "10,2",
+        "10,5"
       ],
-      "togri": 0,
-      "izoh": "Kislota + asos → tuz + suv. Ikki murakkab modda tarkibiy qismlarini almashtiradi."
+      "togri": 0
     }
   ]
 }

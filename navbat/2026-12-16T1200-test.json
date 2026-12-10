@@ -2,117 +2,108 @@
   "vaqt": "2026-12-16T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🟢",
-  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Tenglamalarni tenglashtirish\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 31, 32, 33, 34, 45, 46, 47, 48, 49, 50",
   "savollar": [
     {
-      "savol": "_H₂ + O₂ → 2H₂O. Vodorod oldiga qanday koeffitsient qo‘yiladi?",
+      "savol": "Neonning ikki izotopi: 20Ne (90%) va 22Ne (10%). Neonning nisbiy atom massasini toping.",
       "variantlar": [
-        "2",
-        "1",
-        "3",
-        "4"
+        "20,8",
+        "21",
+        "20,2",
+        "20,1"
       ],
-      "togri": 0,
-      "izoh": "2H₂ + O₂ → 2H₂O: chapda 4 ta H, o‘ngda 4 ta H."
+      "togri": 2
     },
     {
-      "savol": "Mg + _HCl → MgCl₂ + H₂. HCl oldiga qanday koeffitsient qo‘yiladi?",
+      "savol": "Bromning 79Br va 81Br izotoplari atomlari soni teng. Bromning nisbiy atom massasini toping.",
       "variantlar": [
-        "1",
-        "3",
-        "2",
-        "4"
+        "81",
+        "80",
+        "79",
+        "79,5"
       ],
-      "togri": 2,
-      "izoh": "O‘ngda 2 ta Cl va 2 ta H bor, demak chapda 2HCl kerak."
+      "togri": 1
     },
     {
-      "savol": "_Na + Cl₂ → 2NaCl. Natriy oldidagi koeffitsientni toping.",
+      "savol": "Borning nisbiy atom massasi 10,8. 10B va 11B izotoplaridan 10B ning ulushini (%) toping.",
       "variantlar": [
-        "1",
-        "3",
-        "4",
-        "2"
+        "20",
+        "40",
+        "10",
+        "80"
       ],
-      "togri": 3,
-      "izoh": "O‘ngda 2 ta Na atomi bor: 2Na + Cl₂ → 2NaCl."
+      "togri": 0
     },
     {
-      "savol": "N₂ + _H₂ → 2NH₃. Vodorod oldidagi koeffitsientni toping.",
+      "savol": "Elementning o‘rtacha nisbiy atom massasi 63,6 ga teng. Uning ikki izotopi 63E va 65E dan qaysi biri ko‘proq?",
       "variantlar": [
-        "1",
-        "3",
-        "2",
-        "6"
+        "ma’lumot yetarli emas",
+        "63E, chunki 63,6 ga 63 yaqinroq",
+        "65E, chunki 65 kattaroq",
+        "ikkalasi teng"
       ],
-      "togri": 1,
-      "izoh": "2NH₃ da 6 ta H atomi bor: 3H₂ = 6 ta H."
+      "togri": 1
     },
     {
-      "savol": "4Al + _O₂ → 2Al₂O₃. Kislorod oldidagi koeffitsientni toping.",
+      "savol": "Al2(SO4)3 ning nisbiy molekulyar massasini toping.",
       "variantlar": [
-        "2",
-        "3",
-        "4",
-        "6"
+        "214",
+        "150",
+        "294",
+        "342"
       ],
-      "togri": 1,
-      "izoh": "2Al₂O₃ da 6 ta O atomi bor: 3O₂ = 6 ta O."
+      "togri": 3
     },
     {
-      "savol": "Qaysi tenglama to‘g‘ri tenglashtirilgan?",
+      "savol": "Ca3(PO4)2 ning nisbiy molekulyar massasini toping.",
       "variantlar": [
-        "2H₂ + O₂ → 2H₂O",
-        "H₂ + O₂ → H₂O",
-        "2H₂ + 2O₂ → 2H₂O",
-        "H₂ + 2O₂ → 2H₂O"
+        "310",
+        "246",
+        "262",
+        "214"
       ],
-      "togri": 0,
-      "izoh": "Faqat bunda har ikki tomonda 4 ta H va 2 ta O atomi bor."
+      "togri": 0
     },
     {
-      "savol": "Tenglamani tenglashtirishda nima qilinadi?",
+      "savol": "CuSO4·5H2O ning nisbiy molekulyar massasini toping.",
       "variantlar": [
-        "Formulalardagi indekslar o‘zgartiriladi",
-        "Formulalar oldiga koeffitsient qo‘yiladi",
-        "Yangi moddalar qo‘shiladi",
-        "Ortiqcha moddalar o‘chiriladi"
+        "160",
+        "250",
+        "268",
+        "178"
       ],
-      "togri": 1,
-      "izoh": "Indeksni o‘zgartirib bo‘lmaydi — u boshqa moddaga aylanib qoladi (H₂O ≠ H₂O₂)."
+      "togri": 1
     },
     {
-      "savol": "_Fe + 3Cl₂ → 2FeCl₃. Temir oldidagi koeffitsientni toping.",
+      "savol": "Al(NO3)3 ning nisbiy molekulyar massasini toping.",
       "variantlar": [
-        "2",
-        "1",
-        "3",
-        "4"
+        "135",
+        "151",
+        "213",
+        "231"
       ],
-      "togri": 0,
-      "izoh": "O‘ngda 2FeCl₃ — 2 ta Fe atomi."
+      "togri": 2
     },
     {
-      "savol": "CaCO₃ + _HCl → CaCl₂ + CO₂ + H₂O. HCl oldidagi koeffitsientni toping.",
+      "savol": "X2O3 tarkibli oksidning nisbiy molekulyar massasi 160. X elementning nisbiy atom massasini toping.",
       "variantlar": [
-        "1",
-        "3",
-        "4",
-        "2"
+        "56",
+        "80",
+        "112",
+        "48"
       ],
-      "togri": 3,
-      "izoh": "CaCl₂ da 2 ta Cl, H₂O da 2 ta H bor — 2HCl kerak."
+      "togri": 0
     },
     {
-      "savol": "P + O₂ → P₂O₅ tenglamasi tenglashtirilganda koeffitsientlar yig‘indisi nechaga teng?",
+      "savol": "Ikki valentli metall oksidi MO ning nisbiy molekulyar massasi 40. Metallning nisbiy atom massasini toping.",
       "variantlar": [
-        "9",
-        "7",
-        "11",
-        "13"
+        "56",
+        "24",
+        "16",
+        "40"
       ],
-      "togri": 2,
-      "izoh": "4P + 5O₂ → 2P₂O₅: 4 + 5 + 2 = 11."
+      "togri": 1
     }
   ]
 }

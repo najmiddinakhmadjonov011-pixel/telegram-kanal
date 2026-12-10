@@ -2,117 +2,108 @@
   "vaqt": "2026-12-17T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Termokimyoviy tenglamalar bo‘yicha hisoblar\n\nQog‘oz va qalam tayyorlang. Javobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 10, 11, 12, 13, 14, 22, 23, 24, 25, 26",
   "savollar": [
     {
-      "savol": "C + O₂ → CO₂ + 394 kJ. 6 g uglerod yonganda qancha issiqlik ajraladi (kJ)?",
+      "savol": "Qaysi qatorda formulalar to‘g‘ri yozilgan?",
       "variantlar": [
-        "394",
-        "98,5",
-        "197",
-        "788"
+        "Al3O2, P2O5, Cl2O7, CO2",
+        "Al2O3, P5O2, Cl2O7, CO2",
+        "Al2O3, P2O5, Cl2O7, CO2",
+        "Al2O3, P2O5, ClO7, CO2"
       ],
-      "togri": 2,
-      "izoh": "n(C) = 6/12 = 0,5 mol → Q = 0,5·394 = 197 kJ."
+      "togri": 2
     },
     {
-      "savol": "2H₂ + O₂ → 2H₂O + 572 kJ. 1 g vodorod yonganda qancha issiqlik ajraladi (kJ)?",
+      "savol": "Alyuminiy (III) va sulfat (SO4, II) dan tuzilgan tuz formulasini toping.",
       "variantlar": [
-        "286",
-        "143",
-        "572",
-        "71,5"
+        "AlSO4",
+        "Al2(SO4)3",
+        "Al3(SO4)2",
+        "Al2SO4"
       ],
-      "togri": 1,
-      "izoh": "n(H₂) = 1/2 = 0,5 mol. 2 mol → 572 kJ, 0,5 mol → 143 kJ."
+      "togri": 1
     },
     {
-      "savol": "CaCO₃ → CaO + CO₂ − 178 kJ. 200 g CaCO₃ ni parchalash uchun qancha issiqlik kerak (kJ)?",
+      "savol": "Qaysi element yuqori oksidida V, vodorodli birikmasida III valentlik namoyon qiladi?",
       "variantlar": [
-        "356",
-        "178",
-        "89",
-        "712"
+        "xlor",
+        "oltingugurt",
+        "uglerod",
+        "fosfor"
       ],
-      "togri": 0,
-      "izoh": "n(CaCO₃) = 200/100 = 2 mol → Q = 2·178 = 356 kJ."
+      "togri": 3
     },
     {
-      "savol": "S + O₂ → SO₂ + 297 kJ. 1485 kJ issiqlik ajralishi uchun necha g oltingugurt yonishi kerak?",
+      "savol": "Cu3(PO4)2 da misning valentligi qancha?",
       "variantlar": [
-        "32",
-        "96",
-        "320",
-        "160"
+        "I",
+        "VI",
+        "II",
+        "III"
       ],
-      "togri": 3,
-      "izoh": "n(S) = 1485/297 = 5 mol → m = 5·32 = 160 g."
+      "togri": 2
     },
     {
-      "savol": "N₂ + 3H₂ ⇄ 2NH₃ + 92 kJ. 0,5 mol NH₃ hosil bo‘lganda qancha issiqlik ajraladi (kJ)?",
+      "savol": "Quyidagi birikmalarning qaysi birida xromning valentligi III?",
       "variantlar": [
-        "46",
-        "23",
-        "92",
-        "11,5"
+        "CrCl2",
+        "CrO3",
+        "CrO",
+        "Cr2O3"
       ],
-      "togri": 1,
-      "izoh": "2 mol NH₃ → 92 kJ, demak 0,5 mol → 92·0,5/2 = 23 kJ."
+      "togri": 3
     },
     {
-      "savol": "4P + 5O₂ → 2P₂O₅ + 3010 kJ. 31 g fosfor yonganda qancha issiqlik ajraladi (kJ)?",
+      "savol": "NH4NO3 tarkibidagi azotning massa ulushini (%) toping.",
       "variantlar": [
-        "752,5",
-        "3010",
-        "1505",
-        "376,25"
+        "65",
+        "70",
+        "35",
+        "17,5"
       ],
-      "togri": 0,
-      "izoh": "n(P) = 31/31 = 1 mol. 4 mol → 3010 kJ, 1 mol → 752,5 kJ."
+      "togri": 2
     },
     {
-      "savol": "Ekzotermik reaksiya uchun issiqlik effekti (Q) va entalpiya o‘zgarishi (ΔH) ishoralari qanday?",
+      "savol": "Ca3(PO4)2 tarkibidagi fosforning massa ulushini (%) toping.",
       "variantlar": [
-        "Q manfiy, ΔH musbat",
-        "Q va ΔH musbat",
-        "Q musbat, ΔH manfiy",
-        "Q va ΔH manfiy"
+        "80",
+        "40",
+        "10",
+        "20"
       ],
-      "togri": 2,
-      "izoh": "Issiqlik ajralsa, sistema energiya yo‘qotadi: Q > 0, ΔH = −Q < 0."
+      "togri": 3
     },
     {
-      "savol": "CH₄ + 2O₂ → CO₂ + 2H₂O + 890 kJ. 11,2 l (n.sh.) metan yonganda qancha issiqlik ajraladi (kJ)?",
+      "savol": "CuSO4·5H2O tarkibidagi misning massa ulushini (%) toping.",
       "variantlar": [
-        "890",
-        "445",
-        "222,5",
-        "1780"
+        "25,6",
+        "74,4",
+        "12,8",
+        "35,6"
       ],
-      "togri": 1,
-      "izoh": "n(CH₄) = 11,2/22,4 = 0,5 mol → Q = 0,5·890 = 445 kJ."
+      "togri": 0
     },
     {
-      "savol": "2,4 g magniy yonganda 60,2 kJ issiqlik ajraldi. 2Mg + O₂ → 2MgO + Q tenglamasidagi Q ni toping (kJ).",
+      "savol": "Fe2(SO4)3 tarkibidagi oltingugurtning massa ulushini (%) toping.",
       "variantlar": [
-        "602",
-        "60,2",
-        "301",
-        "1204"
+        "24",
+        "76",
+        "12",
+        "8"
       ],
-      "togri": 3,
-      "izoh": "n(Mg) = 0,1 mol → 60,2 kJ. 2 mol Mg uchun: 60,2·20 = 1204 kJ."
+      "togri": 0
     },
     {
-      "savol": "2Al + Fe₂O₃ → Al₂O₃ + 2Fe + 853 kJ. 10,8 g alyuminiy reaksiyaga kirsa, qancha issiqlik ajraladi (kJ)?",
+      "savol": "CaC2 tarkibidagi kalsiyning massa ulushini (%) toping.",
       "variantlar": [
-        "170,6",
-        "341,2",
-        "85,3",
-        "853"
+        "72,5",
+        "37,5",
+        "31,2",
+        "62,5"
       ],
-      "togri": 0,
-      "izoh": "n(Al) = 10,8/27 = 0,4 mol. 2 mol → 853 kJ, 0,4 mol → 170,6 kJ."
+      "togri": 3
     }
   ]
 }

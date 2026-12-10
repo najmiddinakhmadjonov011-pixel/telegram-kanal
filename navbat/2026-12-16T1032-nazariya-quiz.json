@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-16T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 6-dars: 5H₂SO₄ yozuvida jami nechta atom bor?",
+  "savol": "🧠 6-dars: Nechta fikr to‘g‘ri? 1) allotropik shakllar bir xil element atomlaridan tuzilgan; 2) ozon murakkab modda; 3) olmos va grafitning kimyoviy xossalari bir xil, fizik xossalari farq qiladi; 4) bir element atomlari faqat bitta oddiy modda hosil qiladi; 5) Cl2 — oddiy modda.",
   "variantlar": [
-    "7",
-    "35",
-    "12",
-    "28"
+    "5",
+    "3",
+    "4",
+    "2"
   ],
   "togri": 1,
-  "izoh": "Bitta H₂SO₄ da 2 + 1 + 4 = 7 ta atom. 5 ta molekulada: 5 · 7 = 35 ta atom.",
+  "izoh": "To‘g‘ri: 1, 3, 5. Ozon — oddiy modda (O₃); bir element bir necha oddiy modda hosil qilishi mumkin.",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-16-nazariya"
+  "tasdiq_id": "2026-12-16-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu, 99-savol"
 }

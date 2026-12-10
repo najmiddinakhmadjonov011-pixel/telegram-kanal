@@ -2,117 +2,108 @@
   "vaqt": "2026-12-11T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Modda miqdori va hisoblashlar\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 4, 5, 6, 7, 8, 16, 17, 18, 19, 20",
   "savollar": [
     {
-      "savol": "4,4 g karbonat angidrid (CO₂) necha mol bo‘ladi?",
+      "savol": "Quyidagilardan nechtasi jism: stol, mis, ruchka, shakar, shisha, sim, tuz, bolta?",
       "variantlar": [
-        "0,1 mol",
-        "0,2 mol",
-        "1 mol",
-        "0,44 mol"
+        "5",
+        "4",
+        "3",
+        "2"
       ],
-      "togri": 0,
-      "izoh": "M(CO₂) = 12 + 2·16 = 44 g/mol. n = 4,4 / 44 = 0,1 mol."
+      "togri": 1
     },
     {
-      "savol": "11,2 l (n.sh.) kislorodning massasi qancha?",
+      "savol": "Quyidagi xossalardan nechtasi kimyoviy xossa: zichlik; zanglash; qaynash harorati; kislotada erish; elektr o‘tkazuvchanlik; yonish; plastiklik?",
       "variantlar": [
-        "8 g",
-        "16 g",
-        "32 g",
-        "11,2 g"
+        "4",
+        "3",
+        "2",
+        "5"
       ],
-      "togri": 1,
-      "izoh": "n = 11,2 / 22,4 = 0,5 mol. m = 0,5 · 32 = 16 g."
+      "togri": 1
     },
     {
-      "savol": "3,01·10²³ ta suv molekulasining massasi qancha?",
+      "savol": "Bir xil moddadan yasalgan jismlar juftini toping.",
       "variantlar": [
-        "18 g",
-        "4,5 g",
-        "9 g",
-        "36 g"
+        "shisha stakan va chinni piyola",
+        "temir mix va mis sim",
+        "mis sim va mis tanga",
+        "alyuminiy qoshiq va temir qoshiq"
       ],
-      "togri": 2,
-      "izoh": "n = 3,01·10²³ / 6,02·10²³ = 0,5 mol. m = 0,5 · 18 = 9 g."
+      "togri": 2
     },
     {
-      "savol": "Sulfat kislota (H₂SO₄) ning molyar massasi qancha?",
+      "savol": "Moddani boshqa moddalardan ajratib aniqlash uchun qaysi xossa eng ishonchli?",
       "variantlar": [
-        "96 g/mol",
-        "100 g/mol",
-        "49 g/mol",
-        "98 g/mol"
+        "erish harorati",
+        "shakl",
+        "hajm",
+        "massa"
       ],
-      "togri": 3,
-      "izoh": "M = 2·1 + 32 + 4·16 = 98 g/mol."
+      "togri": 0
     },
     {
-      "savol": "1 g dan olingan qaysi gazda molekulalar soni eng ko‘p bo‘ladi?",
+      "savol": "Quyidagi kattaliklardan qaysi biri moddaning emas, balki jismning xarakteristikasi hisoblanadi?",
       "variantlar": [
-        "O₂",
-        "N₂",
-        "CO₂",
-        "H₂"
+        "erish harorati",
+        "qaynash harorati",
+        "zichlik",
+        "massa"
       ],
-      "togri": 3,
-      "izoh": "Bir xil massada molyar massasi eng kichik gazning mol soni eng katta: M(H₂) = 2."
+      "togri": 3
     },
     {
-      "savol": "0,25 mol metanning (CH₄) n.sh. dagi hajmi qancha?",
+      "savol": "Quyidagilardan nechtasi kimyoviy hodisa: sutning achishi; tuzning suvda erishi; shamning erishi; shamning yonishi; benzinning bug‘lanishi; temirning zanglashi; yog‘ochning chirishi; suvning qaynashi?",
       "variantlar": [
-        "22,4 l",
-        "5,6 l",
-        "11,2 l",
-        "2,24 l"
+        "6",
+        "4",
+        "5",
+        "3"
       ],
-      "togri": 1,
-      "izoh": "V = 0,25 · 22,4 = 5,6 l."
+      "togri": 1
     },
     {
-      "savol": "Natriy gidroksidda (NaOH) natriyning massa ulushi qancha?",
+      "savol": "Quyidagilardan nechtasi fizik hodisa: simobning bug‘lanishi; shakarning kuyishi; yodning sublimatsiyasi; suvning muzlashi; oltingugurtning yonishi; qog‘ozning yirtilishi; tuxumning pishishi; shishaning sinishi?",
       "variantlar": [
-        "23%",
-        "40%",
-        "57,5%",
-        "42,5%"
+        "6",
+        "3",
+        "5",
+        "4"
       ],
-      "togri": 2,
-      "izoh": "M(NaOH) = 23 + 16 + 1 = 40. ω(Na) = 23 / 40 = 0,575 = 57,5%."
+      "togri": 2
     },
     {
-      "savol": "Gazning vodorodga nisbatan zichligi 16 ga teng. Uning molyar massasi qancha?",
+      "savol": "Temir va oltingugurt kukunlari aralashmasi magnitga tortiladi. Aralashma qizdirilgach hosil bo‘lgan qora modda magnitga tortilmadi. Bu nimani bildiradi?",
       "variantlar": [
-        "16 g/mol",
-        "8 g/mol",
-        "64 g/mol",
-        "32 g/mol"
+        "aralashma agregat holati o‘zgardi",
+        "temir massasi kamaydi, fizik hodisa sodir bo‘ldi",
+        "oltingugurt magnit xossasini yo‘qotdi, kimyoviy o‘zgarish bo‘lmadi",
+        "yangi modda hosil bo‘ldi, kimyoviy hodisa sodir bo‘ldi"
       ],
-      "togri": 3,
-      "izoh": "M = D(H₂) · 2 = 16 · 2 = 32 g/mol (masalan, O₂)."
+      "togri": 3
     },
     {
-      "savol": "6,4 g oltingugurt(IV) oksidi (SO₂) necha mol bo‘ladi?",
+      "savol": "Qaysi qatorda faqat kimyoviy hodisalar keltirilgan?",
       "variantlar": [
-        "0,2 mol",
-        "0,5 mol",
-        "0,1 mol",
-        "1 mol"
+        "yonish, muzlash, zanglash",
+        "zanglash, yonish, chirish",
+        "bug‘lanish, yonish, chirish",
+        "zanglash, erish, chirish"
       ],
-      "togri": 2,
-      "izoh": "M(SO₂) = 32 + 32 = 64 g/mol. n = 6,4 / 64 = 0,1 mol."
+      "togri": 1
     },
     {
-      "savol": "50 g kalsiy karbonat (CaCO₃) necha mol bo‘ladi?",
+      "savol": "Quyidagi jarayonlardan qaysi birida moddaning tarkibi o‘zgaradi?",
       "variantlar": [
-        "0,25 mol",
-        "0,5 mol",
-        "1 mol",
-        "2 mol"
+        "ohaktoshning kuydirilishi",
+        "qorning erishi",
+        "spirtning bug‘lanishi",
+        "naftalinning sublimatsiyasi"
       ],
-      "togri": 1,
-      "izoh": "M(CaCO₃) = 40 + 12 + 48 = 100 g/mol. n = 50 / 100 = 0,5 mol."
+      "togri": 0
     }
   ]
 }

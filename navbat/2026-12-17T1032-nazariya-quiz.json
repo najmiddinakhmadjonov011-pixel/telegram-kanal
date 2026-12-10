@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-17T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 7-dars: Qaysi oddiy moddada Mr qiymati Ar dan 4 marta katta?",
+  "savol": "🧠 7-dars: XCl3 tarkibli tuzning nisbiy molekulyar massasi 162,5. X elementning nisbiy atom massasini toping.",
   "variantlar": [
-    "ozon",
-    "oltingugurt",
-    "xlor",
-    "oq fosfor"
+    "27",
+    "127",
+    "56",
+    "106,5"
   ],
-  "togri": 3,
-  "izoh": "Oq fosfor P₄: Mr = 4 · 31 = 124. Ozonda 3 marta (O₃), xlorda 2 marta, oltingugurtda (S) Mr = Ar.",
+  "togri": 2,
+  "izoh": "Ar(X) = 162,5 − 3·35,5 = 162,5 − 106,5 = 56 (temir).",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-17-nazariya"
+  "tasdiq_id": "2026-12-17-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu, 63-savol"
 }

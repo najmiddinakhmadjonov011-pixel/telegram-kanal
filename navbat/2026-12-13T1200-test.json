@@ -2,117 +2,108 @@
   "vaqt": "2026-12-13T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🟢",
-  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Hafta takrori\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 34, 35, 36, 37, 38, 46, 47, 48, 49, 50",
   "savollar": [
     {
-      "savol": "Kislorod atomida (Z = 8) nechta elektron bor?",
+      "savol": "Loyqa suv qanday aralashma turiga kiradi?",
       "variantlar": [
-        "6",
-        "8",
-        "16",
-        "10"
+        "emulsiya",
+        "gomogen aralashma",
+        "suspenziya",
+        "aerozol"
       ],
-      "togri": 1,
-      "izoh": "Neytral atomda elektronlar soni tartib raqamiga teng: 8."
+      "togri": 2
     },
     {
-      "savol": "Uglerodning tartib raqami nechaga teng?",
+      "savol": "Sof moddani aralashmadan farqlovchi asosiy belgi qaysi javobda to‘g‘ri berilgan?",
       "variantlar": [
-        "6",
-        "12",
-        "14",
-        "8"
+        "doimiy tarkib va aniq qaynash harorati",
+        "suvda erishi",
+        "rangsizligi",
+        "faqat qattiq holatda bo‘lishi"
       ],
-      "togri": 0,
-      "izoh": "Uglerod — 6-element. 12 — uning massa soni."
+      "togri": 0
     },
     {
-      "savol": "Qaysi modda metall?",
+      "savol": "Aralashma tarkibidagi komponentlar haqida qaysi fikr to‘g‘ri?",
       "variantlar": [
-        "Oltingugurt",
-        "Uglerod",
-        "Mis",
-        "Kislorod"
+        "aniq kimyoviy formulaga ega",
+        "doimiy massa nisbatida bo‘ladi",
+        "faqat kimyoviy yo‘l bilan ajratiladi",
+        "o‘z xossalarini saqlaydi"
       ],
-      "togri": 2,
-      "izoh": "Mis (Cu) — metall: tok o‘tkazadi, yaltiroq, bolg‘alanadi."
+      "togri": 3
     },
     {
-      "savol": "Havo tarkibida hajm bo‘yicha ikkinchi o‘rinda qaysi gaz turadi?",
+      "savol": "Quyidagilardan qaysi biri qotishma hisoblanadi?",
       "variantlar": [
-        "Azot",
-        "Argon",
-        "CO₂",
-        "Kislorod"
+        "latun",
+        "mis(II) sulfat",
+        "temir(III) oksid",
+        "ozon"
       ],
-      "togri": 3,
-      "izoh": "Azot ~78%, kislorod ~21%, argon ~0,9%."
+      "togri": 0
     },
     {
-      "savol": "Grafit qanday rangda bo‘ladi?",
+      "savol": "Quyidagilardan nechtasi gomogen aralashma: havo, tuz eritmasi, loyqa suv, sut, bronza, spirt va suv aralashmasi, tuman, tuproq?",
       "variantlar": [
-        "Shaffof",
-        "Qora-kulrang",
-        "Sariq",
-        "Yashil"
-      ],
-      "togri": 1,
-      "izoh": "Grafit — qora-kulrang, yaltiroq, yumshoq modda. Olmos esa shaffof."
-    },
-    {
-      "savol": "Qaysi modda ion bog‘li?",
-      "variantlar": [
-        "Cl₂",
-        "H₂O",
-        "KBr",
-        "N₂"
-      ],
-      "togri": 2,
-      "izoh": "KBr — faol metall (K) va faol nometall (Br) birikmasi."
-    },
-    {
-      "savol": "Kalsiy (Z = 20) atomida nechta elektron qavat bor?",
-      "variantlar": [
+        "5",
         "2",
-        "3",
-        "20",
-        "4"
+        "4",
+        "3"
       ],
-      "togri": 3,
-      "izoh": "Ca: 2, 8, 8, 2 — to‘rtta qavat (4-davr)."
+      "togri": 2
     },
     {
-      "savol": "1 mol suvning massasi qancha?",
+      "savol": "O‘simlik moyi va suv aralashmasi qaysi asbob yordamida ajratiladi?",
       "variantlar": [
-        "18 g",
-        "1 g",
-        "36 g",
-        "9 g"
+        "kolba",
+        "chinni kosacha",
+        "filtr qog‘oz",
+        "ajratgich voronka"
       ],
-      "togri": 0,
-      "izoh": "M(H₂O) = 18 g/mol, demak 1 mol = 18 g."
+      "togri": 3
     },
     {
-      "savol": "Elementning kimyoviy xossalarini asosan nima belgilaydi?",
+      "savol": "Spirt va suv aralashmasini ajratish uchun qaysi usul qo‘llanadi?",
       "variantlar": [
-        "Neytronlar soni",
-        "Tashqi qavatdagi elektronlar",
-        "Massa soni",
-        "Atomning rangi"
+        "filtrlash",
+        "fraksion haydash",
+        "magnit yordamida",
+        "dekantatsiya"
       ],
-      "togri": 1,
-      "izoh": "Reaksiyalarda aynan tashqi (valent) elektronlar ishtirok etadi."
+      "togri": 1
     },
     {
-      "savol": "Qaysi zarracha atom yadrosida bo‘lmaydi?",
+      "savol": "Yod va qum aralashmasini ajratishda qaysi xossadan foydalaniladi?",
       "variantlar": [
-        "Proton",
-        "Neytron",
-        "Elektron",
-        "Proton ham, neytron ham"
+        "qumning suvda erishi",
+        "qumning bug‘lanishi",
+        "yodning sublimatsiyalanishi",
+        "yodning magnitga tortilishi"
       ],
-      "togri": 2,
-      "izoh": "Elektronlar yadro atrofida harakatlanadi, yadroda faqat proton va neytron bor."
+      "togri": 2
+    },
+    {
+      "savol": "Dengiz suvidan ichimlik suvi olish uchun qaysi usul qo‘llanadi?",
+      "variantlar": [
+        "filtrlash",
+        "dekantatsiya",
+        "haydash (distillash)",
+        "magnit yordamida"
+      ],
+      "togri": 2
+    },
+    {
+      "savol": "Filtrlashda filtrdan o‘tgan suyuqlikda (filtratda) nimalar bo‘ladi?",
+      "variantlar": [
+        "erigan moddalar va erituvchi",
+        "faqat erigan modda",
+        "faqat toza erituvchi",
+        "erimagan qattiq zarrachalar"
+      ],
+      "togri": 0
     }
   ]
 }

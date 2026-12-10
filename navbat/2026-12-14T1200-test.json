@@ -2,117 +2,108 @@
   "vaqt": "2026-12-14T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🟢",
-  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Fizik va kimyoviy hodisalar, reaksiya belgilari\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 1, 2, 3, 13, 14, 15, 16, 28, 29, 43",
   "savollar": [
     {
-      "savol": "Qaysi biri kimyoviy hodisa?",
+      "savol": "Atom-molekulyar ta’limotning asoschisi kim?",
       "variantlar": [
-        "Muzning erishi",
-        "Suvning bug‘lanishi",
-        "Shishaning sinishi",
-        "Temirning zanglashi"
+        "M.V. Lomonosov",
+        "A.M. Butlerov",
+        "A. Lavuazye",
+        "D.I. Mendeleyev"
       ],
-      "togri": 3,
-      "izoh": "Zanglashda yangi modda (temir oksidi) hosil bo‘ladi. Qolganlarida modda o‘zgarmaydi — bular fizik hodisalar."
+      "togri": 0
     },
     {
-      "savol": "Qaysi biri fizik hodisa?",
+      "savol": "Molekula nima?",
       "variantlar": [
-        "Qog‘ozning yonishi",
-        "Shakarning suvda erishi",
-        "Sutning achishi",
-        "Yog‘ochning chirishi"
+        "bir xil atomlarning har qanday to‘plami",
+        "kimyoviy elementning eng kichik zarrachasi",
+        "zaryadlangan zarracha",
+        "modda xossalarini saqlovchi eng kichik zarracha"
       ],
-      "togri": 1,
-      "izoh": "Shakar eriganda yangi modda hosil bo‘lmaydi: suvni bug‘latsak, shakar yana qoladi."
+      "togri": 3
     },
     {
-      "savol": "Qaysi biri kimyoviy reaksiya belgisi EMAS?",
+      "savol": "Kimyoviy reaksiyalarda nima o‘zgarmay qoladi?",
       "variantlar": [
-        "Gaz ajralishi",
-        "Cho‘kma tushishi",
-        "Moddaning maydalanishi",
-        "Rang o‘zgarishi"
+        "moddalarning tarkibi",
+        "molekulalarning soni",
+        "atomlarning turi va soni",
+        "moddalarning xossalari"
       ],
-      "togri": 2,
-      "izoh": "Maydalanganda modda o‘zgarmaydi, faqat bo‘laklar kichrayadi — bu fizik hodisa."
+      "togri": 2
     },
     {
-      "savol": "Bo‘r (CaCO₃) ustiga xlorid kislota tomizilsa, nima kuzatiladi?",
+      "savol": "Yadro zaryadi bir xil bo‘lgan atomlar turi nima deyiladi?",
       "variantlar": [
-        "Oq cho‘kma tushadi",
-        "Ko‘k rang paydo bo‘ladi",
-        "Gaz pufakchalari ajraladi",
-        "Hech narsa o‘zgarmaydi"
+        "oddiy modda",
+        "kimyoviy element",
+        "izobar",
+        "molekula"
       ],
-      "togri": 2,
-      "izoh": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂↑. Ajralgan CO₂ pufakchalar hosil qiladi."
+      "togri": 1
     },
     {
-      "savol": "Massaning saqlanish qonunini kimlar kashf etgan?",
+      "savol": "Quyidagilardan qaysi biri oddiy modda?",
       "variantlar": [
-        "M. Lomonosov va A. Lavuaze",
-        "D. Mendeleyev",
-        "J. Dalton",
-        "A. Avogadro"
+        "suv",
+        "karbonat angidrid",
+        "ammiak",
+        "ozon"
       ],
-      "togri": 0,
-      "izoh": "Lomonosov (1748–1756) va Lavuaze (1789) bir-biridan mustaqil ravishda bu qonunni isbotlagan."
+      "togri": 3
     },
     {
-      "savol": "Reaksiya tenglamasida «→» belgisining chap tomonida nima yoziladi?",
+      "savol": "Allotropiya nima?",
       "variantlar": [
-        "Reaksiya mahsulotlari",
-        "Boshlang‘ich moddalar",
-        "Faqat katalizator",
-        "Issiqlik miqdori"
+        "bir moddaning bir necha agregat holatda bo‘lishi",
+        "ikki elementning birikib murakkab modda hosil qilishi",
+        "bir elementning bir necha oddiy modda hosil qilishi",
+        "elementning bir necha izotop hosil qilishi"
       ],
-      "togri": 1,
-      "izoh": "Chapda reaksiyaga kirayotgan (boshlang‘ich) moddalar, o‘ngda hosil bo‘lgan moddalar (mahsulotlar) yoziladi."
+      "togri": 2
     },
     {
-      "savol": "«2H₂O» yozuvidagi katta «2» nima deyiladi?",
+      "savol": "Er po‘stlog‘ida massa bo‘yicha eng ko‘p tarqalgan element qaysi?",
       "variantlar": [
-        "Koeffitsient",
-        "Indeks",
-        "Valentlik",
-        "Tartib raqami"
+        "kislorod",
+        "temir",
+        "kremniy",
+        "alyuminiy"
       ],
-      "togri": 0,
-      "izoh": "Formula oldidagi son — koeffitsient: 2 ta suv molekulasi."
+      "togri": 0
     },
     {
-      "savol": "H₂O formulasidagi kichik «₂» nimani bildiradi?",
+      "savol": "Atom massa birligi (a.m.b.) nimaga teng?",
       "variantlar": [
-        "Molekuladagi H atomlari sonini",
-        "Molekulalar sonini",
-        "Vodorod valentligini",
-        "Kislorod atomlari sonini"
+        "1H atomi massasiga",
+        "12C atomi massasining 1/12 qismiga",
+        "12C atomi massasiga",
+        "16O atomi massasining 1/16 qismiga"
       ],
-      "togri": 0,
-      "izoh": "Indeks — bitta molekuladagi atomlar soni. H₂O da 2 ta H va 1 ta O atomi bor."
+      "togri": 1
     },
     {
-      "savol": "Sham yonganda qanday hodisalar kuzatiladi?",
+      "savol": "Xlorning ikki izotopi: 35Cl (75%) va 37Cl (25%). Xlorning o‘rtacha nisbiy atom massasi qancha?",
       "variantlar": [
-        "Faqat fizik",
-        "Ham fizik, ham kimyoviy",
-        "Faqat kimyoviy",
-        "Hech qanday hodisa yo‘q"
+        "36,5",
+        "36",
+        "35,25",
+        "35,5"
       ],
-      "togri": 1,
-      "izoh": "Parafinning erishi — fizik hodisa, parafin bug‘ining yonishi — kimyoviy hodisa."
+      "togri": 3
     },
     {
-      "savol": "6 g uglerod 16 g kislorod bilan to‘liq reaksiyaga kirdi. Necha g CO₂ hosil bo‘ldi?",
+      "savol": "H2SO4 ning nisbiy molekulyar massasini toping.",
       "variantlar": [
-        "10",
-        "44",
-        "16",
-        "22"
+        "80",
+        "96",
+        "98",
+        "100"
       ],
-      "togri": 3,
-      "izoh": "Massaning saqlanish qonuni: 6 + 16 = 22 g."
+      "togri": 2
     }
   ]
 }

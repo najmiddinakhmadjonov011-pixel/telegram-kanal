@@ -2,117 +2,108 @@
   "vaqt": "2026-12-12T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🟢",
-  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Gazlar va fotosintez\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 44, 45, 79, 80, 81, 21, 22, 31, 32, 33",
   "savollar": [
     {
-      "savol": "Fotosintez jarayonida o‘simlik havodan qaysi gazni yutadi?",
+      "savol": "Osh tuzining suvdagi eritmasidan tuzni qanday ajratib olish mumkin?",
       "variantlar": [
-        "Kislorod (O₂)",
-        "Karbonat angidrid (CO₂)",
-        "Azot (N₂)",
-        "Vodorod (H₂)"
+        "filtrlash",
+        "bug‘latish",
+        "magnit yordamida",
+        "ajratgich voronka"
       ],
-      "togri": 1,
-      "izoh": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. O‘simlik CO₂ ni yutib, O₂ ajratadi."
+      "togri": 1
     },
     {
-      "savol": "Fotosintez natijasida havoga qaysi gaz ajralib chiqadi?",
+      "savol": "Temir qipig‘i va qum aralashmasini ajratishning eng oson usuli qaysi?",
       "variantlar": [
-        "Kislorod",
-        "Azot",
-        "Karbonat angidrid",
-        "Metan"
+        "magnit yordamida",
+        "bug‘latish",
+        "filtrlash",
+        "haydash"
       ],
-      "togri": 0,
-      "izoh": "O‘simliklar havoni kislorod bilan boyitadi."
+      "togri": 0
     },
     {
-      "savol": "Fotosintez sodir bo‘lishi uchun nima zarur?",
+      "savol": "Qaysi jarayon kimyoviy hodisaga kiradi?",
       "variantlar": [
-        "Qorong‘ilik",
-        "Quyosh nuri",
-        "Sovuq",
-        "Osh tuzi"
+        "shakarning qizdirilganda qorayishi",
+        "shakar eritmasining muzlashi",
+        "shakarning maydalanishi",
+        "shakarning suvda erishi"
       ],
-      "togri": 1,
-      "izoh": "Fotosintez — yorug‘lik energiyasi hisobiga boradigan jarayon."
+      "togri": 0
     },
     {
-      "savol": "Ohakli suv qaysi gaz ta’sirida loyqalanadi?",
+      "savol": "Qaysi usul bilan temir va mis kukunlari aralashmasidan temirni ajratish mumkin?",
       "variantlar": [
-        "O₂",
-        "N₂",
-        "H₂",
-        "CO₂"
+        "bug‘latish",
+        "suvda eritish",
+        "magnit yordamida",
+        "fraksion haydash"
       ],
-      "togri": 3,
-      "izoh": "Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O. Erimaydigan CaCO₃ loyqa hosil qiladi."
+      "togri": 2
     },
     {
-      "savol": "Fotosintezda qanday uglevod hosil bo‘ladi?",
+      "savol": "Qaysi qatorda sof moddalar keltirilgan?",
       "variantlar": [
-        "Oqsil",
-        "Yog‘",
-        "Glyukoza",
-        "Osh tuzi"
+        "kislorod, ozon, olmos",
+        "kislorod, sut, olmos",
+        "kislorod, ozon, bronza",
+        "havo, ozon, olmos"
       ],
-      "togri": 2,
-      "izoh": "Fotosintez mahsuloti — glyukoza (C₆H₁₂O₆)."
+      "togri": 0
     },
     {
-      "savol": "Eng yengil gaz qaysi?",
+      "savol": "Suvning elektr toki ta’sirida vodorod va kislorodga ajralishi qanday hodisa?",
       "variantlar": [
-        "Geliy",
-        "Vodorod",
-        "Azot",
-        "Kislorod"
+        "fizik, chunki jarayon elektr toki ta’sirida boradi",
+        "kimyoviy, chunki agregat holat o‘zgaradi",
+        "kimyoviy, chunki yangi moddalar hosil bo‘ladi",
+        "fizik, chunki suv massasi saqlanadi"
       ],
-      "togri": 1,
-      "izoh": "M(H₂) = 2 g/mol — barcha gazlar ichida eng kichik."
+      "togri": 2
     },
     {
-      "savol": "Qaysi gaz issiqxona effektini kuchaytiradi?",
+      "savol": "Qaysi jarayonda yangi modda hosil bo‘lmaydi?",
       "variantlar": [
-        "Karbonat angidrid",
-        "Kislorod",
-        "Azot",
-        "Argon"
+        "oqartirgich bilan matoni oqartirish",
+        "shakarni qizdirib kuydirish",
+        "magniy lentani yoqish",
+        "tuzning suvdagi eritmasini bug‘latish"
       ],
-      "togri": 0,
-      "izoh": "CO₂ Yer qaytargan issiqlikni ushlab qoladi va sayyorani isitadi."
+      "togri": 3
     },
     {
-      "savol": "Suv molekulasida nechta atom bor?",
+      "savol": "Quyidagilardan nechtasi aralashma: havo, distillangan suv, bronza, sut, kislorod, tuproq, ammiak, ichimlik sodasi?",
       "variantlar": [
-        "2",
         "4",
+        "2",
         "3",
-        "1"
+        "5"
       ],
-      "togri": 2,
-      "izoh": "H₂O: 2 ta vodorod + 1 ta kislorod = 3 ta atom."
+      "togri": 0
     },
     {
-      "savol": "Cho‘g‘lanib turgan cho‘p qaysi gazda alangalanib ketadi?",
+      "savol": "Qaysi qatorda faqat gomogen aralashmalar keltirilgan?",
       "variantlar": [
-        "Azot",
-        "CO₂",
-        "Argon",
-        "Kislorod"
+        "loyqa suv, bronza, havo",
+        "tuproq, havo, tuz eritmasi",
+        "havo, bronza, tuz eritmasi",
+        "sut, havo, bronza"
       ],
-      "togri": 3,
-      "izoh": "Bu kislorodni aniqlash usuli: cho‘g‘ toza kislorodda alangalanadi."
+      "togri": 2
     },
     {
-      "savol": "Metanning formulasi qaysi?",
+      "savol": "Quyidagi aralashmalardan qaysi biri emulsiya?",
       "variantlar": [
-        "C₂H₆",
-        "CH₄",
-        "CO",
-        "CH₃OH"
+        "qum va suv",
+        "o‘simlik moyi va suv",
+        "havo",
+        "tuman"
       ],
-      "togri": 1,
-      "izoh": "Metan — eng oddiy uglevodorod: CH₄. C₂H₆ — etan, CH₃OH — metanol."
+      "togri": 1
     }
   ]
 }

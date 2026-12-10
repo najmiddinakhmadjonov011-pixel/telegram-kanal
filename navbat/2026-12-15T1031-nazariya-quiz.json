@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-15T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 5-dars: Qaysi gapda kislorod ODDIY MODDA sifatida tilga olingan?",
+  "savol": "🧠 5-dars: Nechta fikr to‘g‘ri?\n1) har qanday modda molekulalardan iborat; 2) atomlar kimyoviy reaksiyalarda yo‘qolmaydi; 3) molekulalar orasida bo‘shliq mavjud; 4) bir element atomlarining massasi doim bir xil bo‘ladi; 5) gazlarda molekulalar orasidagi masofa qattiq jismdagidan katta",
   "variantlar": [
-    "Suv tarkibida kislorod bor",
-    "Kislorod nafas olish uchun zarur",
-    "Kislorodning tartib raqami 8",
-    "CO₂ tarkibiga kislorod kiradi"
+    "1",
+    "2",
+    "3",
+    "4"
   ],
-  "togri": 1,
-  "izoh": "Nafas olishda O₂ gazi — oddiy modda ishlatiladi. Qolgan gaplarda kislorod element sifatida aytilgan.",
+  "togri": 2,
+  "izoh": "To‘g‘ri: 2, 3, 5. Ionli va atomli moddalar molekuladan tuzilmagan (1); izotoplar massasi har xil (4).",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-15-nazariya"
+  "tasdiq_id": "2026-12-15-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu, 10-savol"
 }

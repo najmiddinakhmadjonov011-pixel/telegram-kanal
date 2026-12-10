@@ -1,10 +1,11 @@
 {
   "vaqt": "2026-12-11T12:01:00+05:00",
+  "tur": "rasm",
+  "fayl": "navbat/fayllar/kun-misoli-2026-12-11.png",
   "kanallar": [
     "@kimyo_noldann",
     "@biokimyoatm"
   ],
-  "tur": "rasm",
-  "fayl": "navbat/fayllar/kun-misoli-2026-12-11.png",
-  "matn": "🖼 <b>Kun misoli</b> · 🧪 Kimyo\n\nRasmda propen molekulasi berilgan.\na) Molekulada nechta σ- va π-bog‘ bor?\nb) C1, C2, C3 atomlari qanday gibridlangan?\n\nA) 9σ, 1π; sp², sp², sp³\nB) 8σ, 1π; sp, sp, sp³\nC) 8σ, 1π; sp², sp², sp³\nD) 7σ, 2π; sp², sp², sp²\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: C) 8σ, 1π; sp², sp², sp³\n\na) 6 ta C–H bog‘ + 2 ta C–C bog‘ = 8 ta σ; C1=C2 qo‘sh bog‘dagi ikkinchi bog‘ — 1 ta π.\nb) C1 va C2 qo‘sh bog‘da — 3 ta σ-bog‘ → sp²; C3 faqat oddiy bog‘lar — 4 ta σ → sp³.</tg-spoiler>\n\n💡 <b>Usul:</b> har bir bog‘ chizig‘i = 1 σ; qo‘sh bog‘ = 1σ + 1π. Atomdagi σ-bog‘lar soni 2/3/4 → sp/sp²/sp³.\n\n👉 @kimyo_noldann"
+  "matn": "🖼 <b>Kun misoli</b> · 🧪 Kimyo · 3-daraja\n\nNamuna tuz va qumdan iborat bo‘lib, ularning massa nisbati 3 : 2. 150 g namunaga 210 g suv qo‘shildi (tuz to‘liq eridi). Hosil bo‘lgan eritmadagi tuzning massa ulushi (%) qancha?\n\nA) 25\nB) 60\nC) 36\nD) 30\n\n<tg-spoiler>✅ Javob: D\nTuz : qum = 3 : 2, demak 150 g da tuz 90 g, qum 60 g.\nQum erimaydi — eritmaga kirmaydi: eritma = 90 + 210 = 300 g.\nω(tuz) = 90 / 300 · 100% = <b>30%</b></tg-spoiler>\n\n💡 <b>Usul:</b> Erimagan modda eritma massasiga qo‘shilmaydi. 25% — qumni ham qo‘shib xato hisoblash.\n\n#kun_misoli\n\n👉 @kimyo_noldann\n📸 Instagram: <a href=\"https://www.instagram.com/akhmadjonov_najmiddin/\">@akhmadjonov_najmiddin</a>",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 70-savol"
 }

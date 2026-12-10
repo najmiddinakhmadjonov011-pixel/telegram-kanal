@@ -1,10 +1,11 @@
 {
   "vaqt": "2026-12-13T12:01:00+05:00",
+  "tur": "rasm",
+  "fayl": "navbat/fayllar/kun-misoli-2026-12-13.png",
   "kanallar": [
     "@kimyo_noldann",
     "@biokimyoatm"
   ],
-  "tur": "rasm",
-  "fayl": "navbat/fayllar/kun-misoli-2026-12-13.png",
-  "matn": "🖼 <b>Kun misoli</b> · 🧪 Kimyo\n\nRasmda davriy jadval bo‘lagi berilgan.\na) X va Z elementlaridan hosil bo‘lgan birikma formulasi va bog‘ turi qanday?\nb) X, Y va Q dan qaysi birining atom radiusi eng katta?\n\nA) XZ₂, kovalent; X\nB) XZ, ion; Q\nC) X₂Z, ion; Y\nD) XZ, kovalent qutbli; Q\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: B) XZ, ion; Q\n\nX — Na (3-davr, IA), Y — Mg, Z — Cl (VIIA), Q — K (4-davr, IA).\na) Na valentligi I, Cl ning I → NaCl (XZ); faol metall + faol nometall → ion bog‘.\nb) Radius guruhda pastga ortadi, davrda chapdan o‘ngga kamayadi → eng kattasi Q (K).</tg-spoiler>\n\n💡 <b>Usul:</b> jadval bo‘lagida avval elementlarni nomlang: davr = qavatlar soni, A-guruh = valent elektronlar.\n\n👉 @kimyo_noldann"
+  "matn": "🖼 <b>Kun misoli</b> · 🧪 Kimyo · 3-daraja\n\n80 g qum va tuz aralashmasi suvda eritildi, filtrlandi, filtrat bug‘latilganda 36 g quruq qoldiq olindi. Qumning massa ulushi (%) qancha?\n\nA) 45\nB) 36\nC) 44\nD) 55\n\n<tg-spoiler>✅ Javob: D\nFiltrat bug‘latilganda qolgan 36 g — bu tuz.\nQum = 80 − 36 = 44 g.\nω(qum) = 44 / 80 · 100% = <b>55%</b></tg-spoiler>\n\n💡 <b>Usul:</b> Avval nima ajralganini aniqlang. 45% — tuzning ulushi, tuzoq javob.\n\n#kun_misoli\n\n👉 @kimyo_noldann\n📸 Instagram: <a href=\"https://www.instagram.com/akhmadjonov_najmiddin/\">@akhmadjonov_najmiddin</a>",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 67-savol"
 }

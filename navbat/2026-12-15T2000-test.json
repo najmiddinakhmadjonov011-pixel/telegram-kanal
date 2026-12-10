@@ -2,117 +2,108 @@
   "vaqt": "2026-12-15T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Reaksiya turlari va ular bo‘yicha hisoblar\n\nQog‘oz va qalam tayyorlang. Javobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 12, 27, 35, 37, 38, 40, 41, 58, 59, 60",
   "savollar": [
     {
-      "savol": "Qaysi reaksiyada ikki murakkab moddadan ikki yangi murakkab modda hosil bo‘ladi?",
+      "savol": "Qaysi qatorda faqat atom kristall panjarali moddalar keltirilgan?",
       "variantlar": [
-        "2Na + Cl₂ → 2NaCl",
-        "AgNO₃ + NaCl → AgCl + NaNO₃",
-        "2HgO → 2Hg + O₂",
-        "Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag"
+        "kremniy, osh tuzi, kvars",
+        "olmos, quruq muz, kvars",
+        "olmos, yod, kvars",
+        "olmos, kremniy, kvars (SiO2)"
       ],
-      "togri": 1,
-      "izoh": "Bu almashinish reaksiyasi; oq AgCl cho‘kmasi hosil bo‘ladi."
+      "togri": 3
     },
     {
-      "savol": "Qaysi metall CuSO₄ eritmasidan misni siqib chiqara oladi?",
+      "savol": "Kimyoviy elementning belgisini nomi bilan moslang: a) qo‘rg‘oshin; b) kumush; c) simob; d) qalay.\n1) Hg\n2) Pb\n3) Sn\n4) Ag",
       "variantlar": [
-        "Ag",
-        "Au",
-        "Pt",
-        "Zn"
+        "1-b, 2-c, 3-a, 4-d",
+        "1-c, 2-b, 3-a, 4-d",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-b, 2-a, 3-c, 4-d"
       ],
-      "togri": 3,
-      "izoh": "Faollik qatorida misdan chapda turgan metall uni siqib chiqaradi: Zn + CuSO₄ → ZnSO₄ + Cu."
+      "togri": 2
     },
     {
-      "savol": "Qaysi metall suyultirilgan xlorid kislotadan vodorodni siqib chiqarmaydi?",
+      "savol": "Galliyning ikki izotopi: 69Ga (60%) va 71Ga (40%). Galliyning nisbiy atom massasini toping.",
       "variantlar": [
-        "Zn",
-        "Mg",
-        "Cu",
-        "Fe"
+        "70,2",
+        "69,4",
+        "69,8",
+        "70"
       ],
-      "togri": 2,
-      "izoh": "Mis faollik qatorida vodoroddan keyin turadi, shuning uchun HCl bilan reaksiyaga kirishmaydi."
+      "togri": 2
     },
     {
-      "savol": "2Al(OH)₃ → Al₂O₃ + 3H₂O (qizdirilganda) reaksiyasi qaysi turga kiradi?",
+      "savol": "Elementning nisbiy atom massasi 35,5. Uning 35E va 37E izotoplaridan 37E ning ulushini (%) toping.",
       "variantlar": [
-        "Parchalanish",
-        "Birikish",
-        "Almashinish",
-        "O‘rin olish"
+        "50",
+        "25",
+        "75",
+        "35"
       ],
-      "togri": 0,
-      "izoh": "Bitta murakkab moddadan ikki modda hosil bo‘ldi — parchalanish."
+      "togri": 1
     },
     {
-      "savol": "Almashinish reaksiyasi qachon oxirigacha boradi?",
+      "savol": "Elementning nisbiy atom massasi 63,6; izotoplari 63E va 65E. 65E ning ulushini (%) toping.",
       "variantlar": [
-        "Cho‘kma, gaz yoki suv hosil bo‘lganda",
-        "Katalizator qo‘shilganda",
-        "Harorat pasaytirilganda",
-        "Eritma suyultirilganda"
+        "30",
+        "36",
+        "60",
+        "70"
       ],
-      "togri": 0,
-      "izoh": "Bunday mahsulot eritmadan chiqib ketadi va reaksiya orqaga qaytmaydi."
+      "togri": 0
     },
     {
-      "savol": "Qaysi juftlik eritmalari aralashtirilganda reaksiya oxirigacha boradi?",
+      "savol": "Xlor molekulasi (Cl2) 35Cl va 37Cl izotoplaridan tuzilgan. Massalari turlicha bo‘lgan Cl2 molekulalarining nechta turi mavjud?",
       "variantlar": [
-        "KCl va NaNO₃",
-        "Na₂SO₄ va KCl",
-        "NH₄Cl va KNO₃",
-        "BaCl₂ va K₂SO₄"
+        "6",
+        "4",
+        "2",
+        "3"
       ],
-      "togri": 3,
-      "izoh": "BaCl₂ + K₂SO₄ → BaSO₄↓ + 2KCl. Oq BaSO₄ cho‘kmasi tushadi."
+      "togri": 3
     },
     {
-      "savol": "Zn + 2HCl → ZnCl₂ + H₂. 13 g rux mo‘l kislota bilan reaksiyaga kirsa, necha litr H₂ (n.sh.) ajraladi?",
+      "savol": "Vodorodning uchta izotopi (1H, 2H, 3H) va xlorning ikkita izotopi (35Cl, 37Cl) dan nechta xil HCl molekulasi hosil bo‘lishi mumkin?",
       "variantlar": [
-        "2,24",
-        "4,48",
-        "22,4",
-        "8,96"
+        "5",
+        "4",
+        "3",
+        "6"
       ],
-      "togri": 1,
-      "izoh": "n(Zn) = 13/65 = 0,2 mol → n(H₂) = 0,2 mol → V = 0,2·22,4 = 4,48 l."
+      "togri": 3
     },
     {
-      "savol": "CaCO₃ → CaO + CO₂. 50 g CaCO₃ to‘liq parchalanganda necha litr CO₂ (n.sh.) ajraladi?",
+      "savol": "(NH4)2SO4 ning nisbiy molekulyar massasini toping.",
       "variantlar": [
-        "22,4",
-        "5,6",
-        "11,2",
-        "44,8"
+        "148",
+        "114",
+        "116",
+        "132"
       ],
-      "togri": 2,
-      "izoh": "n(CaCO₃) = 50/100 = 0,5 mol → V(CO₂) = 0,5·22,4 = 11,2 l."
+      "togri": 3
     },
     {
-      "savol": "Fe + CuSO₄ → FeSO₄ + Cu. 11,2 g temir to‘liq reaksiyaga kirsa, necha g mis ajraladi?",
+      "savol": "Fe2(SO4)3 ning nisbiy molekulyar massasini toping.",
       "variantlar": [
-        "12,8",
-        "6,4",
-        "11,2",
-        "32"
+        "400",
+        "352",
+        "208",
+        "296"
       ],
-      "togri": 0,
-      "izoh": "n(Fe) = 11,2/56 = 0,2 mol → n(Cu) = 0,2 mol → 0,2·64 = 12,8 g."
+      "togri": 0
     },
     {
-      "savol": "Qaysi juftlikdagi ikkala reaksiya ham birikish reaksiyasi?",
+      "savol": "Na2CO3·10H2O ning nisbiy molekulyar massasini toping.",
       "variantlar": [
-        "CaCO₃ → CaO + CO₂ va C + O₂ → CO₂",
-        "CaO + H₂O → Ca(OH)₂ va 2SO₂ + O₂ → 2SO₃",
-        "Zn + CuCl₂ → ZnCl₂ + Cu va NH₃ + HCl → NH₄Cl",
-        "NaOH + HCl → NaCl + H₂O va 2H₂ + O₂ → 2H₂O"
+        "106",
+        "304",
+        "286",
+        "196"
       ],
-      "togri": 1,
-      "izoh": "Har ikkisida ikki moddadan bitta modda hosil bo‘ladi."
+      "togri": 2
     }
   ]
 }

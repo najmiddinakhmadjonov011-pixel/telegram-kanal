@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-17T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 7-dars: Mr(Cl₂) nechaga teng?",
+  "savol": "🧠 7-dars: Misning izotoplari 63Cu va 65Cu atomlari soni 7 : 3 nisbatda. Misning nisbiy atom massasini toping.",
   "variantlar": [
-    "35,5",
-    "71",
-    "17",
-    "70"
+    "63,4",
+    "64",
+    "64,4",
+    "63,6"
   ],
-  "togri": 1,
-  "izoh": "Xlor molekulasi ikki atomli: Mr(Cl₂) = 2 · 35,5 = 71. 35,5 — bitta atomning Ar qiymati.",
+  "togri": 3,
+  "izoh": "Ar = (63·7 + 65·3) / 10 = (441 + 195) / 10 = 63,6",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-17-nazariya"
+  "tasdiq_id": "2026-12-17-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu, 36-savol"
 }

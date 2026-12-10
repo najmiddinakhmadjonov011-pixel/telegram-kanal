@@ -1,15 +1,16 @@
 {
   "vaqt": "2026-12-16T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 6-dars: Qaysi juftlik ALLOTROPIK shakllar EMAS?",
+  "savol": "🧠 6-dars: Quyidagilardan nechtasi allotropik shakllar hosil qiladi: uglerod, kislorod, vodorod, oltingugurt, fosfor, natriy, xlor?",
   "variantlar": [
-    "O₂ va O₃",
-    "olmos va grafit",
-    "H₂O va H₂O₂",
-    "oq va qizil fosfor"
+    "4",
+    "2",
+    "5",
+    "3"
   ],
-  "togri": 2,
-  "izoh": "H₂O va H₂O₂ — murakkab moddalar, allotropiya esa faqat bitta elementning oddiy moddalariga tegishli.",
+  "togri": 0,
+  "izoh": "Uglerod, kislorod, oltingugurt, fosfor — 4 ta. Vodorod, natriy va xlor allotropik shakl hosil qilmaydi.",
   "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-16-nazariya"
+  "tasdiq_id": "2026-12-16-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu, 25-savol"
 }

@@ -2,117 +2,108 @@
   "vaqt": "2026-12-17T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🟢",
-  "oldin_matn": "🟢 <b>7–9-sinf: 10 ta test</b>\nMavzu: Reaksiyaning issiqlik effekti, katalizator\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 1, 2, 3, 4, 5, 6, 7, 8, 9, 19",
   "savollar": [
     {
-      "savol": "Issiqlik ajralib chiqishi bilan boradigan reaksiya qanday ataladi?",
+      "savol": "H2S da oltingugurtning valentligi qancha?",
       "variantlar": [
-        "Ekzotermik",
-        "Endotermik",
-        "Qaytar",
-        "Katalitik"
+        "IV",
+        "II",
+        "I",
+        "VI"
       ],
-      "togri": 0,
-      "izoh": "«Ekzo» — tashqariga: issiqlik tashqariga chiqadi."
+      "togri": 1
     },
     {
-      "savol": "Issiqlik yutilishi bilan boradigan reaksiya qanday ataladi?",
+      "savol": "NH3 da azotning valentligi qancha?",
       "variantlar": [
-        "Ekzotermik",
-        "Qaytmas",
-        "Endotermik",
-        "Neytrallanish"
+        "III",
+        "IV",
+        "I",
+        "V"
       ],
-      "togri": 2,
-      "izoh": "«Endo» — ichkariga: reaksiya issiqlikni yutadi."
+      "togri": 0
     },
     {
-      "savol": "Qaysi jarayon ekzotermik?",
+      "savol": "CO2 da uglerodning valentligi qancha?",
       "variantlar": [
-        "CaCO₃ ning parchalanishi",
-        "Ko‘mirning yonishi",
-        "Suvning elektrolizi",
-        "Fotosintez"
+        "III",
+        "VI",
+        "IV",
+        "II"
       ],
-      "togri": 1,
-      "izoh": "Har qanday yonish reaksiyasida issiqlik ajraladi: C + O₂ → CO₂ + Q."
+      "togri": 2
     },
     {
-      "savol": "Katalizator haqidagi to‘g‘ri fikrni toping.",
+      "savol": "Cl2O7 da xlorning valentligi qancha?",
       "variantlar": [
-        "Reaksiyada to‘liq sarflanadi",
-        "Reaksiyani tezlashtiradi, o‘zi sarflanmaydi",
-        "Mahsulot massasini oshiradi",
-        "Har doim reaksiyani to‘xtatadi"
+        "V",
+        "III",
+        "I",
+        "VII"
       ],
-      "togri": 1,
-      "izoh": "Katalizator reaksiya oxirida o‘zgarmay qoladi."
+      "togri": 3
     },
     {
-      "savol": "Vodorod peroksid (H₂O₂) parchalanishida MnO₂ qanday vazifani bajaradi?",
+      "savol": "Mn2O7 da marganetsning valentligi qancha?",
       "variantlar": [
-        "Katalizator",
-        "Reagent",
-        "Mahsulot",
-        "Indikator"
+        "II",
+        "VII",
+        "IV",
+        "VI"
       ],
-      "togri": 0,
-      "izoh": "2H₂O₂ → 2H₂O + O₂. MnO₂ reaksiyani tezlashtiradi, lekin o‘zi sarflanmaydi."
+      "togri": 1
     },
     {
-      "savol": "Termokimyoviy tenglamada qo‘shimcha ravishda nima ko‘rsatiladi?",
+      "savol": "Fe2(SO4)3 da temirning valentligi qancha?",
       "variantlar": [
-        "Issiqlik effekti (Q)",
-        "Reaksiya tezligi",
-        "Idish hajmi",
-        "Katalizator massasi"
+        "I",
+        "VI",
+        "II",
+        "III"
       ],
-      "togri": 0,
-      "izoh": "Masalan: C + O₂ → CO₂ + 394 kJ."
+      "togri": 3
     },
     {
-      "savol": "Qaytar reaksiya tenglamasida qaysi belgi qo‘yiladi?",
+      "savol": "Temir(III) va oltingugurt(II) hosil qilgan birikma formulasini toping.",
       "variantlar": [
-        "→",
-        "↑",
-        "↓",
-        "⇄"
+        "FeS",
+        "FeS3",
+        "Fe2S3",
+        "Fe3S2"
       ],
-      "togri": 3,
-      "izoh": "⇄ — reaksiya ikki tomonga ham boradi. Masalan: N₂ + 3H₂ ⇄ 2NH₃."
+      "togri": 2
     },
     {
-      "savol": "Tenglamadagi «↑» belgisi nimani bildiradi?",
+      "savol": "Marganets(VII) va kisloroddan tuzilgan birikma formulasini toping.",
       "variantlar": [
-        "Cho‘kma tushishini",
-        "Gaz ajralishini",
-        "Issiqlik ajralishini",
-        "Katalizatorni"
+        "Mn2O7",
+        "Mn7O2",
+        "MnO2",
+        "MnO7"
       ],
-      "togri": 1,
-      "izoh": "Masalan: Zn + 2HCl → ZnCl₂ + H₂↑."
+      "togri": 0
     },
     {
-      "savol": "Tenglamadagi «↓» belgisi nimani bildiradi?",
+      "savol": "Kalsiy (II) va fosfat (PO4, III) dan tuzilgan tuz formulasini toping.",
       "variantlar": [
-        "Gaz ajralishini",
-        "Issiqlik yutilishini",
-        "Cho‘kma tushishini",
-        "Qaytar reaksiyani"
+        "Ca3(PO4)2",
+        "CaPO4",
+        "Ca2(PO4)3",
+        "Ca3PO4"
       ],
-      "togri": 2,
-      "izoh": "Masalan: BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl."
+      "togri": 0
     },
     {
-      "savol": "Qaysi jarayon endotermik?",
+      "savol": "Fe2O3 tarkibidagi temirning massa ulushini (%) toping.",
       "variantlar": [
-        "Tabiiy gazning yonishi",
-        "Magniyning yonishi",
-        "Kislota va ishqorning neytrallanishi",
-        "Ohaktoshni kuydirish (CaCO₃ → CaO + CO₂)"
+        "70",
+        "140",
+        "30",
+        "35"
       ],
-      "togri": 3,
-      "izoh": "Ohaktosh faqat kuchli qizdirilganda parchalanadi — issiqlik yutiladi."
+      "togri": 0
     }
   ]
 }
