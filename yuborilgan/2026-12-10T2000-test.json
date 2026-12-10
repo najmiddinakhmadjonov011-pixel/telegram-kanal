@@ -55,5 +55,22 @@
       "togri": 0
     }
   ],
-  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 9, 12, 23, 86, 87"
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 9, 12, 23, 86, 87",
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        313,
+        314,
+        315,
+        316,
+        317,
+        318
+      ],
+      "kirish": true,
+      "n": 5
+    }
+  }
 }
