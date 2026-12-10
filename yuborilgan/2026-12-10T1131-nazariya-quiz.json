@@ -10,7 +10,17 @@
   ],
   "togri": 2,
   "izoh": "Mis, shisha, suv — moddalar. Mix, stakan, sim, qoshiq, qalam — jismlar (buyumlar).",
-  "tasdiq": "kutilmoqda",
+  "tasdiq": "ha",
   "tasdiq_id": "2026-12-10-nazariya",
-  "_korik": "2026-12-10T05:41:04.802807+00:00"
+  "_korik": "2026-12-10T05:41:04.802807+00:00",
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        308
+      ]
+    }
+  }
 }
