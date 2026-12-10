@@ -4,17 +4,17 @@ Manba: Najmiddin yuborgan "Kimyo. 1-qism. Umumiy kimyo" (docx). Matni: `kitob/um
 (tartibli ro'yxat: `s` — uslub (Heading 2 = bob, Heading 3 = bo'lim, TABLE — jadval), `t` — matn, `rows` — jadval qatorlari;
 `rasm: true` — kitobdagi rasm o'rni). Kitobdagi formulalar (kasrlar) docx'da tenglama sifatida yozilgan va matnda tushib qolgan — o'zing to'ldir (masalan ρ = m / V).
 
-Har kuni (dushanba–shanba) 10:30 da bitta parcha, ketma-ket. Keyingi hafta shu ro'yxatdagi oxirgi bo'limdan keyingisidan davom et va jadvalga qo'sh.
+Har kuni (dushanba–shanba) 10:30 (1-dars istisno: 2026-12-10 11:30) da bitta parcha, ketma-ket. Keyingi hafta shu ro'yxatdagi oxirgi bo'limdan keyingisidan davom et va jadvalga qo'sh.
 
 | Dars | Sana | Bob | Bo'lim(lar) |
 |---|---|---|---|
-| 1 | 2026-12-11 | 1-bob | Kirish; Modda va jism |
-| 2 | 2026-12-12 | 1-bob | Moddaning xossalari |
-| 3 | 2026-12-14 | 1-bob | Fizik va kimyoviy hodisalar |
-| 4 | 2026-12-15 | 1-bob | Sof modda va aralashma |
-| 5 | 2026-12-16 | 2-bob | Kirish; Asosiy tushunchalar; Oddiy va murakkab moddalar |
-| 6 | 2026-12-17 | 2-bob | Allotropiya; Kimyoviy formulalar turlari |
-| 7 | 2026-12-18 | 2-bob | Nisbiy atom va molekulyar massa |
-| 8 | 2026-12-19 | 2-bob | Ar va Mr ning farqi |
+| 1 | 2026-12-10 | 1-bob | Kirish; Modda va jism |
+| 2 | 2026-12-11 | 1-bob | Moddaning xossalari |
+| 3 | 2026-12-12 | 1-bob | Fizik va kimyoviy hodisalar |
+| 4 | 2026-12-14 | 1-bob | Sof modda va aralashma |
+| 5 | 2026-12-15 | 2-bob | Kirish; Asosiy tushunchalar; Oddiy va murakkab moddalar |
+| 6 | 2026-12-16 | 2-bob | Allotropiya; Kimyoviy formulalar turlari |
+| 7 | 2026-12-17 | 2-bob | Nisbiy atom va molekulyar massa |
+| 8 | 2026-12-18 | 2-bob | Ar va Mr ning farqi |
 
 Keyingisi: 3-bob. Valentlik, oksidlanish darajasi va formula tuzish.

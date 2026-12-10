@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-18T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 7-dars: Mr(Cl₂) nechaga teng?",
+  "savol": "🧠 Qiyin savol · 8-dars: Mr(Al₂(SO₄)₃) ni toping.",
   "variantlar": [
-    "35,5",
-    "71",
-    "17",
-    "70"
+    "150",
+    "315",
+    "342",
+    "294"
   ],
-  "togri": 1,
-  "izoh": "Xlor molekulasi ikki atomli: Mr(Cl₂) = 2 · 35,5 = 71. 35,5 — bitta atomning Ar qiymati.",
+  "togri": 2,
+  "izoh": "2·27 + 3·32 + 12·16 = 54 + 96 + 192 = 342. 150 — qavsdan tashqaridagi 3 unutilgan xato javob.",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-18-nazariya"
 }

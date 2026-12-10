@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-12T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 2-dars: Odatdagi sharoitda suyuq holatda bo‘ladigan yagona METALLMAS qaysi?",
+  "savol": "🧠 Qiyin savol · 3-dars: Qaysi biri KIMYOVIY hodisa?",
   "variantlar": [
-    "simob",
-    "yod",
-    "brom",
-    "xlor"
+    "qandning choyda erishi",
+    "yodning sublimatlanishi",
+    "olma kesilgan joyining qorayishi",
+    "mis simning egilishi"
   ],
   "togri": 2,
-  "izoh": "Brom (Br₂) — suyuq metallmas. Simob ham suyuq, lekin u metall. Yod — qattiq, xlor — gaz.",
+  "izoh": "Olma qorayganda yangi modda hosil bo‘ladi (rang o‘zgaradi). Qolganlarida tarkib o‘zgarmaydi.",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-12-nazariya"
 }

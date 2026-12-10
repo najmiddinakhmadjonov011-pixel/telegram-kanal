@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-12T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 2-dars: Zichligi 0,8 g/ml bo‘lgan 200 g spirtning hajmini toping.",
+  "savol": "🧠 Qiyin savol · 3-dars: Sham yonayotganda mumning erishi va mumning yonishi qanday hodisalar?",
   "variantlar": [
-    "160 ml",
-    "250 ml",
-    "200 ml",
-    "400 ml"
+    "ikkalasi ham fizik",
+    "erishi — kimyoviy, yonishi — fizik",
+    "ikkalasi ham kimyoviy",
+    "erishi — fizik, yonishi — kimyoviy"
   ],
-  "togri": 1,
-  "izoh": "V = m / ρ = 200 / 0,8 = 250 ml. 160 ml — m va ρ ni ko‘paytirib qo‘yilgan xato javob.",
+  "togri": 3,
+  "izoh": "Erishda faqat agregat holat o‘zgaradi (fizik). Yonishda CO₂ va suv hosil bo‘ladi (kimyoviy).",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-12-nazariya"
 }

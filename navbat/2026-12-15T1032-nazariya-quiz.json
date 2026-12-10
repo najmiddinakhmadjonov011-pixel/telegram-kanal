@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-15T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 4-dars: Qaysi biri bir jinsli (gomogen) aralashma?",
+  "savol": "🧠 Qiyin savol · 5-dars: Qaysi biri ODDIY MODDANING xossasi?",
   "variantlar": [
-    "loyli suv",
-    "qum va temir kukuni",
-    "havo",
-    "suv va o‘simlik moyi"
+    "valentlik",
+    "tartib raqami",
+    "neytronlar soni",
+    "qaynash harorati"
   ],
-  "togri": 2,
-  "izoh": "Havoda tarkibiy qismlarni ko‘z bilan ham, mikroskop bilan ham ajratib bo‘lmaydi — u gomogen.",
+  "togri": 3,
+  "izoh": "Qaynash harorati — moddaga xos. Valentlik va tartib raqami — elementga, neytronlar soni — atomga xos.",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-15-nazariya"
 }

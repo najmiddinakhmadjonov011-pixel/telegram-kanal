@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-14T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 3-dars: Qaysi biri KIMYOVIY hodisa?",
+  "savol": "🧠 Qiyin savol · 4-dars: Suv va o‘simlik moyi aralashmasi qaysi usul bilan ajratiladi?",
   "variantlar": [
-    "qandning choyda erishi",
-    "yodning sublimatlanishi",
-    "olma kesilgan joyining qorayishi",
-    "mis simning egilishi"
+    "ajratgich voronka",
+    "magnit",
+    "bug‘latish",
+    "xromatografiya"
   ],
-  "togri": 2,
-  "izoh": "Olma qorayganda yangi modda hosil bo‘ladi (rang o‘zgaradi). Qolganlarida tarkib o‘zgarmaydi.",
+  "togri": 0,
+  "izoh": "Moy suvda erimaydi va ustida qatlam hosil qiladi — ajratgich voronkada pastki qatlam (suv) alohida quyib olinadi.",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-14-nazariya"
 }

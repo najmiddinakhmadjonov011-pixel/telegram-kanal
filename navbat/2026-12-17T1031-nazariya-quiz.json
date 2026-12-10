@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-17T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 6-dars: Qaysi juftlik ALLOTROPIK shakllar EMAS?",
+  "savol": "🧠 Qiyin savol · 7-dars: Mr(Cl₂) nechaga teng?",
   "variantlar": [
-    "O₂ va O₃",
-    "olmos va grafit",
-    "H₂O va H₂O₂",
-    "oq va qizil fosfor"
+    "35,5",
+    "71",
+    "17",
+    "70"
   ],
-  "togri": 2,
-  "izoh": "H₂O va H₂O₂ — murakkab moddalar, allotropiya esa faqat bitta elementning oddiy moddalariga tegishli.",
+  "togri": 1,
+  "izoh": "Xlor molekulasi ikki atomli: Mr(Cl₂) = 2 · 35,5 = 71. 35,5 — bitta atomning Ar qiymati.",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-17-nazariya"
 }

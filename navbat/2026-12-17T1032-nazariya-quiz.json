@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-17T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 6-dars: 5H₂SO₄ yozuvida jami nechta atom bor?",
+  "savol": "🧠 Qiyin savol · 7-dars: Qaysi oddiy moddada Mr qiymati Ar dan 4 marta katta?",
   "variantlar": [
-    "7",
-    "35",
-    "12",
-    "28"
+    "ozon",
+    "oltingugurt",
+    "xlor",
+    "oq fosfor"
   ],
-  "togri": 1,
-  "izoh": "Bitta H₂SO₄ da 2 + 1 + 4 = 7 ta atom. 5 ta molekulada: 5 · 7 = 35 ta atom.",
+  "togri": 3,
+  "izoh": "Oq fosfor P₄: Mr = 4 · 31 = 124. Ozonda 3 marta (O₃), xlorda 2 marta, oltingugurtda (S) Mr = Ar.",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-17-nazariya"
 }

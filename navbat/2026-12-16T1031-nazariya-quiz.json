@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-16T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 5-dars: Qaysi gapda kislorod ODDIY MODDA sifatida tilga olingan?",
+  "savol": "🧠 Qiyin savol · 6-dars: Qaysi juftlik ALLOTROPIK shakllar EMAS?",
   "variantlar": [
-    "Suv tarkibida kislorod bor",
-    "Kislorod nafas olish uchun zarur",
-    "Kislorodning tartib raqami 8",
-    "CO₂ tarkibiga kislorod kiradi"
+    "O₂ va O₃",
+    "olmos va grafit",
+    "H₂O va H₂O₂",
+    "oq va qizil fosfor"
   ],
-  "togri": 1,
-  "izoh": "Nafas olishda O₂ gazi — oddiy modda ishlatiladi. Qolgan gaplarda kislorod element sifatida aytilgan.",
+  "togri": 2,
+  "izoh": "H₂O va H₂O₂ — murakkab moddalar, allotropiya esa faqat bitta elementning oddiy moddalariga tegishli.",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-16-nazariya"
 }

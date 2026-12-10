@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-18T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 7-dars: Qaysi oddiy moddada Mr qiymati Ar dan 4 marta katta?",
+  "savol": "🧠 Qiyin savol · 8-dars: Mis kuporosi CuSO₄·5H₂O ning Mr qiymati qancha?",
   "variantlar": [
-    "ozon",
-    "oltingugurt",
-    "xlor",
-    "oq fosfor"
+    "160",
+    "178",
+    "250",
+    "240"
   ],
-  "togri": 3,
-  "izoh": "Oq fosfor P₄: Mr = 4 · 31 = 124. Ozonda 3 marta (O₃), xlorda 2 marta, oltingugurtda (S) Mr = Ar.",
+  "togri": 2,
+  "izoh": "Mr(CuSO₄) = 64 + 32 + 64 = 160; 5H₂O = 5 · 18 = 90; jami 160 + 90 = 250.",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-18-nazariya"
 }

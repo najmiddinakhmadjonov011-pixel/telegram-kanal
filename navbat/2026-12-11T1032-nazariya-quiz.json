@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-11T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 1-dars: Qaysi jism bir necha moddadan tuzilgan?",
+  "savol": "🧠 Qiyin savol · 2-dars: Zichligi 0,8 g/ml bo‘lgan 200 g spirtning hajmini toping.",
   "variantlar": [
-    "mis sim",
-    "qalam",
-    "temir mix",
-    "shisha stakan"
+    "160 ml",
+    "250 ml",
+    "200 ml",
+    "400 ml"
   ],
   "togri": 1,
-  "izoh": "Qalam yog‘och va grafitdan iborat. Qolgan jismlar bitta moddadan yasalgan.",
+  "izoh": "V = m / ρ = 200 / 0,8 = 250 ml. 160 ml — m va ρ ni ko‘paytirib qo‘yilgan xato javob.",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-11-nazariya"
 }

@@ -1,15 +1,15 @@
 {
   "vaqt": "2026-12-14T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 3-dars: Sham yonayotganda mumning erishi va mumning yonishi qanday hodisalar?",
+  "savol": "🧠 Qiyin savol · 4-dars: Qaysi biri bir jinsli (gomogen) aralashma?",
   "variantlar": [
-    "ikkalasi ham fizik",
-    "erishi — kimyoviy, yonishi — fizik",
-    "ikkalasi ham kimyoviy",
-    "erishi — fizik, yonishi — kimyoviy"
+    "loyli suv",
+    "qum va temir kukuni",
+    "havo",
+    "suv va o‘simlik moyi"
   ],
-  "togri": 3,
-  "izoh": "Erishda faqat agregat holat o‘zgaradi (fizik). Yonishda CO₂ va suv hosil bo‘ladi (kimyoviy).",
+  "togri": 2,
+  "izoh": "Havoda tarkibiy qismlarni ko‘z bilan ham, mikroskop bilan ham ajratib bo‘lmaydi — u gomogen.",
   "tasdiq": "kutilmoqda",
   "tasdiq_id": "2026-12-14-nazariya"
 }
