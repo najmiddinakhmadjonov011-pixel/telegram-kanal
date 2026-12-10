@@ -6,12 +6,24 @@ Bu fayl har hafta kontent yaratadigan Claude uchun ko'rsatma.
 
 | Vaqt  | Dushanba–Shanba                                     | Yakshanba                          |
 |-------|-----------------------------------------------------|------------------------------------|
-| 08:00 | Kimyo yangiligi (Dush, Chor, Jum, Shan) yoki kun fakti (Sesh, Pay) | Haftalik PDF test — milliy sertifikat formatida |
+| 08:00 | 🖼 Kimyo yangiligi yoki kam uchraydigan qiziq ma'lumot — RASMLI post (`tur: rasm`) + o'sha rasm Instagram story'ga | 📣 "Bugun 20:00 da milliy sertifikat nazorat testi" e'loni (rasmli) + story |
 | 12:00 | 10 ta quiz — 🟢 7–9-sinf                             | 10 ta quiz — 🟢 7–9-sinf             |
 | 16:00 | Mini-dars; Chorshanba va Shanba — 👩‍🏫 o'qituvchilar uchun | Hafta yakuni + keyingi hafta mavzusi |
-| 20:00 | 10 ta quiz — 🔴 mustahkamlash testi (o'sha hafta mavzusi, oddiy test). SHANBA 20:00 — sertifikat uslubidagi 10 ta qiyin savol | Javoblar PDF (kalit + to'liq yechimlar) |
+| 20:00 | 10 ta quiz — 🔴 mustahkamlash testi (o'sha hafta mavzusi, oddiy test). SHANBA 20:00 — sertifikat uslubidagi 10 ta qiyin savol | 📝 Haftalik test PDF — milliy sertifikat formatida |
 
 Haftada 28 ta asosiy post + faollik uchun 3 ta qo'shimcha post: seshanba 16:01 va juma 16:01 — oddiy so'rovnoma (`"tur": "sorovnoma"`, mavzu yoki kanal haqida fikr so'rash), juma 19:59 — "do'stingizni taklif qiling" posti (qadalgan bepul qo'llanmani eslatib). Asosiy postlar: ulardan 13 tasi `quizlar` turida (har birida kamida 10 ta savol — jami 130+ savol). Bir haftaning barcha postlari bitta mavzu atrofida bo'ladi.
+
+Dushanba 10:00 — o'tgan yakshanba testining javoblari PDF (kalit + to'liq yechimlar), ikkala kanalga.
+
+## 🖼 Ertalabki yangilik (rasmli) va Instagram story
+
+- Har kuni (dushanba–shanba) 08:00: kimyodan haqiqiy yangilik yoki o'zbek tilida kam uchraydigan qiziq ma'lumot. Faqat tekshirilgan manbadan, o'ylab topma.
+- Rasm: `python3 scripts/story.py post "KIMYO YANGILIGI" "Sarlavha" "Matn" "Manba: ..." navbat/fayllar/yangilik-SANA.png`
+  (Instagram story uchun o'sha matn bilan `story` o'lchami, 1080×1920). Rasm pastida Telegram logosi + @kimyo_noldann va Instagram logosi + @akhmadjonov_najmiddin.
+- Telegram izohi (≤ 1024 belgi) oxiri: `👉 @kimyo_noldann` va keyingi qatorda
+  `📸 Instagram: <a href="https://www.instagram.com/akhmadjonov_najmiddin/">@akhmadjonov_najmiddin</a>`.
+- Story Instagram'ga (@akhmadjonov_najmiddin) Metricool orqali 08:05 da chiqadi.
+- Yakshanba 08:00 — test e'loni rasmi (xuddi shu shablon, belgi "BUGUN · 20:00"), story ham.
 
 ## Mavzular ketma-ketligi
 
@@ -40,11 +52,11 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
 - Quiz: savol ≤ 300 belgi, variant ≤ 100, izoh ≤ 200, aniq 4 variant, to'g'ri javob o'rni har xil bo'lsin.
 - Yangiliklar faqat haqiqiy, oxirgi 1–2 oydagi manbadan (web qidiruv). Manba nomini yoz. O'ylab topma. Yangilik topilmasa — kun fakti.
 - Har bir hisob va javobni ikki marta tekshir: Z, massa sonlari, molyar massalar, konfiguratsiyalar.
-- Yakshanba 20:00 izohidagi kalit testlar/*.json bilan bir xil bo'lishi shart (kod bilan yasalsin).
+- Dushanba 10:00 javoblar izohidagi kalit testlar/*.json bilan bir xil bo'lishi shart (kod bilan yasalsin).
 - Fayl nomi: `navbat/YYYY-MM-DDTHH00-tur.json`, vaqt: `YYYY-MM-DDTHH:00:00+05:00`.
 - Kundalik testlar oddiy testlar: faqat o'sha haftaning mavzusi bo'yicha, milliy sertifikat formatida EMAS.
 - Haftalik test — milliy sertifikat formatida, o'sha hafta mavzusi bo'yicha: 32 ta yopiq test, 3 ta moslashtirish (33–35), 5 ta ochiq javobli (36–40), 3 ta yozma masala 25 balldan (41–43), 180 daqiqa. testlar/2026-12-13.json — namuna.
-- PDF: `python3 scripts/pdf_test.py testlar/SANA.json navbat/fayllar/haftalik-test-SANA.pdf` va `... navbat/fayllar/javoblar-SANA.pdf --javoblar`. Yakshanba 20:00 — javoblar PDF (hujjat), izohida 1-qism kaliti.
+- PDF: `python3 scripts/pdf_test.py testlar/SANA.json navbat/fayllar/haftalik-test-SANA.pdf` va `... navbat/fayllar/javoblar-SANA.pdf --javoblar`. Yakshanba 08:00 — e'lon (`SANAT0800-test-elon.json`), 20:00 — test PDF (`SANAT2000-haftalik-test.json`), dushanba 10:00 — javoblar PDF (`SANAT1000-javoblar.json`), izohida 1-qism kaliti. Bot haftalik testni yakshanba 20:00 dan ochadi.
 - Push qilishdan oldin: `python3 scripts/tekshir.py` xatosiz o'tsin.
 
 ## Kanallar
@@ -52,7 +64,7 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
 Postlar sukut bo'yicha faqat @kimyo_noldann ga chiqadi. Quyidagilar @biokimyoatm ga ham nusxa qilinadi —
 ularga `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]` qo'yiladi:
 - dushanba, chorshanba, juma 08:00 dagi kimyo yangiligi;
-- yakshanba 08:00 haftalik test PDF va 20:00 javoblar.
+- yakshanba 08:00 test e'loni, 20:00 haftalik test PDF va dushanba 10:00 javoblar.
 Matnlarda doim `@kimyo_noldann` yoz — @biokimyoatm da u avtomatik o'sha kanal nomiga almashadi.
 @biokimyoatm ning o'z postlari (biologiya va boshqalar) — REJA-BIOKIMYO.md.
 

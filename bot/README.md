@@ -7,7 +7,7 @@ Kanallar boti endi shaxsiy chatda ham ishlaydi. Undan faqat ikkala kanalga obuna
 |---|---|
 | ✅ Obuna tekshiruvi | @biokimyoatm va @kimyo_noldann'ga obuna bo'lmaguncha bot ochilmaydi. Kanaldan chiqib ketgan foydalanuvchi uchun bot yana yopiladi. |
 | 📝 Kunlik test | Har kuni 10 ta savol, hamma uchun bir xil. Savollar kanalga chiqqan testlardan olinadi. |
-| 📚 Haftalik testlar | `testlar/*.json` dan olinadi. Test fayl nomidagi sanada soat 08:00 dan ochiladi. |
+| 📚 Haftalik testlar | `testlar/*.json` dan olinadi. Test fayl nomidagi sanada soat 20:00 dan ochiladi. |
 | 🏆 Reyting | Haftalik reyting, unga faqat birinchi urinish kiradi. Yakshanba 19:00 da top-10 @kimyo_noldann'ga e'lon qilinadi va @biokimyoatm'ga forward qilinadi. |
 | 🎓 Sertifikat | Haftalik testdan 80%+ natija olganlarga ism-familiyasi yozilgan PDF sertifikat beriladi. |
 | 🎁 Materiallar | Kanalga chiqqan PDF qo'llanmalar, bosilganda darhol yuboriladi. |

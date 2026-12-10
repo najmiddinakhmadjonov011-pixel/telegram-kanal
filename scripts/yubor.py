@@ -102,6 +102,23 @@ def forward(post, chat, holatlar, tugadi):
     api("forwardMessages", {"from_chat_id": CHAT_ID, "chat_id": chat, "message_ids": ids})
 
 
+_MUHOKAMA = {}
+
+
+def chat_hal(chat):
+    """"muhokama:@kanal" -> kanalning muhokama (discussion) guruhi chat_id si.
+    Bot o'sha guruhda a'zo (admin) bo'lishi kerak."""
+    if not str(chat).startswith("muhokama:"):
+        return chat
+    kanal = chat.split(":", 1)[1]
+    if kanal not in _MUHOKAMA:
+        r = api("getChat", {"chat_id": kanal})["result"]
+        if not r.get("linked_chat_id"):
+            raise RuntimeError(f"{kanal} ga muhokama guruhi ulanmagan")
+        _MUHOKAMA[kanal] = r["linked_chat_id"]
+    return _MUHOKAMA[kanal]
+
+
 def moslash(matn, chat):
     # Boshqa kanalda imzo va havolalar o'sha kanalning o'ziga almashtiriladi
     if chat != CHAT_ID and chat.startswith("@"):
@@ -112,7 +129,9 @@ def moslash(matn, chat):
 def yubor(post, chat, holat):
     """holat — shu kanal uchun yuborish holati (qayta urinishda davom ettirish uchun)."""
     tur = post["tur"]
-    m = lambda t: moslash(t, chat)
+    nom = chat.split(":", 1)[1] if str(chat).startswith("muhokama:") else chat
+    m = lambda t: moslash(t, nom)
+    chat = chat_hal(chat)
 
     def yub(method, data, files=None):
         """Yuboradi va xabar raqamini holatga yozadi (keyin forward/tahrir uchun)."""

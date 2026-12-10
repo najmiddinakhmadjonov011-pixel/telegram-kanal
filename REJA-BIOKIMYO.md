@@ -13,10 +13,11 @@ yechimli sertifikat savollari shu kanal uchun alohida tayyorlanadi.
 | 16:00 | Mini-dars "qanday ishlash kerak": biologiya va kimyo navbatma-navbat | shu kanal |
 | 18:00 | 🏆 Sertifikat savollari yechimi: 1 ta biologiya + 1 ta kimyo, bosqichma-bosqich, yechim spoyler ichida | shu kanal |
 | 20:00 | 🧪 Kimyo: 2 ta sertifikat savoli yechimi bilan (spoyler) | shu kanal |
-| Yakshanba 08:00 | Kimyo haftalik testi (milliy sertifikat formatida) | kimyo: nusxa |
+| Yakshanba 08:00 | Kimyo testi e'loni: "bugun 20:00 da milliy sertifikat nazorat testi" | kimyo: nusxa |
 | Yakshanba 10:00 | 🧬 Biologiya haftalik testi PDF (20 savol) | shu kanal |
 | Yakshanba 16:00 | Hafta yakuni + keyingi hafta mavzulari | shu kanal |
-| Yakshanba 20:00 / 20:01 | Kimyo javoblari (nusxa) / biologiya javoblari PDF | ikkalasi |
+| Yakshanba 20:00 / 20:01 | Kimyo haftalik testi PDF (nusxa) / biologiya javoblari PDF | ikkalasi |
+| Dushanba 10:00 | Kimyo testi javoblari (nusxa) | kimyo: nusxa |
 | Juma 16:01 | So'rovnoma | shu kanal |
 | Juma 19:59 | "Do'stingizni taklif qiling" | shu kanal |
 

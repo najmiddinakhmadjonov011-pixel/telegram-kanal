@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bot uchun ma'lumotlarni yig'adi: bot/src/data.json
 
-- haftalik testlar: testlar/*.json (fayl nomidagi sana, 08:00 dan ochiladi)
+- haftalik testlar: testlar/*.json (fayl nomidagi sana, 20:00 dan ochiladi)
 - savollar banki: kanalga allaqachon chiqqan quiz/quizlar postlari (yuborilgan/)
 - materiallar: kanalga chiqqan PDF hujjatlar (yuborilgan/fayllar, GitHub raw havolasi orqali)
 
@@ -39,7 +39,7 @@ def main():
             "id": f.stem,
             "nomi": f"{fan} · Haftalik test №{d.get('raqam', '')}",
             "mavzu": toza(d.get("mavzu", "")),
-            "ochilish": f"{m.group(1)}T08:00:00+05:00",
+            "ochilish": f"{m.group(1)}T20:00:00+05:00",
             "savollar": savollar,
         })
 
