@@ -4,6 +4,7 @@ name: Jadval bo'yicha yuborish
 # Ish 5 daqiqa oldin boshlanadi (GitHub cron odatda bir necha daqiqa kechikadi).
 # Vaqti kelgan (yoki o'tib ketgan) navbat/*.json postlar yuboriladi
 # va yuborilgan/ papkasiga ko'chiriladi.
+# Eslatma: workflow o'chirib-yoqilsa, cron qayta ishga tushishi uchun shu faylni push qilish foydali.
 on:
   schedule:
     - cron: "55 2,4,6,10,12,14 * * *"
