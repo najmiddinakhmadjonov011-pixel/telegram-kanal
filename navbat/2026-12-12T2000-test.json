@@ -2,59 +2,9 @@
   "vaqt": "2026-12-12T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Sertifikat uslubidagi savollar: 10 ta</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\nEng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda hisoblang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 9, 10, 11, 12, 23, 25, 27, 39, 41, 42",
+  "oldin_matn": "🔴 <b>Sertifikat uslubidagi savollar: 5 ta</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\nEng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda hisoblang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 25, 27, 39, 41, 42",
   "savollar": [
-    {
-      "savol": "Nechta kattalik moddani emas, balki jismni xarakterlaydi: shakl, massa, zichlik, hajm, erish harorati, o‘lcham, rang?",
-      "variantlar": [
-        "4",
-        "2",
-        "5",
-        "3"
-      ],
-      "togri": 0
-    },
-    {
-      "savol": "Nechta fikr to‘g‘ri?\n1) jism moddadan tashkil topgan; 2) bir xil moddadan turli jismlar yasalishi mumkin; 3) modda xossalari uning massasiga bog‘liq; 4) kumush jism hisoblanadi; 5) zichlik modda uchun xarakterli kattalik",
-      "variantlar": [
-        "2",
-        "1",
-        "3",
-        "4"
-      ],
-      "togri": 2
-    },
-    {
-      "savol": "Xossalarni turiga moslang: a) fizik; b) kimyoviy.\n1) temirning magnitga tortilishi\n2) temirning nam havoda zanglashi\n3) misning elektr o‘tkazishi\n4) misning konsentrlangan HNO3 da erishi",
-      "variantlar": [
-        "1-a, 2-b, 3-b, 4-a",
-        "1-b, 2-a, 3-b, 4-a",
-        "1-a, 2-a, 3-b, 4-b",
-        "1-a, 2-b, 3-a, 4-b"
-      ],
-      "togri": 3
-    },
-    {
-      "savol": "Qaysi qatorda barcha xossalar kimyoviy xossalardir?",
-      "variantlar": [
-        "yonuvchanlik, zichlik, zanglash",
-        "yonuvchanlik, zanglash, kislotada erish",
-        "rang, hid, kislotada erish",
-        "erish harorati, yonuvchanlik, zanglash"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "Quyidagilardan nechtasi kimyoviy hodisa: fotosintez; nafas olish; shokoladning erishi; go‘shtning pishirilishi; quruq muzning bug‘lanishi; xamirning achishi; tuzning kristallanishi; mis idishning yashil tusga kirishi?",
-      "variantlar": [
-        "5",
-        "6",
-        "3",
-        "4"
-      ],
-      "togri": 0
-    },
     {
       "savol": "Reaksiya belgisini mos misol bilan moslang: a) gaz ajralishi; b) cho‘kma hosil bo‘lishi; c) rang o‘zgarishi; d) issiqlik va yorug‘lik ajralishi.\n1) magniy lentani yoqish\n2) soda eritmasiga sirka qo‘shish\n3) NaOH eritmasiga fenolftalein tomizish\n4) AgNO3 eritmasiga NaCl eritmasi qo‘shish",
       "variantlar": [

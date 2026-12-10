@@ -2,63 +2,8 @@
   "vaqt": "2026-12-10T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Kimyoviy bog‘lanish\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Kimyoviy bog‘lanish\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
   "savollar": [
-    {
-      "savol": "Qaysi qatorda faqat ion bog‘li moddalar berilgan?",
-      "variantlar": [
-        "NaCl, KF, CaO",
-        "HCl, NaCl, H₂O",
-        "Cl₂, KBr, CO₂",
-        "NH₃, MgO, H₂"
-      ],
-      "togri": 0,
-      "izoh": "NaCl, KF, CaO — faol metall + faol nometall. Qolgan qatorlarda kovalent bog‘li moddalar bor."
-    },
-    {
-      "savol": "Qaysi qatorda faqat kovalent qutbsiz bog‘li moddalar berilgan?",
-      "variantlar": [
-        "HCl, O₂, N₂",
-        "H₂O, H₂, F₂",
-        "H₂, Cl₂, N₂",
-        "NaCl, Cl₂, O₂"
-      ],
-      "togri": 2,
-      "izoh": "H₂, Cl₂, N₂ — bir xil atomlardan iborat molekulalar."
-    },
-    {
-      "savol": "Azot molekulasida (N₂) nechta σ- va π-bog‘ bor?",
-      "variantlar": [
-        "2σ, 1π",
-        "1σ, 2π",
-        "3σ",
-        "1σ, 1π"
-      ],
-      "togri": 1,
-      "izoh": "N≡N uchlamchi bog‘: 1 ta σ va 2 ta π."
-    },
-    {
-      "savol": "Qaysi molekulada bog‘ eng qutbli?",
-      "variantlar": [
-        "HCl",
-        "HBr",
-        "HF",
-        "HI"
-      ],
-      "togri": 2,
-      "izoh": "Ftor eng elektromanfiy element, shuning uchun H–F bog‘ida elektromanfiylik farqi eng katta."
-    },
-    {
-      "savol": "Ammoniy ionida (NH₄⁺) nechta bog‘ donor-akseptor mexanizmi bo‘yicha hosil bo‘lgan?",
-      "variantlar": [
-        "0",
-        "1",
-        "2",
-        "4"
-      ],
-      "togri": 1,
-      "izoh": "NH₃ dagi azotning bo‘linmagan jufti H⁺ ga beriladi — 1 ta bog‘. Hosil bo‘lgach, 4 ta bog‘ bir xil bo‘ladi."
-    },
     {
       "savol": "Molekulalar orasidagi vodorod bog‘lar tufayli suvning qaynash harorati qanday?",
       "variantlar": [

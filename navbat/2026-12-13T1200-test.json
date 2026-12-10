@@ -1,60 +1,10 @@
 {
   "vaqt": "2026-12-13T12:00:00+05:00",
   "tur": "quizlar",
-  "daraja": "🟢",
-  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 34, 35, 36, 37, 38, 46, 47, 48, 49, 50",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 46, 47, 48, 49, 50",
   "savollar": [
-    {
-      "savol": "Loyqa suv qanday aralashma turiga kiradi?",
-      "variantlar": [
-        "emulsiya",
-        "gomogen aralashma",
-        "suspenziya",
-        "aerozol"
-      ],
-      "togri": 2
-    },
-    {
-      "savol": "Sof moddani aralashmadan farqlovchi asosiy belgi qaysi javobda to‘g‘ri berilgan?",
-      "variantlar": [
-        "doimiy tarkib va aniq qaynash harorati",
-        "suvda erishi",
-        "rangsizligi",
-        "faqat qattiq holatda bo‘lishi"
-      ],
-      "togri": 0
-    },
-    {
-      "savol": "Aralashma tarkibidagi komponentlar haqida qaysi fikr to‘g‘ri?",
-      "variantlar": [
-        "aniq kimyoviy formulaga ega",
-        "doimiy massa nisbatida bo‘ladi",
-        "faqat kimyoviy yo‘l bilan ajratiladi",
-        "o‘z xossalarini saqlaydi"
-      ],
-      "togri": 3
-    },
-    {
-      "savol": "Quyidagilardan qaysi biri qotishma hisoblanadi?",
-      "variantlar": [
-        "latun",
-        "mis(II) sulfat",
-        "temir(III) oksid",
-        "ozon"
-      ],
-      "togri": 0
-    },
-    {
-      "savol": "Quyidagilardan nechtasi gomogen aralashma: havo, tuz eritmasi, loyqa suv, sut, bronza, spirt va suv aralashmasi, tuman, tuproq?",
-      "variantlar": [
-        "5",
-        "2",
-        "4",
-        "3"
-      ],
-      "togri": 2
-    },
     {
       "savol": "O‘simlik moyi va suv aralashmasi qaysi asbob yordamida ajratiladi?",
       "variantlar": [

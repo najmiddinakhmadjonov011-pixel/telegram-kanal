@@ -1,60 +1,10 @@
 {
   "vaqt": "2026-12-20T12:00:00+05:00",
   "tur": "quizlar",
-  "daraja": "🟢",
-  "oldin_matn": "🟢 <b>Kunlik test: 10 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 20, 21, 40, 41, 94, 95, 96, 97, 98, 99",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 95, 96, 97, 98, 99",
   "savollar": [
-    {
-      "savol": "CuSO4 tarkibidagi misning massa ulushini (%) toping.",
-      "variantlar": [
-        "50",
-        "40",
-        "20",
-        "60"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "CaCO3 tarkibidagi uglerodning massa ulushini (%) toping.",
-      "variantlar": [
-        "6",
-        "12",
-        "88",
-        "22"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "Birikmada temirning massa ulushi 70%, kislorodniki 30%. Birikma formulasini aniqlang.",
-      "variantlar": [
-        "Fe2O3",
-        "Fe3O4",
-        "FeO",
-        "FeO2"
-      ],
-      "togri": 0
-    },
-    {
-      "savol": "Oltingugurt oksidida oltingugurtning massa ulushi 40%, kislorodniki 60%. Formulasini aniqlang.",
-      "variantlar": [
-        "SO3",
-        "S2O3",
-        "SO4",
-        "SO2"
-      ],
-      "togri": 0
-    },
-    {
-      "savol": "Quyidagi birikmalardan qaysi birida elementlar massa nisbati 3 : 8?",
-      "variantlar": [
-        "CO2",
-        "CO",
-        "NO2",
-        "SO2"
-      ],
-      "togri": 0
-    },
     {
       "savol": "N2O3 da azot va kislorodning massa nisbati qanday?",
       "variantlar": [

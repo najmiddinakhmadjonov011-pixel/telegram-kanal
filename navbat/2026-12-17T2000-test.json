@@ -2,59 +2,9 @@
   "vaqt": "2026-12-17T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 10, 11, 12, 13, 14, 22, 23, 24, 25, 26",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 22, 23, 24, 25, 26",
   "savollar": [
-    {
-      "savol": "Qaysi qatorda formulalar to‘g‘ri yozilgan?",
-      "variantlar": [
-        "Al3O2, P2O5, Cl2O7, CO2",
-        "Al2O3, P5O2, Cl2O7, CO2",
-        "Al2O3, P2O5, Cl2O7, CO2",
-        "Al2O3, P2O5, ClO7, CO2"
-      ],
-      "togri": 2
-    },
-    {
-      "savol": "Alyuminiy (III) va sulfat (SO4, II) dan tuzilgan tuz formulasini toping.",
-      "variantlar": [
-        "AlSO4",
-        "Al2(SO4)3",
-        "Al3(SO4)2",
-        "Al2SO4"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "Qaysi element yuqori oksidida V, vodorodli birikmasida III valentlik namoyon qiladi?",
-      "variantlar": [
-        "xlor",
-        "oltingugurt",
-        "uglerod",
-        "fosfor"
-      ],
-      "togri": 3
-    },
-    {
-      "savol": "Cu3(PO4)2 da misning valentligi qancha?",
-      "variantlar": [
-        "I",
-        "VI",
-        "II",
-        "III"
-      ],
-      "togri": 2
-    },
-    {
-      "savol": "Quyidagi birikmalarning qaysi birida xromning valentligi III?",
-      "variantlar": [
-        "CrCl2",
-        "CrO3",
-        "CrO",
-        "Cr2O3"
-      ],
-      "togri": 3
-    },
     {
       "savol": "NH4NO3 tarkibidagi azotning massa ulushini (%) toping.",
       "variantlar": [

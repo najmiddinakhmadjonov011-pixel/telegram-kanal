@@ -2,59 +2,9 @@
   "vaqt": "2026-12-16T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 61, 64, 65, 66, 67, 68, 69, 70, 71, 72",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 68, 69, 70, 71, 72",
   "savollar": [
-    {
-      "savol": "Ca(H2PO4)2 ning nisbiy molekulyar massasini toping.",
-      "variantlar": [
-        "234",
-        "154",
-        "216",
-        "137"
-      ],
-      "togri": 0
-    },
-    {
-      "savol": "Na2XO4 tarkibli tuzning nisbiy molekulyar massasi 142. X ning nisbiy atom massasini toping.",
-      "variantlar": [
-        "96",
-        "32",
-        "31",
-        "46"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "E2(SO4)3 tarkibli tuzning nisbiy molekulyar massasi 342. E ning nisbiy atom massasini toping.",
-      "variantlar": [
-        "13,5",
-        "56",
-        "27",
-        "54"
-      ],
-      "togri": 2
-    },
-    {
-      "savol": "CuSO4·nH2O kristallogidratining nisbiy molekulyar massasi 250. n ni toping.",
-      "variantlar": [
-        "10",
-        "5",
-        "4",
-        "7"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "MgSO4·nH2O kristallogidratining nisbiy molekulyar massasi 246. n ni toping.",
-      "variantlar": [
-        "7",
-        "5",
-        "6",
-        "10"
-      ],
-      "togri": 0
-    },
     {
       "savol": "Na2CO3·nH2O kristallogidratining nisbiy molekulyar massasi 286. n ni toping.",
       "variantlar": [

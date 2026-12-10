@@ -2,59 +2,9 @@
   "vaqt": "2026-12-18T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 15, 16, 17, 18, 36, 37, 38, 39, 48, 49",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 37, 38, 39, 48, 49",
   "savollar": [
-    {
-      "savol": "Quyidagi birikmalarning nechtasida azot, fosfor yoki xlorning valentligi V ga teng: N2O5, P2O5, NH3, HNO3, PH3, Cl2O5?",
-      "variantlar": [
-        "2",
-        "4",
-        "5",
-        "3"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "Qaysi qatorda elementlarning oksidlardagi valentligi ortib boradi?",
-      "variantlar": [
-        "Na2O, Al2O3, SiO2, P2O5",
-        "P2O5, Na2O, SiO2, Al2O3",
-        "Al2O3, Na2O, SiO2, P2O5",
-        "SO3, P2O5, SiO2, Al2O3"
-      ],
-      "togri": 0
-    },
-    {
-      "savol": "Oksidida va vodorodli birikmasida valentliklar yig‘indisi 8 ga teng bo‘lgan, oksididagi valentligi VI bo‘lgan element qaysi?",
-      "variantlar": [
-        "fosfor",
-        "xlor",
-        "kremniy",
-        "oltingugurt"
-      ],
-      "togri": 3
-    },
-    {
-      "savol": "(NH4)3PO4 tarkibidagi ammoniy va fosfat guruhlarining valentliklarini ko‘rsating.",
-      "variantlar": [
-        "ammoniy — III, fosfat — V",
-        "ammoniy — III, fosfat — I",
-        "ammoniy — I, fosfat — III",
-        "ammoniy — I, fosfat — V"
-      ],
-      "togri": 2
-    },
-    {
-      "savol": "Ca(H2PO4)2 tarkibidagi kislorodning massa ulushini (%) toping.",
-      "variantlar": [
-        "45,3",
-        "6,8",
-        "27,4",
-        "54,7"
-      ],
-      "togri": 3
-    },
     {
       "savol": "BaSO4 tarkibidagi bariyning massa ulushini (%) toping.",
       "variantlar": [

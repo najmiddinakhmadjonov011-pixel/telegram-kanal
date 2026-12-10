@@ -2,59 +2,9 @@
   "vaqt": "2026-12-11T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 4, 5, 6, 7, 8, 16, 17, 18, 19, 20",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 16, 17, 18, 19, 20",
   "savollar": [
-    {
-      "savol": "Quyidagilardan nechtasi jism: stol, mis, ruchka, shakar, shisha, sim, tuz, bolta?",
-      "variantlar": [
-        "5",
-        "4",
-        "3",
-        "2"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "Quyidagi xossalardan nechtasi kimyoviy xossa: zichlik; zanglash; qaynash harorati; kislotada erish; elektr o‘tkazuvchanlik; yonish; plastiklik?",
-      "variantlar": [
-        "4",
-        "3",
-        "2",
-        "5"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "Bir xil moddadan yasalgan jismlar juftini toping.",
-      "variantlar": [
-        "shisha stakan va chinni piyola",
-        "temir mix va mis sim",
-        "mis sim va mis tanga",
-        "alyuminiy qoshiq va temir qoshiq"
-      ],
-      "togri": 2
-    },
-    {
-      "savol": "Moddani boshqa moddalardan ajratib aniqlash uchun qaysi xossa eng ishonchli?",
-      "variantlar": [
-        "erish harorati",
-        "shakl",
-        "hajm",
-        "massa"
-      ],
-      "togri": 0
-    },
-    {
-      "savol": "Quyidagi kattaliklardan qaysi biri moddaning emas, balki jismning xarakteristikasi hisoblanadi?",
-      "variantlar": [
-        "erish harorati",
-        "qaynash harorati",
-        "zichlik",
-        "massa"
-      ],
-      "togri": 3
-    },
     {
       "savol": "Quyidagilardan nechtasi kimyoviy hodisa: sutning achishi; tuzning suvda erishi; shamning erishi; shamning yonishi; benzinning bug‘lanishi; temirning zanglashi; yog‘ochning chirishi; suvning qaynashi?",
       "variantlar": [

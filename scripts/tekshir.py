@@ -38,8 +38,8 @@ for f in sorted((ROOT / "navbat").glob("*.json")):
                 xatolar.append(f"{f.name}: variantlar noto'g'ri")
         elif t == "quizlar":
             qs = p["savollar"]
-            if len(qs) < 10:
-                xatolar.append(f"{f.name}: quizlar soni {len(qs)} (kamida 10)")
+            if len(qs) < 5:
+                xatolar.append(f"{f.name}: quizlar soni {len(qs)} (kamida 5)")
             for i, q in enumerate(qs, 1):
                 to_liq = f"{p.get('daraja', '')} {i}/{len(qs)}. {q['savol']}"
                 if len(to_liq) > 300:

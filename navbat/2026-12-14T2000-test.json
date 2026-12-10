@@ -2,59 +2,9 @@
   "vaqt": "2026-12-14T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Mustahkamlash testi: 10 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 4, 5, 6, 7, 8, 9, 17, 18, 19, 20",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 9, 17, 18, 19, 20",
   "savollar": [
-    {
-      "savol": "Qaysi modda molekulyar tuzilishga ega emas?",
-      "variantlar": [
-        "O2",
-        "NaCl",
-        "CO2",
-        "H2O"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "Moddaning agregat holati o‘zgarganda (masalan, suv bug‘langanda) nima o‘zgaradi?",
-      "variantlar": [
-        "molekuladagi atomlar turi",
-        "molekuladagi atomlar soni",
-        "molekulaning tarkibi",
-        "molekulalar orasidagi masofa va harakat xarakteri"
-      ],
-      "togri": 3
-    },
-    {
-      "savol": "Kimyoviy reaksiya jarayonida molekula va atomlar haqida qaysi fikr to‘g‘ri?",
-      "variantlar": [
-        "molekulalar parchalanadi, atomlar saqlanadi",
-        "atomlar parchalanadi, molekulalar saqlanadi",
-        "ham atomlar, ham molekulalar saqlanadi",
-        "ham atomlar, ham molekulalar parchalanadi"
-      ],
-      "togri": 0
-    },
-    {
-      "savol": "Quyidagi fikrlardan qaysi biri noto‘g‘ri?",
-      "variantlar": [
-        "molekulalar uzluksiz harakatda bo‘ladi",
-        "molekulalar orasida bo‘shliqlar bor",
-        "molekulalar kimyoviy reaksiyalarda o‘zgarmay saqlanadi",
-        "bir xil moddaning molekulalari bir xil"
-      ],
-      "togri": 2
-    },
-    {
-      "savol": "Diffuziya hodisasi nimani isbotlaydi?",
-      "variantlar": [
-        "molekulalarning parchalanishini",
-        "zarrachalarning uzluksiz harakatda ekanligini",
-        "moddalarning o‘zaro birikishini",
-        "atomlarning bo‘linishini"
-      ],
-      "togri": 1
-    },
     {
       "savol": "Quyidagi jarayonlarning qaysi birida molekulalarning tarkibi o‘zgaradi?",
       "variantlar": [
