@@ -79,7 +79,7 @@ def instagram_logo(o):
     return im.resize((o, o), Image.LANCZOS)
 
 
-def yasa(tur, belgi, sarlavha, matn, manba, chiqish, kanal="@kimyo_noldann"):
+def yasa(tur, belgi, sarlavha, matn, manba, chiqish, kanal="@kimyo_noldann", zaxira=0):
     W, H = OLCHAM[tur]
     im = Image.new("RGB", (W, H))
     d = ImageDraw.Draw(im)
@@ -99,7 +99,7 @@ def yasa(tur, belgi, sarlavha, matn, manba, chiqish, kanal="@kimyo_noldann"):
     y += 120
 
     pastki = 260 if tur == "story" else 200  # footer balandligi
-    joy = H - pastki - 60 - y
+    joy = H - pastki - 60 - zaxira - y
     for so, mo in [(64, 40), (58, 38), (52, 35), (46, 32), (42, 29)]:
         fs, fm, fq = shrift(so, True), shrift(mo), shrift(28)
         sq = qator_bol(d, sarlavha, fs, W - 2 * M)
@@ -110,6 +110,9 @@ def yasa(tur, belgi, sarlavha, matn, manba, chiqish, kanal="@kimyo_noldann"):
     if tur == "story":  # matnni bo'sh joy o'rtasiga suramiz
         y += max(0, (joy - balandlik) / 2)
     for q in sq:
+        if q is None:
+            y += so * 0.3
+            continue
         d.text((M, y), q, font=fs, fill="white")
         y += so * 1.25
     y += 15
