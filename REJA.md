@@ -30,6 +30,11 @@ Dushanba 10:00 — o'tgan yakshanba testining javoblari PDF (kalit + to'liq yech
 - Manba: `kitob/umumiy-kimyo-1.json` (Najmiddinning kitobi), boshidan oxirigacha ketma-ket. Qayerda to'xtaganini `kitob/HOLAT.md` dan ol va har hafta yangila.
 - Post (`SANAT1030-nazariya.json`, `tur: matn`): "📖 <b>Nazariya · N-dars: Sarlavha</b>", bob nomi kursivda, kitob matni qisqa, sodda, ro'yxat va misollar bilan (≤ 1500 belgi), "💡" eslatma, oxirida `#nazariya`, `👉 @kimyo_noldann` va Instagram havolasi. Faqat @kimyo_noldann.
 - 10:31 va 10:32 — kanalning o'zida 1–2 ta QIYIN quiz (`tur: quiz`, `SANAT1031-nazariya-quiz.json`): o'sha parchaning o'quvchi adashadigan joyidan (tuzoq variantlar bilan), izohda nega to'g'ri.
+- ✅ TASDIQLASH (doimiy qoida): nazariya darsi va uning quizlari Najmiddin tasdiqlamaguncha kanalga CHIQMAYDI.
+  Har bir shunday faylga `"tasdiq": "kutilmoqda"` va `"tasdiq_id": "SANA-nazariya"` qo'y (dars + quizlar bitta tasdiq_id).
+  `scripts/korik.py`: vaqtidan ~40 soat oldin dars va quizlar botda Najmiddinga (ADMIN_ID yoki kanal egasi) shaxsiy xabar bo'lib boradi,
+  oxirida "✅ Tasdiqlash" / "❌ Chiqarmaslik" tugmalari. Tasdiqlansa — o'z vaqtida (kech tasdiqlansa, keyingi soatlik ishda) chiqadi; rad etilsa — chiqmaydi.
+  Tugmalar getUpdates orqali o'qiladi: bot webhook'i (bot/ Cloudflare) yoqilsa, bu qismni worker'ga ko'chirish kerak.
 - Namuna: 2026-12-11 … 2026-12-19 dagi nazariya fayllari.
 
 ## Mavzular ketma-ketligi

@@ -232,10 +232,26 @@ def main():
         sys.exit("TELEGRAM_TOKEN yoki TELEGRAM_CHAT_ID secret topilmadi")
     hozir = dt.datetime.now(dt.timezone.utc)
     majburiy = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--hammasi-hozir" else None
+    if not majburiy:
+        import korik  # tasdiqlash: dars va quizlar avval adminga botda ko'rsatiladi
+        try:
+            korik.tasdiqlarni_oqi(api, NAVBAT, CHAT_ID)
+            korik.korik_yubor(api, ROOT, NAVBAT, CHAT_ID, hozir)
+        except Exception as e:  # ko'rik xatosi boshqa postlarni to'xtatmasin
+            print(f"KORIK XATO: {e}")
     postlar = []
+    YUBORILGAN.mkdir(exist_ok=True)
     for f in sorted(NAVBAT.glob("*.json")):
         p = json.loads(f.read_text(encoding="utf-8"))
         vaqt = dt.datetime.fromisoformat(p["vaqt"])
+        if p.get("tasdiq") == "rad" and not majburiy:
+            shutil.move(str(f), YUBORILGAN / f.name)
+            print(f"RAD  {f.name} (admin chiqarmaslikni tanladi)")
+            continue
+        if p.get("tasdiq") not in (None, "ha") and not majburiy:
+            if vaqt <= hozir + OLDINDAN:
+                print(f"KUT  {f.name} (tasdiq kutilmoqda)")
+            continue
         if (majburiy and f.name == Path(majburiy).name) or (not majburiy and vaqt <= hozir + OLDINDAN):
             postlar.append((vaqt, f, p))
     postlar.sort(key=lambda x: x[0])
