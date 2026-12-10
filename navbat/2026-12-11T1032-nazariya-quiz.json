@@ -1,16 +1,17 @@
 {
   "vaqt": "2026-12-11T10:32:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 Qiyin savol · 2-dars: Zichligi 0,8 g/ml bo‘lgan 200 g spirtning hajmini toping.",
+  "savol": "🧠 Qiyin savol · 2-dars: Xossalarni turiga moslang: a) fizik; b) kimyoviy.\n1) temirning magnitga tortilishi\n2) temirning nam havoda zanglashi\n3) misning elektr o‘tkazishi\n4) misning konsentrlangan HNO3 da erishi",
   "variantlar": [
-    "160 ml",
-    "250 ml",
-    "200 ml",
-    "400 ml"
+    "1-a, 2-b, 3-b, 4-a",
+    "1-b, 2-a, 3-b, 4-a",
+    "1-a, 2-a, 3-b, 4-b",
+    "1-a, 2-b, 3-a, 4-b"
   ],
-  "togri": 1,
-  "izoh": "V = m / ρ = 200 / 0,8 = 250 ml. 160 ml — m va ρ ni ko‘paytirib qo‘yilgan xato javob.",
+  "togri": 3,
+  "izoh": "Magnitga tortilish va elektr o‘tkazish — fizik xossa; zanglash va HNO3 da erish — yangi modda hosil bo‘ladi, kimyoviy xossa.",
   "tasdiq": "ha",
   "tasdiq_id": "2026-12-11-nazariya",
-  "_korik": "2026-12-10T05:41:04.802807+00:00"
+  "_korik": "2026-12-10T05:41:04.802807+00:00",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 11-savol"
 }

@@ -2,62 +2,58 @@
   "vaqt": "2026-12-10T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Kimyoviy bog‘lanish\n\nJavobni bosing — to‘g‘ri javob va izoh darhol chiqadi. Omad! 👇",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
   "savollar": [
     {
-      "savol": "Molekulalar orasidagi vodorod bog‘lar tufayli suvning qaynash harorati qanday?",
-      "variantlar": [
-        "H₂S nikidan past",
-        "H₂S niki bilan bir xil",
-        "0 °C",
-        "Kutilganidan ancha yuqori"
-      ],
-      "togri": 3,
-      "izoh": "H₂O 100 °C da, H₂S esa −60 °C atrofida qaynaydi. Bu farq vodorod bog‘lar hisobiga."
-    },
-    {
-      "savol": "CO₂ molekulasida nechta π-bog‘ bor?",
+      "savol": "Nechta kattalik moddani emas, balki jismni xarakterlaydi: shakl, massa, zichlik, hajm, erish harorati, o‘lcham, rang?",
       "variantlar": [
         "4",
-        "0",
         "2",
-        "1"
+        "5",
+        "3"
       ],
-      "togri": 2,
-      "izoh": "O=C=O: ikkita qo‘sh bog‘, har birida 1 ta π-bog‘ — jami 2 ta."
+      "togri": 0
     },
     {
-      "savol": "Qaysi element eng katta elektromanfiylikka ega?",
+      "savol": "Qaysi qatorda barcha xossalar kimyoviy xossalardir?",
       "variantlar": [
-        "Kislorod",
-        "Xlor",
-        "Azot",
-        "Ftor"
+        "yonuvchanlik, zichlik, zanglash",
+        "yonuvchanlik, zanglash, kislotada erish",
+        "rang, hid, kislotada erish",
+        "erish harorati, yonuvchanlik, zanglash"
       ],
-      "togri": 3,
-      "izoh": "Ftor — eng elektromanfiy element (Poling shkalasi bo‘yicha 4,0)."
+      "togri": 1
     },
     {
-      "savol": "Metall kristall panjarasining tugunlarida nima joylashgan?",
+      "savol": "Quyidagilardan nechtasi kimyoviy hodisa: fotosintez; nafas olish; shokoladning erishi; go‘shtning pishirilishi; quruq muzning bug‘lanishi; xamirning achishi; tuzning kristallanishi; mis idishning yashil tusga kirishi?",
       "variantlar": [
-        "Metall kationlari va atomlari",
-        "Faqat anionlar",
-        "Molekulalar",
-        "Faqat elektronlar"
+        "5",
+        "6",
+        "3",
+        "4"
       ],
-      "togri": 0,
-      "izoh": "Tugunlarda kation va atomlar, ular orasida esa erkin harakatlanuvchi elektronlar bo‘ladi."
+      "togri": 0
     },
     {
-      "savol": "Qaysi molekulada bog‘lar qutbli, lekin molekulaning o‘zi qutbsiz?",
+      "savol": "Zanglagan temir mix magnitga tortiladimi? Qaysi javob to‘g‘ri?",
       "variantlar": [
-        "H₂O",
-        "CCl₄",
-        "NH₃",
-        "HCl"
+        "zang tortiladi, temir tortilmaydi",
+        "temir qismi tortiladi, zang tortilmaydi — zang yangi modda",
+        "to‘liq tortiladi, chunki zang ham temir",
+        "umuman tortilmaydi, chunki mix zanglagan"
       ],
-      "togri": 1,
-      "izoh": "CCl₄ — simmetrik tetraedr, 4 ta C–Cl dipoli bir-birini muvozanatlaydi."
+      "togri": 1
+    },
+    {
+      "savol": "Quyidagi jarayonlarning qaysi birida energiya ajralishi kimyoviy o‘zgarishning belgisi hisoblanadi?",
+      "variantlar": [
+        "magniyning yonishida issiqlik va yorug‘lik ajralishi",
+        "muzning erishida issiqlik yutilishi",
+        "suyuq azotning qaynashi",
+        "benzin bug‘langanda sovish"
+      ],
+      "togri": 0
     }
-  ]
+  ],
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 9, 12, 23, 86, 87"
 }

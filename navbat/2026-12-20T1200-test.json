@@ -2,56 +2,56 @@
   "vaqt": "2026-12-20T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 95, 96, 97, 98, 99",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 50, 51, 52, 53, 54",
   "savollar": [
     {
-      "savol": "N2O3 da azot va kislorodning massa nisbati qanday?",
+      "savol": "Birikmada C — 40%, H — 6,67%, O — 53,33%, nisbiy molekulyar massa 180. Molekulyar formulasini aniqlang.",
       "variantlar": [
-        "7 : 16",
-        "7 : 20",
-        "7 : 8",
-        "7 : 12"
+        "C5H10O5",
+        "CH2O",
+        "C12H22O11",
+        "C6H12O6"
       ],
       "togri": 3
     },
     {
-      "savol": "Kislorodning massa ulushi eng kichik bo‘lgan oksidni toping.",
+      "savol": "Uglevodorodda C — 85,71%, H — 14,29%, nisbiy molekulyar massa 56. Molekulyar formulasini aniqlang.",
       "variantlar": [
-        "CuO",
-        "Cu2O",
-        "MgO",
-        "CaO"
+        "C4H10",
+        "C2H4",
+        "C4H8",
+        "C3H6"
+      ],
+      "togri": 2
+    },
+    {
+      "savol": "Oksidda P — 43,66%, O — 56,34%, nisbiy molekulyar massa 284. Molekulyar formulasini aniqlang.",
+      "variantlar": [
+        "P2O5",
+        "P4O10",
+        "P4O6",
+        "P2O3"
       ],
       "togri": 1
     },
     {
-      "savol": "Quyidagi fikrlardan qaysi biri noto‘g‘ri?",
+      "savol": "Tuzda Al — 15,79%, S — 28,07%, O — 56,14%. Formulasini aniqlang.",
       "variantlar": [
-        "valentlik doim faqat bitta qiymatga ega",
-        "kislorodning valentligi odatda II",
-        "vodorodning valentligi I",
-        "temir o‘zgaruvchan valentlikka ega"
+        "Al2(SO4)3",
+        "Al2(SO3)3",
+        "AlSO4",
+        "Al2SO4"
       ],
       "togri": 0
     },
     {
-      "savol": "Oksid tarkibida 72,73% kislorod bor. Bu qaysi oksid?",
+      "savol": "Azot oksidida azot va kislorodning massa nisbati 7 : 12. Oksid formulasini aniqlang.",
       "variantlar": [
-        "SO2",
-        "CO2",
-        "CO",
-        "NO2"
-      ],
-      "togri": 1
-    },
-    {
-      "savol": "Ikki valentli metall sulfatida metallning massa ulushi 20%. Metallni toping.",
-      "variantlar": [
-        "Zn",
-        "Ca",
-        "Cu",
-        "Mg"
+        "N2O5",
+        "NO2",
+        "NO",
+        "N2O3"
       ],
       "togri": 3
     }

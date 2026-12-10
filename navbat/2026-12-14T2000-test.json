@@ -2,58 +2,58 @@
   "vaqt": "2026-12-14T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 9, 17, 18, 19, 20",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 12, 27, 61, 73, 100",
   "savollar": [
     {
-      "savol": "Quyidagi jarayonlarning qaysi birida molekulalarning tarkibi o‘zgaradi?",
+      "savol": "Qaysi qatorda faqat atom kristall panjarali moddalar keltirilgan?",
       "variantlar": [
-        "vodorod peroksidning parchalanishi",
-        "spirtning suvda erishi",
-        "yodning sublimatsiyasi",
-        "suvning bug‘lanishi"
+        "kremniy, osh tuzi, kvars",
+        "olmos, quruq muz, kvars",
+        "olmos, yod, kvars",
+        "olmos, kremniy, kvars (SiO2)"
       ],
-      "togri": 0
+      "togri": 3
     },
     {
-      "savol": "Quyidagilardan nechtasi oddiy modda: O2, H2O, Fe, CO2, O3, NaCl, S8, N2, HCl?",
+      "savol": "Kimyoviy elementning belgisini nomi bilan moslang: a) qo‘rg‘oshin; b) kumush; c) simob; d) qalay.\n1) Hg\n2) Pb\n3) Sn\n4) Ag",
       "variantlar": [
-        "3",
-        "4",
-        "5",
-        "6"
+        "1-b, 2-c, 3-a, 4-d",
+        "1-c, 2-b, 3-a, 4-d",
+        "1-c, 2-a, 3-d, 4-b",
+        "1-b, 2-a, 3-c, 4-d"
       ],
       "togri": 2
     },
     {
-      "savol": "Quyidagilardan nechtasi murakkab modda: H2, CuO, Cl2, KMnO4, P4, Al, H2O2?",
+      "savol": "Ca(H2PO4)2 ning nisbiy molekulyar massasini toping.",
       "variantlar": [
-        "3",
-        "2",
-        "4",
-        "5"
+        "234",
+        "154",
+        "216",
+        "137"
       ],
       "togri": 0
     },
     {
-      "savol": "Quyidagilardan qaysi biri uglerodning allotropik shakli emas?",
+      "savol": "KAl(SO4)2·12H2O molekulasidagi jami atomlar sonini toping.",
       "variantlar": [
-        "grafit",
-        "karbonat angidrid",
-        "olmos",
-        "fulleren"
+        "12",
+        "48",
+        "54",
+        "36"
       ],
       "togri": 1
     },
     {
-      "savol": "Qaysi juftlik allotropik modifikatsiyalar emas?",
+      "savol": "Quyidagi qatorlarning qaysi birida oddiy moddalar, murakkab moddalar va aralashma tartibi to‘g‘ri berilgan?",
       "variantlar": [
-        "oq va qizil fosfor",
-        "kislorod va ozon",
-        "olmos va grafit",
-        "suv va vodorod peroksid"
+        "havo, ozon, ammiak",
+        "ammiak, havo, ozon",
+        "ozon, ammiak, havo",
+        "ozon, havo, ammiak"
       ],
-      "togri": 3
+      "togri": 2
     }
   ]
 }

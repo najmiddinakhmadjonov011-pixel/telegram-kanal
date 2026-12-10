@@ -2,58 +2,58 @@
   "vaqt": "2026-12-13T12:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 46, 47, 48, 49, 50",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 68, 69, 71, 72, 88",
   "savollar": [
     {
-      "savol": "O‘simlik moyi va suv aralashmasi qaysi asbob yordamida ajratiladi?",
+      "savol": "Tarkibida 40% tuz, 35% qum, qolgani temir bo‘lgan 200 g aralashmadan magnit bilan ajratib olinadigan temir massasi (g) qancha?",
       "variantlar": [
-        "kolba",
-        "chinni kosacha",
-        "filtr qog‘oz",
-        "ajratgich voronka"
+        "70",
+        "75",
+        "50",
+        "80"
       ],
-      "togri": 3
+      "togri": 2
     },
     {
-      "savol": "Spirt va suv aralashmasini ajratish uchun qaysi usul qo‘llanadi?",
+      "savol": "10 g NH4Cl, 20 g NaCl va 20 g qumdan iborat aralashma qizdirilib, NH4Cl ajratildi. Qolgan aralashmadagi NaCl ning massa ulushi (%) qancha?",
       "variantlar": [
-        "filtrlash",
-        "fraksion haydash",
-        "magnit yordamida",
-        "dekantatsiya"
+        "60",
+        "20",
+        "50",
+        "40"
+      ],
+      "togri": 2
+    },
+    {
+      "savol": "Temirning massa ulushi 15%, qumniki 45% bo‘lgan 300 g aralashmada tuz massasi (g) qancha? (Aralashma uch komponentdan iborat.)",
+      "variantlar": [
+        "135",
+        "120",
+        "45",
+        "180"
       ],
       "togri": 1
     },
     {
-      "savol": "Yod va qum aralashmasini ajratishda qaysi xossadan foydalaniladi?",
+      "savol": "Massa nisbati temir : oltingugurt = 7 : 4 bo‘lgan 55 g aralashma tarkibidagi temir massasi (g) qancha?",
       "variantlar": [
-        "qumning suvda erishi",
-        "qumning bug‘lanishi",
-        "yodning sublimatsiyalanishi",
-        "yodning magnitga tortilishi"
-      ],
-      "togri": 2
-    },
-    {
-      "savol": "Dengiz suvidan ichimlik suvi olish uchun qaysi usul qo‘llanadi?",
-      "variantlar": [
-        "filtrlash",
-        "dekantatsiya",
-        "haydash (distillash)",
-        "magnit yordamida"
-      ],
-      "togri": 2
-    },
-    {
-      "savol": "Filtrlashda filtrdan o‘tgan suyuqlikda (filtratda) nimalar bo‘ladi?",
-      "variantlar": [
-        "erigan moddalar va erituvchi",
-        "faqat erigan modda",
-        "faqat toza erituvchi",
-        "erimagan qattiq zarrachalar"
+        "35",
+        "28",
+        "25",
+        "20"
       ],
       "togri": 0
+    },
+    {
+      "savol": "Aralashma ikki komponentdan iborat: A (suvda eriydi, qaynash harorati yuqori) va B (suvda erimaydi, magnitga tortilmaydi). Ajratish usullarining to‘g‘ri tartibini ko‘rsating.",
+      "variantlar": [
+        "bug‘latish → filtrlash → magnit",
+        "filtrlash → suvda eritish → magnit",
+        "magnit → bug‘latish → filtrlash",
+        "suvda eritish → filtrlash (B ajraladi) → filtratni bug‘latish (A ajraladi)"
+      ],
+      "togri": 3
     }
   ]
 }

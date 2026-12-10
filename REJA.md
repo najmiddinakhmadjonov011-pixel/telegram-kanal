@@ -7,9 +7,9 @@ Bu fayl har hafta kontent yaratadigan Claude uchun ko'rsatma.
 | Vaqt  | Dushanba–Shanba                                     | Yakshanba                          |
 |-------|-----------------------------------------------------|------------------------------------|
 | 08:00 | 🖼 Kimyo yangiligi yoki kam uchraydigan qiziq ma'lumot — RASMLI post (`tur: rasm`) + o'sha rasm Instagram story'ga | 📣 "Bugun 20:00 da milliy sertifikat nazorat testi" e'loni (rasmli) + story |
-| 12:00 | — (quiz yo'q) | 5 ta quiz — 2–3-daraja |
+| 12:00 | — (quiz yo'q) | 5 ta quiz — faqat 3-daraja |
 | 16:00 | Mini-dars; Chorshanba va Shanba — 👩‍🏫 o'qituvchilar uchun | Hafta yakuni + keyingi hafta mavzusi |
-| 20:00 | 🔴 Kun testi: 5 ta quiz, 2–3-daraja (testlar to'plamidan). SHANBA 20:00 — sertifikat uslubidagi 5 ta 3-darajali savol | 📝 Haftalik test PDF — milliy sertifikat formatida |
+| 20:00 | 🔴 Kun testi: 5 ta quiz, FAQAT 3-daraja (testlar to'plamidan). SHANBA 20:00 — sertifikat uslubidagi 5 ta 3-darajali savol | 📝 Haftalik test PDF — milliy sertifikat formatida |
 
 Haftada 28 ta asosiy post + faollik uchun 3 ta qo'shimcha post: seshanba 16:01 va juma 16:01 — oddiy so'rovnoma (`"tur": "sorovnoma"`, mavzu yoki kanal haqida fikr so'rash), juma 19:59 — "do'stingizni taklif qiling" posti (qadalgan bepul qo'llanmani eslatib). Quiz to'plami kuniga bitta — 7 ta `quizlar` (har birida 5 ta savol, jami 35 ta). Bir haftaning barcha postlari bitta mavzu atrofida bo'ladi.
 
@@ -48,7 +48,8 @@ Kuniga faqat BITTA quiz to'plami — 5 ta savol (20:00; yakshanba 12:00). 12:00 
 
 - `kitob/testlar-2-qism.json` — "Kimyo. Mavzulashtirilgan testlar to'plami, 2-qism" (58 mavzu, 5941 savol, javob kaliti bilan).
   Tuzilishi: `mavzular["N"]` → `nom`, `savollar[]` (`n`, `bolim`, `daraja` 1–3, `savol`, `qosh` — qo'shimcha qatorlar, `variantlar` A–D, `javob`, `rasm`).
-- BARCHA quizlar (KUNIGA BITTA to'plam, 5 ta savol: dushanba–shanba 20:00, yakshanba 12:00 — 2–3-daraja; shanba 20:00 — 3-daraja), nazariya quizlari (3-daraja, o'sha bo'lim) va
+- ❗ Najmiddin (2026-12-10): 1–2-darajali savollar kanal uchun juda oson. Kanalga chiqadigan HAR BIR savol (kun testi, nazariya quizi, kun misoli) kamida 3-darajali bo'lsin.
+- BARCHA quizlar (KUNIGA BITTA to'plam, 5 ta savol: dushanba–shanba 20:00, yakshanba 12:00 — FAQAT 3-daraja), nazariya quizlari (3-daraja, o'sha bo'lim) va
   🖼 Kun misoli (3-daraja, kitobda 4-daraja yo'q) shu to'plamdan olinadi, mavzular tartibida (1-mavzudan). Savol so'zma-so'z, javob kitob kalitidan —
   lekin har birini o'zing yechib tekshir; kalit xato bo'lsa, savolni olma. Rasmli/jadvalli yoki Telegram cheklovidan uzun savollarni o'tkazib yubor.
   Postga `"manba": "kitob/testlar-2-qism.json, M-mavzu: n1, n2, ..."` yoz — bir savol ikki marta ishlatilmasin (oldingi `manba`larni tekshir).
