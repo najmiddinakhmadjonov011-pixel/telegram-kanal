@@ -6,5 +6,16 @@
     "@kimyo_noldann",
     "@biokimyoatm"
   ],
-  "fayl": "navbat/fayllar/yangilik-2026-12-11.png"
+  "fayl": "navbat/fayllar/yangilik-2026-12-11.png",
+  "_tugadi": [
+    "@kimyo_noldann",
+    "@biokimyoatm"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        319
+      ]
+    }
+  }
 }
