@@ -1,4 +1,4 @@
 2026-12-10T1131-nazariya-quiz.json
 2026-12-10T1132-nazariya-quiz.json
 sertifikat-244 (2026-12-11T1545-sertifikat-quiz.json)
-2026-12-11T1031-nazariya-quiz.json
+2026-12-11T1031-nazariya-quiz.json (bekor qilindi: Metricool'da qoralamaga o'tkazildi, chiqmaydi)

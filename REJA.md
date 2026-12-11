@@ -35,9 +35,8 @@ Dushanba 10:00 — o'tgan yakshanba testining javoblari PDF (kalit + to'liq yech
   `scripts/korik.py`: vaqtidan ~40 soat oldin dars va quizlar botda Najmiddinga (ADMIN_ID yoki kanal egasi) shaxsiy xabar bo'lib boradi,
   oxirida "✅ Tasdiqlash" / "❌ Chiqarmaslik" tugmalari. Tasdiqlansa — o'z vaqtida (kech tasdiqlansa, keyingi soatlik ishda) chiqadi; rad etilsa — chiqmaydi.
   Tugmalar getUpdates orqali o'qiladi: bot webhook'i (bot/ Cloudflare) yoqilsa, bu qismni worker'ga ko'chirish kerak.
-- 📸 Ikkala qiyin quiz Instagram story'ga ham chiqadi (Najmiddin so'rovi): `python3 scripts/quiz_story.py navbat/SANAT1031-nazariya-quiz.json story.png`
-  (savol + variantlar, "JAVOBI TELEGRAM KANALDA" yozuvi, Telegram/Instagram belgilari). Story FAQAT dars tasdiqlangan ("tasdiq": "ha") va quiz kanalga chiqqandan
-  keyin, Metricool orqali rejalashtiriladi — buni "Nazariya quiz story" rejalashtirilgan vazifasi qiladi; rejalashtirilganlar `kitob/story-rejalashtirilgan.txt` da.
+- 📸 Dars quizlari Instagram story'ga CHIQMAYDI (2026-12-11, Najmiddin: "juda oson"). Story'ga faqat Najmiddin o'zi yuborgan
+  sertifikat savollari qo'yiladi. "Kimyo — dars quizlari Instagram story" rejalashtirilgan vazifasi o'chirilgan; `scripts/quiz_story.py` qoldirildi.
 - Namuna: 2026-12-11 … 2026-12-19 dagi nazariya fayllari.
 
 ## ❗ Quizlar soni (Najmiddin qarori, 2026-12-10)
