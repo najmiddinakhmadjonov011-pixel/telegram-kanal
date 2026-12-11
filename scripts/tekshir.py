@@ -2,6 +2,7 @@
 """navbat/ dagi postlarni Telegram cheklovlariga tekshiradi. Xato bo'lsa 1 bilan chiqadi."""
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -55,6 +56,11 @@ for f in sorted((ROOT / "navbat").glob("*.json")):
                     xatolar.append(f"{f.name} #{i}: togri indeks noto'g'ri")
                 if len(q.get("izoh", "")) > 200:
                     xatolar.append(f"{f.name} #{i}: izoh {len(q['izoh'])} belgi (max 200)")
+        elif t == "video":
+            if not (ROOT / p["fayl"]).exists() and not p.get("fayl_url"):
+                xatolar.append(f"{f.name}: fayl topilmadi {p['fayl']}")
+            if len(re.sub(r"<[^>]+>", "", p.get("matn", ""))) > 1024:
+                xatolar.append(f"{f.name}: video izohi 1024 belgidan uzun")
         elif t in ("hujjat", "rasm"):
             if not (ROOT / p["fayl"]).exists():
                 xatolar.append(f"{f.name}: fayl topilmadi {p['fayl']}")

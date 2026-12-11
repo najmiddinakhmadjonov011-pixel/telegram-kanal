@@ -189,6 +189,13 @@ def yubor(post, chat, holat):
                           "parse_mode": "HTML"}, files={"photo": ROOT / post["fayl"]})
     elif tur == "video":
         # Video (reel) + izoh. Izoh ≤ 1024 belgi, video ≤ 50 MB.
+        # "fayl_url" berilsa va fayl repoda bo'lmasa, video avval o'sha havoladan yuklab olinadi
+        # (masalan Instagram'dagi tayyor reel).
+        if post.get("fayl_url") and not (ROOT / post["fayl"]).exists():
+            (ROOT / post["fayl"]).parent.mkdir(parents=True, exist_ok=True)
+            so = urllib.request.Request(post["fayl_url"], headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(so, timeout=120) as r:
+                (ROOT / post["fayl"]).write_bytes(r.read())
         r = yub("sendVideo", {"chat_id": chat, "caption": m(post.get("matn", "")),
                           "parse_mode": "HTML", "supports_streaming": "true",
                           "width": post.get("eni", 720), "height": post.get("boyi", 1280)},
