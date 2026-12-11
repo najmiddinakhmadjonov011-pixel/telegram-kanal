@@ -1,0 +1,14 @@
+{
+  "vaqt": "2026-12-11T15:45:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 Sertifikat savoli: 50 °C da reaksiya ma’lum vaqtda tugadi. Shu reaksiya 40 °C da 50 °C ga qaraganda 6 s keyin, 60 °C da esa 2 s oldin tugaydi. Ushbu reaksiya 10 °C da necha sekundda tugaydi?",
+  "variantlar": [
+    "128",
+    "243",
+    "64",
+    "90"
+  ],
+  "togri": 1,
+  "izoh": "50 °C da t s: γt = t + 6 va t/γ = t − 2 → γ = 3, t = 3 s (40 °C da 9 s, 60 °C da 1 s). 10 °C da: 3·3⁴ = 243 s.",
+  "manba": "Najmiddin yuborgan sertifikat savoli (244), Instagram story bilan"
+}
