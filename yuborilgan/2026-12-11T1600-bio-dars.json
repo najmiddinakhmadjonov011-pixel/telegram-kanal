@@ -1,0 +1,18 @@
+{
+  "vaqt": "2026-12-11T16:00:00+05:00",
+  "kanallar": [
+    "@biokimyoatm"
+  ],
+  "tur": "matn",
+  "matn": "📘 <b>Qanday ishlash kerak: kimyoviy masalani 4 qadamda yechish</b>\n\nSertifikat va DTM dagi hisoblash masalalarining ko‘pchiligi bitta algoritm bilan yechiladi:\n\n1️⃣ <b>Tenglama.</b> Reaksiya tenglamasini yozing va albatta tenglashtiring.\n2️⃣ <b>Mol.</b> Berilgan moddani molga aylantiring: n = m / M yoki n = V / 22,4.\n3️⃣ <b>Nisbat.</b> Koeffitsientlar bo‘yicha kerakli moddaning molini toping.\n4️⃣ <b>Javob.</b> Molni so‘ralgan birlikka qaytaring: m = n · M yoki V = n · 22,4.\n\n✏️ <b>Misol:</b> 5,6 g temir xlorid kislotada eritildi. Necha litr H₂ ajraladi (n.sh.)?\n1) Fe + 2HCl → FeCl₂ + H₂\n2) n(Fe) = 5,6 / 56 = 0,1 mol\n3) Fe : H₂ = 1 : 1 → n(H₂) = 0,1 mol\n4) V = 0,1 · 22,4 = <b>2,24 l</b>\n\n⚠️ Eng ko‘p uchraydigan xato — 1-qadamni tashlab, tenglashtirilmagan tenglama bilan hisoblash.\n\nBugun 18:00 da shu usul bilan sertifikat masalasini yechamiz!\n\n#dars #usul #kimyo\n\n👉 @biokimyoatm",
+  "_tugadi": [
+    "@biokimyoatm"
+  ],
+  "_holat": {
+    "@biokimyoatm": {
+      "ids": [
+        5023
+      ]
+    }
+  }
+}

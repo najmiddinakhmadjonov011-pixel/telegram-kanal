@@ -10,5 +10,15 @@
     "🧪 Kimyo",
     "Ikkalasi ham qiyin 😅",
     "Ikkalasi ham oson 😎"
-  ]
+  ],
+  "_tugadi": [
+    "@biokimyoatm"
+  ],
+  "_holat": {
+    "@biokimyoatm": {
+      "ids": [
+        5024
+      ]
+    }
+  }
 }

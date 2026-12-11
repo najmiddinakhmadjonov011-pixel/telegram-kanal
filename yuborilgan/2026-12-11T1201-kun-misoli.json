@@ -7,5 +7,16 @@
     "@biokimyoatm"
   ],
   "matn": "🖼 <b>Kun misoli</b> · 🧪 Kimyo · 3-daraja\n\nNamuna tuz va qumdan iborat bo‘lib, ularning massa nisbati 3 : 2. 150 g namunaga 210 g suv qo‘shildi (tuz to‘liq eridi). Hosil bo‘lgan eritmadagi tuzning massa ulushi (%) qancha?\n\nA) 25\nB) 60\nC) 36\nD) 30\n\n<tg-spoiler>✅ Javob: D\nTuz : qum = 3 : 2, demak 150 g da tuz 90 g, qum 60 g.\nQum erimaydi — eritmaga kirmaydi: eritma = 90 + 210 = 300 g.\nω(tuz) = 90 / 300 · 100% = <b>30%</b></tg-spoiler>\n\n💡 <b>Usul:</b> Erimagan modda eritma massasiga qo‘shilmaydi. 25% — qumni ham qo‘shib xato hisoblash.\n\n#kun_misoli\n\n👉 @kimyo_noldann\n📸 Instagram: <a href=\"https://www.instagram.com/akhmadjonov_najmiddin/\">@akhmadjonov_najmiddin</a>",
-  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 70-savol"
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 70-savol",
+  "_tugadi": [
+    "@kimyo_noldann",
+    "@biokimyoatm"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        326
+      ]
+    }
+  }
 }
