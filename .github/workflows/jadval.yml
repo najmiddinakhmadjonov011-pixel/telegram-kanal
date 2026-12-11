@@ -11,6 +11,8 @@ on:
     # Zaxira: GitHub ba'zan rejalashtirilgan ishni kechiktiradi yoki tashlab ketadi.
     # Har soatda vaqti o'tgan, yuborilmay qolgan postlarni tekshiradi.
     - cron: "25 3-16 * * *"
+    # 10:30 nazariya darsi va quizlari uchun alohida (zaxira soatlik ish GitHub tomonidan tashlab ketilishi mumkin).
+    - cron: "18 5 * * *"
   workflow_dispatch:
     inputs:
       fayl:
