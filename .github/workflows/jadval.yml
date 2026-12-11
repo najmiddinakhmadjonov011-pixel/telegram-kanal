@@ -12,7 +12,7 @@ on:
     # Har soatda vaqti o'tgan, yuborilmay qolgan postlarni tekshiradi.
     - cron: "25 3-16 * * *"
     # 10:30 nazariya darsi va quizlari uchun alohida (zaxira soatlik ish GitHub tomonidan tashlab ketilishi mumkin).
-    - cron: "18 5 * * *"
+    - cron: "23 5 * * *"
   workflow_dispatch:
     inputs:
       fayl:
