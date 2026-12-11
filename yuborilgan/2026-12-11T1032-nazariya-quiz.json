@@ -13,5 +13,15 @@
   "tasdiq": "ha",
   "tasdiq_id": "2026-12-11-nazariya",
   "_korik": "2026-12-10T05:41:04.802807+00:00",
-  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 11-savol"
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 11-savol",
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        322
+      ]
+    }
+  }
 }
