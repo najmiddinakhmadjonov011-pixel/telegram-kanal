@@ -1,0 +1,39 @@
+name: Kanal tavsifi
+
+# kanal/biokimyoatm-tavsif.txt o'zgarsa, @biokimyoatm kanalining tavsifi (bio) yangilanadi.
+# Bot kanalda "Kanal ma'lumotlarini o'zgartirish" huquqiga ega admin bo'lishi kerak.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "kanal/biokimyoatm-tavsif.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tavsif:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tavsifni yangilash
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          set -e
+          TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+          [ -n "$TOKEN" ] || { echo "::error::TELEGRAM_TOKEN secret topilmadi"; exit 1; }
+          jq -n --arg chat "@biokimyoatm" --rawfile d kanal/biokimyoatm-tavsif.txt \
+            '{chat_id: $chat, description: ($d | rtrimstr("\n"))}' > body.json
+          javob=$(curl -s -X POST "https://api.telegram.org/bot${TOKEN}/setChatDescription" \
+            -H "Content-Type: application/json" -d @body.json)
+          echo "$javob"
+          if echo "$javob" | jq -e '.ok == true' > /dev/null; then
+            echo "Tavsif yangilandi"
+          elif echo "$javob" | grep -q "not modified"; then
+            echo "Tavsif allaqachon shu matnda"
+          else
+            echo "::error::Tavsif yangilanmadi: $javob"; exit 1
+          fi
