@@ -1,0 +1,16 @@
+{
+  "vaqt": "2026-12-22T10:31:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 10-dars: Birikmada elementlarning massa nisbati Mg : N = 18 : 7. Birikma formulasini toping (Ar: Mg — 24, N — 14).",
+  "variantlar": [
+    "Mg₃N₂",
+    "MgN",
+    "Mg₂N₃",
+    "Mg₃N"
+  ],
+  "togri": 0,
+  "izoh": "Mg : N = 18/24 : 7/14 = 0,75 : 0,5 = 3 : 2 → Mg₃N₂ (Mg II, N III).",
+  "tasdiq": "kutilmoqda",
+  "tasdiq_id": "2026-12-22-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu, 104-savol"
+}

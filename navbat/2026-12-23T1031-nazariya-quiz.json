@@ -1,0 +1,16 @@
+{
+  "vaqt": "2026-12-23T10:31:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 11-dars: H₂O va H₂O₂ larda vodorodning massa ulushlari nisbati (taxminan) qanday?",
+  "variantlar": [
+    "H₂O da 5,9%, H₂O₂ da 11,1%",
+    "ikkalasida ham 11,1%",
+    "H₂O da kattaroq: 11,1% va 5,9%",
+    "H₂O₂ da kattaroq: 11,1% va 5,9%"
+  ],
+  "togri": 2,
+  "izoh": "H₂O: 2/18 = 11,1%; H₂O₂: 2/34 = 5,9%. Atom ko‘p bo‘lsa ham ulush kichik bo‘lishi mumkin!",
+  "tasdiq": "kutilmoqda",
+  "tasdiq_id": "2026-12-23-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu, 100-savol"
+}

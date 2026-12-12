@@ -1,0 +1,64 @@
+{
+  "vaqt": "2026-12-24T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Mol. Modda miqdori. Avogadro doimiysi. Molyar massa\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 4-mavzu: 30, 29, 32, 33, 34",
+  "savollar": [
+    {
+      "savol": "0,5 mol Al₂(SO₄)₃ tarkibidagi kislorod atomlari sonini toping.",
+      "variantlar": [
+        "3,612·10²⁴",
+        "9,03·10²³",
+        "1,204·10²⁴",
+        "5,117·10²⁴"
+      ],
+      "togri": 0,
+      "izoh": "0,5 mol · 12 = 6 mol O atomi → 6 · 6,02·10²³ = 3,612·10²⁴."
+    },
+    {
+      "savol": "34,2 g Al₂(SO₄)₃ tarkibidagi jami atomlar sonini toping.",
+      "variantlar": [
+        "2,408·10²³",
+        "6,02·10²²",
+        "1,023·10²⁴",
+        "2,047·10²⁴"
+      ],
+      "togri": 2,
+      "izoh": "n = 34,2/342 = 0,1 mol; 1 formulada 17 atom → 1,7 mol · Nₐ ≈ 1,023·10²⁴."
+    },
+    {
+      "savol": "62,5 g CuSO₄·5H₂O tarkibidagi suvning massasi necha gramm?",
+      "variantlar": [
+        "45",
+        "11,25",
+        "90",
+        "22,5"
+      ],
+      "togri": 3,
+      "izoh": "n = 62,5/250 = 0,25 mol → suv 1,25 mol · 18 = 22,5 g."
+    },
+    {
+      "savol": "62,5 g CuSO₄·5H₂O tarkibidagi jami atomlar sonini toping.",
+      "variantlar": [
+        "2,257·10²⁴",
+        "9,03·10²³",
+        "7,525·10²³",
+        "3,16·10²⁴"
+      ],
+      "togri": 3,
+      "izoh": "0,25 mol; formulada 21 atom (6 + 15) → 5,25 mol · Nₐ ≈ 3,16·10²⁴."
+    },
+    {
+      "savol": "0,1 mol Na₂CO₃·10H₂O tarkibidagi kislorod atomlari sonini toping.",
+      "variantlar": [
+        "7,826·10²³",
+        "1,806·10²³",
+        "6,02·10²³",
+        "7,826·10²⁴"
+      ],
+      "togri": 0,
+      "izoh": "Formulada 3 + 10 = 13 ta O → 1,3 mol · Nₐ = 7,826·10²³."
+    }
+  ]
+}

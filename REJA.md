@@ -55,13 +55,14 @@ Kuniga faqat BITTA quiz to'plami — 5 ta savol (20:00; yakshanba 12:00). 12:00 
   Postga `"manba": "kitob/testlar-2-qism.json, M-mavzu: n1, n2, ..."` yoz — bir savol ikki marta ishlatilmasin (oldingi `manba`larni tekshir).
 - Kun misoli rasmi: `scripts/story.py post "KUN MISOLI · 3-DARAJA" "<savol>" "A) ..\nB) ..\nC) ..\nD) .." "" navbat/fayllar/kun-misoli-SANA.png`;
   izohda savol, variantlar, `<tg-spoiler>` ichida javob va bosqichma-bosqich yechim, "💡 Usul". Namuna: 2026-12-14T1201-kun-misoli.json.
-- Ishlatilganlar: 1-mavzu — 10–13-dek, 2-mavzu — 14–16-dek, 3-mavzu — 17–20-dek. Keyingi hafta 3-mavzu qoldig'i va 4-mavzudan davom et.
+- Ishlatilganlar: 1-mavzu — 10–13-dek, 2-mavzu — 14–16-dek, 3-mavzu — 17–23-dek (3-darajalilar deyarli tugadi), 4-mavzu — 23–27-dek (3-daraja zaxira: 46, 48, 69, 70, 71). Nazariya quizlari 7- va 8-mavzudan ham olindi; haftalik test №3 yopiq testlari va ochiq savollari 21-mavzudan (manba testlar/2026-12-27.json da). Keyingi hafta 4-mavzu qoldig'i va 5-mavzudan davom et.
+- 3-mavzu 15-savol olinmadi: HNO₃ da azot valentligi IV (oksidlanish darajasi +5) — kalit noaniq.
 
 ## Mavzular ketma-ketligi
 
 1. 7–13 dekabr: Atom tuzilishi, kimyoviy bog'lanish, modda miqdori ✅
-2. Kimyoviy reaksiyalar turlari va tenglamalarni tenglashtirish
-3. Oksidlanish-qaytarilish reaksiyalari
+2. 14–20 dekabr: Kimyoviy reaksiyalar turlari va tenglamalarni tenglashtirish ✅
+3. 21–27 dekabr: Oksidlanish-qaytarilish reaksiyalari ✅
 4. Eritmalar va konsentratsiya (massa ulushi, molyar konsentratsiya)
 5. Elektrolitik dissotsiatsiya, ion almashinish reaksiyalari
 6. Kislotalar, asoslar, tuzlar

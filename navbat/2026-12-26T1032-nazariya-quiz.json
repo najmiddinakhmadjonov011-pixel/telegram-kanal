@@ -1,0 +1,16 @@
+{
+  "vaqt": "2026-12-26T10:32:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 14-dars: 22,4 l N₂ (n.sh.) dagi elektronlar soniga teng elektronga ega bo‘lgan 22,4 l gazni toping.",
+  "variantlar": [
+    "O₂",
+    "NO",
+    "CO",
+    "CO₂"
+  ],
+  "togri": 2,
+  "izoh": "Teng hajm — teng mol. N₂ da 14 e, CO da 6 + 8 = 14 e (NO — 15, O₂ — 16).",
+  "tasdiq": "kutilmoqda",
+  "tasdiq_id": "2026-12-26-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 8-mavzu, 87-savol"
+}

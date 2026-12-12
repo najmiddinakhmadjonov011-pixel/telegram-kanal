@@ -1,0 +1,64 @@
+{
+  "vaqt": "2026-12-21T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 70, 71, 75, 76, 85",
+  "savollar": [
+    {
+      "savol": "Na₂EO₃ tarkibli birikmada E elementining massa ulushi 11,32%. E elementning nisbiy atom massasini toping.",
+      "variantlar": [
+        "28",
+        "14",
+        "32",
+        "12"
+      ],
+      "togri": 3,
+      "izoh": "M = 94 + Ar(E); Ar = 0,1132·(94 + Ar) → Ar = 12 (uglerod, Na₂CO₃)."
+    },
+    {
+      "savol": "XY₃ tarkibli birikmada X ning massa ulushi 40%. Ar(X) : Ar(Y) nisbati qanday?",
+      "variantlar": [
+        "0,5",
+        "3",
+        "2",
+        "1,5"
+      ],
+      "togri": 2,
+      "izoh": "X/(X + 3Y) = 0,4 → 0,6X = 1,2Y → X : Y = 2."
+    },
+    {
+      "savol": "CuSO₄·nH₂O kristallogidratida suvning massa ulushi 36%. n ni toping.",
+      "variantlar": [
+        "10",
+        "5",
+        "4",
+        "7"
+      ],
+      "togri": 1,
+      "izoh": "18n/(160 + 18n) = 0,36 → 11,52n = 57,6 → n = 5 (CuSO₄·5H₂O)."
+    },
+    {
+      "savol": "Na₂SO₄·nH₂O kristallogidratida suvning massa ulushi 55,9%. n ni toping.",
+      "variantlar": [
+        "7",
+        "12",
+        "10",
+        "5"
+      ],
+      "togri": 2,
+      "izoh": "18n/(142 + 18n) = 0,559 → n = 10 (Na₂SO₄·10H₂O, glauber tuzi)."
+    },
+    {
+      "savol": "Natriy sulfat dekagidrati Na₂SO₄·10H₂O (Mr = 322) dagi natriyning massa ulushini (%) toping.",
+      "variantlar": [
+        "14,3",
+        "44,1",
+        "7,1",
+        "28,6"
+      ],
+      "togri": 0,
+      "izoh": "ω(Na) = 2·23 / 322 = 46 / 322 ≈ 14,3%."
+    }
+  ]
+}

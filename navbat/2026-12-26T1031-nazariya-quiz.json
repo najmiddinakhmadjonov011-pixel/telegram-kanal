@@ -1,0 +1,16 @@
+{
+  "vaqt": "2026-12-26T10:31:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 14-dars: CH₄ va C₂H₄ dan iborat 10 l aralashmani yoqish uchun 26 l O₂ sarflandi. Aralashmadagi CH₄ hajmi necha litr?",
+  "variantlar": [
+    "4",
+    "3",
+    "6",
+    "5"
+  ],
+  "togri": 0,
+  "izoh": "x l CH₄ (2O₂) + (10 − x) l C₂H₄ (3O₂): 2x + 3(10 − x) = 26 → x = 4.",
+  "tasdiq": "kutilmoqda",
+  "tasdiq_id": "2026-12-26-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 7-mavzu, 51-savol"
+}

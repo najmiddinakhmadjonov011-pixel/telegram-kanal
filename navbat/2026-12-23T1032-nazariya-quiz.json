@@ -1,0 +1,16 @@
+{
+  "vaqt": "2026-12-23T10:32:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 11-dars: EO₃ oksidida E ning massa ulushi 40% bo‘lsa, E ning vodorodli birikmasidagi vodorodning massa ulushini (%) toping.",
+  "variantlar": [
+    "2,94",
+    "6,25",
+    "5,88",
+    "11,76"
+  ],
+  "togri": 2,
+  "izoh": "EO₃ da E 40% → Ar = 32 (S). H₂S: ω(H) = 2/34 ≈ 5,88%.",
+  "tasdiq": "kutilmoqda",
+  "tasdiq_id": "2026-12-23-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu, 103-savol"
+}

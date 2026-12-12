@@ -1,0 +1,16 @@
+{
+  "vaqt": "2026-12-24T10:32:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 12-dars: 28,6 g Na₂CO₃·10H₂O qizdirilib, kristallizatsion suv to‘liq haydalganda qolgan qoldiq massasi necha gramm bo‘ladi? (M = 286 g/mol)",
+  "variantlar": [
+    "5,3",
+    "18",
+    "28,6",
+    "10,6"
+  ],
+  "togri": 3,
+  "izoh": "0,1 mol kristallogidrat → 0,1 mol Na₂CO₃ = 10,6 g (suv 18 g chiqib ketadi).",
+  "tasdiq": "kutilmoqda",
+  "tasdiq_id": "2026-12-24-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 7-mavzu, 25-savol"
+}

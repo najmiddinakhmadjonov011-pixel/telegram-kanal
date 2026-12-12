@@ -1,0 +1,64 @@
+{
+  "vaqt": "2026-12-25T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Mol. Modda miqdori. Avogadro doimiysi. Molyar massa\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 4-mavzu: 35, 36, 43, 44, 45",
+  "savollar": [
+    {
+      "savol": "Qancha modda miqdori (mol) Ca₃(PO₄)₂ tarkibida 6 mol kislorod atomi bor?",
+      "variantlar": [
+        "6",
+        "0,75",
+        "0,5",
+        "1,5"
+      ],
+      "togri": 1,
+      "izoh": "Ca₃(PO₄)₂ da 8 ta O → n = 6/8 = 0,75 mol."
+    },
+    {
+      "savol": "Qancha massa (g) Al₂(SO₄)₃ tarkibida 1,806·10²⁴ ta alyuminiy atomi bor?",
+      "variantlar": [
+        "1026",
+        "342",
+        "513",
+        "171"
+      ],
+      "togri": 2,
+      "izoh": "3 mol Al → 1,5 mol Al₂(SO₄)₃ · 342 = 513 g."
+    },
+    {
+      "savol": "8 g CH₄ tarkibidagi neytronlar sonini toping (¹²C va ¹H atomlari).",
+      "variantlar": [
+        "1,806·10²⁴",
+        "6,02·10²⁴",
+        "3,01·10²⁴",
+        "3,01·10²³"
+      ],
+      "togri": 0,
+      "izoh": "0,5 mol CH₄; ¹²C da 6 neytron, ¹H da 0 → 3 mol · Nₐ = 1,806·10²⁴."
+    },
+    {
+      "savol": "36 g H₂O tarkibidagi neytronlar sonini toping (¹H va ¹⁶O atomlari).",
+      "variantlar": [
+        "1,204·10²⁵",
+        "4,816·10²⁴",
+        "9,632·10²⁴",
+        "1,926·10²⁵"
+      ],
+      "togri": 2,
+      "izoh": "2 mol H₂O; ¹⁶O da 8 neytron → 16 mol · Nₐ = 9,632·10²⁴."
+    },
+    {
+      "savol": "Tarkibida 6,02·10²⁴ ta elektron bo‘lgan NaOH ning massasi necha gramm?",
+      "variantlar": [
+        "40",
+        "20",
+        "10",
+        "400"
+      ],
+      "togri": 1,
+      "izoh": "NaOH da 11 + 8 + 1 = 20 e; 10 mol e → 0,5 mol NaOH = 20 g."
+    }
+  ]
+}

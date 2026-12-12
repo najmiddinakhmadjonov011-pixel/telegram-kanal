@@ -1,0 +1,64 @@
+{
+  "vaqt": "2026-12-23T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash · Mol. Modda miqdori. Avogadro doimiysi. Molyar massa\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 83, 84; 4-mavzu: 12, 31, 11",
+  "savollar": [
+    {
+      "savol": "500 g ohaktoshda 80% CaCO₃ bor. Undagi kalsiyning massasi (g) qancha?",
+      "variantlar": [
+        "160",
+        "240",
+        "400",
+        "200"
+      ],
+      "togri": 0,
+      "izoh": "400 g CaCO₃ = 4 mol → 4 mol Ca = 160 g."
+    },
+    {
+      "savol": "Mis kuporosi CuSO₄·5H₂O dan 64 g mis ajratib olish uchun necha gramm kuporos kerak?",
+      "variantlar": [
+        "125",
+        "160",
+        "250",
+        "320"
+      ],
+      "togri": 2,
+      "izoh": "64 g Cu = 1 mol → 1 mol CuSO₄·5H₂O = 250 g."
+    },
+    {
+      "savol": "Nₐ ta H₂ molekulasi va Nₐ ta He atomining massalari nisbatini (m(H₂) : m(He)) toping.",
+      "variantlar": [
+        "1 : 4",
+        "1 : 2",
+        "1 : 1",
+        "2 : 1"
+      ],
+      "togri": 1,
+      "izoh": "1 mol H₂ = 2 g, 1 mol He = 4 g → 2 : 4 = 1 : 2."
+    },
+    {
+      "savol": "Bitta molekulasining massasi 5,32·10⁻²³ g bo‘lgan gazni toping.",
+      "variantlar": [
+        "CH₄",
+        "O₂",
+        "N₂",
+        "SO₂"
+      ],
+      "togri": 1,
+      "izoh": "M = 5,32·10⁻²³ · 6,02·10²³ ≈ 32 g/mol → O₂."
+    },
+    {
+      "savol": "Nechta fikr to‘g‘ri?\n1) 1 mol har qanday moddada Nₐ ta zarracha bor; 2) molyar massa son jihatdan nisbiy molekulyar massaga teng; 3) 1 mol H₂ va 1 mol O₂ ning massalari teng; 4) 1 mol H₂O da 3Nₐ ta atom bor; 5) 1 mol Fe va 1 mol Cu da atomlar soni teng",
+      "variantlar": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "togri": 0,
+      "izoh": "Faqat 3) noto‘g‘ri: 1 mol H₂ = 2 g, 1 mol O₂ = 32 g. Qolgan 4 tasi to‘g‘ri."
+    }
+  ]
+}

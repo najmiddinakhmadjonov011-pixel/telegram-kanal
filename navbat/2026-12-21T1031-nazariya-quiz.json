@@ -1,0 +1,16 @@
+{
+  "vaqt": "2026-12-21T10:31:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 9-dars: Fe₃O₄ da temirning o‘rtacha valentligi qancha?",
+  "variantlar": [
+    "5/3",
+    "8/3",
+    "2",
+    "3"
+  ],
+  "togri": 1,
+  "izoh": "Fe₃O₄ da 4 ta O: 4·2 = 8 → 8/3. Aslida FeO·Fe₂O₃: Fe(II) va Fe(III) aralash.",
+  "tasdiq": "kutilmoqda",
+  "tasdiq_id": "2026-12-21-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu, 101-savol"
+}

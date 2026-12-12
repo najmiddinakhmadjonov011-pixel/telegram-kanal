@@ -1,0 +1,16 @@
+{
+  "vaqt": "2026-12-25T10:32:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 13-dars: P₂O₃ va P₂O₅ da 62 g fosforga to‘g‘ri keluvchi kislorod massalarining nisbati (P₂O₃ : P₂O₅) qanday?",
+  "variantlar": [
+    "3 : 4",
+    "3 : 5",
+    "1 : 2",
+    "2 : 5"
+  ],
+  "togri": 1,
+  "izoh": "62 g P ga: P₂O₃ da 48 g O, P₂O₅ da 80 g O → 48 : 80 = 3 : 5.",
+  "tasdiq": "kutilmoqda",
+  "tasdiq_id": "2026-12-25-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 7-mavzu, 37-savol"
+}

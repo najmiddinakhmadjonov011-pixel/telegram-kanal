@@ -1,0 +1,64 @@
+{
+  "vaqt": "2026-12-26T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Sertifikat uslubidagi savollar: 5 ta</b>\nMavzu: Mol. Modda miqdori. Avogadro doimiysi. Molyar massa\n\nEng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda hisoblang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 4-mavzu: 61, 72, 90, 91, 92",
+  "savollar": [
+    {
+      "savol": "O₂ va CH₄ ning massalari teng bo‘lgan aralashmasi 48 g. Aralashmadagi jami modda miqdori necha mol?",
+      "variantlar": [
+        "2,25",
+        "1,75",
+        "3",
+        "1,5"
+      ],
+      "togri": 0,
+      "izoh": "24 g O₂ = 0,75 mol, 24 g CH₄ = 1,5 mol → 2,25 mol."
+    },
+    {
+      "savol": "Quyidagi namunalardan qaysi birida atomlar soni eng ko‘p?",
+      "variantlar": [
+        "40 g NaOH",
+        "36 g H₂O",
+        "49 g H₂SO₄",
+        "0,6 mol HCl"
+      ],
+      "togri": 1,
+      "izoh": "Atomlar (mol): NaOH 3; H₂O 2·3 = 6; H₂SO₄ 0,5·7 = 3,5; HCl 1,2."
+    },
+    {
+      "savol": "Qaysi massadagi (g) NaOH tarkibida 9 g H₂O dagi molekulalar sonicha ion (Na⁺ va OH⁻ jami) bor?",
+      "variantlar": [
+        "5",
+        "20",
+        "10",
+        "40"
+      ],
+      "togri": 2,
+      "izoh": "9 g H₂O = 0,5 mol; NaOH 2 ta ion beradi → 0,25 mol · 40 = 10 g."
+    },
+    {
+      "savol": "Massasi 49 g bo‘lgan H₂SO₄ tarkibidagi kislorod atomlari soni bilan teng sonli kislorod atomi saqlagan CO₂ massasi (g) qancha?",
+      "variantlar": [
+        "22",
+        "88",
+        "49",
+        "44"
+      ],
+      "togri": 3,
+      "izoh": "49 g H₂SO₄ = 0,5 mol → 2 mol O → 1 mol CO₂ = 44 g."
+    },
+    {
+      "savol": "Ikki valentli metall sulfatining (MSO₄) 0,1 moli 16 g keladi. Bu qaysi metall?",
+      "variantlar": [
+        "Cu",
+        "Mg",
+        "Zn",
+        "Fe"
+      ],
+      "togri": 0,
+      "izoh": "M(MSO₄) = 16/0,1 = 160 → Ar(M) = 160 − 96 = 64 → Cu."
+    }
+  ]
+}

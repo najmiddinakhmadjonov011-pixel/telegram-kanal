@@ -1,0 +1,16 @@
+{
+  "vaqt": "2026-12-21T10:32:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 9-dars: E elementi yuqori oksidida VI, vodorodli birikmasida II valentlik namoyon qiladi. Uning yuqori oksidida kislorodning massa ulushi 60% bo‘lsa, E ni toping.",
+  "variantlar": [
+    "Te",
+    "Se",
+    "Cr",
+    "S"
+  ],
+  "togri": 3,
+  "izoh": "Yuqori oksid EO₃: 48/(Ar + 48) = 0,6 → Ar = 32 → S (H₂S da II, SO₃ da VI).",
+  "tasdiq": "kutilmoqda",
+  "tasdiq_id": "2026-12-21-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu, 102-savol"
+}

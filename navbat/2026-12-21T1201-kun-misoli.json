@@ -1,0 +1,11 @@
+{
+  "vaqt": "2026-12-21T12:01:00+05:00",
+  "tur": "rasm",
+  "fayl": "navbat/fayllar/kun-misoli-2026-12-21.png",
+  "kanallar": [
+    "@kimyo_noldann",
+    "@biokimyoatm"
+  ],
+  "matn": "🖼 <b>Kun misoli</b> · 🧪 Kimyo · 3-daraja\n\n1,7 g NH₃ va 1,6 g CH₄ aralashmasidagi jami protonlar sonini toping.\n\nA) 1,204·10²⁴\nB) 2,408·10²⁴\nC) 1,204·10²³\nD) 2,408·10²³\n\n<tg-spoiler>✅ Javob: A\nn(NH₃) = 1,7 / 17 = 0,1 mol; NH₃ da 7 + 3 = 10 proton → 1 mol\nn(CH₄) = 1,6 / 16 = 0,1 mol; CH₄ da 6 + 4 = 10 proton → 1 mol\nJami 2 mol · 6,02·10²³ = <b>1,204·10²⁴</b></tg-spoiler>\n\n💡 <b>Usul:</b> Proton soni = Σ Z. NH₃ va CH₄ ikkalasida ham 10 proton (neon bilan bir xil).\n\n#kun_misoli\n\n👉 @kimyo_noldann\n📸 Instagram: <a href=\"https://www.instagram.com/akhmadjonov_najmiddin/\">@akhmadjonov_najmiddin</a>",
+  "manba": "kitob/testlar-2-qism.json, 4-mavzu, 49-savol"
+}

@@ -1,0 +1,64 @@
+{
+  "vaqt": "2026-12-27T12:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Mol. Modda miqdori. Avogadro doimiysi. Molyar massa\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇\n\n📝 Bugun 20:00 da — haftalik test №3!",
+  "manba": "kitob/testlar-2-qism.json, 4-mavzu: 57, 58, 59, 60, 62",
+  "savollar": [
+    {
+      "savol": "1 mol H₂O va 2 mol CO₂ aralashmasidagi jami atomlar sonini toping.",
+      "variantlar": [
+        "3,612·10²⁴",
+        "2,709·10²⁴",
+        "1,806·10²⁴",
+        "5,418·10²⁴"
+      ],
+      "togri": 3,
+      "izoh": "1·3 + 2·3 = 9 mol atom → 9 · 6,02·10²³ = 5,418·10²⁴."
+    },
+    {
+      "savol": "0,5 mol Na₂SO₄ va 0,5 mol K₂SO₄ aralashmasidagi kislorod atomlari sonini toping.",
+      "variantlar": [
+        "1,204·10²⁴",
+        "4,816·10²⁴",
+        "2,408·10²⁴",
+        "6,02·10²³"
+      ],
+      "togri": 2,
+      "izoh": "0,5·4 + 0,5·4 = 4 mol O → 2,408·10²⁴."
+    },
+    {
+      "savol": "Bir xil modda miqdorida olingan temir va mis aralashmasining massasi 12 g. Har bir metallning modda miqdori (mol) qancha?",
+      "variantlar": [
+        "0,1",
+        "0,05",
+        "0,5",
+        "0,2"
+      ],
+      "togri": 0,
+      "izoh": "n·56 + n·64 = 12 → 120n = 12 → n = 0,1 mol."
+    },
+    {
+      "savol": "Bir xil modda miqdorida olingan H₂SO₄ va H₃PO₄ aralashmasining massasi 19,6 g. Har bir kislotaning modda miqdori (mol) qancha?",
+      "variantlar": [
+        "0,2",
+        "0,1",
+        "0,05",
+        "0,4"
+      ],
+      "togri": 1,
+      "izoh": "M(H₂SO₄) = M(H₃PO₄) = 98 → 196n = 19,6 → n = 0,1 mol."
+    },
+    {
+      "savol": "14,8 g Ca(OH)₂ va 6 g NaOH aralashmasidagi jami modda miqdori necha mol?",
+      "variantlar": [
+        "0,15",
+        "0,35",
+        "0,5",
+        "0,2"
+      ],
+      "togri": 1,
+      "izoh": "14,8/74 = 0,2 mol + 6/40 = 0,15 mol = 0,35 mol."
+    }
+  ]
+}

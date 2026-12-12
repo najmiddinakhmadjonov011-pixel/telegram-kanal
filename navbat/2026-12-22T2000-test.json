@@ -1,0 +1,64 @@
+{
+  "vaqt": "2026-12-22T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 78, 79, 81, 82, 77",
+  "savollar": [
+    {
+      "savol": "Tarkibida 80% NH₄NO₃ bo‘lgan o‘g‘itdagi azotning massa ulushi (%) qancha?",
+      "variantlar": [
+        "43,75",
+        "28",
+        "35",
+        "80"
+      ],
+      "togri": 1,
+      "izoh": "ω(N) NH₄NO₃ da 28/80 = 35%; o‘g‘itda 0,8·35 = 28%."
+    },
+    {
+      "savol": "80 g CuO va 144 g Cu₂O aralashmasidagi mis massasi (g) qancha?",
+      "variantlar": [
+        "208",
+        "144",
+        "192",
+        "224"
+      ],
+      "togri": 2,
+      "izoh": "80 g CuO da 64 g Cu; 144 g Cu₂O (1 mol) da 128 g Cu; jami 192 g."
+    },
+    {
+      "savol": "Fe₂O₃ (80 g) va FeO (36 g) aralashmasidagi temirning umumiy massasi (g) qancha?",
+      "variantlar": [
+        "70",
+        "56",
+        "112",
+        "84"
+      ],
+      "togri": 3,
+      "izoh": "Fe₂O₃: 0,5 mol → 56 g Fe; FeO: 0,5 mol → 28 g Fe; jami 84 g."
+    },
+    {
+      "savol": "Rudada 40% Fe₂O₃ bor. 1 t rudadan necha kg temir olish mumkin (to‘liq ajralib chiqsa)?",
+      "variantlar": [
+        "400",
+        "280",
+        "140",
+        "560"
+      ],
+      "togri": 1,
+      "izoh": "400 kg Fe₂O₃ · 112/160 = 280 kg Fe."
+    },
+    {
+      "savol": "Tarkibida 50% Ca₃(PO₄)₂ bo‘lgan 620 g fosforitdagi fosforning massasi (g) qancha?",
+      "variantlar": [
+        "124",
+        "155",
+        "31",
+        "62"
+      ],
+      "togri": 3,
+      "izoh": "310 g Ca₃(PO₄)₂ = 1 mol → 2 mol P = 62 g."
+    }
+  ]
+}

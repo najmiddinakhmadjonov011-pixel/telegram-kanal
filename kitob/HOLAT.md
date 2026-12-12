@@ -16,5 +16,11 @@ Har kuni (dushanba–shanba) 10:30 (1-dars istisno: 2026-12-10 11:30) da bitta p
 | 6 | 2026-12-16 | 2-bob | Allotropiya; Kimyoviy formulalar turlari |
 | 7 | 2026-12-17 | 2-bob | Nisbiy atom va molekulyar massa |
 | 8 | 2026-12-18 | 2-bob | Ar va Mr ning farqi |
+| 9 | 2026-12-21 | 3-bob | Kirish; Valentlik |
+| 10 | 2026-12-22 | 3-bob | Formula tuzish tartibi; Kislota qoldiqlari valentligi |
+| 11 | 2026-12-23 | 3-bob | Massa ulushi va formulani aniqlash |
+| 12 | 2026-12-24 | 4-bob | Kirish; Massaning saqlanish qonuni |
+| 13 | 2026-12-25 | 4-bob | Tarkibning doimiylik qonuni; Karrali nisbatlar qonuni |
+| 14 | 2026-12-26 | 4-bob | Hajmiy nisbatlar qonuni; Avogadro qonuni; Ekvivalentlar qonuni |
 
-Keyingisi: 3-bob. Valentlik, oksidlanish darajasi va formula tuzish.
+Keyingisi: 5-bob. Mol. Molyar massa. Avogadro soni.
