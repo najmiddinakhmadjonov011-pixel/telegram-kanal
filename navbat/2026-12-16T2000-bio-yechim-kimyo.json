@@ -1,0 +1,8 @@
+{
+  "vaqt": "2026-12-16T20:00:00+05:00",
+  "kanallar": [
+    "@biokimyoatm"
+  ],
+  "tur": "matn",
+  "matn": "🧪 <b>Kimyo: sertifikat savollari yechimi</b>\nMavzu: Kimyoviy hodisalar va issiqlik effekti\nAvval o‘zingiz yeching, keyin yechimni oching 👇\n\n<b>1-savol.</b> 2H₂ + O₂ → 2H₂O + 572 kJ. 1430 kJ issiqlik ajralishi uchun necha litr (n.sh.) vodorod yonishi kerak?\n\nA) 56 l\nB) 112 l\nC) 44,8 l\nD) 224 l\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: B) 112 l\n\n1) Tenglama bo‘yicha 2 mol H₂ → 572 kJ\n2) n(H₂) = 2 · 1430 / 572 = 5 mol\n3) V = 5 · 22,4 = 112 l\nTuzoq: 56 l — 2 ni hisobga olmasdan (1 mol → 572 kJ deb) chiqqan javob.</tg-spoiler>\n\n💡 <b>Usul:</b> issiqlik tenglamadagi koeffitsientga tegishli: proporsiya «2 mol — 572 kJ» dan tuziladi.\n\n➖➖➖➖➖\n\n<b>2-savol.</b> Kimyoviy reaksiya sodir bo‘layotganini ko‘rsatuvchi belgilarni aniqlang:\n1) gaz ajralishi\n2) cho‘kma tushishi\n3) muzning erishi\n4) rangning o‘zgarishi\n5) issiqlik va yorug‘lik chiqishi\n6) shishaning sinishi\n\nA) 1, 2, 4, 5\nB) 1, 3, 6\nC) 2, 3, 4\nD) 3, 5, 6\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: A) 1, 2, 4, 5\n\nYangi modda hosil bo‘lishining belgilari: gaz (1), cho‘kma (2), rang o‘zgarishi (4), issiqlik yoki yorug‘lik (5).\nMuzning erishi (3) — agregat holat, shishaning sinishi (6) — shakl o‘zgarishi: bu fizik hodisalar → B, C, D o‘chadi.</tg-spoiler>\n\n💡 <b>Usul:</b> «yangi modda hosil bo‘ldimi?» — ha bo‘lsa kimyoviy, yo‘q bo‘lsa fizik hodisa.\n\n👉 @biokimyoatm"
+}

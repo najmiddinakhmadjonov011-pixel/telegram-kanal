@@ -1,0 +1,8 @@
+{
+  "vaqt": "2026-12-17T20:00:00+05:00",
+  "kanallar": [
+    "@biokimyoatm"
+  ],
+  "tur": "matn",
+  "matn": "🧪 <b>Kimyo: sertifikat savollari yechimi</b>\nMavzu: Parchalanish va tenglama bo‘yicha hisob\nAvval o‘zingiz yeching, keyin yechimni oching 👇\n\n<b>1-savol.</b> 31,6 g kaliy permanganat qizdirilganda to‘liq parchalandi: 2KMnO₄ → K₂MnO₄ + MnO₂ + O₂. Necha litr (n.sh.) kislorod ajraldi?\n\nA) 4,48 l\nB) 1,12 l\nC) 2,24 l\nD) 3,36 l\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: C) 2,24 l\n\n1) M(KMnO₄) = 39 + 55 + 4 · 16 = 158 g/mol\n2) n = 31,6 / 158 = 0,2 mol\n3) KMnO₄ : O₂ = 2 : 1 → n(O₂) = 0,1 mol\n4) V = 0,1 · 22,4 = 2,24 l\nTuzoq: 4,48 l — 2 : 1 nisbatni unutganda chiqadi.</tg-spoiler>\n\n💡 <b>Usul:</b> koeffitsientlar nisbatini 3-qadamda alohida yozing — eng ko‘p xato shu yerda.\n\n➖➖➖➖➖\n\n<b>2-savol.</b> Al₂(SO₄)₃ + NaOH → Al(OH)₃ + Na₂SO₄ tenglamasi tenglashtirilsa, koeffitsientlar yig‘indisi nechaga teng?\n\nA) 9\nB) 10\nC) 14\nD) 12\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: D) 12\n\n1) Al: 2 ta → 2Al(OH)₃\n2) SO₄: 3 ta → 3Na₂SO₄\n3) Na: 6 ta → 6NaOH; OH: 6 = 2 · 3 ✔\nAl₂(SO₄)₃ + 6NaOH → 2Al(OH)₃ + 3Na₂SO₄\nYig‘indi: 1 + 6 + 2 + 3 = 12.</tg-spoiler>\n\n💡 <b>Usul:</b> almashinish reaksiyasida SO₄ kabi guruhni bitta «blok» deb sanang — tenglash tezlashadi.\n\n👉 @biokimyoatm"
+}

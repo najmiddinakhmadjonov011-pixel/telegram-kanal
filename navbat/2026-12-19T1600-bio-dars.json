@@ -1,0 +1,8 @@
+{
+  "vaqt": "2026-12-19T16:00:00+05:00",
+  "kanallar": [
+    "@biokimyoatm"
+  ],
+  "tur": "matn",
+  "matn": "📘 <b>Qanday ishlash kerak: ortiqcha modda va unum masalalari</b>\n\nIkkita modda miqdori berilgan masala — sertifikatdagi eng ko‘p xato qilinadigan tur. Algoritm:\n\n1️⃣ Tenglamani yozing va tenglang\n2️⃣ <b>Ikkala</b> moddani molga aylantiring\n3️⃣ Har birini o‘z koeffitsientiga bo‘ling: n / k — kichigi <b>kam modda</b>\n4️⃣ Mahsulotni faqat kam modda bo‘yicha hisoblang\n5️⃣ Unum berilsa: m(amaliy) = m(nazariy) · η\n\n✏️ <b>Misol:</b> 2,7 g Al va 6,72 l Cl₂ (n.sh.) reaksiyaga kirishdi. Necha gramm AlCl₃ hosil bo‘ladi?\n1) 2Al + 3Cl₂ → 2AlCl₃\n2) n(Al) = 0,1 mol; n(Cl₂) = 0,3 mol\n3) 0,1 / 2 = 0,05; 0,3 / 3 = 0,1 → Al kam\n4) n(AlCl₃) = 0,1 mol → 0,1 · 133,5 = <b>13,35 g</b>\n\n⚠️ Xato: kattaroq mol soniga qarab hisoblash — bunda modda «yo‘qdan paydo bo‘ladi».\n\n💡 <b>Usul:</b> kam moddani mol soniga emas, n / k ga qarab tanlang.\n\n#dars #usul #kimyo\n\n👉 @biokimyoatm"
+}

@@ -1,0 +1,8 @@
+{
+  "vaqt": "2026-12-14T20:00:00+05:00",
+  "kanallar": [
+    "@biokimyoatm"
+  ],
+  "tur": "matn",
+  "matn": "🧪 <b>Kimyo: sertifikat savollari yechimi</b>\nMavzu: Tenglamalarni tenglashtirish\nAvval o‘zingiz yeching, keyin yechimni oching 👇\n\n<b>1-savol.</b> Fe₂O₃ + CO → Fe + CO₂ reaksiya tenglamasi tenglashtirilganda CO oldidagi koeffitsient nechaga teng?\n\nA) 1\nB) 2\nC) 4\nD) 3\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: D) 3\n\nFe₂O₃ + 3CO → 2Fe + 3CO₂\nTekshiramiz: Fe: 2 = 2; C: 3 = 3; O: 3 + 3 = 6 va 3 · 2 = 6.\nHar bir CO bitta O atomini oladi, Fe₂O₃ da esa 3 ta O bor — shuning uchun 3 ta CO kerak.</tg-spoiler>\n\n💡 <b>Usul:</b> avval metallni (Fe), keyin uglerodni, kislorodni esa eng oxirida tenglang.\n\n➖➖➖➖➖\n\n<b>2-savol.</b> Propanning yonish reaksiyasi C₃H₈ + O₂ → CO₂ + H₂O tenglashtirilsa, barcha koeffitsientlar yig‘indisi nechaga teng?\n\nA) 13\nB) 12\nC) 10\nD) 15\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: A) 13\n\n1) C: C₃H₈ → 3CO₂\n2) H: 8 ta H → 4H₂O\n3) O: o‘ngda 3 · 2 + 4 = 10 atom → 5O₂\nC₃H₈ + 5O₂ → 3CO₂ + 4H₂O\nYig‘indi: 1 + 5 + 3 + 4 = 13 (koeffitsient 1 ham qo‘shiladi!).</tg-spoiler>\n\n💡 <b>Usul:</b> uglevodorod yonishida tartib: C → H → O; yig‘indida «1» ni unutmang.\n\n👉 @biokimyoatm"
+}
