@@ -1,0 +1,40 @@
+name: Sertifikat natijalarini kanalga joylash
+
+# bot/sertifikatlar.json dagi natijalarni berilgan kanalga yillar bo'yicha joylaydi (qo'lda ishga tushiriladi).
+# Joylanganlar kanal/natijalar-kanal.json da saqlanadi, qayta ishga tushirilsa faqat yangilari qo'shiladi.
+on:
+  workflow_dispatch:
+    inputs:
+      kanal:
+        description: "Kanal (masalan @Biokimyoatmnatijalari)"
+        required: true
+        default: "@Biokimyoatmnatijalari"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: natijalar-kanal
+  cancel-in-progress: false
+
+jobs:
+  joylash:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Joylash
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          KANAL: ${{ inputs.kanal }}
+        run: python3 scripts/natijalar_kanal.py "$KANAL"
+      - name: Holatni saqlash
+        if: always()
+        run: |
+          git config user.name "kanal-bot"
+          git config user.email "kanal-bot@users.noreply.github.com"
+          git add kanal/natijalar-kanal.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Natijalar kanali holati"
+            git pull --rebase && git push
+          fi
