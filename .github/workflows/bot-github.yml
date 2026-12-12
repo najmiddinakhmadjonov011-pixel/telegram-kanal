@@ -64,6 +64,7 @@ jobs:
           ADMIN_ID: ${{ secrets.ADMIN_ID }}
           KV_FILE: ${{ runner.temp }}/kv.json
           ISHLASH_DAQIQA: "330"
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "kanal-bot"
           git config user.email "kanal-bot@users.noreply.github.com"

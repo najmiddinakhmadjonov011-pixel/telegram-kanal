@@ -180,6 +180,25 @@ async function cronTekshir() {
   console.log("Haftalik e'lon yuborildi");
 }
 
+// ---------- jadval zaxirasi: GitHub cron kechiksa yoki tushib qolsa, jadval.yml ni o'zimiz ishga tushiramiz ----------
+// Toshkent 07:25–21:55 oralig'ida har :25 va :55 da (UTC 02:25–16:55).
+async function jadvalTurtki() {
+  const gh = process.env.GH_TOKEN, repo = process.env.GITHUB_REPOSITORY;
+  if (!gh || !repo) return;
+  const d = new Date();
+  const h = d.getUTCHours(), m = d.getUTCMinutes();
+  if (h < 2 || h > 16 || !((m >= 25 && m < 28) || (m >= 55 && m < 58))) return;
+  const k = `jadval:${d.toISOString().slice(0, 13)}:${m < 40 ? 25 : 55}`;
+  if (await KV.get(k)) return;
+  await KV.put(k, "1", { expirationTtl: 86400 });
+  const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/jadval.yml/dispatches`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${gh}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+    body: JSON.stringify({ ref: "main" }),
+  }).catch((e) => ({ status: String(e) }));
+  console.log(`Jadval ishga tushirildi (${k}): ${r.status}`);
+}
+
 // ---------- repo yangilandimi? (yangi test, savol, sertifikat natijalari) ----------
 const BOSH = git("rev-parse", "HEAD").trim();
 function yangilandimi() {
@@ -237,6 +256,7 @@ while (Date.now() < tugash) {
     }
   }
   await cronTekshir();
+  await jadvalTurtki();
   if (Date.now() - oxirgiSaqlash > 60000) { saqla(); oxirgiSaqlash = Date.now(); }
   if (Date.now() - oxirgiTekshiruv > 10 * 60000) {
     oxirgiTekshiruv = Date.now();
