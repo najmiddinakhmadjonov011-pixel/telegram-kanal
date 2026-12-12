@@ -1,0 +1,87 @@
+name: Bot (GitHub Actions'da)
+
+# Test botini Cloudflare'siz ishlatadi: bot/poll.mjs getUpdates bilan ~5,5 soat ishlaydi,
+# so'ng o'zi keyingi ishni boshlaydi. Repo yangilansa (bot/, testlar/, yuborilgan/) yangi
+# ma'lumot bilan qayta ishga tushadi. Foydalanuvchilar ma'lumoti (KV) actions/cache'da saqlanadi.
+# Cloudflare'ga joylansa (webhook o'rnatilsa), bu ish o'zi to'xtaydi.
+on:
+  schedule:
+    - cron: "17 * * * *" # zaxira: zanjir uzilsa, bir soat ichida qayta turadi
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/bot-github.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: bot-github
+  cancel-in-progress: false
+
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - name: Webhook bormi (Cloudflare ishlayaptimi)?
+        id: wh
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+          URL=$(curl -s "https://api.telegram.org/bot$TOKEN/getWebhookInfo" | jq -r '.result.url // ""')
+          if [ -n "$URL" ]; then echo "Bot Cloudflare'da ishlayapti, bu ish kerak emas."; echo "bor=1" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Ma'lumot va kod
+        if: steps.wh.outputs.bor != '1'
+        run: |
+          python3 bot/build.py
+          cd bot
+          npm ci --no-audit --no-fund
+          npx esbuild src/index.js --bundle --format=esm --platform=browser --loader:.ttf=binary --outfile=dist/worker.mjs --log-level=warning
+
+      - name: KV ni tiklash
+        if: steps.wh.outputs.bor != '1'
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/kv.json
+          key: bot-kv-${{ github.run_id }}
+          restore-keys: bot-kv-
+
+      - name: Botni ishlatish
+        id: ish
+        if: steps.wh.outputs.bor != '1'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ADMIN_ID: ${{ secrets.ADMIN_ID }}
+          KV_FILE: ${{ runner.temp }}/kv.json
+          ISHLASH_DAQIQA: "330"
+        run: |
+          git config user.name "kanal-bot"
+          git config user.email "kanal-bot@users.noreply.github.com"
+          set +e
+          node bot/poll.mjs
+          KOD=$?
+          echo "kod=$KOD" >> "$GITHUB_OUTPUT"
+          [ "$KOD" = 0 ] || [ "$KOD" = 3 ]
+
+      - name: KV ni saqlash
+        if: always() && steps.wh.outputs.bor != '1'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/kv.json
+          key: bot-kv-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Keyingi ishni boshlash
+        if: always() && steps.wh.outputs.bor != '1' && steps.ish.outputs.kod != '3'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/bot-github.yml/dispatches" -f ref=main

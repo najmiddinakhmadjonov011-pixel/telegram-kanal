@@ -1,0 +1,203 @@
+// Botni GitHub Actions'da ishlatish (Cloudflare'siz): getUpdates (long polling) bilan.
+// Worker kodi (src/index.js) o'zgarmaydi: har bir yangilanish worker.fetch() ga webhook kabi beriladi.
+// KV — kv.json fayli (workflow uni actions/cache orqali keyingi ishga o'tkazadi).
+// Tasdiqlash tugmalari (ok:/no:, scripts/korik.py) ham shu yerda qayta ishlanadi, chunki
+// getUpdates'ni bir vaqtda faqat bitta dastur o'qiy oladi.
+//
+// Chiqish kodlari: 0 — vaqt tugadi yoki repo yangilandi (keyingi ish boshlanadi),
+//                  3 — webhook o'rnatilgan (Cloudflare ishlayapti), keyingi ish kerak emas.
+import fs from "node:fs";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import worker from "./dist/worker.mjs";
+
+const TOKEN = (process.env.TELEGRAM_TOKEN || "").replace(/\s+/g, "");
+const CHAT_ID = (process.env.TELEGRAM_CHAT_ID || "").replace(/\s+/g, "");
+const ADMIN_ENV = (process.env.ADMIN_ID || "").replace(/\s+/g, "");
+const KV_FILE = process.env.KV_FILE || "kv.json";
+const DAQIQA = Number(process.env.ISHLASH_DAQIQA || 340);
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+if (!TOKEN) throw new Error("TELEGRAM_TOKEN yo'q");
+
+const tugash = Date.now() + DAQIQA * 60000;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function api(method, body = {}) {
+  for (let i = 0; i < 5; i++) {
+    try {
+      const r = await fetch(`https://api.telegram.org/bot${TOKEN}/${method}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      return await r.json();
+    } catch (e) {
+      console.log(`${method}: tarmoq xatosi, qayta urinish`);
+      await sleep(3000 * (i + 1));
+    }
+  }
+  return { ok: false, description: "tarmoq" };
+}
+
+// ---------- KV (fayl) ----------
+let kv = {};
+try { kv = JSON.parse(fs.readFileSync(KV_FILE, "utf8")); } catch { kv = {}; }
+let ozgardi = true;
+const KV = {
+  async get(k) {
+    const x = kv[k];
+    if (!x) return null;
+    if (x.exp && x.exp < Date.now()) { delete kv[k]; return null; }
+    return x.v;
+  },
+  async put(k, v, o) {
+    kv[k] = { v: String(v), exp: o?.expirationTtl ? Date.now() + o.expirationTtl * 1000 : 0 };
+    ozgardi = true;
+  },
+  async delete(k) { delete kv[k]; ozgardi = true; },
+};
+function saqla() {
+  if (!ozgardi) return;
+  const t = Date.now();
+  for (const k of Object.keys(kv)) if (kv[k].exp && kv[k].exp < t) delete kv[k];
+  fs.writeFileSync(KV_FILE + ".tmp", JSON.stringify(kv));
+  fs.renameSync(KV_FILE + ".tmp", KV_FILE);
+  ozgardi = false;
+}
+
+const SECRET = "lokal";
+const env = { BOT_TOKEN: TOKEN, WEBHOOK_SECRET: SECRET, KV, ...(ADMIN_ENV ? { ADMIN_ID: ADMIN_ENV } : {}) };
+
+// ---------- tasdiqlash (korik.py tugmalari) ----------
+let adminCache = null;
+async function adminId() {
+  if (ADMIN_ENV) return Number(ADMIN_ENV);
+  if (adminCache) return adminCache;
+  const r = await api("getChatAdministrators", { chat_id: CHAT_ID });
+  adminCache = r.ok ? r.result.find((m) => m.status === "creator")?.user.id : null;
+  return adminCache;
+}
+
+function git(...a) {
+  return execFileSync("git", a, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+}
+
+function tasdiqYoz(qarorlar) {
+  for (let urinish = 0; urinish < 4; urinish++) {
+    try {
+      git("pull", "-q", "--rebase", "origin", "main");
+      const navbat = path.join(ROOT, "navbat");
+      let bor = false;
+      for (const f of fs.readdirSync(navbat).filter((x) => x.endsWith(".json"))) {
+        const fp = path.join(navbat, f);
+        const p = JSON.parse(fs.readFileSync(fp, "utf8"));
+        if (qarorlar[p.tasdiq_id] && p.tasdiq === "kutilmoqda") {
+          p.tasdiq = qarorlar[p.tasdiq_id];
+          fs.writeFileSync(fp, JSON.stringify(p, null, 2));
+          console.log(`TASDIQ ${f}: ${p.tasdiq}`);
+          bor = true;
+        }
+      }
+      if (!bor) return;
+      git("add", "navbat");
+      git("commit", "-q", "-m", `Tasdiq: ${Object.entries(qarorlar).map(([g, q]) => `${g}=${q}`).join(", ")}`);
+      git("push", "-q", "origin", "HEAD:main");
+      return;
+    } catch (e) {
+      console.log("tasdiqni saqlashda xato, qayta urinish:", String(e.stderr || e.message).slice(0, 300));
+      try { git("reset", "-q", "--hard", "origin/main"); } catch {}
+      execFileSync("sleep", ["5"]);
+    }
+  }
+}
+
+async function tasdiq(cb) {
+  const [tur, ...g] = cb.data.split(":");
+  const gid = g.join(":");
+  const admin = await adminId();
+  if (cb.from.id !== admin) {
+    await api("answerCallbackQuery", { callback_query_id: cb.id, text: "Faqat admin tasdiqlay oladi" });
+    return;
+  }
+  await api("answerCallbackQuery", { callback_query_id: cb.id });
+  await api("editMessageReplyMarkup", { chat_id: cb.message.chat.id, message_id: cb.message.message_id });
+  await api("sendMessage", { chat_id: admin, text: (tur === "ok" ? "✅ Tasdiqlandi: " : "❌ Chiqarilmaydi: ") + gid });
+  tasdiqYoz({ [gid]: tur === "ok" ? "ha" : "rad" });
+}
+
+// ---------- haftalik e'lon (Cloudflare cron o'rniga: yakshanba 19:00 Toshkent) ----------
+async function cronTekshir() {
+  const d = new Date();
+  if (d.getUTCDay() !== 0 || d.getUTCHours() !== 14) return;
+  const k = `cron:${d.toISOString().slice(0, 10)}`;
+  if (await KV.get(k)) return;
+  await KV.put(k, "1", { expirationTtl: 3 * 86400 });
+  const ishlar = [];
+  await worker.scheduled({}, env, { waitUntil: (p) => ishlar.push(p) });
+  await Promise.allSettled(ishlar);
+  console.log("Haftalik e'lon yuborildi");
+}
+
+// ---------- repo yangilandimi? (yangi test, savol, sertifikat natijalari) ----------
+const BOSH = git("rev-parse", "HEAD").trim();
+function yangilandimi() {
+  try {
+    git("fetch", "-q", "origin", "main");
+    const ozg = git("diff", "--name-only", BOSH, "FETCH_HEAD").split("\n");
+    return ozg.some((f) => /^(bot\/|testlar\/|yuborilgan\/[^/]+\.json$)/.test(f));
+  } catch (e) {
+    console.log("fetch xatosi:", String(e.message).slice(0, 200));
+    return false;
+  }
+}
+
+// ---------- asosiy sikl ----------
+let offset = 0;
+let oxirgiSaqlash = Date.now();
+let oxirgiTekshiruv = Date.now();
+console.log(`Bot ishga tushdi, ${DAQIQA} daqiqa ishlaydi`);
+await api("setMyCommands", { commands: [{ command: "start", description: "Menyu" }] });
+
+let kod = 0;
+while (Date.now() < tugash) {
+  const r = await api("getUpdates", { offset, timeout: 50, allowed_updates: ["message", "callback_query"] });
+  if (!r.ok) {
+    if (/webhook/i.test(r.description || "")) {
+      console.log("Webhook o'rnatilgan — bot Cloudflare'da ishlayapti, bu ish to'xtaydi.");
+      kod = 3;
+      break;
+    }
+    // 409: boshqa getUpdates (masalan korik.py) bir lahzaga ishladi
+    await sleep(r.error_code === 409 ? 2000 : 5000);
+    continue;
+  }
+  for (const u of r.result) {
+    offset = u.update_id + 1;
+    try {
+      const d = u.callback_query?.data || "";
+      if (/^(ok|no):/.test(d)) await tasdiq(u.callback_query);
+      else
+        await worker.fetch(
+          new Request("https://lokal/webhook", {
+            method: "POST",
+            headers: { "X-Telegram-Bot-Api-Secret-Token": SECRET, "Content-Type": "application/json" },
+            body: JSON.stringify(u),
+          }),
+          env,
+        );
+    } catch (e) {
+      console.log("yangilanishda xato:", e.stack || e);
+    }
+  }
+  await cronTekshir();
+  if (Date.now() - oxirgiSaqlash > 60000) { saqla(); oxirgiSaqlash = Date.now(); }
+  if (Date.now() - oxirgiTekshiruv > 10 * 60000) {
+    oxirgiTekshiruv = Date.now();
+    if (yangilandimi()) { console.log("Repo yangilandi — yangi ma'lumot bilan qayta ishga tushadi."); break; }
+  }
+}
+// o'qilgan yangilanishlarni tasdiqlab qo'yamiz, keyingi ish ularni qayta olmasin
+if (offset) await api("getUpdates", { offset, timeout: 0 });
+saqla();
+console.log("Tugadi");
+process.exit(kod);
