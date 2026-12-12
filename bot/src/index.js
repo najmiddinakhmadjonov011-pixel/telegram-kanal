@@ -113,12 +113,14 @@ function menyu(ism) {
       "📚 <b>Haftalik testlar</b> — sertifikat formatida\n" +
       "🏆 <b>Reyting</b> — haftaning eng yaxshilari\n" +
       "🎓 <b>Sertifikat</b> — testdan " + SERT_FOIZ + "% va undan yuqori natija uchun\n" +
-      "🎁 <b>Materiallar</b> — bepul qo‘llanmalar",
+      "🎁 <b>Materiallar</b> — bepul qo‘llanmalar\n" +
+      "🏅 <b>Sertifikat natijalari</b> — o‘quvchilarimiz natijalari, yillar bo‘yicha",
     reply_markup: {
       inline_keyboard: [
         [{ text: "📝 Kunlik test", callback_data: "kun" }, { text: "📚 Haftalik testlar", callback_data: "hft" }],
         [{ text: "🏆 Reyting", callback_data: "rey" }, { text: "👤 Natijalarim", callback_data: "nat" }],
         [{ text: "🎓 Sertifikat", callback_data: "srt" }, { text: "🎁 Materiallar", callback_data: "mat" }],
+        [{ text: "🏅 Sertifikat natijalari (yillar bo‘yicha)", callback_data: "sn" }],
       ],
     },
   };
@@ -319,6 +321,59 @@ async function materialBolim(env, chat, msgId) {
   });
 }
 
+// O'quvchilarning milliy sertifikat natijalari: kanal postlari yillar bo'yicha (bot/sertifikatlar.json)
+const NATIJA_KANAL = "@biokimyoatm";
+const SN = () => DATA.sertifikatlar || [];
+const snSoni = (y) => y.bolimlar.reduce((a, b) => a + b.ids.length, 0);
+
+async function natijaYillar(env, chat, msgId) {
+  const yillar = SN();
+  return edit(env, chat, msgId, {
+    text: "🏅 <b>O‘quvchilarimizning milliy sertifikat natijalari</b>\n\nYilni tanlang:",
+    reply_markup: {
+      inline_keyboard: [...yillar.map((y, i) => [{ text: `📅 ${y.yil}-yil (${snSoni(y)} ta)`, callback_data: `sy:${i}` }]), ORQAGA],
+    },
+  });
+}
+
+async function natijaYil(env, chat, msgId, yi) {
+  const y = SN()[yi];
+  if (!y) return natijaYillar(env, chat, msgId);
+  return edit(env, chat, msgId, {
+    text: `🏅 <b>${y.yil}-yil sertifikat natijalari</b>\n\nBo‘limni tanlang, natijalar shu yerga yuboriladi:`,
+    reply_markup: {
+      inline_keyboard: [
+        ...y.bolimlar.map((b, i) => [{ text: `${b.nomi} (${b.ids.length})`, callback_data: `sb:${yi}:${i}` }]),
+        [{ text: `📦 ${y.yil}-yil hammasi`, callback_data: `sb:${yi}:all` }],
+        [{ text: "⬅️ Yillar", callback_data: "sn" }, ...ORQAGA],
+      ],
+    },
+  });
+}
+
+async function natijaYubor(env, chat, uid, yi, bi) {
+  const y = SN()[yi];
+  if (!y) return;
+  const bolimlar = bi === "all" ? y.bolimlar : [y.bolimlar[Number(bi)]].filter(Boolean);
+  if (!bolimlar.length) return;
+  // Bir xil bo'limni qayta-qayta bosib yuborishdan himoya (1 daqiqa)
+  const kalit = `sn:${uid}:${yi}:${bi}`;
+  if (await env.KV.get(kalit)) {
+    return edit(env, chat, null, { text: "⏳ Bu natijalar hozirgina yuborildi. Bir daqiqadan so‘ng qayta urinib ko‘ring." });
+  }
+  await env.KV.put(kalit, "1", { expirationTtl: 60 });
+  for (const b of bolimlar) {
+    await edit(env, chat, null, { text: `🏅 <b>${esc(b.nomi)}</b>` });
+    for (let i = 0; i < b.ids.length; i += 100) {
+      await tg(env, "copyMessages", { chat_id: chat, from_chat_id: NATIJA_KANAL, message_ids: b.ids.slice(i, i + 100) });
+    }
+  }
+  return edit(env, chat, null, {
+    text: "✅ Natijalar yuborildi.\n\nSiz ham shunday natijaga erishing: 📝 kunlik va 📚 haftalik testlarni yeching!\n👉 @biokimyoatm · @kimyo_noldann",
+    reply_markup: { inline_keyboard: [[{ text: `⬅️ ${y.yil}-yil`, callback_data: `sy:${yi}` }, { text: "📅 Yillar", callback_data: "sn" }], ORQAGA] },
+  });
+}
+
 async function sertifikatBer(env, chat, uid, testId) {
   const u = await kvGet(env, `u:${uid}`);
   const n = u?.natijalar?.[testId];
@@ -404,6 +459,12 @@ async function onCallback(env, cb) {
   if (d === "nat") return natijaBolim(env, chat, mid, from.id);
   if (d === "srt") return sertifikatBolim(env, chat, mid, from.id);
   if (d === "mat") return materialBolim(env, chat, mid);
+  if (d === "sn") return natijaYillar(env, chat, mid);
+  if (d.startsWith("sy:")) return natijaYil(env, chat, mid, Number(d.slice(3)));
+  if (d.startsWith("sb:")) {
+    const [, yi, bi] = d.split(":");
+    return natijaYubor(env, chat, from.id, Number(yi), bi);
+  }
   if (d === "nxt") return keyingi(env, chat, mid, from.id);
   if (d === "fin") return yakunla(env, chat, mid, from);
   if (d === "stop") {

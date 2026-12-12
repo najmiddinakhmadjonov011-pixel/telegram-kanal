@@ -4,6 +4,7 @@
 - haftalik testlar: testlar/*.json (fayl nomidagi sana, 20:00 dan ochiladi)
 - savollar banki: kanalga allaqachon chiqqan quiz/quizlar postlari (yuborilgan/)
 - materiallar: kanalga chiqqan PDF hujjatlar (yuborilgan/fayllar, GitHub raw havolasi orqali)
+- sertifikatlar: o'quvchilar sertifikat natijalari, yillar bo'yicha (bot/sertifikatlar.json)
 
 Deploy oldidan avtomatik ishga tushadi: python3 bot/build.py
 """
@@ -66,9 +67,29 @@ def main():
         materiallar.append({"nomi": sarlavha, "url": REPO_RAW + "yuborilgan/fayllar/" + nom,
                             "sana": p["vaqt"][:10]})
 
-    out = {"testlar": testlar, "bank": bank, "materiallar": materiallar}
+    sertifikatlar = []
+    sf = ROOT / "bot" / "sertifikatlar.json"
+    if sf.exists():
+        sd = json.loads(sf.read_text(encoding="utf-8"))
+        for y in sorted(sd["yillar"], key=lambda y: -int(y["yil"])):
+            bolimlar = []
+            for b in y["bolimlar"]:
+                ids = []
+                for qism in str(b["ids"]).split(","):
+                    qism = qism.strip()
+                    if not qism:
+                        continue
+                    a, _, c = qism.partition("-")
+                    ids.extend(range(int(a), int(c or a) + 1))
+                bolimlar.append({"nomi": b["nomi"][:60], "ids": sorted(set(ids))})
+            sertifikatlar.append({"yil": int(y["yil"]), "bolimlar": bolimlar})
+
+    out = {"testlar": testlar, "bank": bank, "materiallar": materiallar,
+           "sertifikatlar": sertifikatlar}
     (ROOT / "bot" / "src" / "data.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
-    print(f"testlar: {len(testlar)}, bank: {len(bank)} savol, materiallar: {len(materiallar)}")
+    sn = sum(len(b["ids"]) for y in sertifikatlar for b in y["bolimlar"])
+    print(f"testlar: {len(testlar)}, bank: {len(bank)} savol, materiallar: {len(materiallar)}, "
+          f"sertifikat natijalari: {sn} post")
 
 
 if __name__ == "__main__":

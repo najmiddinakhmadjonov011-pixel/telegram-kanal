@@ -66,3 +66,9 @@ Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-.
 - `"tur": "rasm"`, `"fayl": "navbat/fayllar/kun-misoli-SANA.png"`, izoh (caption) ≤ 1024 belgi: "🖼 <b>Kun misoli</b> · fan", savol (a/b bandli bo'lishi mumkin), 4 variant, javob va yechim `<tg-spoiler>` ichida, "💡 Usul".
 - Rasmni o'zing chiz: SVG → PNG, `scripts/rasmlar.py` yordamchilari (ramka, raqam, orbitallar, saqla). Internetdan rasm olma. Raqamli ko'rsatkichlar qisqa va kesishmasin. PNG ni ochib ko'rib tekshir.
 - Mavzu — o'sha haftaning mavzusi. Namuna: 2026-12-09 … 2026-12-13 dagi kun-misoli fayllari va scripts/rasmlar.py.
+
+## 🏅 Botdagi "Sertifikat natijalari" bo'limi
+
+- O'quvchilarning kanalga tashlangan milliy sertifikat natijalari botda yillar bo'yicha turadi: `bot/sertifikatlar.json`.
+- Kanalga yangi sertifikat natijalari tashlansa, ularning post raqamlarini (t.me/biokimyoatm/RAQAM) shu faylga tegishli yil va bo'limga qo'shing (`"ids": "5100-5130"`), so'ng push — bot o'zi qayta joylanadi.
+- Hozirgi ro'yxat: 2024 (iyun), 2025 (mart, aprel, iyun, noyabr, dekabr), 2026 (avgust, oktabr).

@@ -1,0 +1,29 @@
+{
+  "_izoh": "@biokimyoatm kanaliga tashlangan o'quvchilar milliy sertifikat natijalari. 'ids' — kanal post raqamlari (t.me/biokimyoatm/RAQAM), oraliq '4826-4856' ko'rinishida. Yangi natija qo'shish: tegishli yilga yangi bo'lim yozing. Bot ularni kanaldan nusxa qilib yuboradi.",
+  "kanal": "@biokimyoatm",
+  "yillar": [
+    {
+      "yil": 2026,
+      "bolimlar": [
+        {"nomi": "Avgust 2026 — 10-maktab o‘quvchilari", "ids": "4826-4856, 4858-4860"},
+        {"nomi": "Oktabr 2026 — A+ natija", "ids": "4926"}
+      ]
+    },
+    {
+      "yil": 2025,
+      "bolimlar": [
+        {"nomi": "Mart 2025 — kimyo va biologiya", "ids": "4012-4030"},
+        {"nomi": "Aprel 2025", "ids": "4047"},
+        {"nomi": "Iyun 2025 — yil yakuni (barcha o‘quvchilar)", "ids": "4084-4138"},
+        {"nomi": "Noyabr 2025 — kimyo (11-sinflar)", "ids": "4524-4533"},
+        {"nomi": "Dekabr 2025 — o‘quvchilar yuborgan sertifikatlar", "ids": "4547-4608"}
+      ]
+    },
+    {
+      "yil": 2024,
+      "bolimlar": [
+        {"nomi": "Iyun 2024 — kimyo", "ids": "3540-3555"}
+      ]
+    }
+  ]
+}

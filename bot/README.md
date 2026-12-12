@@ -11,6 +11,7 @@ Kanallar boti endi shaxsiy chatda ham ishlaydi. Undan faqat ikkala kanalga obuna
 | 🏆 Reyting | Haftalik reyting, unga faqat birinchi urinish kiradi. Yakshanba 19:00 da top-10 @kimyo_noldann'ga e'lon qilinadi va @biokimyoatm'ga forward qilinadi. |
 | 🎓 Sertifikat | Haftalik testdan 80%+ natija olganlarga ism-familiyasi yozilgan PDF sertifikat beriladi. |
 | 🎁 Materiallar | Kanalga chiqqan PDF qo'llanmalar, bosilganda darhol yuboriladi. |
+| 🏅 Sertifikat natijalari | O'quvchilarning @biokimyoatm'ga tashlangan milliy sertifikat natijalari, yillar va bo'limlar bo'yicha. Bot ularni kanaldan nusxa qilib yuboradi. Ro'yxat: `bot/sertifikatlar.json` (post raqamlari). |
 | /stat | Faqat admin uchun: foydalanuvchilar soni. Ishlashi uchun GitHub'ga `ADMIN_ID` secret'ini qo'shish kerak. |
 
 ## Bir martalik sozlash (5 daqiqa)
