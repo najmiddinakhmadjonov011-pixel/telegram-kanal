@@ -65,8 +65,10 @@ def korik_yubor(api, root, navbat, chat_id, hozir):
         admin = admin or admin_id(api, chat_id)
         for f, p in postlar:
             if p["tur"] == "rasm":
-                api("sendPhoto", {"chat_id": admin, "caption": _matn(p), "parse_mode": "HTML"},
-                    files={"photo": root / p["fayl"]})
+                d = {"chat_id": admin, "caption": _matn(p), "parse_mode": "HTML"}
+                if p.get("tugma_url"):
+                    d["reply_markup"] = json.dumps({"inline_keyboard": [[{"text": p["tugma_matn"], "url": p["tugma_url"]}]]})
+                api("sendPhoto", d, files={"photo": root / p["fayl"]})
             else:
                 api("sendMessage", {"chat_id": admin, "text": _matn(p), "parse_mode": "HTML",
                                     "disable_web_page_preview": True})

@@ -185,8 +185,17 @@ def yubor(post, chat, holat):
                                 "disable_web_page_preview": True})
     elif tur == "rasm":
         # Rasm + izoh (savol, variantlar, spoyler ichida javob). Izoh ≤ 1024 belgi.
-        yub("sendPhoto", {"chat_id": chat, "caption": m(post.get("matn", "")),
-                          "parse_mode": "HTML"}, files={"photo": ROOT / post["fayl"]})
+        # Ixtiyoriy: "tugma_matn" + "tugma_url" — rasm tagida havola tugmasi; "pin": true — pin qilinadi.
+        d = {"chat_id": chat, "caption": m(post.get("matn", "")), "parse_mode": "HTML"}
+        if post.get("tugma_url"):
+            d["reply_markup"] = json.dumps({"inline_keyboard": [[{"text": post["tugma_matn"], "url": post["tugma_url"]}]]})
+        r = yub("sendPhoto", d, files={"photo": ROOT / post["fayl"]})
+        if post.get("pin"):
+            try:
+                api("pinChatMessage", {"chat_id": chat, "message_id": r["result"]["message_id"],
+                                       "disable_notification": True})
+            except RuntimeError as e:
+                print(f"Pin bo'lmadi: {e}")
     elif tur == "video":
         # Video (reel) + izoh. Izoh ≤ 1024 belgi, video ≤ 50 MB.
         # "fayl_url" berilsa va fayl repoda bo'lmasa, video avval o'sha havoladan yuklab olinadi
