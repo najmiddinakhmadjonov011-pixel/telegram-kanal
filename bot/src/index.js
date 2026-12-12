@@ -3,7 +3,9 @@
 import DATA from "./data.json";
 import { sertifikatPDF } from "./sertifikat.js";
 
-const KANALLAR = ["@biokimyoatm", "@kimyo_noldann"];
+const KANALLAR = ["@kimyo_noldann", "@biokimyoatm"];
+// Instagram obunasini bot tekshira olmaydi: foydalanuvchi "📸 Instagram" tugmasini bosib, sahifani ochgan bo'lishi kerak.
+const INSTAGRAM = "akhmadjonov_najmiddin";
 const KUNLIK_SONI = 10;
 const SERT_FOIZ = 80;
 const HARFLAR = ["A", "B", "C", "D", "E", "F"];
@@ -77,9 +79,11 @@ function testTop(id) {
 
 // ---------- obuna tekshiruvi ----------
 async function obunami(env, uid, majburiy = false) {
+  if (env.ADMIN_ID && String(uid) === String(env.ADMIN_ID)) return [];
   const kesh = `a:${uid}`;
   if (!majburiy && (await env.KV.get(kesh)) === "1") return [];
   const yoq = [];
+  if (!(await env.KV.get(`ig:${uid}`))) yoq.push("instagram");
   for (const k of KANALLAR) {
     const r = await tg(env, "getChatMember", { chat_id: k, user_id: uid });
     const st = r.ok ? r.result.status : "left";
@@ -93,11 +97,15 @@ async function obunami(env, uid, majburiy = false) {
 function obunaXabari(yoq) {
   return {
     text:
-      "👋 <b>Assalomu alaykum!</b>\n\nBotdan foydalanish uchun quyidagi kanallarga obuna bo‘ling, so‘ng <b>✅ Tekshirish</b> tugmasini bosing:\n\n" +
-      yoq.map((k) => `▫️ ${k}`).join("\n"),
+      "👋 <b>Assalomu alaykum!</b>\n\nBotdan foydalanish uchun quyidagilarga obuna bo‘ling, so‘ng <b>✅ Tekshirish</b> tugmasini bosing:\n\n" +
+      yoq.map((k) => (k === "instagram" ? `▫️ 📸 Instagram: @${INSTAGRAM}` : `▫️ ${k}`)).join("\n"),
     reply_markup: {
       inline_keyboard: [
-        ...yoq.map((k) => [{ text: `➕ ${k}`, url: `https://t.me/${k.slice(1)}` }]),
+        ...yoq.map((k) =>
+          k === "instagram"
+            ? [{ text: `📸 Instagram: @${INSTAGRAM}`, callback_data: "ig" }]
+            : [{ text: `➕ ${k}`, url: `https://t.me/${k.slice(1)}` }],
+        ),
         [{ text: "✅ Tekshirish", callback_data: "chk" }],
       ],
     },
@@ -430,6 +438,14 @@ async function onCallback(env, cb) {
   const mid = cb.message.message_id;
   const d = cb.data || "";
 
+  if (d === "ig") {
+    await env.KV.put(`ig:${from.id}`, "1");
+    await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
+    return edit(env, chat, null, {
+      text: "📸 Instagram sahifamizga obuna bo‘ling, so‘ng yuqoridagi <b>✅ Tekshirish</b> tugmasini bosing.",
+      reply_markup: { inline_keyboard: [[{ text: "📸 Instagramni ochish", url: `https://www.instagram.com/${INSTAGRAM}/` }]] },
+    });
+  }
   if (d === "chk") {
     const yoq = await obunami(env, from.id, true);
     if (yoq.length) {

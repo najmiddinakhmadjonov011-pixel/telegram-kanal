@@ -199,6 +199,8 @@ let oxirgiSaqlash = Date.now();
 let oxirgiTekshiruv = Date.now();
 console.log(`Bot ishga tushdi, ${DAQIQA} daqiqa ishlaydi`);
 await api("setMyCommands", { commands: [{ command: "start", description: "Menyu" }] });
+// Admin (kanal egasi) obuna tekshiruvisiz foydalanadi va /stat ko'ra oladi
+if (!env.ADMIN_ID) { const a = await adminId(); if (a) env.ADMIN_ID = String(a); }
 
 let kod = 0;
 while (Date.now() < tugash) {
