@@ -94,18 +94,24 @@ async function obunami(env, uid, majburiy = false) {
   return yoq;
 }
 
+// Har doim uchala obuna ko'rsatiladi: bajarilgani ✅, qolgani ➕
+const OBUNALAR = [
+  { k: "@kimyo_noldann", nomi: "🧪 Kimyo Axmadjonov — @kimyo_noldann", url: "https://t.me/kimyo_noldann" },
+  { k: "@biokimyoatm", nomi: "🧬 BioKimyoATM — @biokimyoatm", url: "https://t.me/biokimyoatm" },
+  { k: "instagram", nomi: `📸 Instagram — @${INSTAGRAM}` },
+];
 function obunaXabari(yoq) {
   return {
     text:
-      "👋 <b>Assalomu alaykum!</b>\n\nBotdan foydalanish uchun quyidagilarga obuna bo‘ling, so‘ng <b>✅ Tekshirish</b> tugmasini bosing:\n\n" +
-      yoq.map((k) => (k === "instagram" ? `▫️ 📸 Instagram: @${INSTAGRAM}` : `▫️ ${k}`)).join("\n"),
+      "👋 <b>Assalomu alaykum!</b>\n\nBotdan foydalanish uchun quyidagi <b>3 ta</b> sahifaga obuna bo‘ling, so‘ng <b>✅ Tekshirish</b> tugmasini bosing:\n\n" +
+      OBUNALAR.map((o, n) => `${yoq.includes(o.k) ? "❌" : "✅"} ${n + 1}. ${o.nomi}`).join("\n"),
     reply_markup: {
       inline_keyboard: [
-        ...yoq.map((k) =>
-          k === "instagram"
-            ? [{ text: `📸 Instagram: @${INSTAGRAM}`, callback_data: "ig" }]
-            : [{ text: `➕ ${k}`, url: `https://t.me/${k.slice(1)}` }],
-        ),
+        ...OBUNALAR.map((o) => [
+          o.k === "instagram"
+            ? { text: `${yoq.includes(o.k) ? "➕" : "✅"} ${o.nomi}`, callback_data: "ig" }
+            : { text: `${yoq.includes(o.k) ? "➕" : "✅"} ${o.nomi}`, url: o.url },
+        ]),
         [{ text: "✅ Tekshirish", callback_data: "chk" }],
       ],
     },
