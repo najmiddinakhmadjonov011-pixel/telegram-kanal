@@ -365,7 +365,7 @@ async function natijaYubor(env, chat, uid, yi, bi) {
   for (const b of bolimlar) {
     await edit(env, chat, null, { text: `🏅 <b>${esc(b.nomi)}</b>` });
     for (let i = 0; i < b.ids.length; i += 100) {
-      await tg(env, "copyMessages", { chat_id: chat, from_chat_id: NATIJA_KANAL, message_ids: b.ids.slice(i, i + 100) });
+      await tg(env, "copyMessages", { chat_id: chat, from_chat_id: b.kanal || NATIJA_KANAL, message_ids: b.ids.slice(i, i + 100) });
     }
   }
   return edit(env, chat, null, {

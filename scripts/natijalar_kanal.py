@@ -76,20 +76,31 @@ def main():
                                             f"BiokimyoATM o‘quvchilari · {jami} ta natija 🏅"})
             h["yillar"][yil] = r["message_id"]
             saqla()
+        else:  # sarlavhadagi sonni yangilash
+            try:
+                api("editMessageText", {"chat_id": kanal, "message_id": h["yillar"][yil], "parse_mode": "HTML",
+                                        "text": f"📅 <b>{yil}-YIL</b> — milliy sertifikat natijalari\n\n"
+                                                f"BiokimyoATM o‘quvchilari · {jami} ta natija 🏅"})
+            except RuntimeError as e:
+                if "not modified" not in str(e):
+                    print(f"Sarlavha yangilanmadi: {e}")
         for b in y["bolimlar"]:
             kalit = f"{yil}:{b['nomi']}"
             if kalit in h["bolimlar"]:
                 continue
             ids = oraliq(b["ids"])
+            # manba: kanal (standart) yoki adminning bot bilan shaxsiy chati (botga yuborilgan sertifikatlar)
+            src = b.get("manba_chat") or b.get("kanal") or ("@" + manba)
             api("sendMessage", {"chat_id": kanal, "parse_mode": "HTML",
                                 "text": f"🏅 <b>{b['nomi']}</b>\n📅 {yil}-yil · {len(ids)} ta"})
             for i in range(0, len(ids), 10):
-                api("copyMessages", {"chat_id": kanal, "from_chat_id": "@" + manba, "message_ids": ids[i:i + 10]})
+                api("copyMessages", {"chat_id": kanal, "from_chat_id": src, "message_ids": ids[i:i + 10]})
                 time.sleep(3)
+            asl = (f"🔗 Asl post: <a href=\"https://t.me/{manba}/{ids[0]}\">t.me/{manba}/{ids[0]}</a>\n"
+                   if src == "@" + manba else "")
             r = api("sendMessage", {
                 "chat_id": kanal, "parse_mode": "HTML", "disable_web_page_preview": True,
-                "text": f"🔗 Asl post: <a href=\"https://t.me/{manba}/{ids[0]}\">t.me/{manba}/{ids[0]}</a>\n"
-                        f"🧪🧬 Kanal: @{manba}\n🤖 Barcha natijalar va testlar: @{BOT}"})
+                "text": asl + f"🧪🧬 Kanal: @{manba}\n🤖 Barcha natijalar va testlar: @{BOT}"})
             h["bolimlar"][kalit] = r["message_id"]
             saqla()
             print(f"Joylandi: {kalit} ({len(ids)} ta)")

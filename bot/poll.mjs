@@ -82,6 +82,48 @@ function git(...a) {
   return execFileSync("git", a, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
 }
 
+// Admin botga yuborgan rasm/fayllar (sertifikatlar): kanal/botga-yuklangan.json ga yoziladi,
+// keyin scripts/natijalar_kanal.py ularni natijalar kanaliga joylaydi.
+function gitSaqla(ozgartir, xabar) {
+  for (let urinish = 0; urinish < 4; urinish++) {
+    try {
+      git("pull", "-q", "--rebase", "origin", "main");
+      if (!ozgartir()) return;
+      git("add", "-A", "kanal", "navbat");
+      git("commit", "-q", "-m", xabar);
+      git("push", "-q", "origin", "HEAD:main");
+      return;
+    } catch (e) {
+      console.log("git saqlashda xato, qayta urinish:", String(e.stderr || e.message).slice(0, 300));
+      try { git("reset", "-q", "--hard", "origin/main"); } catch {}
+      execFileSync("sleep", ["5"]);
+    }
+  }
+}
+
+const javobBerilganGuruh = new Set();
+async function yuklash(msg) {
+  const fp = path.join(ROOT, "kanal", "botga-yuklangan.json");
+  const yozuv = {
+    chat: msg.chat.id, id: msg.message_id, tur: msg.photo ? "rasm" : "fayl",
+    guruh: msg.media_group_id || null, izoh: msg.caption || "",
+    sana: new Date(msg.date * 1000).toISOString(),
+  };
+  gitSaqla(() => {
+    const r = fs.existsSync(fp) ? JSON.parse(fs.readFileSync(fp, "utf8")) : [];
+    if (r.some((x) => x.chat === yozuv.chat && x.id === yozuv.id)) return false;
+    r.push(yozuv);
+    fs.mkdirSync(path.dirname(fp), { recursive: true });
+    fs.writeFileSync(fp, JSON.stringify(r, null, 2));
+    return true;
+  }, `Botga yuklandi: ${yozuv.tur} ${yozuv.id}`);
+  console.log(`YUKLANDI ${yozuv.tur} ${yozuv.id}`);
+  if (yozuv.guruh && javobBerilganGuruh.has(yozuv.guruh)) return;
+  if (yozuv.guruh) javobBerilganGuruh.add(yozuv.guruh);
+  await api("sendMessage", { chat_id: msg.chat.id, reply_to_message_id: msg.message_id,
+    text: "✅ Saqlandi. Natijalar kanaliga joylash uchun Claude'ga ayting." });
+}
+
 function tasdiqYoz(qarorlar) {
   for (let urinish = 0; urinish < 4; urinish++) {
     try {
@@ -175,7 +217,10 @@ while (Date.now() < tugash) {
     offset = u.update_id + 1;
     try {
       const d = u.callback_query?.data || "";
+      const msg = u.message;
       if (/^(ok|no):/.test(d)) await tasdiq(u.callback_query);
+      else if (msg && msg.chat.type === "private" && (msg.photo || msg.document) && msg.from.id === (await adminId()))
+        await yuklash(msg);
       else
         await worker.fetch(
           new Request("https://lokal/webhook", {

@@ -81,7 +81,10 @@ def main():
                         continue
                     a, _, c = qism.partition("-")
                     ids.extend(range(int(a), int(c or a) + 1))
-                bolimlar.append({"nomi": b["nomi"][:60], "ids": sorted(set(ids))})
+                if b.get("manba_chat"):  # shaxsiy chatdagi xabarlar botda ko'rsatilmaydi
+                    continue
+                bolimlar.append({"nomi": b["nomi"][:60], "ids": sorted(set(ids)),
+                                 "kanal": b.get("kanal", sd["kanal"])})
             sertifikatlar.append({"yil": int(y["yil"]), "bolimlar": bolimlar})
 
     out = {"testlar": testlar, "bank": bank, "materiallar": materiallar,
