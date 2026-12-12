@@ -14,7 +14,10 @@ Kanallar boti endi shaxsiy chatda ham ishlaydi. Undan faqat ikkala kanalga obuna
 | 🏅 Sertifikat natijalari | O'quvchilarning @biokimyoatm'ga tashlangan milliy sertifikat natijalari, yillar va bo'limlar bo'yicha. Bot ularni kanaldan nusxa qilib yuboradi. Ro'yxat: `bot/sertifikatlar.json` (post raqamlari). |
 | /stat | Faqat admin uchun: foydalanuvchilar soni. Ishlashi uchun GitHub'ga `ADMIN_ID` secret'ini qo'shish kerak. |
 
-## Bir martalik sozlash (5 daqiqa)
+## Hozir qanday ishlaydi (Cloudflare'siz)
+Bot GitHub Actions'da ishlaydi: `.github/workflows/bot-github.yml` → `bot/poll.mjs`. U ~5,5 soat ishlaydi va o'zi keyingi ishni boshlaydi; repo yangilansa yangi ma'lumot bilan qayta turadi. Foydalanuvchilar ma'lumoti actions/cache'da saqlanadi. Tasdiqlash tugmalari (`scripts/korik.py`) ham shu yerda qayta ishlanadi. Pastdagi Cloudflare sozlansa, webhook o'rnatiladi va GitHub'dagi ish o'zi to'xtaydi.
+
+## Bir martalik sozlash (5 daqiqa, ixtiyoriy — Cloudflare)
 1. https://dash.cloudflare.com/sign-up sahifasida bepul akkaunt oching.
 2. **My Profile → API Tokens → Create Token** bo'limida **"Edit Cloudflare Workers"** shablonini tanlang. **Account Resources** va **Zone Resources** uchun *All accounts* va *All zones* ni belgilang, so'ng **Create Token** ni bosib, tokenni nusxalang.
 3. GitHub'da repo'ni oching: **Settings → Secrets and variables → Actions → New repository secret**.
