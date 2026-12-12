@@ -186,7 +186,7 @@ function yangilandimi() {
   try {
     git("fetch", "-q", "origin", "main");
     const ozg = git("diff", "--name-only", BOSH, "FETCH_HEAD").split("\n");
-    return ozg.some((f) => /^(bot\/|testlar\/|yuborilgan\/[^/]+\.json$)/.test(f));
+    return ozg.some((f) => /^(bot\/|testlar\/|kitob\/testlar-2-qism\.json$|yuborilgan\/[^/]+\.json$)/.test(f));
   } catch (e) {
     console.log("fetch xatosi:", String(e.message).slice(0, 200));
     return false;

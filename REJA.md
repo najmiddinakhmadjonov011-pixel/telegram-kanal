@@ -47,6 +47,7 @@ Kuniga faqat BITTA quiz to'plami — 5 ta savol (20:00; yakshanba 12:00). 12:00 
 
 - `kitob/testlar-2-qism.json` — "Kimyo. Mavzulashtirilgan testlar to'plami, 2-qism" (58 mavzu, 5941 savol, javob kaliti bilan).
   Tuzilishi: `mavzular["N"]` → `nom`, `savollar[]` (`n`, `bolim`, `daraja` 1–3, `savol`, `qosh` — qo'shimcha qatorlar, `variantlar` A–D, `javob`, `rasm`).
+- 🎯 Shu to'plam botdagi **Adaptiv test** banki ham (`bot/build.py` → `adaptiv`, 2026-12-12 dan): kalitda xato topilsa, `kitob/testlar-2-qism.json` ning o'zida tuzat — bot o'zi yangilanadi. Kanal uchun ishlatilgan savollar botda ham qolaveradi, bu muammo emas.
 - ❗ Najmiddin (2026-12-10): 1–2-darajali savollar kanal uchun juda oson. Kanalga chiqadigan HAR BIR savol (kun testi, nazariya quizi, kun misoli) kamida 3-darajali bo'lsin.
 - BARCHA quizlar (KUNIGA BITTA to'plam, 5 ta savol: dushanba–shanba 20:00, yakshanba 12:00 — FAQAT 3-daraja), nazariya quizlari (3-daraja, o'sha bo'lim) va
   🖼 Kun misoli (3-daraja, kitobda 4-daraja yo'q) shu to'plamdan olinadi, mavzular tartibida (1-mavzudan). Savol so'zma-so'z, javob kitob kalitidan —

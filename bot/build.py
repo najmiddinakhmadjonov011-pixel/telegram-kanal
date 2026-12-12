@@ -5,6 +5,7 @@
 - savollar banki: kanalga allaqachon chiqqan quiz/quizlar postlari (yuborilgan/)
 - materiallar: kanalga chiqqan PDF hujjatlar (yuborilgan/fayllar, GitHub raw havolasi orqali)
 - sertifikatlar: o'quvchilar sertifikat natijalari, yillar bo'yicha (bot/sertifikatlar.json)
+- adaptiv: adaptiv test savollari banki — kitob/testlar-2-qism.json (58 mavzu, bo'lim va daraja bilan)
 
 Deploy oldidan avtomatik ishga tushadi: python3 bot/build.py
 """
@@ -87,12 +88,35 @@ def main():
                                  "kanal": b.get("kanal", sd["kanal"])})
             sertifikatlar.append({"yil": int(y["yil"]), "bolimlar": bolimlar})
 
+    # Adaptiv test: mavzu -> bo'limlar (kichik mavzular) -> savollar [matn, variantlar, to'g'ri, bo'lim, daraja]
+    adaptiv = []
+    kf = ROOT / "kitob" / "testlar-2-qism.json"
+    if kf.exists():
+        kd = json.loads(kf.read_text(encoding="utf-8"))
+        for n, m in sorted(kd["mavzular"].items(), key=lambda x: int(x[0])):
+            bolimlar, qs = [], []
+            for q in m["savollar"]:
+                if q.get("rasm") or q.get("javob") not in "ABCD" or len(q.get("variantlar", {})) != 4:
+                    continue
+                matn = "\n".join([toza(q["savol"])] + [toza(x) for x in q.get("qosh", []) if toza(x)])
+                v = [toza(q["variantlar"][h]) for h in "ABCD"]
+                if len(matn) > 1500 or not all(v):
+                    continue
+                b = toza(q.get("bolim", "")) or "Umumiy"
+                if b not in bolimlar:
+                    bolimlar.append(b)
+                d = int(q.get("daraja", 2))
+                qs.append([matn, v, "ABCD".index(q["javob"]), bolimlar.index(b), min(3, max(1, d))])
+            if qs:
+                adaptiv.append({"n": int(n), "nom": toza(m["nom"]), "bolimlar": bolimlar, "q": qs})
+
     out = {"testlar": testlar, "bank": bank, "materiallar": materiallar,
-           "sertifikatlar": sertifikatlar}
+           "sertifikatlar": sertifikatlar, "adaptiv": adaptiv}
     (ROOT / "bot" / "src" / "data.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     sn = sum(len(b["ids"]) for y in sertifikatlar for b in y["bolimlar"])
     print(f"testlar: {len(testlar)}, bank: {len(bank)} savol, materiallar: {len(materiallar)}, "
-          f"sertifikat natijalari: {sn} post")
+          f"sertifikat natijalari: {sn} post, adaptiv: {len(adaptiv)} mavzu, "
+          f"{sum(len(m['q']) for m in adaptiv)} savol")
 
 
 if __name__ == "__main__":

@@ -117,6 +117,7 @@ function menyu(ism) {
   return {
     text:
       `🧪🧬 <b>${esc(ism)}, xush kelibsiz!</b>\n\n` +
+      "🎯 <b>Adaptiv test</b> — savollar sizning natijalaringizga moslab tuziladi\n" +
       "📝 <b>Kunlik test</b> — har kuni yangi 10 ta savol\n" +
       "📚 <b>Haftalik testlar</b> — sertifikat formatida\n" +
       "🏆 <b>Reyting</b> — haftaning eng yaxshilari\n" +
@@ -125,6 +126,7 @@ function menyu(ism) {
       "🏅 <b>Sertifikat natijalari</b> — o‘quvchilarimiz natijalari, yillar bo‘yicha",
     reply_markup: {
       inline_keyboard: [
+        [{ text: "🎯 Adaptiv test (sizga moslashadi)", callback_data: "ad" }],
         [{ text: "📝 Kunlik test", callback_data: "kun" }, { text: "📚 Haftalik testlar", callback_data: "hft" }],
         [{ text: "🏆 Reyting", callback_data: "rey" }, { text: "👤 Natijalarim", callback_data: "nat" }],
         [{ text: "🎓 Sertifikat", callback_data: "srt" }, { text: "🎁 Materiallar", callback_data: "mat" }],
@@ -156,6 +158,7 @@ function savolMatni(test, i, sess) {
   return {
     text:
       `<b>${esc(test.nomi)}</b>\nSavol ${i + 1}/${test.savollar.length} · ✅ ${sess.togri}\n\n` +
+      (q.teg ? `<i>${esc(q.teg)}</i>\n` : "") +
       `<b>${esc(q.s)}</b>\n\n` +
       q.v.map((v, k) => `${HARFLAR[k]}) ${esc(v)}`).join("\n"),
     reply_markup: {
@@ -178,11 +181,12 @@ async function testBoshla(env, chat, msgId, uid, testId) {
 async function javob(env, chat, msgId, uid, i, k, cbId) {
   const sess = await kvGet(env, `s:${uid}`);
   if (!sess || sess.i !== i) return tg(env, "answerCallbackQuery", { callback_query_id: cbId, text: "Bu savol eskirgan" });
-  const test = testTop(sess.test);
+  const test = sessTest(sess);
   const q = test.savollar[i];
   const ok = k === q.t;
   if (ok) sess.togri++;
   else sess.xato.push(i + 1);
+  if (sess.ad) sess.ad.j[i] = ok ? 1 : 0;
   sess.i++;
   await kvPut(env, `s:${uid}`, sess, 7200);
   tg(env, "answerCallbackQuery", { callback_query_id: cbId, text: ok ? "✅ To‘g‘ri!" : `❌ To‘g‘ri javob: ${HARFLAR[q.t]}` });
@@ -192,7 +196,9 @@ async function javob(env, chat, msgId, uid, i, k, cbId) {
   const oxirgi = sess.i >= test.savollar.length;
   return edit(env, chat, msgId, {
     text:
-      `<b>${esc(test.nomi)}</b>\nSavol ${i + 1}/${test.savollar.length}\n\n<b>${esc(q.s)}</b>\n\n` +
+      `<b>${esc(test.nomi)}</b>\nSavol ${i + 1}/${test.savollar.length}\n\n` +
+      (q.teg ? `<i>${esc(q.teg)}</i>\n` : "") +
+      `<b>${esc(q.s)}</b>\n\n` +
       q.v.map((v, n) => `${HARFLAR[n]}) ${esc(v)}`).join("\n") + `\n\n${izoh}`,
     reply_markup: { inline_keyboard: [[{ text: oxirgi ? "🏁 Natijani ko‘rish" : "Keyingi ➡️", callback_data: oxirgi ? "fin" : "nxt" }]] },
   });
@@ -201,13 +207,14 @@ async function javob(env, chat, msgId, uid, i, k, cbId) {
 async function keyingi(env, chat, msgId, uid) {
   const sess = await kvGet(env, `s:${uid}`);
   if (!sess) return menyuniKorsat(env, chat, msgId, uid);
-  return edit(env, chat, msgId, savolMatni(testTop(sess.test), sess.i, sess));
+  return edit(env, chat, msgId, savolMatni(sessTest(sess), sess.i, sess));
 }
 
 async function yakunla(env, chat, msgId, from) {
   const uid = from.id;
   const sess = await kvGet(env, `s:${uid}`);
   if (!sess) return menyuniKorsat(env, chat, msgId, uid);
+  if (sess.ad) return adYakunla(env, chat, msgId, uid, sess);
   const test = testTop(sess.test);
   const jami = test.savollar.length;
   const foiz = Math.round((sess.togri / jami) * 100);
@@ -242,6 +249,272 @@ async function yakunla(env, chat, msgId, from) {
       (birinchi ? "\n🏆 Ballaringiz haftalik reytingga qo‘shildi." : "\nℹ️ Reytingga faqat birinchi urinish kiradi.") +
       (!test.kunlik && foiz < SERT_FOIZ ? `\n🎓 Sertifikat uchun kamida ${SERT_FOIZ}% kerak.` : ""),
     reply_markup: { inline_keyboard: tugmalar },
+  });
+}
+
+// ---------- adaptiv test ----------
+// "Adaptiv kimyo testlari" ilovasidagi algoritm, botga moslangan:
+// 1) Har bir o'quvchi uchun har bir kichik mavzu (kitobdagi bo'lim) bo'yicha o'zlashtirish:
+//    m = (c + K·g) / (n + K), g — shu kichik mavzu bo'yicha barcha o'quvchilar o'rtachasi (Bayes tuzatishi).
+//    Oson savolni yechish 0,8 ball, qiyinini yecholmaslik 0,2 ball; har testdan keyin eski natijalar 0,85 ga kamayadi.
+// 2) Savollar mavzularga o'zlashtirishga qarab bo'linadi: qiynalgan mavzuga ko'p, yaxshi bilganiga kam (Sent-Lague).
+// 3) Mavzu ichida zaif va hali tekshirilmagan kichik mavzularga ustunlik; daraja ham moslashadi:
+//    zaif (<45%) — 1-daraja, o'rta (45–69%) — 2-daraja, yaxshi (≥70%) — 3-daraja. Birinchi test — diagnostik (2-daraja).
+const AD_SONI = 10;
+const AD_K = 2;
+const AD_F = 0.7;
+const AD_KORILGAN = 600;
+const AD_DOIRA = {
+  s0: { nom: "Hamma mavzular", dan: 1, gacha: 58 },
+  s1: { nom: "Umumiy kimyo (1–32)", dan: 1, gacha: 32 },
+  s2: { nom: "Anorganik kimyo (33–41)", dan: 33, gacha: 41 },
+  s3: { nom: "Organik kimyo (42–53)", dan: 42, gacha: 53 },
+  s4: { nom: "Masalalar: oleum, plastinka, aralashma (54–58)", dan: 54, gacha: 58 },
+};
+const AD = () => DATA.adaptiv || [];
+const adMavzu = (n) => AD().find((m) => m.n === n);
+const adKalit = (n, b) => `${n}|${b}`;
+
+function adDoira(sc) {
+  if (AD_DOIRA[sc]) return { nom: AD_DOIRA[sc].nom, mavzular: AD().filter((m) => m.n >= AD_DOIRA[sc].dan && m.n <= AD_DOIRA[sc].gacha) };
+  const m = sc.startsWith("m") && adMavzu(Number(sc.slice(1)));
+  return m ? { nom: `${m.n}. ${m.nom}`, mavzular: [m] } : null;
+}
+
+const adW = (m) => 1 - AD_F + AD_F * Math.pow((1 - m) / 0.5, 3);
+function adTanla(items, k) {
+  const pool = items.slice(), out = [];
+  while (out.length < k && pool.length) {
+    const tot = pool.reduce((a, b) => a + b.w, 0);
+    let r = Math.random() * tot, i = 0;
+    for (; i < pool.length - 1; i++) { r -= pool[i].w; if (r <= 0) break; }
+    out.push(pool.splice(i, 1)[0]);
+  }
+  return out;
+}
+const adOncha = (a) => (a && a[1] >= 3 ? (a[0] + 1) / (a[1] + 2) : null);
+
+// o'quvchining kichik mavzu va mavzu bo'yicha bahosi
+function adBaho(p, g, m) {
+  const subs = m.bolimlar.map((_, b) => {
+    const k = adKalit(m.n, b);
+    const a = p.s[k];
+    const pr = adOncha(g[k]) ?? adOncha(g[`${m.n}`]) ?? 0.5;
+    return a && a[3] ? { b, m: (a[0] + AD_K * pr) / (a[1] + AD_K), rc: a[2], rn: a[3], bor: true } : { b, m: pr, rc: 0, rn: 0, bor: false };
+  });
+  let c = 0, n = 0, rc = 0, rn = 0;
+  m.bolimlar.forEach((_, b) => { const a = p.s[adKalit(m.n, b)]; if (a) { c += a[0]; n += a[1]; rc += a[2]; rn += a[3]; } });
+  const pr = adOncha(g[`${m.n}`]) ?? 0.5;
+  return { subs, m: rn ? (c + AD_K * pr) / (n + AD_K) : pr, rc, rn, bor: rn > 0 };
+}
+
+async function adProfil(env, uid) {
+  return (await kvGet(env, `ad:${uid}`)) || { s: {}, k: [], testlar: 0 };
+}
+
+function adReja(p, g, mavzular) {
+  const N = AD_SONI;
+  const TM = new Map(mavzular.map((m) => [m.n, adBaho(p, g, m)]));
+  const tw = mavzular.map((m) => ({ m, w: adW(TM.get(m.n).m) }));
+  const alloc = new Map(mavzular.map((m) => [m.n, 0]));
+  const yaxshi = (m) => TM.get(m.n).bor && TM.get(m.n).m >= 0.85;
+  const must = tw.filter((x) => !yaxshi(x.m));
+  let rest = N;
+  if (must.length && N >= must.length) { must.forEach((x) => alloc.set(x.m.n, 1)); rest -= must.length; }
+  else { adTanla(must.length ? must : tw, N).forEach((x) => alloc.set(x.m.n, 1)); rest = N - [...alloc.values()].reduce((a, b) => a + b, 0); }
+  for (let k = 0; k < rest; k++) {
+    let best = null, bv = -1;
+    tw.forEach((x) => { const v = x.w / (alloc.get(x.m.n) + 0.5) + Math.random() * 1e-9; if (v > bv) { bv = v; best = x; } });
+    alloc.set(best.m.n, alloc.get(best.m.n) + 1);
+  }
+  const korilgan = new Set(p.k);
+  const tanlangan = new Set();
+  const savollar = [];
+  mavzular.forEach((m) => {
+    let k = alloc.get(m.n);
+    if (!k) return;
+    const tm = TM.get(m.n);
+    const subs = tm.subs.map((s) => ({ ...s, w: adW(s.m) * (s.bor ? 1 : 1.15) }));
+    while (k > 0) {
+      const take = adTanla(subs, Math.min(k, subs.length));
+      take.forEach((s) => {
+        const daraja = s.bor || tm.bor ? (s.m < 0.45 ? 1 : s.m < 0.7 ? 2 : 3) : 2;
+        // avval: shu bo'lim + shu daraja, ko'rilmagan; keyin yaqin daraja; keyin butun mavzu
+        const ok = (i, q, yangi) => !tanlangan.has(`${m.n}.${i}`) && (!yangi || !korilgan.has(`${m.n}.${i}`));
+        const nomzod = [];
+        m.q.forEach((q, i) => nomzod.push({ i, q }));
+        const bosqich = [
+          (x) => x.q[3] === s.b && x.q[4] === daraja && ok(x.i, x.q, true),
+          (x) => x.q[3] === s.b && Math.abs(x.q[4] - daraja) === 1 && ok(x.i, x.q, true),
+          (x) => x.q[3] === s.b && ok(x.i, x.q, true),
+          (x) => x.q[4] === daraja && ok(x.i, x.q, true),
+          (x) => ok(x.i, x.q, true),
+          (x) => x.q[3] === s.b && ok(x.i, x.q, false),
+          (x) => ok(x.i, x.q, false),
+        ];
+        for (const f of bosqich) {
+          const l = nomzod.filter(f);
+          if (l.length) {
+            const x = l[Math.floor(Math.random() * l.length)];
+            tanlangan.add(`${m.n}.${x.i}`);
+            savollar.push([m.n, x.i]);
+            break;
+          }
+        }
+      });
+      k -= take.length;
+    }
+  });
+  return savollar.sort((a, b) => adMavzu(a[0]).q[a[1]][4] - adMavzu(b[0]).q[b[1]][4] || a[0] - b[0]);
+}
+
+function adSavol([n, i]) {
+  const m = adMavzu(n);
+  const q = m.q[i];
+  return { s: q[0], v: q[1], t: q[2], i: "", teg: `${n}-mavzu · ${m.bolimlar[q[3]]} · ${q[4]}-daraja` };
+}
+
+function adTest(sess) {
+  return { id: "ad", nomi: "🎯 Adaptiv test", adaptiv: true, savollar: sess.ad.q.map(adSavol) };
+}
+
+function sessTest(sess) {
+  return sess.ad ? adTest(sess) : testTop(sess.test);
+}
+
+const adBelgi = (m) => (m < 0.45 ? "🔴" : m < 0.7 ? "🟡" : "🟢");
+const foizi = (x) => `${Math.round(x * 100)}%`;
+
+async function adaptivBolim(env, chat, msgId, uid) {
+  const p = await adProfil(env, uid);
+  const bor = Object.keys(p.s).length > 0;
+  return edit(env, chat, msgId, {
+    text:
+      "🎯 <b>Adaptiv test</b>\n\n" +
+      `Har bir test ${AD_SONI} ta savol, <b>sizning natijalaringizga moslab</b> tuziladi:\n` +
+      "▫️ qiynalgan mavzularingizdan ko‘proq, yaxshi bilganlaringizdan kamroq savol tushadi;\n" +
+      "▫️ zaif mavzuda oson, yaxshi o‘zlashtirilgan mavzuda qiyin savol beriladi;\n" +
+      "▫️ yechgan savollaringiz qaytarilmaydi.\n\n" +
+      "Savollar: «Kimyo. Mavzulashtirilgan testlar to‘plami», 2-qism (58 mavzu).\n" +
+      (bor ? `\nSiz ${p.testlar} ta adaptiv test yechgansiz. Bo‘limni tanlang:` : "\nBirinchi test diagnostik bo‘ladi. Bo‘limni tanlang:"),
+    reply_markup: {
+      inline_keyboard: [
+        ...["s1", "s2", "s3", "s4", "s0"].map((k) => [{ text: AD_DOIRA[k].nom, callback_data: `a:${k}` }]),
+        [{ text: "📋 Bitta mavzuni tanlash", callback_data: "am:1" }],
+        ...(bor ? [[{ text: "📊 Mening darajam", callback_data: "ads" }]] : []),
+        ORQAGA,
+      ],
+    },
+  });
+}
+
+async function adMavzular(env, chat, msgId, sahifa) {
+  const hammasi = AD();
+  const yarim = Math.ceil(hammasi.length / 2);
+  const ms = sahifa === 2 ? hammasi.slice(yarim) : hammasi.slice(0, yarim);
+  const qator = [];
+  for (let i = 0; i < ms.length; i += 2) {
+    qator.push(ms.slice(i, i + 2).map((m) => ({ text: `${m.n}. ${m.nom}`.slice(0, 40), callback_data: `a:m${m.n}` })));
+  }
+  return edit(env, chat, msgId, {
+    text: `📋 <b>Mavzuni tanlang</b> (${sahifa}/2)`,
+    reply_markup: {
+      inline_keyboard: [
+        ...qator,
+        [sahifa === 1 ? { text: "Keyingi ➡️", callback_data: "am:2" } : { text: "⬅️ Oldingi", callback_data: "am:1" }, { text: "🎯 Adaptiv test", callback_data: "ad" }],
+      ],
+    },
+  });
+}
+
+async function adBoshla(env, chat, msgId, uid, sc) {
+  const doira = adDoira(sc);
+  if (!doira || !doira.mavzular.length) return edit(env, chat, msgId, { text: "Bu bo‘lim topilmadi.", reply_markup: { inline_keyboard: [[{ text: "🎯 Adaptiv test", callback_data: "ad" }]] } });
+  const p = await adProfil(env, uid);
+  const g = (await kvGet(env, "adg")) || {};
+  const q = adReja(p, g, doira.mavzular);
+  if (!q.length) return edit(env, chat, msgId, { text: "Savollar topilmadi.", reply_markup: { inline_keyboard: [ORQAGA] } });
+  const sess = { test: "ad", i: 0, togri: 0, xato: [], ad: { sc, q, j: [] } };
+  await kvPut(env, `s:${uid}`, sess, 7200);
+  return edit(env, chat, msgId, savolMatni(adTest(sess), 0, sess));
+}
+
+async function adYakunla(env, chat, msgId, uid, sess) {
+  const p = await adProfil(env, uid);
+  const g = (await kvGet(env, "adg")) || {};
+  // shu testda uchragan kichik mavzular: eski natijalar 0,85 ga kamayadi, keyin yangilari qo'shiladi
+  const yangi = {};
+  sess.ad.q.forEach(([n, i], k) => {
+    const q = adMavzu(n).q[i];
+    const ok = sess.ad.j[k] === 1;
+    const y = ok ? (q[4] === 1 ? 0.8 : 1) : q[4] === 3 ? 0.2 : 0;
+    const key = adKalit(n, q[3]);
+    const a = (yangi[key] = yangi[key] || [0, 0, 0, 0]);
+    a[0] += y; a[1] += 1; a[2] += ok ? 1 : 0; a[3] += 1;
+    for (const gk of [key, `${n}`]) {
+      const b = (g[gk] = g[gk] || [0, 0]);
+      b[0] += y; b[1] += 1;
+    }
+  });
+  for (const [key, a] of Object.entries(yangi)) {
+    const o = p.s[key] || [0, 0, 0, 0];
+    p.s[key] = [+(o[0] * 0.85 + a[0]).toFixed(3), +(o[1] * 0.85 + a[1]).toFixed(3), o[2] + a[2], o[3] + a[3]];
+  }
+  p.k = [...p.k, ...sess.ad.q.map(([n, i]) => `${n}.${i}`)].slice(-AD_KORILGAN);
+  p.testlar = (p.testlar || 0) + 1;
+  await kvPut(env, `ad:${uid}`, p);
+  await kvPut(env, "adg", g);
+  await env.KV.delete(`s:${uid}`);
+
+  const jami = sess.ad.q.length;
+  const foiz = Math.round((sess.togri / jami) * 100);
+  // shu testdagi mavzular bo'yicha
+  const boy = new Map();
+  sess.ad.q.forEach(([n], k) => { const x = boy.get(n) || [0, 0]; x[0] += sess.ad.j[k] === 1 ? 1 : 0; x[1]++; boy.set(n, x); });
+  const qatorlar = [...boy.entries()].sort((a, b) => a[0] - b[0]).map(([n, [c, t]]) => `${c === t ? "✅" : c ? "➖" : "❌"} ${n}. ${esc(adMavzu(n).nom.slice(0, 45))} — ${c}/${t}`);
+  // eng zaif kichik mavzular (natijasi borlari)
+  const zaif = [];
+  AD().forEach((m) => adBaho(p, g, m).subs.forEach((s) => { if (s.bor && s.rc < s.rn) zaif.push({ m, s }); }));
+  zaif.sort((a, b) => a.s.m - b.s.m);
+  const baho = foiz >= 90 ? "🏆 A’lo!" : foiz >= 70 ? "🔥 Juda yaxshi!" : foiz >= 50 ? "👍 Yaxshi" : "📖 Yana mashq qiling";
+  return edit(env, chat, msgId, {
+    text:
+      `🏁 <b>🎯 Adaptiv test</b> · ${esc(adDoira(sess.ad.sc)?.nom || "")}\n\n` +
+      `Natija: <b>${sess.togri}/${jami}</b> (${foiz}%) — ${baho}\n` +
+      (sess.xato.length ? `Xato savollar: ${sess.xato.join(", ")}\n` : "Birorta ham xato yo‘q! 💯\n") +
+      `\n<b>Mavzular bo‘yicha:</b>\n${qatorlar.join("\n")}\n` +
+      (zaif.length
+        ? `\n<b>Takrorlash kerak:</b>\n` + zaif.slice(0, 3).map(({ m, s }) => `${adBelgi(s.m)} ${m.n}-mavzu: ${esc(m.bolimlar[s.b])} (${s.rc}/${s.rn})`).join("\n") + "\n"
+        : "") +
+      "\n➡️ Keyingi test shu natijaga qarab tuziladi: zaif mavzulardan ko‘proq savol tushadi.",
+    reply_markup: {
+      inline_keyboard: [
+        [{ text: "🎯 Keyingi adaptiv test", callback_data: `a:${sess.ad.sc}` }],
+        [{ text: "📊 Mening darajam", callback_data: "ads" }, { text: "🔀 Boshqa bo‘lim", callback_data: "ad" }],
+        ORQAGA,
+      ],
+    },
+  });
+}
+
+async function adDaraja(env, chat, msgId, uid) {
+  const p = await adProfil(env, uid);
+  const g = (await kvGet(env, "adg")) || {};
+  const qator = [];
+  let rc = 0, rn = 0;
+  AD().forEach((m) => {
+    const b = adBaho(p, g, m);
+    if (!b.bor) return;
+    rc += b.rc; rn += b.rn;
+    qator.push(`${adBelgi(b.m)} ${m.n}. ${esc(m.nom.slice(0, 30))} — <b>${foizi(b.m)}</b> (${b.rc}/${b.rn})`);
+  });
+  return edit(env, chat, msgId, {
+    text:
+      "📊 <b>Mening darajam</b> (adaptiv testlar bo‘yicha)\n\n" +
+      (rn
+        ? `Jami: <b>${rc}/${rn}</b> to‘g‘ri, ${p.testlar} ta test.\n🔴 zaif (&lt;45%) · 🟡 o‘rta · 🟢 yaxshi (≥70%)\n\n` + qator.slice(0, 58).join("\n")
+        : "Hali adaptiv test yechmadingiz."),
+    reply_markup: { inline_keyboard: [[{ text: "🎯 Adaptiv test", callback_data: "ad" }], ORQAGA] },
   });
 }
 
@@ -470,6 +743,10 @@ async function onCallback(env, cb) {
   await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
   if (d === "men") return menyuniKorsat(env, chat, mid, from.id);
   if (d === "kun") return kunlikBolim(env, chat, mid, from.id);
+  if (d === "ad") return adaptivBolim(env, chat, mid, from.id);
+  if (d === "ads") return adDaraja(env, chat, mid, from.id);
+  if (d.startsWith("am:")) return adMavzular(env, chat, mid, Number(d.slice(3)) === 2 ? 2 : 1);
+  if (d.startsWith("a:")) return adBoshla(env, chat, mid, from.id, d.slice(2));
   if (d === "hft") return haftalikBolim(env, chat, mid, from.id);
   if (d === "rey") return reytingBolim(env, chat, mid, from.id);
   if (d === "nat") return natijaBolim(env, chat, mid, from.id);

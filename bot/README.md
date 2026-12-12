@@ -6,6 +6,7 @@ Kanallar boti endi shaxsiy chatda ham ishlaydi. Undan faqat ikkala kanalga obuna
 | Bo'lim | Nima qiladi |
 |---|---|
 | ✅ Obuna tekshiruvi | @biokimyoatm va @kimyo_noldann'ga obuna bo'lmaguncha bot ochilmaydi. Kanaldan chiqib ketgan foydalanuvchi uchun bot yana yopiladi. |
+| 🎯 Adaptiv test | 10 ta savol, har bir o'quvchiga uning natijalariga qarab tuziladi ("Adaptiv kimyo testlari" ilovasidagi algoritm): qiynalgan mavzulardan ko'proq, yaxshi bilganlaridan kamroq savol; zaif mavzuda 1-daraja, o'rtada 2-, yaxshisida 3-daraja. Birinchi test diagnostik. Bo'lim (umumiy / anorganik / organik / masalalar / hammasi) yoki bitta mavzu tanlanadi. Yechilgan savollar qaytarilmaydi. "📊 Mening darajam" — mavzular bo'yicha 🔴🟡🟢. Savollar: `kitob/testlar-2-qism.json` (58 mavzu, 5941 savol). Reytingga kirmaydi (har kimda savollar har xil). |
 | 📝 Kunlik test | Har kuni 10 ta savol, hamma uchun bir xil. Savollar kanalga chiqqan testlardan olinadi. |
 | 📚 Haftalik testlar | `testlar/*.json` dan olinadi. Test fayl nomidagi sanada soat 20:00 dan ochiladi. |
 | 🏆 Reyting | Haftalik reyting, unga faqat birinchi urinish kiradi. Yakshanba 19:00 da top-10 @kimyo_noldann'ga e'lon qilinadi va @biokimyoatm'ga forward qilinadi. |
