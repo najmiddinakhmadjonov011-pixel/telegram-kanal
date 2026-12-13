@@ -56,6 +56,11 @@ Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-.
 
 - @kimyo_noldann qoidalari (REJA.md) shu yerda ham amal qiladi: o'zbek lotin yozuvi, HTML, Telegram cheklovlari, har bir fakt va hisobni tekshirish.
 - Imzo: `👉 @biokimyoatm`.
+- ❗ BIOLOGIYA SAVOLLARI MANBAI (Najmiddin, 2026-12-13): mavzuga doir barcha biologiya savollari (12:00 yechimlar, 18:00 dagi biologiya savoli, 12:01 biologiya Kun misoli, yakshanba 10:00 biologiya testi) FAQAT u botga yuborgan sertifikat savollaridan olinadi: `kitob/bio-sertifikat-bank.json` (`python3 scripts/bio_bank.py` yangi fayllar qo'shilganda bankni qayta yasaydi, eski javoblar saqlanadi). Kimyo savollari avvalgidek.
+  - Bankda kalit yo'q: har bir savolni o'zing yech; ishonching komil bo'lmasa (matn buzilgan, ikki javob to'g'ri ko'rinadi, rasm kerak) — olma. `"rasmli": true` savollarni matnli postga olma.
+  - Savol matnidagi imlo/OCR xatolarini tuzat, ma'noni o'zgartirma; variant harflari asl testdagidek qoladi.
+  - Ishlatilgach bankda `"javob"` va `"ishlatilgan"` (post fayli nomi) ni to'ldir; ishlatilgan savolni qayta olma. Postga `"manba": "kitob/bio-sertifikat-bank.json: ID, ID"` yoz (18:00 da `"manba_biologiya"`).
+  - Haftaning mavzusiga mos savol yetmasa, eng yaqin mavzudagi (avval botanika bo'limlari) savolni ol.
 - Bu kanalda QUIZ (viktorina) testlar YO'Q — foydalanuvchi so'rovi. Kimyo kanalining 20:00 quizlari bu kanalga nusxa qilinmaydi.
 - 18:00 yechimlar: savol + variantlar ochiq; "✅ Javob va yechim" `<tg-spoiler>` ichida; yechim har bir variant nega to'g'ri/noto'g'ri ekanini tushuntiradi; oxirida 1 qatorli "💡 Usul" — shunday savollarni qanday ishlash kerakligi. Biologiya savoli haftaning biologiya mavzusidan, kimyo savoli @kimyo_noldann haftasining mavzusidan.
 - Mini-darslar: "qanday ishlash kerak" — yodlash usullari, jadval/sxema, masala yechish algoritmi, testdagi tuzoqlar.
