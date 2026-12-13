@@ -102,6 +102,45 @@ function gitSaqla(ozgartir, xabar) {
 }
 
 const javobBerilganGuruh = new Set();
+// Fayl yoki rasmni kanal/yuklangan/ ga yuklab oladi (Claude o'qib, postga aylantirishi uchun).
+async function faylniOl(m, id) {
+  const doc = m.document || (m.photo ? m.photo[m.photo.length - 1] : null);
+  if (!doc) return null;
+  const nom = (m.document?.file_name || `rasm-${id}.jpg`).replace(/[^\p{L}\p{N}._-]+/gu, "_").slice(-80);
+  const f = await api("getFile", { file_id: doc.file_id });
+  if (!f.ok) { console.log(`getFile ${id}: ${f.description}`); return { file_id: doc.file_id, fayl_nomi: nom }; }
+  const r = await fetch(`https://api.telegram.org/file/bot${TOKEN}/${f.result.file_path}`);
+  const dir = path.join(ROOT, "kanal", "yuklangan");
+  fs.mkdirSync(dir, { recursive: true });
+  const yol = path.join(dir, `${id}-${nom}`);
+  fs.writeFileSync(yol, Buffer.from(await r.arrayBuffer()));
+  return { file_id: doc.file_id, fayl_nomi: nom, fayl: path.relative(ROOT, yol) };
+}
+
+// Oldin saqlangan, lekin fayli yuklab olinmagan yozuvlar: xabarni admin chatiga jim forward qilib
+// file_id ni olamiz, nusxani darhol o'chiramiz, faylni yuklab olamiz.
+async function eskiFayllar() {
+  const fp = path.join(ROOT, "kanal", "botga-yuklangan.json");
+  if (!fs.existsSync(fp)) return;
+  const r = JSON.parse(fs.readFileSync(fp, "utf8"));
+  const olindi = {};
+  for (const x of r.filter((x) => x.tur === "fayl" && !x.fayl)) {
+    const f = await api("forwardMessage", { chat_id: x.chat, from_chat_id: x.chat, message_id: x.id, disable_notification: true });
+    if (!f.ok) { console.log(`forward ${x.id}: ${f.description}`); continue; }
+    await api("deleteMessage", { chat_id: x.chat, message_id: f.result.message_id });
+    const q = await faylniOl(f.result, x.id);
+    if (q) olindi[x.id] = q;
+  }
+  if (!Object.keys(olindi).length) return;
+  gitSaqla(() => {
+    const r2 = JSON.parse(fs.readFileSync(fp, "utf8"));
+    for (const x of r2) if (olindi[x.id] && !x.fayl) Object.assign(x, olindi[x.id]);
+    fs.writeFileSync(fp, JSON.stringify(r2, null, 2));
+    return true;
+  }, `Botga yuklangan fayllar yuklab olindi: ${Object.keys(olindi).length} ta`);
+  console.log(`ESKI FAYLLAR olindi: ${Object.keys(olindi).length}`);
+}
+
 async function yuklash(msg) {
   const fp = path.join(ROOT, "kanal", "botga-yuklangan.json");
   const yozuv = {
@@ -109,6 +148,10 @@ async function yuklash(msg) {
     guruh: msg.media_group_id || null, izoh: msg.caption || "",
     sana: new Date(msg.date * 1000).toISOString(),
   };
+  if (yozuv.tur === "fayl") {
+    try { Object.assign(yozuv, (await faylniOl(msg, msg.message_id)) || {}); }
+    catch (e) { console.log("fayl yuklab olinmadi:", String(e).slice(0, 200)); }
+  }
   gitSaqla(() => {
     const r = fs.existsSync(fp) ? JSON.parse(fs.readFileSync(fp, "utf8")) : [];
     if (r.some((x) => x.chat === yozuv.chat && x.id === yozuv.id)) return false;
@@ -220,6 +263,7 @@ console.log(`Bot ishga tushdi, ${DAQIQA} daqiqa ishlaydi`);
 await api("setMyCommands", { commands: [{ command: "start", description: "Menyu" }] });
 // Admin (kanal egasi) obuna tekshiruvisiz foydalanadi va /stat ko'ra oladi
 if (!env.ADMIN_ID) { const a = await adminId(); if (a) env.ADMIN_ID = String(a); }
+try { await eskiFayllar(); } catch (e) { console.log("eski fayllar:", String(e).slice(0, 300)); }
 
 let kod = 0;
 while (Date.now() < tugash) {
