@@ -13,7 +13,8 @@ on:
     - cron: "25 3-16 * * *"
     # 10:30 nazariya darsi va quizlari uchun alohida (zaxira soatlik ish GitHub tomonidan tashlab ketilishi mumkin).
     - cron: "23 5 * * *"
-    # 23:00 postlari (masalan, kechki test javoblari) uchun.
+    # 21:40 va 23:00 postlari (kechki test yozma qismi va javoblari) uchun.
+    - cron: "33 16 * * *"
     - cron: "55 17 * * *"
     - cron: "20 18 * * *"
   workflow_dispatch:
