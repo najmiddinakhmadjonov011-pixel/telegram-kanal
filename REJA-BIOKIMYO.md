@@ -17,6 +17,8 @@ yechimli sertifikat savollari shu kanal uchun alohida tayyorlanadi.
 | Yakshanba 10:00 | 🧬 Biologiya haftalik testi PDF (20 savol) | shu kanal |
 | Yakshanba 16:00 | Hafta yakuni + keyingi hafta mavzulari | shu kanal |
 | Yakshanba 20:00 / 20:01 | Kimyo haftalik testi PDF (nusxa) / biologiya javoblari PDF | ikkalasi |
+| Yakshanba 20:00 / 21:40 | 🧬 Biologiya milliy sertifikat savollari: 1-qism (1–40) / 2-qism yozma (41–43) | shu kanal |
+| Yakshanba 23:00 | 🔑 Biologiya sertifikat savollari javoblari (3 soatdan keyin) | shu kanal |
 | Dushanba 10:00 | Kimyo testi javoblari (nusxa) | kimyo: nusxa |
 | Juma 16:01 | So'rovnoma | shu kanal |
 | Juma 19:59 | "Do'stingizni taklif qiling" | shu kanal |
@@ -72,3 +74,11 @@ Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-.
 - O'quvchilarning kanalga tashlangan milliy sertifikat natijalari botda yillar bo'yicha turadi: `bot/sertifikatlar.json`.
 - Kanalga yangi sertifikat natijalari tashlansa, ularning post raqamlarini (t.me/biokimyoatm/RAQAM) shu faylga tegishli yil va bo'limga qo'shing (`"ids": "5100-5130"`), so'ng push — bot o'zi qayta joylanadi.
 - Hozirgi ro'yxat: 2024 (iyun), 2025 (mart, aprel, iyun, noyabr, dekabr), 2026 (avgust, oktabr).
+
+## 🧬 Yakshanba: biologiya milliy sertifikat savollari (2026-12-13 dan)
+
+- Manba: Najmiddin botga yuborgan test fayllari — `kanal/yuklangan/`, navbati `kanal/bio-sertifikat-navbat.json` (har yakshanba `"sana": null` bo'lgan birinchisi olinadi, so'ng unga sana yoziladi).
+- Vaqt va bo'linish @kimyo_noldann sertifikat testi bilan bir xil: 20:00 — 1-qism (1–40, PDF), 21:40 — 2-qism yozma ish (41–43, PDF), 23:00 — javoblar (20:00 dan 3 soat keyin).
+- Fayllar: `SANAT2000-bio-sertifikat-test.json`, `SANAT2140-bio-sertifikat-yozma.json`, `SANAT2300-bio-sertifikat-javoblar.json`, PDF lar `navbat/fayllar/bio-sertifikat-SANA*.pdf` (pypdf bilan sahifalarga bo'linadi; .docx bo'lsa avval PDF ga aylantiriladi). Testda yozma qism bo'lmasa, 21:40 posti bo'lmaydi.
+- Fayllarda javob kaliti yo'q. Kalitni Najmiddin botga yuborsa, shundan olinadi. Bo'lmasa savollar yechiladi, hisoblar Python bilan tekshiriladi, javoblar posti `"tasdiq": "kutilmoqda"` bilan qo'yiladi (Najmiddin botda ✅ bosmaguncha chiqmaydi). Ishonchsiz javob bo'lsa, oldindan ko'rishda belgilab qo'yiladi.
+- Fayllarda boshqa kanallarning imzosi bor (masalan @MilliySertifikatBiologiya) — o'chirilmaydi.
