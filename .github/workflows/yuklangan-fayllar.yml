@@ -1,0 +1,17 @@
+name: Botga yuborilgan fayllarni yuklab olish
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: python3 scripts/yuklangan_fayllar.py
+      - run: |
+          git config user.name "kanal-bot"; git config user.email "kanal-bot@users.noreply.github.com"
+          git add kanal
+          if ! git diff --cached --quiet; then git commit -m "Botga yuborilgan fayllar yuklab olindi"; git pull --rebase && git push; fi
