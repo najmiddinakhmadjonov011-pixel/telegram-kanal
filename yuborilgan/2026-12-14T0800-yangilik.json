@@ -5,5 +5,16 @@
   "kanallar": [
     "@kimyo_noldann",
     "@biokimyoatm"
-  ]
+  ],
+  "_tugadi": [
+    "@kimyo_noldann",
+    "@biokimyoatm"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        361
+      ]
+    }
+  }
 }
