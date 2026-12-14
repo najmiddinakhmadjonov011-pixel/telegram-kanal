@@ -55,5 +55,22 @@
       ],
       "togri": 2
     }
-  ]
+  ],
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        364,
+        365,
+        366,
+        367,
+        368,
+        369
+      ],
+      "kirish": true,
+      "n": 5
+    }
+  }
 }
