@@ -5,5 +5,15 @@
   ],
   "tur": "matn",
   "matn": "🧬 <b>Biologiya: sertifikat savollari yechimi</b>\nMavzu: Ildiz orqali suv so‘rilishi va o‘tkazuvchi to‘qimalar\nAvval o‘zingiz yeching, keyin yechimni oching 👇\n\n<b>1-savol.</b> Tuz konsentratsiyasi yuqori bo‘lgan tuproqqa mezofit o‘simlik ko‘chati ekildi. Sug‘orilgandan so‘ng o‘simlik so‘lib qoldi. Suv potensiallari −1 atm, −5 atm va −8 atm ekani ma’lum. Hodisaning sababini aniqlang.\n\nA) Tuproqdagi suv potensiali −1 atm, bu ildiz orqali suvning so‘rilishiga sabab bo‘ladi\nB) Barglardagi suv potensiali −8 atm, bu hujayradagi suvning tuproq eritmasiga chiqishiga sabab bo‘ladi\nC) Tuproqdagi suv potensiali −8 atm, bu o‘simlik hujayralaridan suvni tortib olishiga sabab bo‘ladi\nD) Ildiz hujayralarining suv potensiali −5 atm, bu turgor bosimini oshiradi\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: C) Tuproqdagi suv potensiali −8 atm, bu o‘simlik hujayralaridan suvni tortib olishiga sabab bo‘ladi\n\nSuv doim suv potensiali yuqoriroq joydan pastrog‘iga oqadi. Sho‘r tuproq eritmasi eng manfiy: −8 atm. Ildiz hujayralari (−5 atm) undan suv ola olmaydi, aksincha suv hujayradan tuproqqa chiqadi. Natijada turgor yo‘qoladi va o‘simlik so‘liydi.\nA va D so‘lishni emas, normal so‘rilishni tushuntiradi. B da −8 atm barglarga berilgan, unda suv bargga qarab oqgan bo‘lardi.</tg-spoiler>\n\n💡 <b>Usul:</b> suv potensiali masalasida qiymatlarni kamayish tartibida yozing: suv yuqoridan pastga oqadi.\n\n➖➖➖➖➖\n\n<b>2-savol.</b> O‘simliklarning floema (elaksimon) naylariga xos xususiyatlarni aniqlang.\n1) suvni ildizdan barglarga o‘tkazadi\n2) o‘tkazuvchi to‘qimaga kiradi\n3) hujayralarida hujayra qobig‘i yo‘q\n4) hujayralarida xloroplastlar bor\n5) hujayralarida yadro yo‘q\n6) yo‘ldosh hujayralari bor\n\nA) 1, 3, 6\nB) 2, 4, 5\nC) 2, 5, 6\nD) 1, 4, 6\n\n✅ <b>Javob va yechim</b> (bosib oching):\n<tg-spoiler>Javob: C) 2, 5, 6\n\nFloema o‘tkazuvchi to‘qima (2). U bargdan organik moddalarni tashiydi. Elaksimon nay hujayralari tirik, lekin yetilganda yadrosi yo‘qoladi (5). Ularning faoliyatini yonidagi yo‘ldosh hujayralar ta’minlaydi (6).\n1 — bu ksilema (yog‘ochlik naylari) vazifasi. Elaksimon naylarning qobig‘i bor (3 noto‘g‘ri), xloroplasti esa yo‘q (4 noto‘g‘ri).</tg-spoiler>\n\n💡 <b>Usul:</b> «ksilema — suv pastdan yuqoriga, o‘lik; floema — organik modda, tirik, yadrosiz» deb juftlab yodlang.\n\n👉 @biokimyoatm",
-  "manba": "kitob/bio-sertifikat-bank.json: 636-18, 623-11"
+  "manba": "kitob/bio-sertifikat-bank.json: 636-18, 623-11",
+  "_tugadi": [
+    "@biokimyoatm"
+  ],
+  "_holat": {
+    "@biokimyoatm": {
+      "ids": [
+        5062
+      ]
+    }
+  }
 }
