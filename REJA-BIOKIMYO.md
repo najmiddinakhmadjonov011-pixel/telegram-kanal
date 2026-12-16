@@ -86,6 +86,14 @@ Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-.
   - Haftaning mavzusiga mos savol yetmasa, eng yaqin mavzudagi (avval botanika bo'limlari) savolni ol.
 - Bu kanalda QUIZ (viktorina) testlar YO'Q — foydalanuvchi so'rovi. Kimyo kanalining 20:00 quizlari bu kanalga nusxa qilinmaydi.
 - 18:00 yechimlar: savol + variantlar ochiq; "✅ Javob va yechim" `<tg-spoiler>` ichida; yechim har bir variant nega to'g'ri/noto'g'ri ekanini tushuntiradi; oxirida 1 qatorli "💡 Usul" — shunday savollarni qanday ishlash kerakligi. Biologiya savoli haftaning biologiya mavzusidan, kimyo savoli @kimyo_noldann haftasining mavzusidan.
+- ❗ SERTIFIKAT SAVOLLARI DARAJASI (Najmiddin, 2026-12-16: "Sertifikat savoli juda sayoz" — doimiy qoida): 18:00 dagi kimyo savoli va 20:00 dagi 2 ta kimyo savoli haqiqiy milliy sertifikat B–A darajasida bo'lsin:
+  - Har bir savol kamida 3–4 bosqichli hisob yoki bir necha tushunchani birlashtiradi (masalan: aralashma + issiqlik, ortiqcha modda + unum, ketma-ket/parallel reaksiyalar, plastinka massasi, gazlar portlashi, Hess qonuni, ikki tuz hosil bo'lishi, kristallogidrat, OQR tenglamasi + muhit ulushi).
+  - Bir bosqichli savollar ("qaysi reaksiya o'rin olish?", "koeffitsientlar yig'indisi", "x g moddadan necha litr gaz", reaksiya belgilari) — TAQIQLANADI.
+  - 4 ta variantning 3 tasi tipik xatodan kelib chiqqan chalg'ituvchi (ulushni almashtirish, koeffitsientni unutish, ortiqcha moddani unutish, massa/hajm ulushini adashtirish) — ularni Python bilan hisoblab chiqar.
+  - Yechimda: tenglama(lar), bosqichma-bosqich hisob, tekshiruv (✔), "Tuzoqlar:" — har bir noto'g'ri variant qaysi xatodan chiqishi; oxirida "💡 Usul".
+  - Barcha raqamlar (javob va chalg'ituvchilar) Python bilan qayta hisoblanadi; javob yaxlit, "chiroyli" sonlarga chiqadigan qilib tuziladi.
+  - 20:00 post sarlavhasi ostida: "Daraja: milliy sertifikat (B–A), ko'p bosqichli". Namuna: 2026-12-16 … 2026-12-20 dagi `-bio-yechim` va `-bio-yechim-kimyo` postlari.
+  - Biologiya savollari bankdan olinadi (o'zgarmaydi), lekin bankdan ham eng murakkablari (bir necha belgini juftlash, a/b bandli, hisobli) tanlansin; bir faktli oddiy savollarni oxirga qoldir.
 - Mini-darslar: "qanday ishlash kerak" — yodlash usullari, jadval/sxema, masala yechish algoritmi, testdagi tuzoqlar.
 - Biologiya haftalik testi: testlar/bio-SANA.json, `"format_nomi": "biologiya"`, 20 ta yopiq savol, izohlar bilan; PDF: `python3 scripts/pdf_test.py testlar/bio-SANA.json navbat/fayllar/bio-test-SANA.pdf` va `--javoblar`.
 
