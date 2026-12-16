@@ -46,6 +46,12 @@ Dushanba 10:00 — o'tgan yakshanba testining javoblari PDF (kalit + to'liq yech
 - Telegram izohi (≤ 1024 belgi) oxiri: `👉 @kimyo_noldann` va keyingi qatorda
   `📸 Instagram: <a href="https://www.instagram.com/akhmadjonov_najmiddin/">@akhmadjonov_najmiddin</a>`.
 - Story Instagram'ga (@akhmadjonov_najmiddin) Metricool orqali 08:05 da chiqadi.
+- 🤖 AVTOMATIK (2026-12-16, Najmiddin: "istoriyalarni o'zing qo'yib bor"): har kuni 07:17 da "Instagram — ertalabki story"
+  rejalashtirilgan vazifasi o'sha kungi 08:00 kimyo postini (@kimyo_noldann ga ketadigan) oladi va FAQAT
+  `"tasdiq": "ha"` bo'lsa (Najmiddin botda tasdiqlagan), shu matndan `scripts/story.py story ...` bilan 1080×1920
+  rasm yasaydi (matn qisqartiriladi, faktlar o'zgartirilmaydi, oxirida "Batafsil: Telegram @kimyo_noldann"),
+  Google Drive orqali Metricool'ga 08:05 STORY qilib qo'yadi va fayl nomini `kitob/story-rejalashtirilgan.txt` ga yozadi.
+  Tasdiqlanmagan yoki rad etilgan post uchun story QO'YILMAYDI.
 - Yakshanba 08:00 — test e'loni rasmi (xuddi shu shablon, belgi "BUGUN · 20:00"), story ham.
 
 ## 📖 Nazariya — kitobdan kunlik parcha (dushanba–shanba 10:30)
