@@ -717,6 +717,7 @@ async function onCallback(env, cb) {
   const mid = cb.message.message_id;
   const d = cb.data || "";
 
+  if (d.startsWith("he:")) return haftalikElonTasdiq(env, cb);
   if (d === "ig") {
     await env.KV.put(`ig:${from.id}`, "1");
     await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
@@ -789,8 +790,34 @@ async function haftalikElon(env) {
     "🏆 <b>Haftaning eng faol o‘quvchilari</b>\n\n" +
     royxat.slice(0, 10).map(([id, e], n) => `${medal[n] || `${n + 1}.`} ${esc(e.ism)} — <b>${e.ball}</b> ball`).join("\n") +
     `\n\nTabriklaymiz! 🎉 Keyingi haftada siz ham ro‘yxatda bo‘ling:\n👉 @${bot} — kunlik test, haftalik test va sertifikat\n\n👉 @kimyo_noldann`;
+  // Tasdiqlash qoidasi: kanalga to'g'ridan-to'g'ri chiqmaydi. Avval adminga ko'rsatiladi,
+  // admin "✅ Kanalga tashlash" ni bossagina @kimyo_noldann ga chiqadi va @biokimyoatm ga forward qilinadi.
+  if (!env.ADMIN_ID) { console.log("haftalik e'lon: ADMIN_ID yo'q, yuborilmadi"); return; }
+  const kalit = new Date().toISOString().slice(0, 10);
+  await env.KV.put(`elon:${kalit}`, text, { expirationTtl: 3 * 86400 });
+  await tg(env, "sendMessage", { chat_id: env.ADMIN_ID, text, parse_mode: "HTML", disable_web_page_preview: true });
+  await tg(env, "sendMessage", {
+    chat_id: env.ADMIN_ID, parse_mode: "HTML",
+    text: "👆 <b>Haftalik e'lon</b> (@kimyo_noldann + @biokimyoatm). Tasdiqlamaguningizcha kanalga chiqmaydi.",
+    reply_markup: { inline_keyboard: [[
+      { text: "✅ Kanalga tashlash", callback_data: `he:ok:${kalit}` },
+      { text: "❌ Chiqarmaslik", callback_data: `he:no:${kalit}` }]] },
+  });
+}
+
+async function haftalikElonTasdiq(env, cb) {
+  if (!env.ADMIN_ID || String(cb.from.id) !== String(env.ADMIN_ID))
+    return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Faqat admin tasdiqlay oladi" });
+  const [, tur, kalit] = cb.data.split(":");
+  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
+  await tg(env, "editMessageReplyMarkup", { chat_id: cb.message.chat.id, message_id: cb.message.message_id });
+  const text = await env.KV.get(`elon:${kalit}`);
+  await env.KV.delete(`elon:${kalit}`);
+  if (tur !== "ok") return tg(env, "sendMessage", { chat_id: cb.from.id, text: "❌ Haftalik e'lon chiqarilmaydi." });
+  if (!text) return tg(env, "sendMessage", { chat_id: cb.from.id, text: "⚠️ E'lon eskirgan yoki allaqachon yuborilgan." });
   const r = await tg(env, "sendMessage", { chat_id: "@kimyo_noldann", text, parse_mode: "HTML" });
   if (r.ok) await tg(env, "forwardMessage", { chat_id: "@biokimyoatm", from_chat_id: "@kimyo_noldann", message_id: r.result.message_id });
+  return tg(env, "sendMessage", { chat_id: cb.from.id, text: r.ok ? "✅ Haftalik e'lon kanalga chiqdi." : `⚠️ Xato: ${r.description}` });
 }
 
 export default {

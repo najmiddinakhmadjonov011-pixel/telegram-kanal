@@ -183,11 +183,11 @@ function tasdiqYoz(qarorlar) {
           bor = true;
         }
       }
-      if (!bor) return;
+      if (!bor) return false;
       git("add", "navbat");
       git("commit", "-q", "-m", `Tasdiq: ${Object.entries(qarorlar).map(([g, q]) => `${g}=${q}`).join(", ")}`);
       git("push", "-q", "origin", "HEAD:main");
-      return;
+      return true;
     } catch (e) {
       console.log("tasdiqni saqlashda xato, qayta urinish:", String(e.stderr || e.message).slice(0, 300));
       try { git("reset", "-q", "--hard", "origin/main"); } catch {}
@@ -207,7 +207,32 @@ async function tasdiq(cb) {
   await api("answerCallbackQuery", { callback_query_id: cb.id });
   await api("editMessageReplyMarkup", { chat_id: cb.message.chat.id, message_id: cb.message.message_id });
   await api("sendMessage", { chat_id: admin, text: (tur === "ok" ? "✅ Tasdiqlandi: " : "❌ Chiqarilmaydi: ") + gid });
-  tasdiqYoz({ [gid]: tur === "ok" ? "ha" : "rad" });
+  const q = { [gid]: tur === "ok" ? "ha" : "rad" };
+  // Ko'rik yuborgan jadval ishi fayllarni hali push qilmagan bo'lishi mumkin — qaror saqlanib, qayta uriniladi
+  if (tasdiqYoz(q) === false) {
+    const k = JSON.parse((await KV.get("tasdiq_kutish")) || "{}");
+    await KV.put("tasdiq_kutish", JSON.stringify({ ...k, ...q }), { expirationTtl: 2 * 86400 });
+    console.log(`TASDIQ ${gid}: fayllar hali yo'q, keyinroq qayta uriniladi`);
+  }
+}
+
+let oxirgiKutish = 0;
+async function kutilayotganTasdiqlar() {
+  if (Date.now() - oxirgiKutish < 2 * 60000) return;
+  oxirgiKutish = Date.now();
+  const k = JSON.parse((await KV.get("tasdiq_kutish")) || "{}");
+  if (!Object.keys(k).length) return;
+  git("fetch", "-q", "origin", "main");
+  const qolgan = {};
+  for (const [gid, q] of Object.entries(k)) {
+    // fayllar hali push qilinmagan bo'lsa (masalan jadval ishi davom etyapti) — keyingi safar
+    let bor = "";
+    try { bor = git("grep", "-l", "-F", `"tasdiq_id": "${gid}"`, "FETCH_HEAD", "--", "navbat").trim(); } catch { bor = ""; }
+    if (!bor) { qolgan[gid] = q; continue; }
+    if (tasdiqYoz({ [gid]: q }) === false) console.log(`TASDIQ ${gid}: fayllar topilmadi (allaqachon yozilgan)`);
+  }
+  if (Object.keys(qolgan).length) await KV.put("tasdiq_kutish", JSON.stringify(qolgan), { expirationTtl: 2 * 86400 });
+  else await KV.delete("tasdiq_kutish");
 }
 
 // ---------- haftalik e'lon (Cloudflare cron o'rniga: yakshanba 19:00 Toshkent) ----------
@@ -301,6 +326,7 @@ while (Date.now() < tugash) {
   }
   await cronTekshir();
   await jadvalTurtki();
+  try { await kutilayotganTasdiqlar(); } catch (e) { console.log("kutilayotgan tasdiq:", String(e.stderr || e.message).slice(0, 200)); }
   if (Date.now() - oxirgiSaqlash > 60000) { saqla(); oxirgiSaqlash = Date.now(); }
   if (Date.now() - oxirgiTekshiruv > 10 * 60000) {
     oxirgiTekshiruv = Date.now();

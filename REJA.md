@@ -2,6 +2,29 @@
 
 Bu fayl har hafta kontent yaratadigan Claude uchun ko'rsatma.
 
+## ✅ TASDIQLASH — HECH BIR POST NAJMIDDIN TASDIQLAMAGUNCHA CHIQMAYDI (doimiy qoida, 2026-12-16)
+
+Najmiddin: "Men tasdiqlamagan xabar chiqmaydi." @kimyo_noldann va @biokimyoatm ga ketadigan HAR BIR post
+(yangilik, dars, quiz, test, PDF, rasm, so'rovnoma, tahrir, haftalik e'lon — hammasi) avval botda
+Najmiddinga shaxsiy xabar bo'lib boradi, u "✅ Tasdiqlash" ni bosgandan keyingina kanalga chiqadi.
+
+- Qanday ishlaydi (`scripts/korik.py`, `scripts/yubor.py`): soatlik jadval ishi har bir postni vaqtidan ~24 soat
+  oldin kun bo'yicha guruhlab ko'rsatadi: `SANA-kimyo` (@kimyo_noldann va ikkala kanalga ketadiganlar),
+  `SANA-bio` (faqat @biokimyoatm), `SANA-nazariya` (`tasdiq_id` bilan berilgan guruhlar). Har bir post oldidan
+  vaqt va kanal yoziladi, guruh oxirida "✅ Tasdiqlash" / "❌ Chiqarmaslik" tugmalari.
+  Odatda har kuni ertalab ertangi kunning postlari keladi.
+- `yubor.py` FAQAT `"tasdiq": "ha"` bo'lgan postni yuboradi (`--hammasi-hozir` bilan ham). Tasdiq kechiksa post kutadi
+  va tasdiqdan keyingi soatlik ishda chiqadi. "❌" bosilsa — chiqmaydi (yuborilgan/ ga `"tasdiq": "rad"` bilan o'tadi).
+  Vaqti 12 soatdan ko'p o'tib ketgan, ko'rsatilmagan post ko'rsatilmaydi ham, chiqmaydi ham.
+- Yangi post yasaganda `tasdiq` maydonini qo'yish SHART EMAS — yo'q bo'lsa avtomatik kutadi. Hech qachon o'zing
+  `"tasdiq": "ha"` yozma (faqat Najmiddin botda bosadi yoki chatda aniq aytsa).
+- Ko'rikdan keyin guruhga yangi post qo'shilsa, u `…-SSDD` qo'shimchali alohida guruh bo'lib yana ko'rsatiladi.
+- Tugmalarni `bot/poll.mjs` o'qiydi va qarorni navbat/ fayllariga yozib push qiladi (fayllar hali push qilinmagan
+  bo'lsa, qaror saqlanib, 2 daqiqada qayta uriniladi).
+- Yakshanba 19:00 dagi "Haftaning eng faol o'quvchilari" e'loni (bot) ham avval Najmiddinga keladi,
+  "✅ Kanalga tashlash" bosilsagina chiqadi.
+- `xabarlar/*.md` push qilinganda darhol yuborish o'chirildi — kanal postlari faqat navbat/ orqali.
+
 ## Kunlik jadval (Toshkent vaqti, UTC+5)
 
 | Vaqt  | Dushanba–Shanba                                     | Yakshanba                          |
@@ -30,11 +53,8 @@ Dushanba 10:00 — o'tgan yakshanba testining javoblari PDF (kalit + to'liq yech
 - Manba: `kitob/umumiy-kimyo-1.json` (Najmiddinning kitobi), boshidan oxirigacha ketma-ket. Qayerda to'xtaganini `kitob/HOLAT.md` dan ol va har hafta yangila.
 - Post (`SANAT1030-nazariya.json`, `tur: matn`): "📖 <b>Nazariya · N-dars: Sarlavha</b>", bob nomi kursivda, kitob matni qisqa, sodda, ro'yxat va misollar bilan (≤ 1500 belgi), "💡" eslatma, oxirida `#nazariya`, `👉 @kimyo_noldann` va Instagram havolasi. Faqat @kimyo_noldann.
 - 10:31 va 10:32 — kanalning o'zida 1–2 ta QIYIN quiz (`tur: quiz`, `SANAT1031-nazariya-quiz.json`): o'sha parchaning o'quvchi adashadigan joyidan (tuzoq variantlar bilan), izohda nega to'g'ri.
-- ✅ TASDIQLASH (doimiy qoida): nazariya darsi va uning quizlari Najmiddin tasdiqlamaguncha kanalga CHIQMAYDI.
-  Har bir shunday faylga `"tasdiq": "kutilmoqda"` va `"tasdiq_id": "SANA-nazariya"` qo'y (dars + quizlar bitta tasdiq_id).
-  `scripts/korik.py`: vaqtidan ~40 soat oldin dars va quizlar botda Najmiddinga (ADMIN_ID yoki kanal egasi) shaxsiy xabar bo'lib boradi,
-  oxirida "✅ Tasdiqlash" / "❌ Chiqarmaslik" tugmalari. Tasdiqlansa — o'z vaqtida (kech tasdiqlansa, keyingi soatlik ishda) chiqadi; rad etilsa — chiqmaydi.
-  Tugmalar getUpdates orqali o'qiladi: bot webhook'i (bot/ Cloudflare) yoqilsa, bu qismni worker'ga ko'chirish kerak.
+- ✅ TASDIQLASH: yuqoridagi umumiy qoida. Nazariya darsi va quizlariga `"tasdiq": "kutilmoqda"` va
+  `"tasdiq_id": "SANA-nazariya"` qo'y (dars + quizlar alohida bitta guruh bo'lib ko'rsatiladi).
 - 📸 Dars quizlari Instagram story'ga CHIQMAYDI (2026-12-11, Najmiddin: "juda oson"). Story'ga faqat Najmiddin o'zi yuborgan
   sertifikat savollari qo'yiladi. "Kimyo — dars quizlari Instagram story" rejalashtirilgan vazifasi o'chirilgan; `scripts/quiz_story.py` qoldirildi.
 - Namuna: 2026-12-11 … 2026-12-19 dagi nazariya fayllari.

@@ -1,12 +1,8 @@
 name: Kanalga yuborish
 
-# xabarlar/ papkasiga yangi yoki o'zgargan .md fayl push qilinsa,
-# uning matni Telegram kanalga yuboriladi.
+# Faqat qo'lda ishga tushiriladi. Tasdiqlash qoidasi (2026-12-16): xabarlar/*.md push qilinganda
+# avtomatik yuborish o'chirildi — kanal postlari faqat navbat/ orqali, Najmiddin botda tasdiqlagach chiqadi.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "xabarlar/**.md"
   workflow_dispatch:
     inputs:
       fayl:
