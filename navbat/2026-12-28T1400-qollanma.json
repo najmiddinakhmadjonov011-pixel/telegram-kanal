@@ -1,0 +1,13 @@
+{
+  "vaqt": "2026-12-28T14:00:00+05:00",
+  "tur": "rasm",
+  "fayl": "navbat/fayllar/qollanma-12.png",
+  "kanallar": [
+    "@kimyo_noldann",
+    "@biokimyoatm"
+  ],
+  "matn": "📘 <b>Qo‘llanma 12/15 · Alkenlar, alkinlar, arenlar</b>\n\nMasala yechishda kerak bo‘ladigan formulalar, qoidalar va yechilgan misol — bitta rasmda:\n▫️ Alkenlar CₙH₂ₙ\n▫️ Alkinlar CₙH₂ₙ₋₂\n▫️ Arenlar\n\n📌 Rasmni saqlab qo‘ying, test va masala yechishda qo‘l keladi. Har kuni 14:00 da yangi mavzu.\n\n#qollanma #formulalar\n\n👉 @kimyo_noldann\n📸 Instagram: <a href=\"https://www.instagram.com/akhmadjonov_najmiddin/\">@akhmadjonov_najmiddin</a>",
+  "tasdiq": "kutilmoqda",
+  "tasdiq_id": "qollanma-12",
+  "manba": "scripts/qollanma_mazmun.py (tekshiruv: scripts/qollanma_tekshir.py)"
+}

@@ -128,3 +128,12 @@ Matnlarda doim `@kimyo_noldann` yoz — @biokimyoatm da u avtomatik o'sha kanal 
 - `"tur": "rasm"`, `"fayl": "navbat/fayllar/kun-misoli-SANA.png"`, izoh (caption) ≤ 1024 belgi: "🖼 <b>Kun misoli</b> · fan", savol (a/b bandli bo'lishi mumkin), 4 variant, javob va yechim `<tg-spoiler>` ichida, "💡 Usul".
 - Rasmni o'zing chiz: SVG → PNG, `scripts/rasmlar.py` yordamchilari (ramka, raqam, orbitallar, saqla). Internetdan rasm olma. Raqamli ko'rsatkichlar qisqa va kesishmasin. PNG ni ochib ko'rib tekshir.
 - Mavzu — o'sha haftaning mavzusi. Namuna: 2026-12-09 … 2026-12-13 dagi kun-misoli fayllari va scripts/rasmlar.py.
+
+## 📘 Qo‘llanma rasmlari — har kuni 14:00 (2026-12-17 … 2026-12-31)
+
+- 15 ta rasm, yuqoridagi 15 mavzu tartibida: formulalar, qoidalar, sifat reaksiyalari va bitta yechilgan misol.
+  Mazmun: `scripts/qollanma_mazmun.py`; tekshiruv: `python3 scripts/qollanma_tekshir.py` (tenglamalar atomlar bo‘yicha, misollar qayta hisoblanadi);
+  rasm: `python3 scripts/qollanma_rasm.py navbat/fayllar [raqamlar]` → `navbat/fayllar/qollanma-NN.png`.
+- Postlar: `SANAT1400-qollanma.json`, `tur: rasm`, ikkala kanalga (`"kanallar": ["@kimyo_noldann", "@biokimyoatm"]`).
+- ✅ Har biri `"tasdiq": "kutilmoqda"`, `"tasdiq_id": "qollanma-NN"` — Najmiddin botda tasdiqlamaguncha chiqmaydi (korik.py, ~40 soat oldin).
+- 14:00 uchun `jadval.yml` ga `cron: "55 8 * * *"` qo‘shildi. Mazmun o‘zgarsa: tekshir → rasmni qayta yasa → push.

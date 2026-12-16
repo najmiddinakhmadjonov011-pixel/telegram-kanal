@@ -110,3 +110,7 @@ Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-.
 - Fayllar: `SANAT2000-bio-sertifikat-test.json`, `SANAT2140-bio-sertifikat-yozma.json`, `SANAT2300-bio-sertifikat-javoblar.json`, PDF lar `navbat/fayllar/bio-sertifikat-SANA*.pdf` (pypdf bilan sahifalarga bo'linadi; .docx bo'lsa avval PDF ga aylantiriladi). Testda yozma qism bo'lmasa, 21:40 posti bo'lmaydi.
 - Fayllarda javob kaliti yo'q. Kalitni Najmiddin botga yuborsa, shundan olinadi. Bo'lmasa savollar yechiladi, hisoblar Python bilan tekshiriladi, javoblar posti `"tasdiq": "kutilmoqda"` bilan qo'yiladi (Najmiddin botda ✅ bosmaguncha chiqmaydi). Ishonchsiz javob bo'lsa, oldindan ko'rishda belgilab qo'yiladi.
 - Fayllarda boshqa kanallarning imzosi bor (masalan @MilliySertifikatBiologiya) — o'chirilmaydi.
+
+## 📘 Kimyo qo‘llanma rasmlari (nusxa)
+
+Har kuni 14:00 (2026-12-17 … 2026-12-31) — @kimyo_noldann bilan bir xil qo‘llanma rasmi, botda tasdiqlangandan keyin. Batafsil: REJA.md, "Qo‘llanma rasmlari".
