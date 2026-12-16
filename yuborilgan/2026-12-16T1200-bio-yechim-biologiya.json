@@ -8,5 +8,15 @@
   "manba": "kitob/bio-sertifikat-bank.json: 626-27, 624-30",
   "tasdiq": "ha",
   "tasdiq_id": "2026-12-16-bio",
-  "_korik": "2026-12-16T02:25:45.759331+00:00"
+  "_korik": "2026-12-16T02:25:45.759331+00:00",
+  "_tugadi": [
+    "@biokimyoatm"
+  ],
+  "_holat": {
+    "@biokimyoatm": {
+      "ids": [
+        5068
+      ]
+    }
+  }
 }

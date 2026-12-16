@@ -10,5 +10,16 @@
   "manba": "kitob/testlar-2-qism.json, 2-mavzu, 42-savol",
   "tasdiq": "ha",
   "tasdiq_id": "2026-12-16-kimyo",
-  "_korik": "2026-12-16T02:25:45.759331+00:00"
+  "_korik": "2026-12-16T02:25:45.759331+00:00",
+  "_tugadi": [
+    "@kimyo_noldann",
+    "@biokimyoatm"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        390
+      ]
+    }
+  }
 }
