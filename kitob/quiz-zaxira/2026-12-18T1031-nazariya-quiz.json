@@ -1,0 +1,18 @@
+{
+  "vaqt": "2026-12-18T10:31:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 3-dars: Quyidagi jarayonlarning qaysi birida fizik va kimyoviy hodisalar ketma-ket sodir bo‘ladi?",
+  "variantlar": [
+    "tuzning erishi va keyin kristallanishi",
+    "shamning erishi va keyin yonishi",
+    "suvning muzlashi va keyin erishi",
+    "yodning sublimatsiyasi va keyin desublimatsiyasi"
+  ],
+  "togri": 1,
+  "izoh": "Shamning erishi — fizik (holat o‘zgaradi), keyin yonishi — kimyoviy (CO₂ va suv hosil bo‘ladi). Qolganlarida faqat fizik hodisalar.",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 26-savol",
+  "kanallar": [
+    "@kimyo_noldann"
+  ],
+  "_izoh": "2026-12-17: Najmiddin 'Quiz testlarni chiqarma' — kanalga chiqmaydi, zaxirada (o'chirilmagan)."
+}

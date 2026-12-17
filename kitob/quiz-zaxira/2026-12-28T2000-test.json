@@ -1,0 +1,101 @@
+{
+  "vaqt": "2026-12-28T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 8 ta savol · 3-daraja</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash · Mol. Modda miqdori. Avogadro doimiysi. Molyar massa\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Oxirgi 3 tasi — nazariya darslaridan. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 83, 84; 4-mavzu: 12, 31, 11; nazariya quizi (2026-12-24): kitob/testlar-2-qism.json, 7-mavzu, 25-savol; nazariya quizi (2026-12-25): kitob/testlar-2-qism.json, 7-mavzu, 37-savol; nazariya quizi (2026-12-26): kitob/testlar-2-qism.json, 8-mavzu, 87-savol",
+  "savollar": [
+    {
+      "savol": "500 g ohaktoshda 80% CaCO₃ bor. Undagi kalsiyning massasi (g) qancha?",
+      "variantlar": [
+        "160",
+        "240",
+        "400",
+        "200"
+      ],
+      "togri": 0,
+      "izoh": "400 g CaCO₃ = 4 mol → 4 mol Ca = 160 g."
+    },
+    {
+      "savol": "Mis kuporosi CuSO₄·5H₂O dan 64 g mis ajratib olish uchun necha gramm kuporos kerak?",
+      "variantlar": [
+        "125",
+        "160",
+        "250",
+        "320"
+      ],
+      "togri": 2,
+      "izoh": "64 g Cu = 1 mol → 1 mol CuSO₄·5H₂O = 250 g."
+    },
+    {
+      "savol": "Nₐ ta H₂ molekulasi va Nₐ ta He atomining massalari nisbatini (m(H₂) : m(He)) toping.",
+      "variantlar": [
+        "1 : 4",
+        "1 : 2",
+        "1 : 1",
+        "2 : 1"
+      ],
+      "togri": 1,
+      "izoh": "1 mol H₂ = 2 g, 1 mol He = 4 g → 2 : 4 = 1 : 2."
+    },
+    {
+      "savol": "Bitta molekulasining massasi 5,32·10⁻²³ g bo‘lgan gazni toping.",
+      "variantlar": [
+        "CH₄",
+        "O₂",
+        "N₂",
+        "SO₂"
+      ],
+      "togri": 1,
+      "izoh": "M = 5,32·10⁻²³ · 6,02·10²³ ≈ 32 g/mol → O₂."
+    },
+    {
+      "savol": "Nechta fikr to‘g‘ri?\n1) 1 mol har qanday moddada Nₐ ta zarracha bor; 2) molyar massa son jihatdan nisbiy molekulyar massaga teng; 3) 1 mol H₂ va 1 mol O₂ ning massalari teng; 4) 1 mol H₂O da 3Nₐ ta atom bor; 5) 1 mol Fe va 1 mol Cu da atomlar soni teng",
+      "variantlar": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "togri": 0,
+      "izoh": "Faqat 3) noto‘g‘ri: 1 mol H₂ = 2 g, 1 mol O₂ = 32 g. Qolgan 4 tasi to‘g‘ri."
+    },
+    {
+      "savol": "🧠 12-dars: 28,6 g Na₂CO₃·10H₂O qizdirilib, kristallizatsion suv to‘liq haydalganda qolgan qoldiq massasi necha gramm bo‘ladi? (M = 286 g/mol)",
+      "variantlar": [
+        "5,3",
+        "18",
+        "28,6",
+        "10,6"
+      ],
+      "togri": 3,
+      "izoh": "0,1 mol kristallogidrat → 0,1 mol Na₂CO₃ = 10,6 g (suv 18 g chiqib ketadi)."
+    },
+    {
+      "savol": "🧠 13-dars: P₂O₃ va P₂O₅ da 62 g fosforga to‘g‘ri keluvchi kislorod massalarining nisbati (P₂O₃ : P₂O₅) qanday?",
+      "variantlar": [
+        "3 : 4",
+        "3 : 5",
+        "1 : 2",
+        "2 : 5"
+      ],
+      "togri": 1,
+      "izoh": "62 g P ga: P₂O₃ da 48 g O, P₂O₅ da 80 g O → 48 : 80 = 3 : 5."
+    },
+    {
+      "savol": "🧠 14-dars: 22,4 l N₂ (n.sh.) dagi elektronlar soniga teng elektronga ega bo‘lgan 22,4 l gazni toping.",
+      "variantlar": [
+        "O₂",
+        "NO",
+        "CO",
+        "CO₂"
+      ],
+      "togri": 2,
+      "izoh": "Teng hajm — teng mol. N₂ da 14 e, CO da 6 + 8 = 14 e (NO — 15, O₂ — 16)."
+    }
+  ],
+  "kanallar": [
+    "@kimyo_noldann"
+  ],
+  "_izoh": "2026-12-17: Najmiddin 'Quiz testlarni chiqarma' — kanalga chiqmaydi, zaxirada (o'chirilmagan)."
+}

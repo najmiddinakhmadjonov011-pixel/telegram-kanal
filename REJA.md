@@ -27,27 +27,37 @@ Najmiddinga shaxsiy xabar bo'lib boradi, u "✅ Tasdiqlash" ni bosgandan keyingi
   "✅ Kanalga tashlash" bosilsagina chiqadi.
 - `xabarlar/*.md` push qilinganda darhol yuborish o'chirildi — kanal postlari faqat navbat/ orqali.
 
+## 🚫 QUIZ TESTLAR CHIQMAYDI (Najmiddin, 2026-12-17: "Quiz testlarni chiqarma") — doimiy qoida
+
+- Kanallarga `"tur": "quiz"` va `"tur": "quizlar"` (Telegram viktorina) postlari QO'YILMAYDI: nazariya quizi (10:31),
+  kun testi (20:00), shanba sertifikat quizlari, yakshanba quizlari — hammasi to'xtatildi.
+- Navbatdagi tayyor quizlar o'chirilmadi: `kitob/quiz-zaxira/` ga ko'chirildi (kanalga chiqmaydi; savollar
+  baribir botning adaptiv bankida — `kitob/testlar-2-qism.json`).
+- 20:00 uyachasi — 📘 qo'llanma rasmi (qo'llanmalar tugagach: rasmli masala/kun misoli yoki matnli yechimli masala,
+  javob `<tg-spoiler>` ichida). Nazariya darsi oxirida "pastdagi savol" deb yozilmaydi.
+- Haftalik test (yakshanba 20:00, PDF) va dushanba javoblari quiz emas — ular qoladi.
+- Quyidagi bo'limlardagi quizlarga oid eski ko'rsatmalar shu qoida bilan bekor qilingan.
+
 ## Kunlik jadval (Toshkent vaqti, UTC+5) — 2026-12-17 dan, HAR KANALGA KUNIGA KO'PI BILAN 3 TA POST
 
 Najmiddin (2026-12-17): "kuniga 6–8 ta post ko'p". Qoidalar: har kanalga kuniga 3 tadan ortiq post yo'q, postlar orasida
-kamida 2 soat (10:30 dars + 10:31 quiz bitta uyacha hisoblanadi; yakshanba 19:00 reyting e'loni o'z joyida qoladi).
+kamida 2 soat (yakshanba 19:00 reyting e'loni o'z joyida qoladi).
 08:00 dagi yangilik va so'rovnomalar haftasiga 2 tadan oshmaydi; o'sha kuni 16:00 uyachasi bo'sh qoladi (3 ta chegara).
 Ortiqcha postlar o'chirilmaydi — keyingi bo'sh uyachaga suriladi.
 
 | Kun | 08:00 | 10:30 | 16:00 | 20:00 |
 |-----|-------|-------|-------|-------|
-| Dushanba | — | 📖 Nazariya + 1 quiz | 🔑 O'tgan yakshanba testining javoblari PDF (`SANAT1600-javoblar.json`) | 🔴 Kun testi yoki 📘 qo'llanma |
-| Seshanba | — | 📖 Nazariya + 1 quiz | 🖼 Kun misoli / masala (mini-dars) | 🔴 Kun testi yoki 📘 qo'llanma |
-| Chorshanba | 🖼 Kimyo yangiligi (rasmli) + story | 📖 Nazariya + 1 quiz | — | 🔴 Kun testi yoki 📘 qo'llanma |
-| Payshanba | — | 📖 Nazariya + 1 quiz | 🖼 Kun misoli / masala (mini-dars) | 🔴 Kun testi yoki 📘 qo'llanma |
-| Juma | 📊 So'rovnoma / 🤝 taklif yoki 2-yangilik | 📖 Nazariya + 1 quiz | — | 🔴 Kun testi yoki 📘 qo'llanma |
-| Shanba | — | 📖 Nazariya + 1 quiz | 👩‍🏫 O'qituvchilar uchun (yo'q bo'lsa masala) | 🏆 Sertifikat uslubidagi 5 ta savol |
+| Dushanba | — | 📖 Nazariya | 🔑 O'tgan yakshanba testining javoblari PDF (`SANAT1600-javoblar.json`) | 📘 Qo'llanma / masala |
+| Seshanba | — | 📖 Nazariya | 🖼 Kun misoli / masala (mini-dars) | 📘 Qo'llanma / masala |
+| Chorshanba | 🖼 Kimyo yangiligi (rasmli) + story | 📖 Nazariya | — | 📘 Qo'llanma / masala |
+| Payshanba | — | 📖 Nazariya | 🖼 Kun misoli / masala (mini-dars) | 📘 Qo'llanma / masala |
+| Juma | 📊 So'rovnoma / 🤝 taklif yoki 2-yangilik | 📖 Nazariya | — | 📘 Qo'llanma / masala |
+| Shanba | — | 📖 Nazariya | 👩‍🏫 O'qituvchilar uchun (yo'q bo'lsa masala) | 📘 Qo'llanma / sertifikat uslubidagi masala (matn) |
 | Yakshanba | 📣 Test e'loni (rasmli) + story | — | 📋 Hafta yakuni | 📝 Haftalik test PDF (19:00 — bot reyting e'loni) |
 
-- 10:30 — nazariya darsi va FAQAT BITTA quiz (10:31). Ikkinchi quiz o'chirilmaydi: u o'sha kuni yoki keyingi kun testiga
-  (20:00 `quizlar`) qo'shimcha savol bo'lib qo'shiladi (`manba` ga "nazariya quizi" deb yoziladi).
+- 10:30 — nazariya darsi (quizsiz).
 - 16:00 — masala yoki kun misoli (`SANAT1600-kun-misoli.json`, 12:01 endi YO'Q) yoki mini-dars.
-- 20:00 — kun testi (5 ta 3-darajali quiz) va qo'llanma rasmi (`SANAT2000-qollanma.json`) navbatma-navbat.
+- 20:00 — qo'llanma rasmi (`SANAT2000-qollanma.json`); tugagach rasmli/matnli yechimli masala (quiz EMAS).
 - Yakshanba 12:00 dagi quizlar va 12:01 kun misoli endi yo'q — kerak bo'lsa hafta ichidagi 20:00 / 16:00 uyachasiga qo'y.
 - Dushanba javoblari 16:00 da: test e'loni, haftalik test PDF va hafta yakunida "Javoblar ertaga 16:00 da" deb yoz.
 - Instagram story faqat 08:00 dagi yangilik / fakt / test e'loni bo'lgan kunlari (haftasiga ~3 marta) chiqadi.
@@ -68,18 +78,18 @@ Ortiqcha postlar o'chirilmaydi — keyingi bo'sh uyachaga suriladi.
   Tasdiqlanmagan yoki rad etilgan post uchun story QO'YILMAYDI.
 - Yakshanba 08:00 — test e'loni rasmi (xuddi shu shablon, belgi "BUGUN · 20:00"), story ham.
 
-## 📖 Nazariya — kitobdan kunlik parcha (dushanba–shanba 10:30, 10:31 da bitta quiz)
+## 📖 Nazariya — kitobdan kunlik parcha (dushanba–shanba 10:30, quizsiz)
 
 - Manba: `kitob/umumiy-kimyo-1.json` (Najmiddinning kitobi), boshidan oxirigacha ketma-ket. Qayerda to'xtaganini `kitob/HOLAT.md` dan ol va har hafta yangila.
 - Post (`SANAT1030-nazariya.json`, `tur: matn`): "📖 <b>Nazariya · N-dars: Sarlavha</b>", bob nomi kursivda, kitob matni qisqa, sodda, ro'yxat va misollar bilan (≤ 1500 belgi), "💡" eslatma, oxirida `#nazariya`, `👉 @kimyo_noldann` va Instagram havolasi. Faqat @kimyo_noldann.
-- 10:31 — kanalning o'zida 1 ta QIYIN quiz (`tur: quiz`, `SANAT1031-nazariya-quiz.json`; 10:32 endi yo'q): o'sha parchaning o'quvchi adashadigan joyidan (tuzoq variantlar bilan), izohda nega to'g'ri.
+- (BEKOR, 2026-12-17) 10:31 — kanalning o'zida 1 ta QIYIN quiz (`tur: quiz`, `SANAT1031-nazariya-quiz.json`; 10:32 endi yo'q): o'sha parchaning o'quvchi adashadigan joyidan (tuzoq variantlar bilan), izohda nega to'g'ri.
 - ✅ TASDIQLASH: yuqoridagi umumiy qoida. `tasdiq` maydonini QO'YMA (2026-12-17). Dars va quiz alohida guruh bo'lib
   ko'rsatilishi kerak bo'lsa, faqat `"tasdiq_id": "SANA-nazariya"` qo'yish mumkin.
 - 📸 Dars quizlari Instagram story'ga CHIQMAYDI (2026-12-11, Najmiddin: "juda oson"). Story'ga faqat Najmiddin o'zi yuborgan
   sertifikat savollari qo'yiladi. "Kimyo — dars quizlari Instagram story" rejalashtirilgan vazifasi o'chirilgan; `scripts/quiz_story.py` qoldirildi.
 - Namuna: 2026-12-11 … 2026-12-19 dagi nazariya fayllari.
 
-## ❗ Quizlar soni (Najmiddin qarori, 2026-12-10)
+## ❗ Quizlar soni (BEKOR — 2026-12-17 dan quiz chiqmaydi, yuqoriga qarang)
 
 Kuniga ko'pi bilan BITTA quiz to'plami — 5 ta savol (20:00, qo'llanma bilan navbatma-navbat). Yakshanba 12:00 dagi quizlar olib tashlandi (2026-12-17). Nazariyadan keyingi 1 ta qiyin quiz (10:31) alohida qoladi.
 

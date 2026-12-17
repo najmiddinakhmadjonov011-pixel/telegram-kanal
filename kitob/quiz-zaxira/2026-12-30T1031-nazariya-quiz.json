@@ -1,0 +1,18 @@
+{
+  "vaqt": "2026-12-30T10:31:00+05:00",
+  "kanallar": [
+    "@kimyo_noldann"
+  ],
+  "tur": "quiz",
+  "savol": "🧠 16-dars: 11,2 l CO₂ (n.sh.) tarkibidagi elektronlar sonini toping.",
+  "variantlar": [
+    "3,31·10²⁴",
+    "6,62·10²⁴",
+    "1,32·10²⁵",
+    "3,01·10²³"
+  ],
+  "togri": 1,
+  "izoh": "n = 11,2/22,4 = 0,5 mol; 1 ta CO₂ da 6 + 2·8 = 22 e. N = 0,5·22·6,02·10²³ = 6,62·10²⁴.",
+  "manba": "kitob/testlar-2-qism.json, 8-mavzu, 84-savol",
+  "_izoh": "2026-12-17: Najmiddin 'Quiz testlarni chiqarma' — kanalga chiqmaydi, zaxirada (o'chirilmagan)."
+}

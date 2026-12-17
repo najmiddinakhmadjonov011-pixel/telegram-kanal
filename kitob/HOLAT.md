@@ -4,7 +4,7 @@ Manba: Najmiddin yuborgan "Kimyo. 1-qism. Umumiy kimyo" (docx). Matni: `kitob/um
 (tartibli ro'yxat: `s` — uslub (Heading 2 = bob, Heading 3 = bo'lim, TABLE — jadval), `t` — matn, `rows` — jadval qatorlari;
 `rasm: true` — kitobdagi rasm o'rni). Kitobdagi formulalar (kasrlar) docx'da tenglama sifatida yozilgan va matnda tushib qolgan — o'zing to'ldir (masalan ρ = m / V).
 
-Har kuni (dushanba–shanba) 10:30 (1-dars istisno: 2026-12-10 11:30) da bitta parcha, ketma-ket, va 10:31 da faqat BITTA quiz (2026-12-17 dan).
+Har kuni (dushanba–shanba) 10:30 (1-dars istisno: 2026-12-10 11:30) da bitta parcha, ketma-ket, 2026-12-17 dan quiz YO'Q (Najmiddin: "Quiz testlarni chiqarma"); tayyor quizlar kitob/quiz-zaxira/ da.
 Jadval sana bo'yicha tartiblangan; dars raqami kitobdagi tartib (3- va 4-dars kechikib chiqdi). Keyingi hafta shu ro'yxatdagi oxirgi bo'limdan keyingisidan davom et va jadvalga qo'sh.
 
 | Dars | Sana | Bob | Bo'lim(lar) |
