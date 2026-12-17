@@ -5,7 +5,8 @@ Mazmun: scripts/qollanma_mazmun.py (avval scripts/qollanma_tekshir.py bilan teks
 Ishlatish:
     python3 scripts/qollanma_rasm.py [chiqish_papka] [raqamlar...]
     python3 scripts/qollanma_rasm.py navbat/fayllar 1 2 3
-Fayl nomi: qollanma-NN.png. Eni 1080 px, bo'yi mazmunga qarab.
+    python3 scripts/qollanma_rasm.py --bio navbat/fayllar      # biologiya: bio-qollanma-NN.png
+Fayl nomi: qollanma-NN.png (biologiya: bio-qollanma-NN.png). Eni 1080 px, bo'yi mazmunga qarab.
 """
 import sys
 from pathlib import Path
@@ -13,7 +14,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from qollanma_mazmun import KARTALAR  # noqa: E402
+from qollanma_mazmun import BIO_KARTALAR, KARTALAR  # noqa: E402
 from story import FON_PAST, FON_YUQORI, INSTAGRAM, URGU, instagram_logo, qator_bol, shrift, telegram_logo  # noqa: E402
 
 W = 1080
@@ -27,7 +28,7 @@ MISOL_FON = (255, 246, 222)
 MISOL_CHET = (240, 190, 70)
 
 
-def _chiz(k, n, jami, d=None, im=None):
+def _chiz(k, n, jami, d=None, im=None, nishon="QO‘LLANMA"):
     """d berilmasa faqat balandlikni hisoblaydi."""
     f_bolim, f_formula, f_izoh = shrift(32, True), shrift(31, True), shrift(26)
     f_misol, f_misol_b = shrift(28), shrift(26, True)
@@ -40,7 +41,7 @@ def _chiz(k, n, jami, d=None, im=None):
         for rx, ry in [(260, 90), (90, 260), (200, 200)]:
             d.ellipse([W - 150 - rx, 150 - ry, W - 150 + rx, 150 + ry], outline=(30, 66, 116), width=4)
         d.rectangle([0, 300, W, im.height], fill="white")  # bezak sarlavhadan chiqmasin
-        belgi = f"QO‘LLANMA · {n}/{jami}"
+        belgi = f"{nishon} · {n}/{jami}"
         fb = shrift(28, True)
         bw = d.textlength(belgi, font=fb) + 48
         d.rounded_rectangle([M, 40, M + bw, 92], radius=26, fill=URGU)
@@ -116,19 +117,24 @@ def _chiz(k, n, jami, d=None, im=None):
     return int(y + fh)
 
 
-def yasa(n, chiqish):
-    k = KARTALAR[n - 1]
-    h = _chiz(k, n, len(KARTALAR))
+def yasa(n, chiqish, kartalar=KARTALAR, nishon="QO‘LLANMA"):
+    k = kartalar[n - 1]
+    h = _chiz(k, n, len(kartalar), nishon=nishon)
     im = Image.new("RGB", (W, h), "white")
-    _chiz(k, n, len(KARTALAR), ImageDraw.Draw(im), im)
+    _chiz(k, n, len(kartalar), ImageDraw.Draw(im), im, nishon)
     Path(chiqish).parent.mkdir(parents=True, exist_ok=True)
     im.save(chiqish)
     return h
 
 
 if __name__ == "__main__":
-    papka = Path(sys.argv[1] if len(sys.argv) > 1 else "navbat/fayllar")
-    raqamlar = [int(x) for x in sys.argv[2:]] or range(1, len(KARTALAR) + 1)
+    arg = sys.argv[1:]
+    bio = "--bio" in arg
+    arg = [a for a in arg if a != "--bio"]
+    kartalar, nishon, old = (BIO_KARTALAR, "BIOLOGIYA QO‘LLANMA", "bio-") if bio else (KARTALAR, "QO‘LLANMA", "")
+    papka = Path(arg[0] if arg else "navbat/fayllar")
+    raqamlar = [int(x) for x in arg[1:]] or range(1, len(kartalar) + 1)
     for n in raqamlar:
-        h = yasa(n, papka / f"qollanma-{n:02d}.png")
-        print(f"qollanma-{n:02d}.png  1080×{h}")
+        nom = f"{old}qollanma-{n:02d}.png"
+        h = yasa(n, papka / nom, kartalar, nishon)
+        print(f"{nom}  1080×{h}")

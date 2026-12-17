@@ -371,3 +371,76 @@ KARTALAR = [
                   "28x + 44(1 − x) = 36 → x = 0,5:  50% CO, 50% CO₂ (hajm bo‘yicha)"],
     },
 ]
+
+# --- Biologiya qo'llanmalari (faqat @biokimyoatm uchun; rasm: qollanma_rasm.py --bio)
+BIO_KARTALAR = [
+    {
+        "nom": "Molekulyar biologiya: DNK va RNK hisoblari",
+        "bolimlar": [
+            ("Komplementarlik (Chargaff qoidasi)", [
+                ("A = T,  G = C", "DNKda; A + G = T + C = 50%"),
+                ("A + T + G + C = 100%", "A = 20% bo‘lsa: T = 20%, G = C = 30%"),
+                ("DNK → i-RNK: A→U, T→A, G→C, C→G", "transkripsiya; RNKda timin o‘rniga urasil"),
+            ]),
+            ("Uzunlik va bog‘lar", [
+                ("l = n(bir zanjir) · 0,34 nm", "qo‘shni nukleotidlar orasidagi masofa 0,34 nm"),
+                ("H = 2·(A–T juftlar) + 3·(G–C juftlar)", "A–T orasida 2 ta, G–C orasida 3 ta vodorod bog‘"),
+                ("Fosfodiefir bog‘lar: n − 1", "bitta zanjirda, n — nukleotidlar soni"),
+            ]),
+            ("Oqsil sintezi", [
+                ("1 aminokislota = 1 triplet (3 nukleotid)", "aminokislotalar soni = i-RNK nukleotidlari / 3"),
+                ("Stop-kodon aminokislota kodlamaydi", "masalada aytilgan bo‘lsa, 1 tripletni ayiring"),
+            ]),
+        ],
+        "misol": ["DNKda 1200 nukleotid, A = 20%: A = T = 240, G = C = 360",
+                  "H = 2·240 + 3·360 = 1560 ta;  l = 600 · 0,34 = 204 nm",
+                  "306 nm i-RNK: 306 / 0,34 = 900 nukleotid → 300 triplet"],
+    },
+    {
+        "nom": "Genetika: Mendel qonunlari va populyatsiya",
+        "bolimlar": [
+            ("Monoduragay chatishtirish", [
+                ("Aa × Aa → 1 AA : 2 Aa : 1 aa", "fenotip 3 : 1 (to‘liq dominantlikda)"),
+                ("Chala dominantlik: fenotip 1 : 2 : 1", "fenotip genotipga teng bo‘ladi"),
+                ("Tahliliy chatishtirish: Aa × aa → 1 : 1", "noma’lum genotipni aniqlash uchun"),
+            ]),
+            ("Ko‘p belgili chatishtirish", [
+                ("AaBb × AaBb → 9 : 3 : 3 : 1", "fenotip bo‘yicha, 16 kombinatsiya"),
+                ("Gameta turlari = 2ⁿ", "n — geterozigota gen juftlari soni"),
+                ("Genotip sinflari = 3ⁿ;  fenotip = 2ⁿ;  kombinatsiya = 4ⁿ", "duragaylar o‘zaro chatishtirilganda"),
+            ]),
+            ("Jins va qon guruhlari", [
+                ("XᴴXʰ × XᴴY → qizlar sog‘, o‘g‘illarning ½ gemofil", "X bilan bog‘liq retsessiv belgi"),
+                ("I(0): ii;  II(A): IᴬIᴬ, Iᴬi;  III(B): IᴮIᴮ, Iᴮi;  IV(AB): IᴬIᴮ", "kodominantlik"),
+            ]),
+            ("Populyatsiya (Hardi–Vaynberg)", [
+                ("p + q = 1;   p² + 2pq + q² = 1", "p² — AA, 2pq — Aa, q² — aa ulushi"),
+            ]),
+        ],
+        "misol": ["AaBbCc: gametalar 2³ = 8;  F₂ da genotip 3³ = 27, fenotip 2³ = 8",
+                  "aa = 16%: q = 0,4, p = 0,6 → AA = 36%, Aa = 2·0,6·0,4 = 48%"],
+    },
+    {
+        "nom": "Energiya almashinuvi va fotosintez",
+        "bolimlar": [
+            ("Glikoliz (sitoplazmada, kislorodsiz)", [
+                ("C₆H₁₂O₆ → 2 C₃H₆O₃ (sut kislota) + 2 ATF", "1 mol glukozadan"),
+                ("200 kJ = 80 kJ (ATFda) + 120 kJ (issiqlik)", "1 ATF ≈ 40 kJ"),
+            ]),
+            ("Aerob bosqich (mitoxondriyada)", [
+                ("2 C₃H₆O₃ + 6 O₂ → 6 CO₂ + 6 H₂O + 36 ATF", "1 mol glukozadan hosil bo‘lgan sut kislota"),
+                ("2600 kJ = 1440 kJ (ATFda) + 1160 kJ (issiqlik)", "36 · 40 = 1440 kJ"),
+            ]),
+            ("To‘liq parchalanish", [
+                ("38 ATF;  2800 kJ = 1520 kJ + 1280 kJ", "ATFda + issiqlik, 1 mol glukoza"),
+                ("M(C₆H₁₂O₆) = 180 g/mol", "n = m / 180"),
+            ]),
+            ("Fotosintez (xloroplastda)", [
+                ("6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂", "yorug‘lik va xlorofill ishtirokida; 2800 kJ yutiladi"),
+            ]),
+        ],
+        "misol": ["1080 g glukoza = 6 mol: 4 mol to‘liq, 2 mol chala parchalandi",
+                  "ATF = 4·38 + 2·2 = 156 mol → 156 · 40 = 6240 kJ",
+                  "issiqlik = 4·1280 + 2·120 = 5360 kJ;  CO₂ = 4·6 = 24 mol"],
+    },
+]
