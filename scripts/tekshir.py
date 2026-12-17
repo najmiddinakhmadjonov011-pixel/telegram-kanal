@@ -9,6 +9,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 xatolar = []
 vaqtlar = {}
+# Telegram HTML: faqat shu teglar; matndagi oddiy "<" belgisi &lt; bo'lishi kerak (aks holda bot xabarni rad etadi)
+TEGLAR = {"b", "strong", "i", "em", "u", "ins", "s", "strike", "del", "a", "code", "pre", "tg-spoiler", "span",
+          "blockquote", "tg-emoji"}
+fayllar = {}   # rasm/PDF -> postlar (bitta rasm ikki marta chiqmasin)
+savollar = {}  # savol matni -> postlar (navbat/ + yuborilgan/; savol takrorlanmasin)
+
+
+def _savol_qismlari(matn):
+    """Savolga o'xshash abzaslar ("?" yoki "A)" variantli), normallashtirilgan."""
+    for q in re.split(r"\n\s*\n", matn or ""):
+        toza = re.sub(r"<[^>]+>", "", q)
+        if ("?" in toza or re.search(r"\bA\)", toza)) and len(toza) > 80:
+            yield re.sub(r"\W+", "", toza.lower())[:160]
+
+
+for f in sorted((ROOT / "yuborilgan").glob("*.json")):
+    try:
+        for k in _savol_qismlari(json.loads(f.read_text(encoding="utf-8")).get("matn")):
+            savollar.setdefault(k, []).append("yuborilgan/" + f.name)
+    except Exception:
+        pass
 for f in sorted((ROOT / "navbat").glob("*.json")):
     try:
         p = json.loads(f.read_text(encoding="utf-8"))
@@ -16,6 +37,14 @@ for f in sorted((ROOT / "navbat").glob("*.json")):
         if v.tzinfo is None:
             xatolar.append(f"{f.name}: vaqtda vaqt zonasi yo'q")
         vaqtlar.setdefault(p["vaqt"], []).append(f.name)
+        for k in ("matn", "oldin_matn"):
+            for m in re.finditer(r"<(/?)([^\s>/]*)", p.get(k) or ""):
+                if m.group(2).lower() not in TEGLAR:
+                    xatolar.append(f"{f.name}: {k} da Telegram tushunmaydigan '<{m.group(2)}' — oddiy belgi bo'lsa &lt; yoz")
+        if p.get("fayl") and p["tur"] in ("rasm", "hujjat", "video"):
+            fayllar.setdefault(p["fayl"], []).append(f.name)
+        for k in _savol_qismlari(p.get("matn")):
+            savollar.setdefault(k, []).append(f.name)
         t = p["tur"]
         if t in ("matn", "tahrir"):
             if not 1 <= len(p["matn"]) <= 4096:
@@ -70,6 +99,13 @@ for f in sorted((ROOT / "navbat").glob("*.json")):
             xatolar.append(f"{f.name}: noma'lum tur {t}")
     except Exception as e:
         xatolar.append(f"{f.name}: {e}")
+
+for fayl, kim in fayllar.items():
+    if len(kim) > 1:
+        xatolar.append(f"bitta fayl bir necha postda (takror): {fayl} — {', '.join(kim)}")
+for k, kim in savollar.items():
+    if len(set(kim)) > 1 and any(not x.startswith("yuborilgan/") for x in kim):
+        xatolar.append(f"takroriy savol: {', '.join(sorted(set(kim)))} — «{k[:60]}…»")
 
 print(f"Tekshirildi: {sum(len(x) for x in vaqtlar.values())} ta post")
 for x in xatolar:

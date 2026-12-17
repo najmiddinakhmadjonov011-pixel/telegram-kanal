@@ -168,8 +168,17 @@ def korik_yubor(api, root, navbat, chat_id, hozir):
         api("sendMessage", {"chat_id": admin, "parse_mode": "HTML",
                             "text": bosh +
                                     f"🕗 <b>{hafta} {soat}</b> · {html.escape(_kanal_nomi(p))}\n<code>{f.name}</code>"})
-        _korsat(api, root, admin, p, [{"text": "✅ Tasdiqlash", "callback_data": f"ok:{gid}"[:64]},
-                                      {"text": "❌ Chiqarmaslik", "callback_data": f"no:{gid}"[:64]}])
+        tugmalar = [{"text": "✅ Tasdiqlash", "callback_data": f"ok:{gid}"[:64]},
+                    {"text": "❌ Chiqarmaslik", "callback_data": f"no:{gid}"[:64]}]
+        try:
+            _korsat(api, root, admin, p, tugmalar)
+        except RuntimeError as e:
+            # 2026-12-17: bitta buzuq post butun ishni to'xtatib, oldingi postlar har 30 daqiqada qayta-qayta
+            # yuborilgan edi. Endi xato post ham belgilanadi va xatosi bilan ko'rsatiladi — takror yuborilmaydi.
+            print(f"KORIK XATO {f.name}: {e}")
+            api("sendMessage", {"chat_id": admin, "reply_markup": {"inline_keyboard": [tugmalar]},
+                                "text": f"⚠️ Bu postni Telegram ko'rsata olmadi ({str(e)[:200]}). Kanalga ham chiqmaydi — "
+                                        f"tuzatish kerak. Fayl: {f.name}"})
         p["tasdiq"] = "kutilmoqda"
         p["tasdiq_id"] = gid
         p["_korik"] = hozir.isoformat()

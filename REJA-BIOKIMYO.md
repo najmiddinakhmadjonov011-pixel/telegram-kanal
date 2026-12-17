@@ -41,13 +41,13 @@ bio darslar, kun misoli, bio haftalik test, bio sertifikat PDF, so'rovnoma/takli
 reyting forwardi TO'XTATILDI. 18-dek dan keyingi shunday postlar o'chirilmadi — `kitob/bio-zaxira/` ga olindi.
 Quyidagi "Kunlik jadval" va undan keyingi bo'limlar (sertifikat, bio test) Najmiddin qayta yoqmaguncha ishlatilmaydi.
 
-| Kun | 08:00 | 10:30 |
+| Kun | 08:00 | Qo'llanma |
 |-----|-------|-------|
-| Seshanba | 🧬 Biologiya yangiligi | 📘 Qo'llanma |
+| Seshanba | 🧬 Biologiya yangiligi | 📘 Qo'llanma (bio 10:30 yoki kimyo 20:00 forward) |
 | Chorshanba | 🔬 Kimyo yangiligi (forward) | — |
-| Payshanba | — | 📘 Qo'llanma |
+| Payshanba | — | 📘 Qo'llanma (bio 10:30 yoki kimyo 20:00 forward) |
 | Juma | 🔬 Kimyo yangiligi (forward) | — |
-| Shanba | — | 📘 Qo'llanma |
+| Shanba | — | 📘 Qo'llanma (bio 10:30 yoki kimyo 20:00 forward) |
 
 ### 📰📘 HAR HAFTA: 3 ta yangilik + 3 ta qo'llanma (Najmiddin, 2026-12-17)
 
@@ -56,12 +56,13 @@ ko'pi ham, kami ham emas.
 - Yangilik (3 ta): seshanba 08:00 🧬 biologiya yangiligi (`SANAT0800-bio-yangilik.json`) + chorshanba va juma 08:00
   🔬 kimyo yangiligi — kimyo postining `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]` (forward). Kimyo yangiligi
   bo'lmagan haftada uning o'rniga biologiya yangiligi qo'y (haftada jami 3 ta bo'lsin).
-- Qo'llanma (3 ta): seshanba, payshanba, shanba 10:30 — `SANAT1030-bio-qollanma.json`, `"kanallar": ["@biokimyoatm"]`,
+- Qo'llanma (3 ta): seshanba, payshanba, shanba — biologiya 10:30 `SANAT1030-bio-qollanma.json`, `"kanallar": ["@biokimyoatm"]`,
   `tur: rasm`, `tasdiq` maydonisiz. Biologiya va kimyo navbatma-navbat (bir hafta 2 bio + 1 kimyo, keyingisi 1 bio + 2 kimyo).
   - Biologiya: `BIO_KARTALAR` (`scripts/qollanma_mazmun.py`), rasm: `python3 scripts/qollanma_rasm.py --bio navbat/fayllar`
     → `bio-qollanma-NN.png`. Yangi mavzu qo'shsang: faktlarni darslikdan tekshir, misolni Python bilan qayta hisobla, rasmni ochib ko'r.
-  - Kimyo: tayyor `navbat/fayllar/qollanma-NN.png` (o'sha seriyadan), matni bio kanal uchun ("⚗️ Kimyo qo‘llanma · ...", imzo 👉 @biokimyoatm).
-  - Shu kunlari 10:30 mini-dars bo'lmaydi (qo'llanma o'rnini oladi).
+  - Kimyo: alohida post YOZILMAYDI — o'sha kuni (seshanba/payshanba/shanba) @kimyo_noldann dagi 20:00 qo'llanma
+    postining `kanallar` iga `"@biokimyoatm"` qo'shiladi (forward). Sabab (Najmiddin, 2026-12-17: "Takrorlanganlari ko'p"):
+    bir rasm ikki post bo'lib botga ikki marta kelardi. `scripts/tekshir.py` endi bitta fayl ikki postda bo'lsa xato beradi.
 - Shu 3 + 3 ga quiz kirmaydi; kuniga 3 post va 2 soat oraliq chegarasi saqlanadi.
 
 | Kun | 08:00 | 10:30 | 16:00 | 20:00 |

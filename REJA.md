@@ -149,10 +149,12 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
 - @kimyo_noldann — FAQAT kimyo. Har bir kimyo postiga `"kanallar": ["@kimyo_noldann"]` qo'y.
 - @biokimyoatm — haftada faqat 3 yangilik + 3 qo'llanma (REJA-BIOKIMYO.md). Kimyodan unga faqat quyidagilar boradi:
   - (18-dek dan test e'loni va bot reytingi @biokimyoatm ga forward QILINMAYDI — u kanalda haftada faqat 6 post);
+  - seshanba/payshanba/shanba 20:00 dagi 1–2 ta kimyo qo'llanmasi (biokimyo vazifasi qo'shadi);
   - chorshanba va juma 08:00 kimyo yangiligi — `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]` (forward; Najmiddin
     2026-12-17: bio kanalda haftada 3 yangilik + 3 qo'llanma, REJA-BIOKIMYO.md).
 - Kimyo kun misoli, 20:00 qo'llanma posti, haftalik test PDF va dushanba javoblari @biokimyoatm ga KETMAYDI
-  (bio kanal uchun qo'llanma alohida `SANAT1030-bio-qollanma.json` bo'lib yoziladi).
+  (istisno: haftada 1–2 ta kimyo 20:00 qo'llanma posti `kanallar` iga @biokimyoatm qo'shilib forward qilinadi —
+  alohida nusxa post YO'Q, takror bo'lmasin; REJA-BIOKIMYO.md).
 - Matnlarda doim `@kimyo_noldann` yoz — @biokimyoatm ga nusxa bo'lsa u avtomatik o'sha kanal nomiga almashadi
   (faqat bio postida kimyo kanalini eslatish kerak bo'lsa `t.me/kimyo_noldann` deb yoz).
 
@@ -170,6 +172,6 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
   Mazmun: `scripts/qollanma_mazmun.py`; tekshiruv: `python3 scripts/qollanma_tekshir.py` (tenglamalar atomlar bo‘yicha, misollar qayta hisoblanadi);
   rasm: `python3 scripts/qollanma_rasm.py navbat/fayllar [raqamlar]` → `navbat/fayllar/qollanma-NN.png`.
 - Postlar: `SANAT2000-qollanma.json`, `tur: rasm`, FAQAT @kimyo_noldann (`"kanallar": ["@kimyo_noldann"]`), `tasdiq` maydonisiz.
-  Seriya: 18-dek … 4-yan, dushanba–shanba 20:00. @biokimyoatm uchun shu rasmlardan haftada 1–2 tasi alohida post bo'ladi (REJA-BIOKIMYO.md).
+  Seriya: 18-dek … 4-yan, dushanba–shanba 20:00. @biokimyoatm ga shulardan haftada 1–2 tasi forward qilinadi (REJA-BIOKIMYO.md).
 - Mazmun o‘zgarsa: tekshir → rasmni qayta yasa → push.
 
