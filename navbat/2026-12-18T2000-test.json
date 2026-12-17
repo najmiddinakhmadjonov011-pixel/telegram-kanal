@@ -2,8 +2,8 @@
   "vaqt": "2026-12-18T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 37, 38, 39, 48, 49",
+  "oldin_matn": "🔴 <b>Kun testi: 6 ta savol</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Oxirgi 1 tasi — nazariya darslaridan. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 37, 38, 39, 48, 49; nazariya quizi (2026-12-12): kitob/testlar-2-qism.json, 1-mavzu, 24-savol",
   "savollar": [
     {
       "savol": "BaSO4 tarkibidagi bariyning massa ulushini (%) toping.",
@@ -54,9 +54,20 @@
         "C7H8"
       ],
       "togri": 0
+    },
+    {
+      "savol": "🧠 3-dars: Nechta fikr to‘g‘ri?\n1) fizik hodisada yangi moddalar hosil bo‘lmaydi; 2) kimyoviy hodisada moddaning tarkibi o‘zgaradi; 3) suvning qaynashi — kimyoviy hodisa; 4) temirning zanglashi — fizik hodisa; 5) kimyoviy reaksiyalarda atomlar yo‘qolmaydi",
+      "variantlar": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "togri": 1,
+      "izoh": "To‘g‘ri: 1, 2, 5. Suvning qaynashi — fizik, temirning zanglashi — kimyoviy hodisa."
     }
   ],
-  "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-18-kimyo",
-  "_korik": "2026-12-17T03:25:21.241866+00:00"
+  "kanallar": [
+    "@kimyo_noldann"
+  ]
 }

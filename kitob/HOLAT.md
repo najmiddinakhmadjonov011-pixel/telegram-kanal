@@ -4,23 +4,27 @@ Manba: Najmiddin yuborgan "Kimyo. 1-qism. Umumiy kimyo" (docx). Matni: `kitob/um
 (tartibli ro'yxat: `s` — uslub (Heading 2 = bob, Heading 3 = bo'lim, TABLE — jadval), `t` — matn, `rows` — jadval qatorlari;
 `rasm: true` — kitobdagi rasm o'rni). Kitobdagi formulalar (kasrlar) docx'da tenglama sifatida yozilgan va matnda tushib qolgan — o'zing to'ldir (masalan ρ = m / V).
 
-Har kuni (dushanba–shanba) 10:30 (1-dars istisno: 2026-12-10 11:30) da bitta parcha, ketma-ket. Keyingi hafta shu ro'yxatdagi oxirgi bo'limdan keyingisidan davom et va jadvalga qo'sh.
+Har kuni (dushanba–shanba) 10:30 (1-dars istisno: 2026-12-10 11:30) da bitta parcha, ketma-ket, va 10:31 da faqat BITTA quiz (2026-12-17 dan).
+Jadval sana bo'yicha tartiblangan; dars raqami kitobdagi tartib (3- va 4-dars kechikib chiqdi). Keyingi hafta shu ro'yxatdagi oxirgi bo'limdan keyingisidan davom et va jadvalga qo'sh.
 
 | Dars | Sana | Bob | Bo'lim(lar) |
 |---|---|---|---|
 | 1 | 2026-12-10 | 1-bob | Kirish; Modda va jism |
 | 2 | 2026-12-11 | 1-bob | Moddaning xossalari |
-| 3 | 2026-12-12 | 1-bob | Fizik va kimyoviy hodisalar |
-| 4 | 2026-12-14 | 1-bob | Sof modda va aralashma |
 | 5 | 2026-12-15 | 2-bob | Kirish; Asosiy tushunchalar; Oddiy va murakkab moddalar |
 | 6 | 2026-12-16 | 2-bob | Allotropiya; Kimyoviy formulalar turlari |
 | 7 | 2026-12-17 | 2-bob | Nisbiy atom va molekulyar massa |
-| 8 | 2026-12-18 | 2-bob | Ar va Mr ning farqi |
-| 9 | 2026-12-21 | 3-bob | Kirish; Valentlik |
-| 10 | 2026-12-22 | 3-bob | Formula tuzish tartibi; Kislota qoldiqlari valentligi |
-| 11 | 2026-12-23 | 3-bob | Massa ulushi va formulani aniqlash |
-| 12 | 2026-12-24 | 4-bob | Kirish; Massaning saqlanish qonuni |
-| 13 | 2026-12-25 | 4-bob | Tarkibning doimiylik qonuni; Karrali nisbatlar qonuni |
-| 14 | 2026-12-26 | 4-bob | Hajmiy nisbatlar qonuni; Avogadro qonuni; Ekvivalentlar qonuni |
+| 3 | 2026-12-18 | 1-bob | Fizik va kimyoviy hodisalar (12-dekabrdan ko'chirildi — tasdiqlanmay qolgan edi) |
+| 4 | 2026-12-19 | 1-bob | Sof modda va aralashma (14-dekabrdan ko'chirildi — tasdiqlanmay qolgan edi) |
+| 8 | 2026-12-21 | 2-bob | Ar va Mr ning farqi |
+| 9 | 2026-12-22 | 3-bob | Kirish; Valentlik |
+| 10 | 2026-12-23 | 3-bob | Formula tuzish tartibi; Kislota qoldiqlari valentligi |
+| 11 | 2026-12-24 | 3-bob | Massa ulushi va formulani aniqlash |
+| 12 | 2026-12-25 | 4-bob | Kirish; Massaning saqlanish qonuni |
+| 13 | 2026-12-26 | 4-bob | Tarkibning doimiylik qonuni; Karrali nisbatlar qonuni |
+| 14 | 2026-12-28 | 4-bob | Hajmiy nisbatlar qonuni; Avogadro qonuni; Ekvivalentlar qonuni |
+| 15 | 2026-12-29 | 5-bob | Mol. Molyar massa. Avogadro soni; Asosiy formulalar |
+| 16 | 2026-12-30 | 6-bob | Kirish; Normal sharoit va molyar hajm |
+| 17 | 2026-12-31 | 6-bob | Gazlarning zichligi va nisbiy zichligi |
 
-Keyingisi: 5-bob. Mol. Molyar massa. Avogadro soni.
+Keyingisi (18-dars): 6-bob. Ideal gaz qonunlari (keyin: Gaz aralashmalari; masala yechish usullari; Diagonal usuli).

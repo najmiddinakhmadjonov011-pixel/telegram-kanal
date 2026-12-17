@@ -1,5 +1,5 @@
 // Sertifikat PDF (A4 yotiq) — pdf-lib + DejaVu shrifti (o‘zbek lotin va kirill harflari uchun)
-import { PDFDocument, rgb } from "pdf-lib";
+import { PDFDocument, PDFName, PDFString, rgb } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
 import REGULAR from "./fonts/DejaVuSans.ttf";
 import BOLD from "./fonts/DejaVuSans-Bold.ttf";
@@ -37,7 +37,22 @@ export async function sertifikatPDF({ ism, test, mavzu, ball, jami, foiz, sana, 
     return size;
   };
 
-  markaz("@kimyo_noldann  ·  @biokimyoatm", H - 70, 13, f, kul);
+  // Kanal havolalari: yozuv bosilganda t.me sahifasi ochiladi (PDF link annotatsiyasi)
+  const kanalQator = "@kimyo_noldann  ·  @biokimyoatm";
+  markaz(kanalQator, H - 70, 13, f, kul);
+  const qx = (W - f.widthOfTextAtSize(kanalQator, 13)) / 2;
+  const havola = (matn, oldingi, url) => {
+    const x1 = qx + f.widthOfTextAtSize(oldingi, 13);
+    return doc.context.register(doc.context.obj({
+      Type: "Annot", Subtype: "Link", Border: [0, 0, 0],
+      Rect: [x1, H - 74, x1 + f.widthOfTextAtSize(matn, 13), H - 58],
+      A: { Type: "Action", S: "URI", URI: PDFString.of(url) },
+    }));
+  };
+  p.node.set(PDFName.of("Annots"), doc.context.obj([
+    havola("@kimyo_noldann", "", "https://t.me/kimyo_noldann"),
+    havola("@biokimyoatm", "@kimyo_noldann  ·  ", "https://t.me/biokimyoatm"),
+  ]));
   markaz("SERTIFIKAT", H - 135, 50, fb, toq);
   p.drawRectangle({ x: W / 2 - 60, y: H - 152, width: 120, height: 2.5, color: oltin });
   markaz("Ushbu sertifikat", H - 195, 16, f, kul);

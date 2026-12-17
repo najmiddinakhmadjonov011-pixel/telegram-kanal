@@ -1,0 +1,16 @@
+{
+  "vaqt": "2027-01-20T08:00:00+05:00",
+  "tur": "sorovnoma",
+  "kop_javob": true,
+  "savol": "📚 Kanalda yana nimalar bo‘lishini xohlaysiz? (bir nechtasini tanlang)",
+  "variantlar": [
+    "Video darslar",
+    "Jonli efir (savol-javob)",
+    "Ko‘proq masala yechimlari",
+    "Laboratoriya tajribalari",
+    "Sertifikat imtihoni bo‘yicha maslahatlar"
+  ],
+  "kanallar": [
+    "@kimyo_noldann"
+  ]
+}

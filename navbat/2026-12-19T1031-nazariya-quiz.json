@@ -1,0 +1,17 @@
+{
+  "vaqt": "2026-12-19T10:31:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 4-dars: Aralashma turini misol bilan moslang: a) tuman; b) kerosin va suv; c) loyqa suv; d) tuzning suvdagi eritmasi.\n1) suspenziya\n2) emulsiya\n3) aerozol\n4) gomogen aralashma",
+  "variantlar": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-b, 3-a, 4-d"
+  ],
+  "togri": 3,
+  "izoh": "Tuman — aerozol, kerosin + suv — emulsiya, loyqa suv — suspenziya, tuz eritmasi — gomogen: 1-c, 2-b, 3-a, 4-d.",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu, 40-savol",
+  "kanallar": [
+    "@kimyo_noldann"
+  ]
+}

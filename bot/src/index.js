@@ -789,7 +789,9 @@ async function haftalikElon(env) {
   const text =
     "🏆 <b>Haftaning eng faol o‘quvchilari</b>\n\n" +
     royxat.slice(0, 10).map(([id, e], n) => `${medal[n] || `${n + 1}.`} ${esc(e.ism)} — <b>${e.ball}</b> ball`).join("\n") +
-    `\n\nTabriklaymiz! 🎉 Keyingi haftada siz ham ro‘yxatda bo‘ling:\n👉 @${bot} — kunlik test, haftalik test va sertifikat\n\n👉 @kimyo_noldann`;
+    `\n\nTabriklaymiz! 🎉 Keyingi haftada siz ham ro‘yxatda bo‘ling:\n👉 @${bot} — kunlik test, haftalik test va sertifikat` +
+    "\n\n🤝 <b>Do‘stingizni taklif qiling!</b> Kimyo va biologiyaga tayyorlanayotgan do‘stingizga kanal havolasini yuboring — " +
+    "keyingi haftada reytingda birga bo‘ling:\n👉 <a href=\"https://t.me/kimyo_noldann\">@kimyo_noldann</a>";
   // Tasdiqlash qoidasi: kanalga to'g'ridan-to'g'ri chiqmaydi. Avval adminga ko'rsatiladi,
   // admin "✅ Kanalga tashlash" ni bossagina @kimyo_noldann ga chiqadi va @biokimyoatm ga forward qilinadi.
   if (!env.ADMIN_ID) { console.log("haftalik e'lon: ADMIN_ID yo'q, yuborilmadi"); return; }

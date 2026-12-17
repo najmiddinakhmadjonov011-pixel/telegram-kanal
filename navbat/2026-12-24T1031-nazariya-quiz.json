@@ -1,16 +1,17 @@
 {
   "vaqt": "2026-12-24T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 12-dars: 4,8 g Mg ni 6,4 g kislorodda yoqishdi. Reaksiyadan keyin ortib qolgan kislorod massasi necha gramm?",
+  "savol": "🧠 11-dars: H₂O va H₂O₂ larda vodorodning massa ulushlari nisbati (taxminan) qanday?",
   "variantlar": [
-    "6,4",
-    "3,2",
-    "4,8",
-    "1,6"
+    "H₂O da 5,9%, H₂O₂ da 11,1%",
+    "ikkalasida ham 11,1%",
+    "H₂O da kattaroq: 11,1% va 5,9%",
+    "H₂O₂ da kattaroq: 11,1% va 5,9%"
   ],
-  "togri": 1,
-  "izoh": "0,2 mol Mg ga 0,1 mol O₂ = 3,2 g kerak; 6,4 − 3,2 = 3,2 g ortadi.",
-  "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-24-nazariya",
-  "manba": "kitob/testlar-2-qism.json, 7-mavzu, 24-savol"
+  "togri": 2,
+  "izoh": "H₂O: 2/18 = 11,1%; H₂O₂: 2/34 = 5,9%. Atom ko‘p bo‘lsa ham ulush kichik bo‘lishi mumkin!",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu, 100-savol",
+  "kanallar": [
+    "@kimyo_noldann"
+  ]
 }

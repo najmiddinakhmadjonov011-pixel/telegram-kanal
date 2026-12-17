@@ -18,36 +18,39 @@ Najmiddinga shaxsiy xabar bo'lib boradi, u "✅ Tasdiqlash" ni bosgandan keyingi
 - `yubor.py` FAQAT `"tasdiq": "ha"` bo'lgan postni yuboradi (`--hammasi-hozir` bilan ham). Tasdiq kechiksa post kutadi
   va tasdiqdan keyingi soatlik ishda chiqadi. "❌" bosilsa — chiqmaydi (yuborilgan/ ga `"tasdiq": "rad"` bilan o'tadi).
   Vaqti 12 soatdan ko'p o'tib ketgan, ko'rsatilmagan post ko'rsatilmaydi ham, chiqmaydi ham.
-- Yangi post yasaganda `tasdiq` maydonini qo'yish SHART EMAS — yo'q bo'lsa avtomatik kutadi. Hech qachon o'zing
-  `"tasdiq": "ha"` yozma (faqat Najmiddin botda bosadi yoki chatda aniq aytsa).
-- Ko'rikdan keyin guruhga yangi post qo'shilsa, u `…-SSDD` qo'shimchali alohida guruh bo'lib yana ko'rsatiladi.
+- ❗ (Najmiddin, 2026-12-17) Yangi yoki ko'chirilgan postlarda `tasdiq` maydoni BO'LMAYDI. Hech qachon o'zing
+  `"tasdiq": "ha"` (yoki "kutilmoqda") yozma. Postni ko'chirganda `tasdiq`, `tasdiq_id`, `_korik` ni olib tashla.
+- Har bir ko'rik guruhi id si oxiriga ko'rik vaqti (`-DDHHMM`) qo'shiladi — eski tugma yangi postni tasdiqlamaydi.
 - Tugmalarni `bot/poll.mjs` o'qiydi va qarorni navbat/ fayllariga yozib push qiladi (fayllar hali push qilinmagan
   bo'lsa, qaror saqlanib, 2 daqiqada qayta uriniladi).
 - Yakshanba 19:00 dagi "Haftaning eng faol o'quvchilari" e'loni (bot) ham avval Najmiddinga keladi,
   "✅ Kanalga tashlash" bosilsagina chiqadi.
 - `xabarlar/*.md` push qilinganda darhol yuborish o'chirildi — kanal postlari faqat navbat/ orqali.
 
-## Kunlik jadval (Toshkent vaqti)
+## Kunlik jadval (Toshkent vaqti) — 2026-12-17 dan, KUNIGA KO'PI BILAN 3 TA POST
 
-| Vaqt  | Post | Manba |
-|-------|------|-------|
-| 08:00 | Dush, Chor, Jum — kimyo yangiligi; Sesh, Pay, Shan — 🧬 biologiya yangiligi | kimyo: nusxa; biologiya: shu kanal |
-| 12:00 | 🧬 Biologiya: 2 ta sertifikat savoli yechimi bilan (spoyler) | shu kanal |
-| 16:00 | Mini-dars "qanday ishlash kerak": biologiya va kimyo navbatma-navbat | shu kanal |
-| 18:00 | 🏆 Sertifikat savollari yechimi: 1 ta biologiya + 1 ta kimyo, bosqichma-bosqich, yechim spoyler ichida | shu kanal |
-| 20:00 | 🧪 Kimyo: 2 ta sertifikat savoli yechimi bilan (spoyler) | shu kanal |
-| Yakshanba 08:00 | Kimyo testi e'loni: "bugun 20:00 da milliy sertifikat nazorat testi" | kimyo: nusxa |
-| Yakshanba 10:00 | 🧬 Biologiya haftalik testi PDF (20 savol) | shu kanal |
-| Yakshanba 16:00 | Hafta yakuni + keyingi hafta mavzulari | shu kanal |
-| Yakshanba 20:00 / 20:01 | Kimyo haftalik testi PDF (nusxa) / biologiya javoblari PDF | ikkalasi |
-| Yakshanba 20:00 / 21:40 | 🧬 Biologiya milliy sertifikat savollari: 1-qism (1–40) / 2-qism yozma (41–43) | shu kanal |
-| Yakshanba 23:00 | 🔑 Biologiya sertifikat savollari javoblari (3 soatdan keyin) | shu kanal |
-| Dushanba 10:00 | Kimyo testi javoblari (nusxa) | kimyo: nusxa |
-| Juma 16:01 | So'rovnoma | shu kanal |
-| Juma 19:59 | "Do'stingizni taklif qiling" | shu kanal |
+Najmiddin (2026-12-17): kanal faqat biologiya va sertifikat savollari uchun; kuniga 3 tadan ortiq post yo'q, orasida
+kamida 2 soat. Kimyodan faqat yakshanba 08:00 haftalik test e'loni va 19:00 reyting forward qilinadi. 08:00 dagi
+yangilik/so'rovnoma/taklif — haftasiga 2 ta (seshanba, payshanba), o'sha kuni 16:00 bo'sh qoladi.
 
-Nusxa: @kimyo_noldann postiga `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]` qo'yiladi.
-Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-....json`.
+| Kun | 08:00 | 10:30 | 16:00 | 20:00 |
+|-----|-------|-------|-------|-------|
+| Dushanba | — | 📘 Mini-dars (yangi hafta mavzusi bilan) | 🔑 Yakshanbadagi biologiya testlari javoblari | 🏆 Sertifikat savollari yechimi |
+| Seshanba | 🧬 Biologiya yangiligi | 📘 Mini-dars | — | 🏆 Sertifikat savollari yechimi |
+| Chorshanba | — | 📘 Mini-dars | 🧬 Biologiya masala/kun misoli (2 ta bank savoli yoki rasmli) | 🏆 Sertifikat savollari yechimi |
+| Payshanba | 📊 So'rovnoma yoki 🤝 taklif | 📘 Mini-dars | — | 🏆 Sertifikat savollari yechimi |
+| Juma | — | 📘 Mini-dars | 🧬 Biologiya masala/kun misoli | 🏆 Sertifikat savollari yechimi |
+| Shanba | — | 📘 Mini-dars | 🧬 Biologiya masala/kun misoli | 🏆 Sertifikat savollari yechimi |
+| Yakshanba | 📣 Kimyo test e'loni (forward) | 🧬 Biologiya haftalik testi PDF | 📋 Hafta yakuni (sertifikat testi bo'lmasa) | 🧬 Biologiya milliy sertifikat savollari PDF (19:00 — reyting forward) |
+
+- 10:30 (`SANAT1030-bio-dars.json`) — "qanday ishlash kerak" mini-darsi, biologiya va kimyo navbatma-navbat.
+- 16:00 (`SANAT1600-bio-yechim-biologiya.json` yoki `SANAT1600-bio-kun-misoli.json`) — bankdan biologiya savollari yechimi bilan.
+- 20:00 — 🏆 sertifikat savollari: kunlar navbatma-navbat `SANAT2000-bio-yechim.json` (1 biologiya + 1 kimyo) va
+  `SANAT2000-bio-yechim-kimyo.json` (2 ta kimyo, milliy sertifikat B–A).
+- Yakshanba: bitta kunda 3 tadan ortiq post bo'lmasin — biologiya sertifikat savollari bo'lsa (20:00, 1–43 bitta PDF da),
+  hafta yakuni dushanba 10:30 dagi mini-darsga qo'shiladi; javoblar (ikkala test) dushanba 16:00 va 20:00 da.
+- Kimyo yangiligi, kimyo kun misoli, qo'llanma, kimyo haftalik test PDF va javoblari bu kanalga KETMAYDI.
+- Bio postida kimyo kanalini eslatish kerak bo'lsa `t.me/kimyo_noldann` deb yoz (`@kimyo_noldann` avtomatik `@biokimyoatm` ga almashadi).
 
 ## Biologiya mavzulari ketma-ketligi (botanikadan boshlab)
 
@@ -79,14 +82,14 @@ Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-.
 
 - @kimyo_noldann qoidalari (REJA.md) shu yerda ham amal qiladi: o'zbek lotin yozuvi, HTML, Telegram cheklovlari, har bir fakt va hisobni tekshirish.
 - Imzo: `👉 @biokimyoatm`.
-- ❗ BIOLOGIYA SAVOLLARI MANBAI (Najmiddin, 2026-12-13): mavzuga doir barcha biologiya savollari (12:00 yechimlar, 18:00 dagi biologiya savoli, 12:01 biologiya Kun misoli, yakshanba 10:00 biologiya testi) FAQAT u botga yuborgan sertifikat savollaridan olinadi: `kitob/bio-sertifikat-bank.json` (`python3 scripts/bio_bank.py` yangi fayllar qo'shilganda bankni qayta yasaydi, eski javoblar saqlanadi). Kimyo savollari avvalgidek.
+- ❗ BIOLOGIYA SAVOLLARI MANBAI (Najmiddin, 2026-12-13): mavzuga doir barcha biologiya savollari (16:00 yechimlar va kun misoli, 20:00 dagi `bio-yechim` biologiya savoli, yakshanba 10:30 biologiya testi) FAQAT u botga yuborgan sertifikat savollaridan olinadi: `kitob/bio-sertifikat-bank.json` (`python3 scripts/bio_bank.py` yangi fayllar qo'shilganda bankni qayta yasaydi, eski javoblar saqlanadi). Kimyo savollari avvalgidek.
   - Bankda kalit yo'q: har bir savolni o'zing yech; ishonching komil bo'lmasa (matn buzilgan, ikki javob to'g'ri ko'rinadi, rasm kerak) — olma. `"rasmli": true` savollarni matnli postga olma.
   - Savol matnidagi imlo/OCR xatolarini tuzat, ma'noni o'zgartirma; variant harflari asl testdagidek qoladi.
-  - Ishlatilgach bankda `"javob"` va `"ishlatilgan"` (post fayli nomi) ni to'ldir; ishlatilgan savolni qayta olma. Postga `"manba": "kitob/bio-sertifikat-bank.json: ID, ID"` yoz (18:00 da `"manba_biologiya"`).
+  - Ishlatilgach bankda `"javob"` va `"ishlatilgan"` (post fayli nomi) ni to'ldir; ishlatilgan savolni qayta olma. Postga `"manba": "kitob/bio-sertifikat-bank.json: ID, ID"` yoz (`bio-yechim` da `"manba_biologiya"`).
   - Haftaning mavzusiga mos savol yetmasa, eng yaqin mavzudagi (avval botanika bo'limlari) savolni ol.
 - Bu kanalda QUIZ (viktorina) testlar YO'Q — foydalanuvchi so'rovi. Kimyo kanalining 20:00 quizlari bu kanalga nusxa qilinmaydi.
-- 18:00 yechimlar: savol + variantlar ochiq; "✅ Javob va yechim" `<tg-spoiler>` ichida; yechim har bir variant nega to'g'ri/noto'g'ri ekanini tushuntiradi; oxirida 1 qatorli "💡 Usul" — shunday savollarni qanday ishlash kerakligi. Biologiya savoli haftaning biologiya mavzusidan, kimyo savoli @kimyo_noldann haftasining mavzusidan.
-- ❗ SERTIFIKAT SAVOLLARI DARAJASI (Najmiddin, 2026-12-16: "Sertifikat savoli juda sayoz" — doimiy qoida): 18:00 dagi kimyo savoli va 20:00 dagi 2 ta kimyo savoli haqiqiy milliy sertifikat B–A darajasida bo'lsin:
+- 🏆 Sertifikat yechimlari (20:00): savol + variantlar ochiq; "✅ Javob va yechim" `<tg-spoiler>` ichida; yechim har bir variant nega to'g'ri/noto'g'ri ekanini tushuntiradi; oxirida 1 qatorli "💡 Usul" — shunday savollarni qanday ishlash kerakligi. Biologiya savoli haftaning biologiya mavzusidan, kimyo savoli @kimyo_noldann haftasining mavzusidan.
+- ❗ SERTIFIKAT SAVOLLARI DARAJASI (Najmiddin, 2026-12-16: "Sertifikat savoli juda sayoz" — doimiy qoida): `bio-yechim` dagi kimyo savoli va `bio-yechim-kimyo` dagi 2 ta kimyo savoli haqiqiy milliy sertifikat B–A darajasida bo'lsin:
   - Har bir savol kamida 3–4 bosqichli hisob yoki bir necha tushunchani birlashtiradi (masalan: aralashma + issiqlik, ortiqcha modda + unum, ketma-ket/parallel reaksiyalar, plastinka massasi, gazlar portlashi, Hess qonuni, ikki tuz hosil bo'lishi, kristallogidrat, OQR tenglamasi + muhit ulushi).
   - Bir bosqichli savollar ("qaysi reaksiya o'rin olish?", "koeffitsientlar yig'indisi", "x g moddadan necha litr gaz", reaksiya belgilari) — TAQIQLANADI.
   - 4 ta variantning 3 tasi tipik xatodan kelib chiqqan chalg'ituvchi (ulushni almashtirish, koeffitsientni unutish, ortiqcha moddani unutish, massa/hajm ulushini adashtirish) — ularni Python bilan hisoblab chiqar.
@@ -97,13 +100,11 @@ Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-.
 - Mini-darslar: "qanday ishlash kerak" — yodlash usullari, jadval/sxema, masala yechish algoritmi, testdagi tuzoqlar.
 - Biologiya haftalik testi: testlar/bio-SANA.json, `"format_nomi": "biologiya"`, 20 ta yopiq savol, izohlar bilan; PDF: `python3 scripts/pdf_test.py testlar/bio-SANA.json navbat/fayllar/bio-test-SANA.pdf` va `--javoblar`.
 
-## 🖼 Kun misoli (rasmli savol) — har kuni 12:01
+## 🖼 Kun misoli (rasmli savol) — 16:00 (2026-12-17 dan)
 
-- Dushanba, chorshanba, juma, yakshanba — 🧪 kimyo: `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]`, fayl `SANAT1201-kun-misoli.json` (kimyo haftalik vazifasi tayyorlaydi).
-- Seshanba, payshanba, shanba — 🧬 biologiya: `"kanallar": ["@biokimyoatm"]`, fayl `SANAT1201-bio-kun-misoli.json` (biokimyo haftalik vazifasi tayyorlaydi).
+- 🧬 Biologiya: `"kanallar": ["@biokimyoatm"]`, fayl `SANAT1600-bio-kun-misoli.json` (biokimyo haftalik vazifasi tayyorlaydi). Kimyo kun misoli bu kanalga endi kelmaydi.
 - `"tur": "rasm"`, `"fayl": "navbat/fayllar/kun-misoli-SANA.png"`, izoh (caption) ≤ 1024 belgi: "🖼 <b>Kun misoli</b> · fan", savol (a/b bandli bo'lishi mumkin), 4 variant, javob va yechim `<tg-spoiler>` ichida, "💡 Usul".
-- Rasmni o'zing chiz: SVG → PNG, `scripts/rasmlar.py` yordamchilari (ramka, raqam, orbitallar, saqla). Internetdan rasm olma. Raqamli ko'rsatkichlar qisqa va kesishmasin. PNG ni ochib ko'rib tekshir.
-- Mavzu — o'sha haftaning mavzusi. Namuna: 2026-12-09 … 2026-12-13 dagi kun-misoli fayllari va scripts/rasmlar.py.
+- Rasmni o'zing chiz: SVG → PNG, `scripts/rasmlar.py` yordamchilari. Internetdan rasm olma. PNG ni ochib ko'rib tekshir.
 
 ## 🏅 Botdagi "Sertifikat natijalari" bo'limi
 
@@ -114,11 +115,12 @@ Shu kanalning o'z postlari: `"kanallar": ["@biokimyoatm"]`, fayl nomi `...-bio-.
 ## 🧬 Yakshanba: biologiya milliy sertifikat savollari (2026-12-13 dan)
 
 - Manba: Najmiddin botga yuborgan test fayllari — `kanal/yuklangan/`, navbati `kanal/bio-sertifikat-navbat.json` (har yakshanba `"sana": null` bo'lgan birinchisi olinadi, so'ng unga sana yoziladi).
-- Vaqt va bo'linish @kimyo_noldann sertifikat testi bilan bir xil: 20:00 — 1-qism (1–40, PDF), 21:40 — 2-qism yozma ish (41–43, PDF), 23:00 — javoblar (20:00 dan 3 soat keyin).
-- Fayllar: `SANAT2000-bio-sertifikat-test.json`, `SANAT2140-bio-sertifikat-yozma.json`, `SANAT2300-bio-sertifikat-javoblar.json`, PDF lar `navbat/fayllar/bio-sertifikat-SANA*.pdf` (pypdf bilan sahifalarga bo'linadi; .docx bo'lsa avval PDF ga aylantiriladi). Testda yozma qism bo'lmasa, 21:40 posti bo'lmaydi.
+- 2026-12-17 dan (kuniga 3 post): 20:00 — butun test (1–43) BITTA PDF da (`SANAT2000-bio-sertifikat-test.json`), 21:40 va 23:00 postlari YO'Q; javoblar dushanba 20:00 da (`SANAT2000-bio-sertifikat-javoblar.json`).
+- Fayllar (2026-12-17 gacha shunday edi: `…T2140-bio-sertifikat-yozma`, `…T2300-…-javoblar`), PDF lar `navbat/fayllar/bio-sertifikat-SANA*.pdf` (pypdf bilan sahifalarga bo'linadi; .docx bo'lsa avval PDF ga aylantiriladi).
 - Fayllarda javob kaliti yo'q. Kalitni Najmiddin botga yuborsa, shundan olinadi. Bo'lmasa savollar yechiladi, hisoblar Python bilan tekshiriladi, javoblar posti `"tasdiq": "kutilmoqda"` bilan qo'yiladi (Najmiddin botda ✅ bosmaguncha chiqmaydi). Ishonchsiz javob bo'lsa, oldindan ko'rishda belgilab qo'yiladi.
 - Fayllarda boshqa kanallarning imzosi bor (masalan @MilliySertifikatBiologiya) — o'chirilmaydi.
 
-## 📘 Kimyo qo‘llanma rasmlari (nusxa)
+## 📘 Kimyo qo‘llanma rasmlari
 
-Har kuni 14:00 (2026-12-17 … 2026-12-31) — @kimyo_noldann bilan bir xil qo‘llanma rasmi, botda tasdiqlangandan keyin. Batafsil: REJA.md, "Qo‘llanma rasmlari".
+2026-12-17 dan faqat @kimyo_noldann da (20:00, kun testi bilan navbatma-navbat). Bu kanalga nusxa qilinmaydi.
+

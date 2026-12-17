@@ -2,63 +2,88 @@
   "vaqt": "2026-12-24T20:00:00+05:00",
   "tur": "quizlar",
   "daraja": "🔴",
-  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Mol. Modda miqdori. Avogadro doimiysi. Molyar massa\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
-  "manba": "kitob/testlar-2-qism.json, 4-mavzu: 30, 29, 32, 33, 34",
+  "oldin_matn": "🔴 <b>Kun testi: 7 ta savol · 3-daraja</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Oxirgi 2 tasi — nazariya darslaridan. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 78, 79, 81, 82, 77; nazariya quizi (2026-12-22): kitob/testlar-2-qism.json, 3-mavzu, 69-savol; nazariya quizi (2026-12-23): kitob/testlar-2-qism.json, 3-mavzu, 103-savol",
   "savollar": [
     {
-      "savol": "0,5 mol Al₂(SO₄)₃ tarkibidagi kislorod atomlari sonini toping.",
+      "savol": "Tarkibida 80% NH₄NO₃ bo‘lgan o‘g‘itdagi azotning massa ulushi (%) qancha?",
       "variantlar": [
-        "3,612·10²⁴",
-        "9,03·10²³",
-        "1,204·10²⁴",
-        "5,117·10²⁴"
+        "43,75",
+        "28",
+        "35",
+        "80"
       ],
-      "togri": 0,
-      "izoh": "0,5 mol · 12 = 6 mol O atomi → 6 · 6,02·10²³ = 3,612·10²⁴."
+      "togri": 1,
+      "izoh": "ω(N) NH₄NO₃ da 28/80 = 35%; o‘g‘itda 0,8·35 = 28%."
     },
     {
-      "savol": "34,2 g Al₂(SO₄)₃ tarkibidagi jami atomlar sonini toping.",
+      "savol": "80 g CuO va 144 g Cu₂O aralashmasidagi mis massasi (g) qancha?",
       "variantlar": [
-        "2,408·10²³",
-        "6,02·10²²",
-        "1,023·10²⁴",
-        "2,047·10²⁴"
+        "208",
+        "144",
+        "192",
+        "224"
       ],
       "togri": 2,
-      "izoh": "n = 34,2/342 = 0,1 mol; 1 formulada 17 atom → 1,7 mol · Nₐ ≈ 1,023·10²⁴."
+      "izoh": "80 g CuO da 64 g Cu; 144 g Cu₂O (1 mol) da 128 g Cu; jami 192 g."
     },
     {
-      "savol": "62,5 g CuSO₄·5H₂O tarkibidagi suvning massasi necha gramm?",
+      "savol": "Fe₂O₃ (80 g) va FeO (36 g) aralashmasidagi temirning umumiy massasi (g) qancha?",
       "variantlar": [
-        "45",
-        "11,25",
-        "90",
-        "22,5"
+        "70",
+        "56",
+        "112",
+        "84"
       ],
       "togri": 3,
-      "izoh": "n = 62,5/250 = 0,25 mol → suv 1,25 mol · 18 = 22,5 g."
+      "izoh": "Fe₂O₃: 0,5 mol → 56 g Fe; FeO: 0,5 mol → 28 g Fe; jami 84 g."
     },
     {
-      "savol": "62,5 g CuSO₄·5H₂O tarkibidagi jami atomlar sonini toping.",
+      "savol": "Rudada 40% Fe₂O₃ bor. 1 t rudadan necha kg temir olish mumkin (to‘liq ajralib chiqsa)?",
       "variantlar": [
-        "2,257·10²⁴",
-        "9,03·10²³",
-        "7,525·10²³",
-        "3,16·10²⁴"
+        "400",
+        "280",
+        "140",
+        "560"
+      ],
+      "togri": 1,
+      "izoh": "400 kg Fe₂O₃ · 112/160 = 280 kg Fe."
+    },
+    {
+      "savol": "Tarkibida 50% Ca₃(PO₄)₂ bo‘lgan 620 g fosforitdagi fosforning massasi (g) qancha?",
+      "variantlar": [
+        "124",
+        "155",
+        "31",
+        "62"
       ],
       "togri": 3,
-      "izoh": "0,25 mol; formulada 21 atom (6 + 15) → 5,25 mol · Nₐ ≈ 3,16·10²⁴."
+      "izoh": "310 g Ca₃(PO₄)₂ = 1 mol → 2 mol P = 62 g."
     },
     {
-      "savol": "0,1 mol Na₂CO₃·10H₂O tarkibidagi kislorod atomlari sonini toping.",
+      "savol": "🧠 10-dars: E(NO₃)₂ tarkibli birikmada E elementining massa ulushi 24,39%. E elementning nisbiy atom massasini toping.",
       "variantlar": [
-        "7,826·10²³",
-        "1,806·10²³",
-        "6,02·10²³",
-        "7,826·10²⁴"
+        "24",
+        "40",
+        "65",
+        "56"
       ],
-      "togri": 0,
-      "izoh": "Formulada 3 + 10 = 13 ta O → 1,3 mol · Nₐ = 7,826·10²³."
+      "togri": 1,
+      "izoh": "NO₃ qoldig‘i I valentli. Ar/(Ar + 124) = 0,2439 → Ar = 40 → Ca(NO₃)₂."
+    },
+    {
+      "savol": "🧠 11-dars: EO₃ oksidida E ning massa ulushi 40% bo‘lsa, E ning vodorodli birikmasidagi vodorodning massa ulushini (%) toping.",
+      "variantlar": [
+        "2,94",
+        "6,25",
+        "5,88",
+        "11,76"
+      ],
+      "togri": 2,
+      "izoh": "EO₃ da E 40% → Ar = 32 (S). H₂S: ω(H) = 2/34 ≈ 5,88%."
     }
+  ],
+  "kanallar": [
+    "@kimyo_noldann"
   ]
 }

@@ -1,16 +1,17 @@
 {
   "vaqt": "2026-12-26T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 14-dars: CH₄ va C₂H₄ dan iborat 10 l aralashmani yoqish uchun 26 l O₂ sarflandi. Aralashmadagi CH₄ hajmi necha litr?",
+  "savol": "🧠 13-dars: H₂O₂ va H₂O da 2 g vodorodga to‘g‘ri keluvchi kislorod massalari nisbati (H₂O₂ : H₂O) qanday?",
   "variantlar": [
-    "4",
-    "3",
-    "6",
-    "5"
+    "2 : 1",
+    "1 : 1",
+    "1 : 2",
+    "3 : 1"
   ],
   "togri": 0,
-  "izoh": "x l CH₄ (2O₂) + (10 − x) l C₂H₄ (3O₂): 2x + 3(10 − x) = 26 → x = 4.",
-  "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-26-nazariya",
-  "manba": "kitob/testlar-2-qism.json, 7-mavzu, 51-savol"
+  "izoh": "2 g H ga: H₂O₂ da 32 g O, H₂O da 16 g O → 32 : 16 = 2 : 1.",
+  "manba": "kitob/testlar-2-qism.json, 7-mavzu, 10-savol",
+  "kanallar": [
+    "@kimyo_noldann"
+  ]
 }

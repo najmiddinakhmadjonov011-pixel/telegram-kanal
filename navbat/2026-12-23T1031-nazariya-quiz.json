@@ -1,16 +1,17 @@
 {
   "vaqt": "2026-12-23T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 11-dars: H₂O va H₂O₂ larda vodorodning massa ulushlari nisbati (taxminan) qanday?",
+  "savol": "🧠 10-dars: Birikmada elementlarning massa nisbati Mg : N = 18 : 7. Birikma formulasini toping (Ar: Mg — 24, N — 14).",
   "variantlar": [
-    "H₂O da 5,9%, H₂O₂ da 11,1%",
-    "ikkalasida ham 11,1%",
-    "H₂O da kattaroq: 11,1% va 5,9%",
-    "H₂O₂ da kattaroq: 11,1% va 5,9%"
+    "Mg₃N₂",
+    "MgN",
+    "Mg₂N₃",
+    "Mg₃N"
   ],
-  "togri": 2,
-  "izoh": "H₂O: 2/18 = 11,1%; H₂O₂: 2/34 = 5,9%. Atom ko‘p bo‘lsa ham ulush kichik bo‘lishi mumkin!",
-  "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-23-nazariya",
-  "manba": "kitob/testlar-2-qism.json, 3-mavzu, 100-savol"
+  "togri": 0,
+  "izoh": "Mg : N = 18/24 : 7/14 = 0,75 : 0,5 = 3 : 2 → Mg₃N₂ (Mg II, N III).",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu, 104-savol",
+  "kanallar": [
+    "@kimyo_noldann"
+  ]
 }

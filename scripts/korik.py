@@ -10,7 +10,8 @@ Najmiddin botda tasdiqlamaguncha chiqmaydi.
   2) Tugma bosilgani (bot/poll.mjs yoki shu fayldagi getUpdates) postga "tasdiq": "ha" / "rad" yozadi.
   3) yubor.py FAQAT "tasdiq": "ha" bo'lgan postlarni kanalga yuboradi; "rad" — yuborilmay
      yuborilgan/ ga ko'chiriladi. Tasdiq kechiksa post kutadi va tasdiqdan keyingi soatlik ishda chiqadi.
-  Ko'rikdan keyin guruhga yangi post qo'shilsa, u "…-HHMM" qo'shimchali yangi guruh bo'lib alohida ko'rsatiladi.
+  Har bir ko'rsatilgan guruh id si oxiriga "-DDHHMM" (ko'rik vaqti) qo'shiladi — id takrorlanmaydi, eski tugma
+  keyinroq qo'shilgan yoki ko'chirilgan postni tasdiqlamaydi.
 
 Admin: ADMIN_ID secret, bo'lmasa asosiy kanalni yaratgan (creator) foydalanuvchi.
 Tugmani faqat o'sha admin bosa oladi. Admin botga kamida bir marta /start bosgan bo'lishi kerak.
@@ -126,8 +127,9 @@ def korik_yubor(api, root, navbat, chat_id, hozir):
         vaqt = min(dt.datetime.fromisoformat(p["vaqt"]) for _, p in postlar)
         if vaqt - hozir > dt.timedelta(hours=KORIK_SOAT):
             continue
-        if gid in band:
-            gid = f"{gid}-{hozir.astimezone(TOSHKENT):%H%M}"
+        # Har bir ko'rik guruhi o'z vaqt belgisini oladi (2026-12-17): eski tugma (masalan, post ko'chirilgandan
+        # keyin bosilgan) yangi, hali ko'rilmagan postlarni tasdiqlab yubormasligi uchun id hech qachon takrorlanmaydi.
+        gid = f"{gid}-{hozir.astimezone(TOSHKENT):%d%H%M}"
         gid = gid[:61]  # callback_data ≤ 64 bayt
         admin = admin or admin_id(api, chat_id)
         royxat = []

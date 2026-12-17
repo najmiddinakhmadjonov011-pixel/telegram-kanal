@@ -1,16 +1,17 @@
 {
   "vaqt": "2026-12-25T10:31:00+05:00",
   "tur": "quiz",
-  "savol": "🧠 13-dars: H₂O₂ va H₂O da 2 g vodorodga to‘g‘ri keluvchi kislorod massalari nisbati (H₂O₂ : H₂O) qanday?",
+  "savol": "🧠 12-dars: 4,8 g Mg ni 6,4 g kislorodda yoqishdi. Reaksiyadan keyin ortib qolgan kislorod massasi necha gramm?",
   "variantlar": [
-    "2 : 1",
-    "1 : 1",
-    "1 : 2",
-    "3 : 1"
+    "6,4",
+    "3,2",
+    "4,8",
+    "1,6"
   ],
-  "togri": 0,
-  "izoh": "2 g H ga: H₂O₂ da 32 g O, H₂O da 16 g O → 32 : 16 = 2 : 1.",
-  "tasdiq": "kutilmoqda",
-  "tasdiq_id": "2026-12-25-nazariya",
-  "manba": "kitob/testlar-2-qism.json, 7-mavzu, 10-savol"
+  "togri": 1,
+  "izoh": "0,2 mol Mg ga 0,1 mol O₂ = 3,2 g kerak; 6,4 − 3,2 = 3,2 g ortadi.",
+  "manba": "kitob/testlar-2-qism.json, 7-mavzu, 24-savol",
+  "kanallar": [
+    "@kimyo_noldann"
+  ]
 }
