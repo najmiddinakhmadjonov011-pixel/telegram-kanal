@@ -1,9 +1,10 @@
-// @biokimyoatm + @kimyo_noldann test boti (Cloudflare Worker)
-// Faqat ikkala kanalga obuna bo'lganlar foydalanadi: test, reyting, sertifikat, materiallar.
+// @kimyo_noldann test boti (Cloudflare Worker). @biokimyoatm 2026-12-17 dan to'xtatilgan.
+// Faqat @kimyo_noldann ga (va Instagram) obuna bo'lganlar foydalanadi: test, reyting, sertifikat, materiallar.
 import DATA from "./data.json";
 import { sertifikatPDF } from "./sertifikat.js";
 
-const KANALLAR = ["@kimyo_noldann", "@biokimyoatm"];
+// @biokimyoatm to'xtatilgan (Najmiddin, 2026-12-17: "uzib qo'y hammayoqdan"): obuna talab qilinmaydi va eslatilmaydi.
+const KANALLAR = ["@kimyo_noldann"];
 // Instagram obunasini bot tekshira olmaydi: foydalanuvchi "📸 Instagram" tugmasini bosib, sahifani ochgan bo'lishi kerak.
 const INSTAGRAM = "akhmadjonov_najmiddin";
 const KUNLIK_SONI = 10;
@@ -94,16 +95,15 @@ async function obunami(env, uid, majburiy = false) {
   return yoq;
 }
 
-// Har doim uchala obuna ko'rsatiladi: bajarilgani ✅, qolgani ➕
+// Har doim ikkala obuna ko'rsatiladi: bajarilgani ✅, qolgani ➕
 const OBUNALAR = [
   { k: "@kimyo_noldann", nomi: "🧪 Kimyo Axmadjonov — @kimyo_noldann", url: "https://t.me/kimyo_noldann" },
-  { k: "@biokimyoatm", nomi: "🧬 BioKimyoATM — @biokimyoatm", url: "https://t.me/biokimyoatm" },
   { k: "instagram", nomi: `📸 Instagram — @${INSTAGRAM}` },
 ];
 function obunaXabari(yoq) {
   return {
     text:
-      "👋 <b>Assalomu alaykum!</b>\n\nBotdan foydalanish uchun quyidagi <b>3 ta</b> sahifaga obuna bo‘ling, so‘ng <b>✅ Tekshirish</b> tugmasini bosing:\n\n" +
+      "👋 <b>Assalomu alaykum!</b>\n\nBotdan foydalanish uchun quyidagi <b>2 ta</b> sahifaga obuna bo‘ling, so‘ng <b>✅ Tekshirish</b> tugmasini bosing:\n\n" +
       OBUNALAR.map((o, n) => `${yoq.includes(o.k) ? "❌" : "✅"} ${n + 1}. ${o.nomi}`).join("\n"),
     reply_markup: {
       inline_keyboard: [
@@ -656,7 +656,7 @@ async function natijaYubor(env, chat, uid, yi, bi) {
     }
   }
   return edit(env, chat, null, {
-    text: "✅ Natijalar yuborildi.\n\nSiz ham shunday natijaga erishing: 📝 kunlik va 📚 haftalik testlarni yeching!\n👉 @biokimyoatm · @kimyo_noldann",
+    text: "✅ Natijalar yuborildi.\n\nSiz ham shunday natijaga erishing: 📝 kunlik va 📚 haftalik testlarni yeching!\n👉 @kimyo_noldann",
     reply_markup: { inline_keyboard: [[{ text: `⬅️ ${y.yil}-yil`, callback_data: `sy:${yi}` }, { text: "📅 Yillar", callback_data: "sn" }], ORQAGA] },
   });
 }
@@ -674,7 +674,7 @@ async function sertifikatBer(env, chat, uid, testId) {
   const pdf = await sertifikatPDF({ ism: u.toliqIsm, test: test?.nomi || n.nomi, mavzu: test?.mavzu || "", ball: n.ball, jami: n.jami, foiz: n.foiz, sana: n.sana, raqam });
   const fd = new FormData();
   fd.append("chat_id", String(chat));
-  fd.append("caption", `🎓 Tabriklaymiz, ${u.toliqIsm}!\n${n.nomi}: ${n.ball}/${n.jami} (${n.foiz}%)\n\n👉 @kimyo_noldann · @biokimyoatm`);
+  fd.append("caption", `🎓 Tabriklaymiz, ${u.toliqIsm}!\n${n.nomi}: ${n.ball}/${n.jami} (${n.foiz}%)\n\n👉 @kimyo_noldann`);
   fd.append("document", new Blob([pdf], { type: "application/pdf" }), `sertifikat-${raqam}.pdf`);
   const base = env.TG_API || "https://api.telegram.org";
   return fetch(`${base}/bot${env.BOT_TOKEN}/sendDocument`, { method: "POST", body: fd });
@@ -775,7 +775,7 @@ async function onCallback(env, cb) {
   if (d.startsWith("c:")) return sertifikatBer(env, chat, from.id, d.slice(2));
   if (d.startsWith("m:")) {
     const m = DATA.materiallar[Number(d.slice(2))];
-    if (m) return tg(env, "sendDocument", { chat_id: chat, document: m.url, caption: `${m.nomi}\n\n👉 @kimyo_noldann · @biokimyoatm` });
+    if (m) return tg(env, "sendDocument", { chat_id: chat, document: m.url, caption: `${m.nomi}\n\n👉 @kimyo_noldann` });
   }
 }
 

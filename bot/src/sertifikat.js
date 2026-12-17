@@ -38,7 +38,7 @@ export async function sertifikatPDF({ ism, test, mavzu, ball, jami, foiz, sana, 
   };
 
   // Kanal havolalari: yozuv bosilganda t.me sahifasi ochiladi (PDF link annotatsiyasi)
-  const kanalQator = "@kimyo_noldann  ·  @biokimyoatm";
+  const kanalQator = "@kimyo_noldann";
   markaz(kanalQator, H - 70, 13, f, kul);
   const qx = (W - f.widthOfTextAtSize(kanalQator, 13)) / 2;
   const havola = (matn, oldingi, url) => {
@@ -51,7 +51,6 @@ export async function sertifikatPDF({ ism, test, mavzu, ball, jami, foiz, sana, 
   };
   p.node.set(PDFName.of("Annots"), doc.context.obj([
     havola("@kimyo_noldann", "", "https://t.me/kimyo_noldann"),
-    havola("@biokimyoatm", "@kimyo_noldann  ·  ", "https://t.me/biokimyoatm"),
   ]));
   markaz("SERTIFIKAT", H - 135, 50, fb, toq);
   p.drawRectangle({ x: W / 2 - 60, y: H - 152, width: 120, height: 2.5, color: oltin });

@@ -26,6 +26,13 @@ from pathlib import Path
 KORIK_KUN = int(os.environ.get("KORIK_KUN", "7"))  # bugundan 7 kun oldinga (kun-kun, butun kun birga)
 TOSHKENT = dt.timezone(dt.timedelta(hours=5))
 BIO = "@biokimyoatm"
+# PAUZA (Najmiddin, 2026-12-17: "Biokimyo atmni uzib qo'y hammayoqdan"): bu kanallarga hech narsa
+# yuborilmaydi va forward ham qilinmaydi. Qayta yoqish: PAUZADAGI_KANALLAR="" (bo'sh) yoki shu ro'yxatdan olib tashlash.
+PAUZA = {x.strip() for x in os.environ.get("PAUZADAGI_KANALLAR", BIO).split(",") if x.strip()}
+
+
+def faol_kanallar(kanallar):
+    return [x for x in kanallar if x not in PAUZA]
 
 
 def admin_id(api, chat_id):
@@ -76,7 +83,7 @@ def asosiy_guruh(p):
 
 
 def _kanal_nomi(p):
-    return " + ".join(p.get("kanallar") or ["@kimyo_noldann"])
+    return " + ".join(faol_kanallar(p.get("kanallar") or ["@kimyo_noldann"])) or "(pauzadagi kanal — chiqmaydi)"
 
 
 def _matn(p):

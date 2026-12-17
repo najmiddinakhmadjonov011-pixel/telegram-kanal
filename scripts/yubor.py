@@ -78,6 +78,8 @@ def kanallar_royxati(post):
     else:
         qosh = [k.strip() for k in os.environ.get("QOSHIMCHA_KANALLAR", "").split(",") if k.strip()]
         k = [CHAT_ID] + [x for x in qosh if x != CHAT_ID]
+    import korik
+    k = korik.faol_kanallar(k)  # PAUZA: @biokimyoatm ga hech narsa ketmaydi (korik.PAUZA)
     if CHAT_ID in k:
         k.remove(CHAT_ID)
         k.insert(0, CHAT_ID)
@@ -267,6 +269,10 @@ def main():
         if not korik.tasdiqlanganmi(p):
             if vaqt <= hozir + OLDINDAN or (majburiy and f.name == Path(majburiy).name):
                 print(f"KUT  {f.name} (tasdiq kutilmoqda)")
+            continue
+        if not kanallar_royxati(p):
+            if vaqt <= hozir + OLDINDAN:
+                print(f"PAUZA {f.name} (faqat pauzadagi kanalga edi, yuborilmaydi)")
             continue
         if (majburiy and f.name == Path(majburiy).name) or (not majburiy and vaqt <= hozir + OLDINDAN):
             postlar.append((vaqt, f, p))

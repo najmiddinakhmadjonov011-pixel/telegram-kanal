@@ -1,5 +1,19 @@
 # @biokimyoatm — biologiya + kimyo kanali: reja va qoidalar
 
+## ⛔ KANAL TO'XTATILGAN (Najmiddin, 2026-12-17: "Biokimyo atmni uzib qo'y hammayoqdan")
+
+@biokimyoatm ga hozircha HECH NARSA chiqmaydi: yangilik, qo'llanma, forward — hammasi to'xtatilgan
+("3 yangilik + 3 qo'llanma" qoidasi ham pauzada). Nima qilingan:
+- navbatdagi barcha bio postlar (17–31-dekabr) `kitob/bio-zaxira/` ga ko'chirilgan, rasmlari `kitob/bio-zaxira/fayllar/` da;
+- `scripts/korik.py` → `PAUZA = {"@biokimyoatm"}`: `yubor.py` bu kanalga yubormaydi va forward qilmaydi,
+  postning `kanallar` ida qolgan bo'lsa ham (faqat shu kanalga mo'ljallangan post "PAUZA" deb o'tkazib yuboriladi);
+- "Biokimyo kanal — haftalik kontent" vazifasi (shanba 13:47) o'chirilgan; kimyo vazifasi @biokimyoatm qo'shmaydi;
+- bot (bot/src) endi @biokimyoatm obunasini talab qilmaydi va matnlarda/sertifikatda uni eslatmaydi
+  (eski sertifikat natijalari hali ham shu kanal postlaridan nusxa qilinadi — `bot/sertifikatlar.json`).
+Bot kanaldan chiqarilmagan, tokenlarga tegilmagan. Qayta yoqish: Najmiddin aytsa — `PAUZA` dan olib tashlash,
+vazifani yoqish, zaxiradagi postlarni yangi sanalar bilan (tasdiq maydonlarisiz) navbatga qaytarish.
+Pastdagi qoidalar tarix uchun saqlangan.
+
 Umumiy kanal: maktab o'quvchilari, abituriyentlar (DTM kimyo-biologiya bloki), milliy sertifikat
 (biologiya va kimyo), tibbiyotga kiruvchilar. Kimyo qismi @kimyo_noldann dan olinadi, biologiya va
 yechimli sertifikat savollari shu kanal uchun alohida tayyorlanadi.

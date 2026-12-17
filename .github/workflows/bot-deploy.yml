@@ -95,6 +95,6 @@ jobs:
           curl -s "https://api.telegram.org/bot$TOKEN/setMyCommands" -H "Content-Type: application/json" \
             -d '{"commands":[{"command":"start","description":"Menyu"}]}' > /dev/null
           curl -s "https://api.telegram.org/bot$TOKEN/setMyDescription" --data-urlencode \
-            "description=🧪🧬 Kimyo va biologiya testlari: kunlik test, haftalik sertifikat testi, reyting va bepul qo'llanmalar. @kimyo_noldann va @biokimyoatm kanallari boti." > /dev/null
+            "description=🧪🧬 Kimyo va biologiya testlari: kunlik test, haftalik sertifikat testi, reyting va bepul qo'llanmalar. @kimyo_noldann kanali boti." > /dev/null
           echo "Bot ishga tushdi: $URL"
           curl -s "https://api.telegram.org/bot$TOKEN/getMe" | jq -r '"Bot: @" + .result.username'
