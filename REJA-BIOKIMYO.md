@@ -33,6 +33,21 @@ Najmiddin (2026-12-17): kanal biologiya va sertifikat savollari uchun; kuniga 3 
 kamida 2 soat. Kimyodan yakshanba 08:00 haftalik test e'loni, 19:00 reyting va chorshanba/juma 08:00 kimyo
 yangiligi forward qilinadi.
 
+### ❗ KANALDA HAFTADA FAQAT 6 POST (Najmiddin, 2026-12-17, 18-dek dan)
+
+Najmiddin tanlovi: "Faqat 3 yangilik + 3 qo'llanma". @biokimyoatm ga boshqa hech narsa chiqmaydi: sertifikat yechimlari,
+bio darslar, kun misoli, bio haftalik test, bio sertifikat PDF, so'rovnoma/taklif, kimyo test e'loni forwardi va bot
+reyting forwardi TO'XTATILDI. 18-dek dan keyingi shunday postlar o'chirilmadi — `kitob/bio-zaxira/` ga olindi.
+Quyidagi "Kunlik jadval" va undan keyingi bo'limlar (sertifikat, bio test) Najmiddin qayta yoqmaguncha ishlatilmaydi.
+
+| Kun | 08:00 | 10:30 |
+|-----|-------|-------|
+| Seshanba | 🧬 Biologiya yangiligi | 📘 Qo'llanma |
+| Chorshanba | 🔬 Kimyo yangiligi (forward) | — |
+| Payshanba | — | 📘 Qo'llanma |
+| Juma | 🔬 Kimyo yangiligi (forward) | — |
+| Shanba | — | 📘 Qo'llanma |
+
 ### 📰📘 HAR HAFTA: 3 ta yangilik + 3 ta qo'llanma (Najmiddin, 2026-12-17)
 
 "Biokimyo atmga haftada 3 tadan yangilik kimyo biologiyadan, 3 ta qo'llanma haftada kimyo biodan" — "haftasiga shu yetadi":

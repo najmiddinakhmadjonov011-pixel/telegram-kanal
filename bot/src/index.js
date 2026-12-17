@@ -793,14 +793,15 @@ async function haftalikElon(env) {
     "\n\n🤝 <b>Do‘stingizni taklif qiling!</b> Kimyo va biologiyaga tayyorlanayotgan do‘stingizga kanal havolasini yuboring — " +
     "keyingi haftada reytingda birga bo‘ling:\n👉 <a href=\"https://t.me/kimyo_noldann\">@kimyo_noldann</a>";
   // Tasdiqlash qoidasi: kanalga to'g'ridan-to'g'ri chiqmaydi. Avval adminga ko'rsatiladi,
-  // admin "✅ Kanalga tashlash" ni bossagina @kimyo_noldann ga chiqadi va @biokimyoatm ga forward qilinadi.
+  // admin "✅ Kanalga tashlash" ni bossagina @kimyo_noldann ga chiqadi.
+  // @biokimyoatm ga forward qilinmaydi (Najmiddin 2026-12-17: u kanalda haftada faqat 3 yangilik + 3 qo'llanma).
   if (!env.ADMIN_ID) { console.log("haftalik e'lon: ADMIN_ID yo'q, yuborilmadi"); return; }
   const kalit = new Date().toISOString().slice(0, 10);
   await env.KV.put(`elon:${kalit}`, text, { expirationTtl: 3 * 86400 });
   await tg(env, "sendMessage", { chat_id: env.ADMIN_ID, text, parse_mode: "HTML", disable_web_page_preview: true });
   await tg(env, "sendMessage", {
     chat_id: env.ADMIN_ID, parse_mode: "HTML",
-    text: "👆 <b>Haftalik e'lon</b> (@kimyo_noldann + @biokimyoatm). Tasdiqlamaguningizcha kanalga chiqmaydi.",
+    text: "👆 <b>Haftalik e'lon</b> (@kimyo_noldann). Tasdiqlamaguningizcha kanalga chiqmaydi.",
     reply_markup: { inline_keyboard: [[
       { text: "✅ Kanalga tashlash", callback_data: `he:ok:${kalit}` },
       { text: "❌ Chiqarmaslik", callback_data: `he:no:${kalit}` }]] },
@@ -818,7 +819,6 @@ async function haftalikElonTasdiq(env, cb) {
   if (tur !== "ok") return tg(env, "sendMessage", { chat_id: cb.from.id, text: "❌ Haftalik e'lon chiqarilmaydi." });
   if (!text) return tg(env, "sendMessage", { chat_id: cb.from.id, text: "⚠️ E'lon eskirgan yoki allaqachon yuborilgan." });
   const r = await tg(env, "sendMessage", { chat_id: "@kimyo_noldann", text, parse_mode: "HTML" });
-  if (r.ok) await tg(env, "forwardMessage", { chat_id: "@biokimyoatm", from_chat_id: "@kimyo_noldann", message_id: r.result.message_id });
   return tg(env, "sendMessage", { chat_id: cb.from.id, text: r.ok ? "✅ Haftalik e'lon kanalga chiqdi." : `⚠️ Xato: ${r.description}` });
 }
 

@@ -146,9 +146,8 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
 ## Kanallar (2026-12-17 dan)
 
 - @kimyo_noldann — FAQAT kimyo. Har bir kimyo postiga `"kanallar": ["@kimyo_noldann"]` qo'y.
-- @biokimyoatm — biologiya va sertifikat savollari (REJA-BIOKIMYO.md). Kimyodan unga faqat quyidagilar boradi:
-  - yakshanba 08:00 haftalik test e'loni — `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]` (forward qilinadi);
-  - yakshanba 19:00 bot reyting e'loni (bot o'zi forward qiladi);
+- @biokimyoatm — haftada faqat 3 yangilik + 3 qo'llanma (REJA-BIOKIMYO.md). Kimyodan unga faqat quyidagilar boradi:
+  - (18-dek dan test e'loni va bot reytingi @biokimyoatm ga forward QILINMAYDI — u kanalda haftada faqat 6 post);
   - chorshanba va juma 08:00 kimyo yangiligi — `"kanallar": ["@kimyo_noldann", "@biokimyoatm"]` (forward; Najmiddin
     2026-12-17: bio kanalda haftada 3 yangilik + 3 qo'llanma, REJA-BIOKIMYO.md).
 - Kimyo kun misoli, 20:00 qo'llanma posti, haftalik test PDF va dushanba javoblari @biokimyoatm ga KETMAYDI
