@@ -1,29 +1,29 @@
 """Tasdiqlash (DOIMIY QOIDA, 2026-12-16): @kimyo_noldann va @biokimyoatm ga HECH BIR post
 Najmiddin botda tasdiqlamaguncha chiqmaydi.
 
-  1) navbat/ dagi "tasdiq": "ha" yoki "rad" bo'lmagan har bir post tasdiq guruhiga kiradi:
-     "tasdiq_id" bo'lsa o'sha (masalan "2026-12-17-nazariya"), bo'lmasa kun + kanal bo'yicha
-     "2026-12-17-kimyo" (@kimyo_noldann, ikkala kanalga ketadiganlar ham) yoki "2026-12-17-bio"
-     (faqat @biokimyoatm). Guruhning eng erta posti vaqtidan KORIK_SOAT soat oldin guruhdagi
-     barcha postlar adminga botda shaxsiy xabar qilib yuboriladi, oxirida
-     "✅ Tasdiqlash" / "❌ Chiqarmaslik" tugmalari. Faylga "tasdiq": "kutilmoqda" va "tasdiq_id" yoziladi.
+  1) HAR BIR POST ALOHIDA (Najmiddin, 2026-12-17: "Haftalik hammasini menga alohidadan tashla va tasdiqlash ham
+     alohida bo'lsin"): navbat/ dagi "tasdiq": "ha" yoki "rad" bo'lmagan, sanasi bugundan KORIK_KUN (7) kun
+     ichida bo'lgan har bir post (birinchi marta butun hafta, keyin har kuni yangi kunning postlari) adminga botda alohida yuboriladi: sarlavha (vaqt, kanal, fayl), post o'zi va
+     shu postning o'z "✅ Tasdiqlash" / "❌ Chiqarmaslik" tugmalari. Guruh tasdig'i yo'q.
+     Faylga "tasdiq": "kutilmoqda", "tasdiq_id" (= fayl nomi + "-DDHHMM" ko'rik vaqti, takrorlanmaydi)
+     va "_korik_iz" (ko'rsatilgan mazmunning izi) yoziladi.
   2) Tugma bosilgani (bot/poll.mjs yoki shu fayldagi getUpdates) postga "tasdiq": "ha" / "rad" yozadi.
-  3) yubor.py FAQAT "tasdiq": "ha" bo'lgan postlarni kanalga yuboradi; "rad" — yuborilmay
-     yuborilgan/ ga ko'chiriladi. Tasdiq kechiksa post kutadi va tasdiqdan keyingi soatlik ishda chiqadi.
-  Har bir ko'rsatilgan guruh id si oxiriga "-DDHHMM" (ko'rik vaqti) qo'shiladi — id takrorlanmaydi, eski tugma
-  keyinroq qo'shilgan yoki ko'chirilgan postni tasdiqlamaydi.
+  3) yubor.py FAQAT "tasdiq": "ha" bo'lgan va ko'rsatilgandan keyin o'zgarmagan (izi mos) postlarni yuboradi;
+     "rad" — yuborilmay yuborilgan/ ga ko'chiriladi. Tasdiqdan keyin matni, vaqti, fayli yoki kanali o'zgargan
+     post tasdiqsiz hisoblanadi va adminga qayta ko'rsatiladi. Tasdiq kechiksa post kutadi.
 
 Admin: ADMIN_ID secret, bo'lmasa asosiy kanalni yaratgan (creator) foydalanuvchi.
 Tugmani faqat o'sha admin bosa oladi. Admin botga kamida bir marta /start bosgan bo'lishi kerak.
 """
 import datetime as dt
+import hashlib
 import html
 import json
 import os
 import time
 from pathlib import Path
 
-KORIK_SOAT = int(os.environ.get("KORIK_SOAT", "24"))
+KORIK_KUN = int(os.environ.get("KORIK_KUN", "7"))  # bugundan 7 kun oldinga (kun-kun, butun kun birga)
 TOSHKENT = dt.timezone(dt.timedelta(hours=5))
 BIO = "@biokimyoatm"
 
@@ -38,8 +38,33 @@ def admin_id(api, chat_id):
     raise RuntimeError("kanal egasi topilmadi (ADMIN_ID secret qo'shing)")
 
 
-def tasdiqlanganmi(p):
-    return p.get("tasdiq") == "ha"
+XIZMAT = ("tasdiq", "tasdiq_id", "_korik", "_korik_iz")
+
+
+def iz(p, root=None):
+    """Ko'rsatilgan post mazmunining izi (tasdiq maydonlarisiz; fayl bo'lsa uning baytlari ham)."""
+    def norm(x):  # bot/poll.mjs (JS) qayta yozganda 2.0 -> 2 bo'lib qoladi
+        if isinstance(x, float) and x.is_integer():
+            return int(x)
+        if isinstance(x, dict):
+            return {k: norm(v) for k, v in x.items()}
+        if isinstance(x, list):
+            return [norm(v) for v in x]
+        return x
+    toza = norm({k: v for k, v in p.items() if k not in XIZMAT})
+    h = hashlib.sha256(json.dumps(toza, ensure_ascii=False, sort_keys=True).encode())
+    f = (root or Path(__file__).resolve().parent.parent) / p["fayl"] if p.get("fayl") else None
+    if f and f.exists():
+        h.update(f.read_bytes())
+    return h.hexdigest()[:16]
+
+
+def ozgargan(p, root=None):
+    return bool(p.get("_korik_iz")) and p["_korik_iz"] != iz(p, root)
+
+
+def tasdiqlanganmi(p, root=None):
+    return p.get("tasdiq") == "ha" and not ozgargan(p, root)
 
 
 def asosiy_guruh(p):
@@ -91,67 +116,72 @@ def _bolib(matn, n=4000):
     return [q for q in qismlar + [joriy] if q] or ["(bo'sh)"]
 
 
-def _korsat(api, root, admin, p):
+def _korsat(api, root, admin, p, tugmalar):
+    """Postni adminga ko'rsatadi; tasdiq tugmalari postning oxirgi xabariga qo'yiladi."""
     t = p["tur"]
+    qatorlar = [tugmalar]
+    if p.get("tugma_url"):
+        qatorlar.insert(0, [{"text": p["tugma_matn"], "url": p["tugma_url"]}])
     if t in ("rasm", "hujjat", "video") and (root / p["fayl"]).exists():
         method, kalit = {"rasm": ("sendPhoto", "photo"), "hujjat": ("sendDocument", "document"),
                          "video": ("sendVideo", "video")}[t]
-        d = {"chat_id": admin, "caption": _matn(p), "parse_mode": "HTML"}
-        if p.get("tugma_url"):
-            d["reply_markup"] = json.dumps({"inline_keyboard": [[{"text": p["tugma_matn"], "url": p["tugma_url"]}]]})
+        d = {"chat_id": admin, "caption": _matn(p), "parse_mode": "HTML",
+             "reply_markup": json.dumps({"inline_keyboard": qatorlar})}
         api(method, d, files={kalit: root / p["fayl"]})
         return
     matn = _matn(p)
     if t in ("rasm", "hujjat", "video"):
         matn = f"📎 <i>{html.escape(p.get('fayl', ''))} (fayl hali tayyor emas)</i>\n\n" + matn
-    for q in _bolib(matn):
-        api("sendMessage", {"chat_id": admin, "text": q, "parse_mode": "HTML", "disable_web_page_preview": True})
+    qismlar = _bolib(matn)
+    for i, q in enumerate(qismlar):
+        d = {"chat_id": admin, "text": q, "parse_mode": "HTML", "disable_web_page_preview": True}
+        if i == len(qismlar) - 1:
+            d["reply_markup"] = {"inline_keyboard": qatorlar}
+        api("sendMessage", d)
 
 
 def korik_yubor(api, root, navbat, chat_id, hozir):
-    """Vaqti yaqinlashgan, hali ko'rsatilmagan postlarni guruh-guruh adminga yuboradi."""
-    band = set()  # allaqachon ko'rsatilgan (yoki qaror qilingan) guruhlar
-    guruhlar = {}
+    """Sanasi KORIK_KUN kun ichida bo'lgan, hali ko'rsatilmagan postlarni adminga BITTADAN, o'z tugmalari bilan yuboradi."""
+    admin = None
+    sanoq = 0
     for f in sorted(navbat.glob("*.json")):
         p = json.loads(f.read_text(encoding="utf-8"))
+        qayta = False
+        if p.get("tasdiq") in ("kutilmoqda", "ha") and ozgargan(p, root):
+            # ko'rsatilgandan keyin o'zgargan — eski tasdiq/tugma endi bu postga tegishli emas
+            for k in XIZMAT:
+                p.pop(k, None)
+            qayta = True
         if p.get("_korik") or p.get("tasdiq") in ("ha", "rad"):
-            if p.get("tasdiq_id"):
-                band.add(p["tasdiq_id"])
             continue
-        if dt.datetime.fromisoformat(p["vaqt"]) < hozir - dt.timedelta(hours=12):
+        vaqt = dt.datetime.fromisoformat(p["vaqt"])
+        if vaqt < hozir - dt.timedelta(hours=12):
             print(f"ESKI {f.name} (vaqti 12 soatdan ko'p o'tgan, ko'rsatilmaydi va chiqmaydi)")
             continue
-        guruhlar.setdefault(asosiy_guruh(p), []).append((f, p))
-    admin = None
-    for gid, postlar in guruhlar.items():
-        vaqt = min(dt.datetime.fromisoformat(p["vaqt"]) for _, p in postlar)
-        if vaqt - hozir > dt.timedelta(hours=KORIK_SOAT):
+        if (vaqt.astimezone(TOSHKENT).date() - hozir.astimezone(TOSHKENT).date()).days > KORIK_KUN:
             continue
-        # Har bir ko'rik guruhi o'z vaqt belgisini oladi (2026-12-17): eski tugma (masalan, post ko'chirilgandan
-        # keyin bosilgan) yangi, hali ko'rilmagan postlarni tasdiqlab yubormasligi uchun id hech qachon takrorlanmaydi.
-        gid = f"{gid}-{hozir.astimezone(TOSHKENT):%d%H%M}"
-        gid = gid[:61]  # callback_data ≤ 64 bayt
+        gid = f"{f.stem}-{hozir.astimezone(TOSHKENT):%d%H%M}"[:61]  # callback_data ≤ 64 bayt
         admin = admin or admin_id(api, chat_id)
-        royxat = []
-        for f, p in sorted(postlar, key=lambda x: x[1]["vaqt"]):
-            soat = dt.datetime.fromisoformat(p["vaqt"]).astimezone(TOSHKENT).strftime("%d.%m %H:%M")
-            api("sendMessage", {"chat_id": admin, "parse_mode": "HTML",
-                                "text": f"🕗 <b>{soat}</b> · {html.escape(_kanal_nomi(p))} · <code>{f.name}</code>"})
-            _korsat(api, root, admin, p)
-            royxat.append(f"• {soat} — {html.escape(_kanal_nomi(p))}")
-            time.sleep(1)
+        soat = vaqt.astimezone(TOSHKENT).strftime("%d.%m %H:%M")
+        hafta = "Du Se Ch Pa Ju Sh Ya".split()[vaqt.astimezone(TOSHKENT).weekday()]
+        bosh = "✏️ <b>O‘ZGARGAN, qayta tasdiqlang</b>\n" if qayta else ""
         api("sendMessage", {"chat_id": admin, "parse_mode": "HTML",
-                            "text": f"👆 <b>{gid}</b>: {len(postlar)} ta post\n" + "\n".join(royxat) +
-                                    "\n\nTasdiqlamaguningizcha kanalga chiqmaydi.",
-                            "reply_markup": {"inline_keyboard": [[
-                                {"text": "✅ Tasdiqlash", "callback_data": f"ok:{gid}"[:64]},
-                                {"text": "❌ Chiqarmaslik", "callback_data": f"no:{gid}"[:64]}]]}})
-        for f, p in postlar:
-            p["tasdiq"] = "kutilmoqda"
-            p["tasdiq_id"] = gid
-            p["_korik"] = hozir.isoformat()
-            f.write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"KORIK {gid} ({len(postlar)} ta) -> admin")
+                            "text": bosh +
+                                    f"🕗 <b>{hafta} {soat}</b> · {html.escape(_kanal_nomi(p))}\n<code>{f.name}</code>"})
+        _korsat(api, root, admin, p, [{"text": "✅ Tasdiqlash", "callback_data": f"ok:{gid}"[:64]},
+                                      {"text": "❌ Chiqarmaslik", "callback_data": f"no:{gid}"[:64]}])
+        p["tasdiq"] = "kutilmoqda"
+        p["tasdiq_id"] = gid
+        p["_korik"] = hozir.isoformat()
+        p["_korik_iz"] = iz(p, root)
+        f.write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"KORIK {f.name} -> admin")
+        sanoq += 1
+        time.sleep(1.5)
+    if sanoq:
+        api("sendMessage", {"chat_id": admin, "parse_mode": "HTML",
+                            "text": f"👆 {sanoq} ta post yuborildi. Har birining tagidagi tugmani bosing — "
+                                    "tasdiqlanmagan post kanalga chiqmaydi."})
 
 
 def tasdiqlarni_oqi(api, navbat, chat_id):

@@ -10,17 +10,18 @@ Najmiddin: "Men tasdiqlamagan xabar chiqmaydi." @kimyo_noldann va @biokimyoatm g
 (yangilik, dars, quiz, test, PDF, rasm, so'rovnoma, tahrir, haftalik e'lon — hammasi) avval botda
 Najmiddinga shaxsiy xabar bo'lib boradi, u "✅ Tasdiqlash" ni bosgandan keyingina kanalga chiqadi.
 
-- Qanday ishlaydi (`scripts/korik.py`, `scripts/yubor.py`): soatlik jadval ishi har bir postni vaqtidan ~24 soat
-  oldin kun bo'yicha guruhlab ko'rsatadi: `SANA-kimyo` (@kimyo_noldann va ikkala kanalga ketadiganlar),
-  `SANA-bio` (faqat @biokimyoatm), `SANA-nazariya` (`tasdiq_id` bilan berilgan guruhlar). Har bir post oldidan
-  vaqt va kanal yoziladi, guruh oxirida "✅ Tasdiqlash" / "❌ Chiqarmaslik" tugmalari.
-  Odatda har kuni ertalab ertangi kunning postlari keladi.
+- Qanday ishlaydi (`scripts/korik.py`, `scripts/yubor.py`) — Najmiddin, 2026-12-17: "Haftalik hammasini menga
+  alohidadan tashla va tasdiqlash ham alohida bo'lsin". Soatlik jadval ishi sanasi bugundan 7 kun ichidagi HAR BIR
+  postni botda ALOHIDA yuboradi: sarlavha (kun, vaqt, kanal, fayl), post o'zi va shu postning o'z
+  "✅ Tasdiqlash" / "❌ Chiqarmaslik" tugmalari. Guruh tasdig'i yo'q. Birinchi marta butun hafta keladi,
+  keyin har kuni ertalab 7 kundan keyingi kunning postlari. Tasdiqdan keyin post o'zgarsa (matn, vaqt, fayl, kanal),
+  eski tasdiq bekor bo'ladi va post "✏️ O‘ZGARGAN" belgisi bilan qayta keladi (`_korik_iz`).
 - `yubor.py` FAQAT `"tasdiq": "ha"` bo'lgan postni yuboradi (`--hammasi-hozir` bilan ham). Tasdiq kechiksa post kutadi
   va tasdiqdan keyingi soatlik ishda chiqadi. "❌" bosilsa — chiqmaydi (yuborilgan/ ga `"tasdiq": "rad"` bilan o'tadi).
   Vaqti 12 soatdan ko'p o'tib ketgan, ko'rsatilmagan post ko'rsatilmaydi ham, chiqmaydi ham.
 - ❗ (Najmiddin, 2026-12-17) Yangi yoki ko'chirilgan postlarda `tasdiq` maydoni BO'LMAYDI. Hech qachon o'zing
   `"tasdiq": "ha"` (yoki "kutilmoqda") yozma. Postni ko'chirganda `tasdiq`, `tasdiq_id`, `_korik` ni olib tashla.
-- Har bir ko'rik guruhi id si oxiriga ko'rik vaqti (`-DDHHMM`) qo'shiladi — eski tugma yangi postni tasdiqlamaydi.
+- Har bir postning `tasdiq_id` si = fayl nomi + ko'rik vaqti (`-DDHHMM`) — eski tugma boshqa postni tasdiqlamaydi.
 - Tugmalarni `bot/poll.mjs` o'qiydi va qarorni navbat/ fayllariga yozib push qiladi (fayllar hali push qilinmagan
   bo'lsa, qaror saqlanib, 2 daqiqada qayta uriniladi).
 - Yakshanba 19:00 dagi "Haftaning eng faol o'quvchilari" e'loni (bot) ham avval Najmiddinga keladi,
