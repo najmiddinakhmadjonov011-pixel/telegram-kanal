@@ -123,9 +123,27 @@ def _bolib(matn, n=4000):
     return [q for q in qismlar + [joriy] if q] or ["(bo'sh)"]
 
 
+def fayl_yukla(root, p):
+    """Video "fayl_url" bilan berilgan (masalan Instagram reel) va fayl repoda yo'q bo'lsa, uni yuklab oladi.
+    Instagram havolalari ~2-3 kunda eskiradi, shuning uchun ko'rikdan oldin (va reel_yukla.yml da) darhol yuklanadi."""
+    f = root / p["fayl"] if p.get("fayl") else None
+    if not f or f.exists() or not p.get("fayl_url"):
+        return False
+    import urllib.request
+    f.parent.mkdir(parents=True, exist_ok=True)
+    so = urllib.request.Request(p["fayl_url"], headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(so, timeout=120) as r:
+        f.write_bytes(r.read())
+    return True
+
+
 def _korsat(api, root, admin, p, tugmalar):
     """Postni adminga ko'rsatadi; tasdiq tugmalari postning oxirgi xabariga qo'yiladi."""
     t = p["tur"]
+    try:
+        fayl_yukla(root, p)
+    except Exception as e:  # yuklanmasa ham ko'rik matn bilan boradi
+        print(f"Fayl yuklanmadi ({p.get('fayl')}): {e}")
     qatorlar = [tugmalar]
     if p.get("tugma_url"):
         qatorlar.insert(0, [{"text": p["tugma_matn"], "url": p["tugma_url"]}])

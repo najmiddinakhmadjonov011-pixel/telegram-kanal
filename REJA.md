@@ -79,6 +79,23 @@ Ortiqcha postlar o'chirilmaydi — keyingi bo'sh uyachaga suriladi.
   Tasdiqlanmagan yoki rad etilgan post uchun story QO'YILMAYDI.
 - Yakshanba 08:00 — test e'loni rasmi (xuddi shu shablon, belgi "BUGUN · 20:00"), story ham.
 
+## 🎬 Instagram reels → @kimyo_noldann (doimiy qoida, 2026-12-17)
+
+Najmiddin: "Instagramga reels qo'yilsa, o'shani Telegram kimyo_noldann ga tashla, silkasi bilan".
+- 🤖 AVTOMATIK: har kuni 21:47 (Toshkent) "Instagram reels → Telegram" rejalashtirilgan vazifasi Metricool'dan
+  (brand 8098514, IGRE02/03/06) @akhmadjonov_najmiddin ning yangi reels'larini oladi. `kitob/reels-telegram.txt` da
+  kodi bor yoki 2026-12-16 dan oldingi reels olinmaydi.
+- Video: Firecrawl `influencers-club` → `content/details` (`post_id` = reel kodi) → `video_versions[0].url_original`
+  (`fayl_url`). Bu havola 2–3 kunda eskiradi: `reel-yukla.yml` push bo'lgan zahoti videoni `navbat/fayllar/reel-KOD.mp4`
+  ga yuklab commit qiladi (`korik.py` ham ko'rikdan oldin yuklaydi).
+- Post: `navbat/SANAT HHMM-reel.json`, `tur: video`, faqat `["@kimyo_noldann"]`, `eni` 720, `boyi` 1280,
+  `instagram_reel` = reel havolasi. Vaqt — `python3 scripts/bosh_uyacha.py` bergan keyingi bo'sh uyacha
+  (kuniga ≤ 3 post, orasida ≥ 2 soat; 08:00 olinmaydi). Ortiqcha bo'lsa keyingi kunga suriladi.
+- Izoh (≤ 1024 belgi, HTML): reel matnidan qisqa sarlavha + 1–3 gap (faktlar va hisoblar tekshiriladi, xato bo'lsa tuzatiladi
+  yoki post qilinmaydi), hashtaglar 1–2 ta, keyin
+  `📲 <a href="REEL">Instagram'da ko'ring</a> va do'stlaringizga ulashing`, `👉 @kimyo_noldann` va Instagram profili havolasi.
+- `tasdiq` QO'YILMAYDI — post botda Najmiddinga boradi, u tasdiqlasagina chiqadi. Namuna: `navbat/2026-12-22T1600-reel.json`.
+
 ## 📖 Nazariya — kitobdan kunlik parcha (dushanba–shanba 10:30, quizsiz)
 
 - Manba: `kitob/umumiy-kimyo-1.json` (Najmiddinning kitobi), boshidan oxirigacha ketma-ket. Qayerda to'xtaganini `kitob/HOLAT.md` dan ol va har hafta yangila.
