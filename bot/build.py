@@ -6,6 +6,9 @@
 - materiallar: kanalga chiqqan PDF hujjatlar (yuborilgan/fayllar, GitHub raw havolasi orqali)
 - sertifikatlar: o'quvchilar sertifikat natijalari, yillar bo'yicha (bot/sertifikatlar.json)
 - adaptiv: adaptiv test savollari banki — kitob/testlar-2-qism.json (58 mavzu, bo'lim va daraja bilan)
+- milliy: Milliy sertifikat imtihonlarida tushgan kimyo savollari (2023–2026), variantlar bo'yicha —
+  kitob/milliy-sertifikat-kimyo.json. Faqat A–D yopiq testlar (rasmli, jadvalli, ochiq savollar kirmaydi).
+  Kalit yo'q: savolga "javob" ("A".."D") qo'shilsa, bot o'sha savolni tekshiradi va ball hisoblaydi.
 
 Deploy oldidan avtomatik ishga tushadi: python3 bot/build.py
 """
@@ -110,13 +113,31 @@ def main():
             if qs:
                 adaptiv.append({"n": int(n), "nom": toza(m["nom"]), "bolimlar": bolimlar, "q": qs})
 
+    milliy = []
+    mf = ROOT / "kitob" / "milliy-sertifikat-kimyo.json"
+    if mf.exists():
+        md = json.loads(mf.read_text(encoding="utf-8"))
+        for i, v in enumerate(md["variantlar"]):
+            qs = []
+            for q in v["savollar"]:
+                if len(q.get("v", [])) != 4:
+                    continue
+                teg = f"{q['n']}-savol" + (f" · {q['ball']} ball" if q.get("ball") else "")
+                j = q.get("javob")
+                qs.append({"s": q["s"], "v": q["v"], "t": "ABCD".index(j) if j in ("A", "B", "C", "D") else -1,
+                           "i": toza(q.get("izoh", "")), "teg": teg})
+            if qs:
+                milliy.append({"id": f"ms{i}", "nomi": f"🏛 Milliy sertifikat · {v['nomi']}", "qisqa": v["nomi"],
+                               "yil": int(v["yil"]), "milliy": True, "savollar": qs})
+
     out = {"testlar": testlar, "bank": bank, "materiallar": materiallar,
-           "sertifikatlar": sertifikatlar, "adaptiv": adaptiv}
+           "sertifikatlar": sertifikatlar, "adaptiv": adaptiv, "milliy": milliy}
     (ROOT / "bot" / "src" / "data.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     sn = sum(len(b["ids"]) for y in sertifikatlar for b in y["bolimlar"])
     print(f"testlar: {len(testlar)}, bank: {len(bank)} savol, materiallar: {len(materiallar)}, "
           f"sertifikat natijalari: {sn} post, adaptiv: {len(adaptiv)} mavzu, "
-          f"{sum(len(m['q']) for m in adaptiv)} savol")
+          f"{sum(len(m['q']) for m in adaptiv)} savol, milliy sertifikat: {len(milliy)} variant, "
+          f"{sum(len(v['savollar']) for v in milliy)} savol")
 
 
 if __name__ == "__main__":

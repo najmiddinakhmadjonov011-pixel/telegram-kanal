@@ -10,6 +10,7 @@ const INSTAGRAM = "akhmadjonov_najmiddin";
 const KUNLIK_SONI = 10;
 const SERT_FOIZ = 80;
 const HARFLAR = ["A", "B", "C", "D", "E", "F"];
+const SESS_TTL = 6 * 3600; // 30–32 savollik testlar uchun yetarli vaqt
 
 // ---------- yordamchilar ----------
 function tg(env, method, body) {
@@ -73,8 +74,11 @@ function kunlikTest(sana = bugun()) {
   };
 }
 
+const MILLIY = () => DATA.milliy || [];
+
 function testTop(id) {
   if (id.startsWith("kun-")) return kunlikTest(id.slice(4));
+  if (id.startsWith("ms")) return MILLIY().find((t) => t.id === id);
   return ochiqTestlar().find((t) => t.id === id);
 }
 
@@ -129,10 +133,12 @@ function menyu(ism) {
       "🏆 <b>Reyting</b> — haftaning eng yaxshilari\n" +
       "🎓 <b>Sertifikat</b> — testdan " + SERT_FOIZ + "% va undan yuqori natija uchun\n" +
       "🎁 <b>Materiallar</b> — bepul qo‘llanmalar\n" +
-      "🏅 <b>Sertifikat natijalari</b> — o‘quvchilarimiz natijalari, yillar bo‘yicha",
+      "🏅 <b>Sertifikat natijalari</b> — o‘quvchilarimiz natijalari, yillar bo‘yicha\n" +
+      "🏛 <b>Milliy sertifikat savollari</b> — 2023–2026 imtihonlarida tushgan original savollar",
     reply_markup: {
       inline_keyboard: [
         [{ text: "🎯 Adaptiv test (sizga moslashadi)", callback_data: "ad" }],
+        [{ text: "🏛 Milliy sertifikat savollari (2023–2026)", callback_data: "ms" }],
         [{ text: "📝 Kunlik test", callback_data: "kun" }, { text: "📚 Haftalik testlar", callback_data: "hft" }],
         [{ text: "🏆 Reyting", callback_data: "rey" }, { text: "👤 Natijalarim", callback_data: "nat" }],
         [{ text: "🎓 Sertifikat", callback_data: "srt" }, { text: "🎁 Materiallar", callback_data: "mat" }],
@@ -163,7 +169,7 @@ function savolMatni(test, i, sess) {
   const q = test.savollar[i];
   return {
     text:
-      `<b>${esc(test.nomi)}</b>\nSavol ${i + 1}/${test.savollar.length} · ✅ ${sess.togri}\n\n` +
+      `<b>${esc(test.nomi)}</b>\nSavol ${i + 1}/${test.savollar.length}` + (test.milliy ? "" : ` · ✅ ${sess.togri}`) + "\n\n" +
       (q.teg ? `<i>${esc(q.teg)}</i>\n` : "") +
       `<b>${esc(q.s)}</b>\n\n` +
       q.v.map((v, k) => `${HARFLAR[k]}) ${esc(v)}`).join("\n"),
@@ -179,8 +185,8 @@ function savolMatni(test, i, sess) {
 async function testBoshla(env, chat, msgId, uid, testId) {
   const test = testTop(testId);
   if (!test || !test.savollar.length) return edit(env, chat, msgId, { text: "Bu test hozircha mavjud emas.", reply_markup: { inline_keyboard: [ORQAGA] } });
-  const sess = { test: testId, i: 0, togri: 0, xato: [] };
-  await kvPut(env, `s:${uid}`, sess, 7200);
+  const sess = { test: testId, i: 0, togri: 0, xato: [], jv: [] };
+  await kvPut(env, `s:${uid}`, sess, SESS_TTL);
   return edit(env, chat, msgId, savolMatni(test, 0, sess));
 }
 
@@ -189,12 +195,13 @@ async function javob(env, chat, msgId, uid, i, k, cbId) {
   if (!sess || sess.i !== i) return tg(env, "answerCallbackQuery", { callback_query_id: cbId, text: "Bu savol eskirgan" });
   const test = sessTest(sess);
   const q = test.savollar[i];
+  if (test.milliy) return milliyJavob(env, chat, msgId, uid, sess, test, i, k, cbId);
   const ok = k === q.t;
   if (ok) sess.togri++;
   else sess.xato.push(i + 1);
   if (sess.ad) sess.ad.j[i] = ok ? 1 : 0;
   sess.i++;
-  await kvPut(env, `s:${uid}`, sess, 7200);
+  await kvPut(env, `s:${uid}`, sess, SESS_TTL);
   tg(env, "answerCallbackQuery", { callback_query_id: cbId, text: ok ? "✅ To‘g‘ri!" : `❌ To‘g‘ri javob: ${HARFLAR[q.t]}` });
   const izoh =
     (ok ? "✅ <b>To‘g‘ri!</b>" : `❌ <b>Noto‘g‘ri.</b> To‘g‘ri javob: <b>${HARFLAR[q.t]}) ${esc(q.v[q.t])}</b>`) +
@@ -222,6 +229,8 @@ async function yakunla(env, chat, msgId, from) {
   if (!sess) return menyuniKorsat(env, chat, msgId, uid);
   if (sess.ad) return adYakunla(env, chat, msgId, uid, sess);
   const test = testTop(sess.test);
+  if (!test) return menyuniKorsat(env, chat, msgId, uid);
+  if (test.milliy) return milliyYakunla(env, chat, msgId, uid, sess, test);
   const jami = test.savollar.length;
   const foiz = Math.round((sess.togri / jami) * 100);
   const u = await foydalanuvchi(env, from);
@@ -258,6 +267,84 @@ async function yakunla(env, chat, msgId, from) {
   });
 }
 
+// ---------- milliy sertifikat savollari (DTM uslubida) ----------
+// Javob darhol ko'rsatilmaydi (imtihondagidek). Kaliti bor savollar oxirida tekshiriladi;
+// kaliti yo'q savollar uchun o'quvchiga javoblar varaqasi beriladi. Reyting va sertifikatga kirmaydi.
+async function milliyJavob(env, chat, msgId, uid, sess, test, i, k, cbId) {
+  (sess.jv = sess.jv || [])[i] = k;
+  const q = test.savollar[i];
+  if (q.t >= 0) { if (k === q.t) sess.togri++; else sess.xato.push(i + 1); }
+  sess.i++;
+  await kvPut(env, `s:${uid}`, sess, SESS_TTL);
+  tg(env, "answerCallbackQuery", { callback_query_id: cbId, text: `Belgilandi: ${HARFLAR[k]}` });
+  if (sess.i >= test.savollar.length) return milliyYakunla(env, chat, msgId, uid, sess, test);
+  return edit(env, chat, msgId, savolMatni(test, sess.i, sess));
+}
+
+async function milliyYakunla(env, chat, msgId, uid, sess, test) {
+  await env.KV.delete(`s:${uid}`);
+  const qs = test.savollar;
+  const kalitli = qs.map((q, n) => n).filter((n) => qs[n].t >= 0 && sess.jv?.[n] !== undefined);
+  const varaq = [];
+  for (let n = 0; n < qs.length; n += 5) {
+    varaq.push(qs.slice(n, n + 5).map((q, m) => {
+      const x = n + m, j = sess.jv?.[x];
+      const belgi = j === undefined ? "—" : HARFLAR[j] + (q.t >= 0 ? (j === q.t ? "✅" : "❌") : "");
+      return `${q.teg.split("-")[0]}.${belgi}`;
+    }).join("  "));
+  }
+  const togri = kalitli.filter((n) => sess.jv[n] === qs[n].t).length;
+  return edit(env, chat, msgId, {
+    text:
+      `🏁 <b>${esc(test.nomi)}</b>\n\n📋 <b>Javoblar varaqangiz</b>\n<code>${varaq.join("\n")}</code>\n\n` +
+      (kalitli.length
+        ? `Kaliti bor ${kalitli.length} ta savoldan to‘g‘risi: <b>${togri}</b>\n`
+        : "ℹ️ Javoblarni o‘zingiz yoki ustozingiz bilan tekshiring.\n") +
+      "\n👉 @kimyo_noldann — har kuni yangi testlar",
+    reply_markup: { inline_keyboard: [
+      [{ text: "🔁 Qayta yechish", callback_data: `t:${test.id}` }],
+      [{ text: "🏛 Boshqa variant", callback_data: `msy:${test.yil}` }],
+      ORQAGA] },
+  });
+}
+
+async function milliyBolim(env, chat, msgId) {
+  const yillar = [...new Set(MILLIY().map((t) => t.yil))].sort((a, b) => b - a);
+  const jami = MILLIY().reduce((a, t) => a + t.savollar.length, 0);
+  return edit(env, chat, msgId, {
+    text:
+      "🏛 <b>Milliy sertifikat savollari</b>\n\n" +
+      `2023–2026 yillarda imtihonda tushgan original kimyo savollari: <b>${MILLIY().length} ta variant, ${jami} ta test</b>.\n\n` +
+      "Imtihondagidek: har savolga javob belgilaysiz, oxirida javoblar varaqangizni olasiz.\nYilni tanlang:",
+    reply_markup: { inline_keyboard: [
+      ...yillar.map((y) => [{ text: `📅 ${y}-yil (${MILLIY().filter((t) => t.yil === y).length} ta variant)`, callback_data: `msy:${y}` }]),
+      ORQAGA] },
+  });
+}
+
+async function milliyYil(env, chat, msgId, yil) {
+  const ts = MILLIY().filter((t) => t.yil === yil);
+  return edit(env, chat, msgId, {
+    text: `🏛 <b>${yil}-yil</b> — variantni tanlang:`,
+    reply_markup: { inline_keyboard: [
+      ...ts.map((t) => [{ text: `${t.qisqa} · ${t.savollar.length} ta`.slice(0, 60), callback_data: `msb:${t.id}` }]),
+      [{ text: "⬅️ Yillar", callback_data: "ms" }, ...ORQAGA]] },
+  });
+}
+
+async function milliyKirish(env, chat, msgId, id) {
+  const t = MILLIY().find((x) => x.id === id);
+  if (!t) return milliyBolim(env, chat, msgId);
+  const ball = t.savollar.reduce((a, q) => a + (parseFloat((q.teg.split("· ")[1] || "").replace(",", ".")) || 0), 0);
+  return edit(env, chat, msgId, {
+    text:
+      `${esc(t.nomi)}\n\n📝 Savollar: <b>${t.savollar.length} ta</b> (A–D yopiq testlar)` +
+      (ball ? `\n⚖️ Jami: <b>${Math.round(ball * 10) / 10} ball</b>` : "") +
+      "\n\nRasmli, jadvalli va yozma savollar botga kiritilmagan.\nTayyor bo‘lsangiz, boshlang!",
+    reply_markup: { inline_keyboard: [[{ text: "▶️ Boshlash", callback_data: `t:${t.id}` }], [{ text: `⬅️ ${t.yil}-yil`, callback_data: `msy:${t.yil}` }, ...ORQAGA]] },
+  });
+}
+
 // ---------- adaptiv test ----------
 // "Adaptiv kimyo testlari" ilovasidagi algoritm, botga moslangan:
 // 1) Har bir o'quvchi uchun har bir kichik mavzu (kitobdagi bo'lim) bo'yicha o'zlashtirish:
@@ -266,7 +353,7 @@ async function yakunla(env, chat, msgId, from) {
 // 2) Savollar mavzularga o'zlashtirishga qarab bo'linadi: qiynalgan mavzuga ko'p, yaxshi bilganiga kam (Sent-Lague).
 // 3) Mavzu ichida zaif va hali tekshirilmagan kichik mavzularga ustunlik; daraja ham moslashadi:
 //    zaif (<45%) — 1-daraja, o'rta (45–69%) — 2-daraja, yaxshi (≥70%) — 3-daraja. Birinchi test — diagnostik (2-daraja).
-const AD_SONI = 10;
+const AD_SONI = 30;
 const AD_K = 2;
 const AD_F = 0.7;
 const AD_KORILGAN = 600;
@@ -441,7 +528,7 @@ async function adBoshla(env, chat, msgId, uid, sc) {
   const q = adReja(p, g, doira.mavzular);
   if (!q.length) return edit(env, chat, msgId, { text: "Savollar topilmadi.", reply_markup: { inline_keyboard: [ORQAGA] } });
   const sess = { test: "ad", i: 0, togri: 0, xato: [], ad: { sc, q, j: [] } };
-  await kvPut(env, `s:${uid}`, sess, 7200);
+  await kvPut(env, `s:${uid}`, sess, SESS_TTL);
   return edit(env, chat, msgId, savolMatni(adTest(sess), 0, sess));
 }
 
@@ -751,6 +838,9 @@ async function onCallback(env, cb) {
   if (d === "men") return menyuniKorsat(env, chat, mid, from.id);
   if (d === "kun") return kunlikBolim(env, chat, mid, from.id);
   if (d === "ad") return adaptivBolim(env, chat, mid, from.id);
+  if (d === "ms") return milliyBolim(env, chat, mid);
+  if (d.startsWith("msy:")) return milliyYil(env, chat, mid, Number(d.slice(4)));
+  if (d.startsWith("msb:")) return milliyKirish(env, chat, mid, d.slice(4));
   if (d === "ads") return adDaraja(env, chat, mid, from.id);
   if (d.startsWith("am:")) return adMavzular(env, chat, mid, Number(d.slice(3)) === 2 ? 2 : 1);
   if (d.startsWith("a:")) return adBoshla(env, chat, mid, from.id, d.slice(2));
