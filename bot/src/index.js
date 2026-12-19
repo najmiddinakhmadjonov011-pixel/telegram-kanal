@@ -167,6 +167,22 @@ async function foydalanuvchi(env, from) {
 // ---------- test ----------
 function savolMatni(test, i, sess) {
   const q = test.savollar[i];
+  if (q.pdf) {
+    // rasmli/jadvalli savol PDF bo'lib keladi; protect_content tufayli uni ulashib yoki saqlab bo'lmaydi
+    return {
+      document: q.pdf,
+      text:
+        `<b>${esc(test.nomi)}</b>\nSavol ${i + 1}/${test.savollar.length}\n` +
+        (q.teg ? `<i>${esc(q.teg)}</i>\n` : "") + (q.s ? `\n${esc(q.s)}\n` : "") +
+        "\n📄 Savol PDF faylda — ochib ko‘ring va javobni tanlang:",
+      reply_markup: {
+        inline_keyboard: [
+          q.v.map((_, k) => ({ text: HARFLAR[k], callback_data: `j:${i}:${k}` })),
+          [{ text: "⏹ To‘xtatish", callback_data: "stop" }],
+        ],
+      },
+    };
+  }
   return {
     text:
       `<b>${esc(test.nomi)}</b>\nSavol ${i + 1}/${test.savollar.length}` + (test.milliy ? "" : ` · ✅ ${sess.togri}`) + "\n\n" +
@@ -338,9 +354,10 @@ async function milliyKirish(env, chat, msgId, id) {
   const ball = t.savollar.reduce((a, q) => a + (parseFloat((q.teg.split("· ")[1] || "").replace(",", ".")) || 0), 0);
   return edit(env, chat, msgId, {
     text:
-      `${esc(t.nomi)}\n\n📝 Savollar: <b>${t.savollar.length} ta</b> (A–D yopiq testlar)` +
+      `${esc(t.nomi)}\n\n📝 Savollar: <b>${t.savollar.length} ta</b> (yopiq testlar)` +
       (ball ? `\n⚖️ Jami: <b>${Math.round(ball * 10) / 10} ball</b>` : "") +
-      "\n\nRasmli, jadvalli va yozma savollar botga kiritilmagan.\nTayyor bo‘lsangiz, boshlang!",
+      (t.savollar.some((q) => q.pdf) ? `\n📄 Rasmli va jadvalli savollar (${t.savollar.filter((q) => q.pdf).length} ta) PDF bo‘lib chiqadi.` : "") +
+      "\nYozma (ochiq) savollar kiritilmagan.\n\nTayyor bo‘lsangiz, boshlang!",
     reply_markup: { inline_keyboard: [[{ text: "▶️ Boshlash", callback_data: `t:${t.id}` }], [{ text: `⬅️ ${t.yil}-yil`, callback_data: `msy:${t.yil}` }, ...ORQAGA]] },
   });
 }
@@ -612,9 +629,29 @@ async function adDaraja(env, chat, msgId, uid) {
 }
 
 // ---------- bo'limlar ----------
-function edit(env, chat, msgId, m) {
+async function edit(env, chat, msgId, m) {
+  if (m.document) {
+    // hujjatli xabar: eskisini o'chirib, yangisini yuboradi (file_id keshlanadi)
+    if (msgId) await tg(env, "deleteMessage", { chat_id: chat, message_id: msgId });
+    const kalit = `f:${m.document}`;
+    const fid = await env.KV.get(kalit);
+    const r = await tg(env, "sendDocument", {
+      chat_id: chat, document: fid || m.document, caption: m.text, parse_mode: "HTML",
+      reply_markup: m.reply_markup, protect_content: true,
+    });
+    if (!fid && r?.ok && r.result?.document?.file_id) await env.KV.put(kalit, r.result.document.file_id);
+    return r;
+  }
   const body = { chat_id: chat, parse_mode: "HTML", disable_web_page_preview: true, ...m };
-  if (msgId) return tg(env, "editMessageText", { ...body, message_id: msgId });
+  if (msgId) {
+    const r = await tg(env, "editMessageText", { ...body, message_id: msgId });
+    // oldingi xabar hujjat (PDF) bo'lsa, matnini tahrirlab bo'lmaydi — o'chirib, yangisini yuboramiz
+    if (r && !r.ok && /no text in the message|can't be edited/.test(r.description || "")) {
+      await tg(env, "deleteMessage", { chat_id: chat, message_id: msgId });
+      return tg(env, "sendMessage", body);
+    }
+    return r;
+  }
   return tg(env, "sendMessage", body);
 }
 
