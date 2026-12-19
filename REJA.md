@@ -61,7 +61,8 @@ Ortiqcha postlar o'chirilmaydi — keyingi bo'sh uyachaga suriladi.
 - 20:00 — qo'llanma rasmi (`SANAT2000-qollanma.json`); tugagach rasmli/matnli yechimli masala (quiz EMAS).
 - Yakshanba 12:00 dagi quizlar va 12:01 kun misoli endi yo'q — kerak bo'lsa hafta ichidagi 20:00 / 16:00 uyachasiga qo'y.
 - Dushanba javoblari 16:00 da: test e'loni, haftalik test PDF va hafta yakunida "Javoblar ertaga 16:00 da" deb yoz.
-- Instagram story faqat 08:00 dagi yangilik / fakt / test e'loni bo'lgan kunlari (haftasiga ~3 marta) chiqadi.
+- Instagram story HAR KUNI chiqadi (2026-12-19, Najmiddin: "OK" — story har kuni bo'lsin): 08:00 da tasdiqlangan
+  yangilik / fakt / test e'loni bo'lsa — undan (08:05), bo'lmasa o'sha kungi 10:30 nazariya darsidan (10:35).
 
 ## 🖼 Ertalabki yangilik (rasmli) va Instagram story
 
@@ -77,6 +78,11 @@ Ortiqcha postlar o'chirilmaydi — keyingi bo'sh uyachaga suriladi.
   rasm yasaydi (matn qisqartiriladi, faktlar o'zgartirilmaydi, oxirida "Batafsil: Telegram @kimyo_noldann"),
   Google Drive orqali Metricool'ga 08:05 STORY qilib qo'yadi va fayl nomini `kitob/story-rejalashtirilgan.txt` ga yozadi.
   Tasdiqlanmagan yoki rad etilgan post uchun story QO'YILMAYDI.
+- 🔁 ZAXIRA (2026-12-19): o'sha kuni 08:00 posti yo'q yoki tasdiqlanmagan bo'lsa, vazifa o'sha kungi
+  `SANAT1030-nazariya.json` (tasdiq "ha") dan story yasaydi: belgi "NAZARIYA · N-DARS", sarlavha — dars mavzusi,
+  matn — darsning asosiy qoidalari va misoli (~450 belgi, faktlar o'zgartirilmaydi), Metricool'da 10:35 STORY.
+  Vazifa kuniga ikki marta ishlaydi (07:17 va 10:17): 10:17 dagi ishga tushish faqat bugun hali story qo'yilmagan bo'lsa
+  ishlaydi (masalan, 10:30 darsi 07:17 dan keyin tasdiqlangan bo'lsa). Kuniga bittadan ortiq ertalabki story yo'q.
 - Yakshanba 08:00 — test e'loni rasmi (xuddi shu shablon, belgi "BUGUN · 20:00"), story ham.
 
 ## 🎬 Instagram reels → @kimyo_noldann (doimiy qoida, 2026-12-17)
