@@ -175,12 +175,7 @@ function savolMatni(test, i, sess) {
         `<b>${esc(test.nomi)}</b>\nSavol ${i + 1}/${test.savollar.length}\n` +
         (q.teg ? `<i>${esc(q.teg)}</i>\n` : "") + (q.s ? `\n${esc(q.s)}\n` : "") +
         "\n📄 Savol PDF faylda — ochib ko‘ring va javobni tanlang:",
-      reply_markup: {
-        inline_keyboard: [
-          q.v.map((_, k) => ({ text: HARFLAR[k], callback_data: `j:${i}:${k}` })),
-          [{ text: "⏹ To‘xtatish", callback_data: "stop" }],
-        ],
-      },
+      reply_markup: { inline_keyboard: savolTugmalari(test, i) },
     };
   }
   return {
@@ -189,13 +184,16 @@ function savolMatni(test, i, sess) {
       (q.teg ? `<i>${esc(q.teg)}</i>\n` : "") +
       `<b>${esc(q.s)}</b>\n\n` +
       q.v.map((v, k) => `${HARFLAR[k]}) ${esc(v)}`).join("\n"),
-    reply_markup: {
-      inline_keyboard: [
-        q.v.map((_, k) => ({ text: HARFLAR[k], callback_data: `j:${i}:${k}` })),
-        [{ text: "⏹ To‘xtatish", callback_data: "stop" }],
-      ],
-    },
+    reply_markup: { inline_keyboard: savolTugmalari(test, i) },
   };
+}
+
+function savolTugmalari(test, i) {
+  const q = test.savollar[i];
+  const kb = [q.v.map((_, k) => ({ text: HARFLAR[k], callback_data: `j:${i}:${k}` }))];
+  if (test.milliy && (q.t >= 0 || q.y)) kb.push([{ text: "🔑 Javob va yechim", callback_data: `my:${i}` }]);
+  kb.push([{ text: "⏹ To‘xtatish", callback_data: "stop" }]);
+  return kb;
 }
 
 async function testBoshla(env, chat, msgId, uid, testId) {
@@ -283,29 +281,56 @@ async function yakunla(env, chat, msgId, from) {
   });
 }
 
-// ---------- milliy sertifikat savollari (DTM uslubida) ----------
-// Javob darhol ko'rsatilmaydi (imtihondagidek). Kaliti bor savollar oxirida tekshiriladi;
-// kaliti yo'q savollar uchun o'quvchiga javoblar varaqasi beriladi. Reyting va sertifikatga kirmaydi.
+// ---------- milliy sertifikat savollari ----------
+// Har savol alohida xabar. O'quvchi javobni belgilaydi — savol xabari o'zgarmaydi, natija (✅/❌ va to'g'ri javob)
+// alohida xabarda chiqadi. "🔑 Javob va yechim" tugmasi kalit va to'liq yechimni yana alohida xabar qilib yuboradi.
+// Oxirida javoblar varaqasi. Reyting va sertifikatga kirmaydi.
 async function milliyJavob(env, chat, msgId, uid, sess, test, i, k, cbId) {
   (sess.jv = sess.jv || [])[i] = k;
   const q = test.savollar[i];
   if (q.t >= 0) { if (k === q.t) sess.togri++; else sess.xato.push(i + 1); }
   sess.i++;
   await kvPut(env, `s:${uid}`, sess, SESS_TTL);
-  tg(env, "answerCallbackQuery", { callback_query_id: cbId, text: `Belgilandi: ${HARFLAR[k]}` });
-  if (sess.i >= test.savollar.length) return milliyYakunla(env, chat, msgId, uid, sess, test);
-  return edit(env, chat, msgId, savolMatni(test, sess.i, sess));
+  const ok = q.t >= 0 ? k === q.t : null;
+  tg(env, "answerCallbackQuery", { callback_query_id: cbId, text: ok === null ? `Belgilandi: ${HARFLAR[k]}` : ok ? "✅ To‘g‘ri!" : `❌ To‘g‘ri javob: ${HARFLAR[q.t]}` });
+  // savol xabari o'z holicha qoladi, faqat tugmalari olinadi
+  await tg(env, "editMessageReplyMarkup", { chat_id: chat, message_id: msgId, reply_markup: { inline_keyboard: [] } });
+  const oxirgi = sess.i >= test.savollar.length;
+  const natija =
+    `${esc(q.teg || `${i + 1}-savol`)} — siz belgiladingiz: <b>${HARFLAR[k]}</b>\n` +
+    (ok === null ? "ℹ️ Bu savolning kaliti yo‘q." : ok ? "✅ <b>To‘g‘ri!</b>" :
+      `❌ <b>Noto‘g‘ri.</b> To‘g‘ri javob: <b>${HARFLAR[q.t]}</b>` + (q.pdf ? "" : `) ${esc(q.v[q.t])}`));
+  const kb = [];
+  if (q.t >= 0 || q.y) kb.push([{ text: "🔑 Javob va yechim", callback_data: `my:${i}` }]);
+  kb.push([{ text: oxirgi ? "🏁 Javoblar varaqasi" : "Keyingi savol ➡️", callback_data: oxirgi ? "fin" : "nxt" }]);
+  return tg(env, "sendMessage", { chat_id: chat, text: natija, parse_mode: "HTML", reply_markup: { inline_keyboard: kb } });
+}
+
+// Kalit va to'liq yechim — alohida xabar (savol va natija xabarlari o'zgarmaydi)
+async function milliyYechim(env, chat, uid, i, cbId) {
+  const sess = await kvGet(env, `s:${uid}`);
+  const test = sess && sessTest(sess);
+  const q = test?.milliy && test.savollar[i];
+  if (!q || i > sess.i) return tg(env, "answerCallbackQuery", { callback_query_id: cbId, text: "Bu savol eskirgan" });
+  tg(env, "answerCallbackQuery", { callback_query_id: cbId });
+  const kalit = q.t >= 0 ? `<b>${HARFLAR[q.t]}</b>` + (q.pdf ? "" : `) ${esc(q.v[q.t])}`) : "kalit yo‘q";
+  let y = q.y || "Yechim hozircha qo‘shilmagan.";
+  if (y.length > 3500) y = y.slice(0, 3500) + "…";
+  return tg(env, "sendMessage", {
+    chat_id: chat, parse_mode: "HTML", protect_content: true,
+    text: `🔑 <b>${esc(test.qisqa)} · ${esc(q.teg || `${i + 1}-savol`)}</b>\nJavob: ${kalit}\n\n📖 <b>Yechim</b>\n${esc(y)}`,
+  });
 }
 
 async function milliyYakunla(env, chat, msgId, uid, sess, test) {
   await env.KV.delete(`s:${uid}`);
   const qs = test.savollar;
-  const kalitli = qs.map((q, n) => n).filter((n) => qs[n].t >= 0 && sess.jv?.[n] !== undefined);
+  const kalitli = qs.map((q, n) => n).filter((n) => qs[n].t >= 0 && sess.jv?.[n] != null);
   const varaq = [];
   for (let n = 0; n < qs.length; n += 5) {
     varaq.push(qs.slice(n, n + 5).map((q, m) => {
       const x = n + m, j = sess.jv?.[x];
-      const belgi = j === undefined ? "—" : HARFLAR[j] + (q.t >= 0 ? (j === q.t ? "✅" : "❌") : "");
+      const belgi = j == null ? "—" : HARFLAR[j] + (q.t >= 0 ? (j === q.t ? "✅" : "❌") : "");
       return `${q.teg.split("-")[0]}.${belgi}`;
     }).join("  "));
   }
@@ -331,7 +356,7 @@ async function milliyBolim(env, chat, msgId) {
     text:
       "🏛 <b>Milliy sertifikat savollari</b>\n\n" +
       `2023–2026 yillarda imtihonda tushgan original kimyo savollari: <b>${MILLIY().length} ta variant, ${jami} ta test</b>.\n\n` +
-      "Imtihondagidek: har savolga javob belgilaysiz, oxirida javoblar varaqangizni olasiz.\nYilni tanlang:",
+      "Har savol alohida chiqadi: javobni belgilaysiz, natija alohida keladi, 🔑 tugmasi bilan esa to‘g‘ri javob va to‘liq yechimni alohida ko‘rasiz. Oxirida — javoblar varaqasi.\nYilni tanlang:",
     reply_markup: { inline_keyboard: [
       ...yillar.map((y) => [{ text: `📅 ${y}-yil (${MILLIY().filter((t) => t.yil === y).length} ta variant)`, callback_data: `msy:${y}` }]),
       ORQAGA] },
@@ -357,7 +382,7 @@ async function milliyKirish(env, chat, msgId, id) {
       `${esc(t.nomi)}\n\n📝 Savollar: <b>${t.savollar.length} ta</b> (yopiq testlar)` +
       (ball ? `\n⚖️ Jami: <b>${Math.round(ball * 10) / 10} ball</b>` : "") +
       (t.savollar.some((q) => q.pdf) ? `\n📄 Rasmli va jadvalli savollar (${t.savollar.filter((q) => q.pdf).length} ta) PDF bo‘lib chiqadi.` : "") +
-      "\nYozma (ochiq) savollar kiritilmagan.\n\nTayyor bo‘lsangiz, boshlang!",
+      "\nYozma (ochiq) savollar kiritilmagan.\n🔑 Har savolning javobi va to‘liq yechimi alohida tugmada.\n\nTayyor bo‘lsangiz, boshlang!",
     reply_markup: { inline_keyboard: [[{ text: "▶️ Boshlash", callback_data: `t:${t.id}` }], [{ text: `⬅️ ${t.yil}-yil`, callback_data: `msy:${t.yil}` }, ...ORQAGA]] },
   });
 }
@@ -867,6 +892,7 @@ async function onCallback(env, cb) {
     return edit(env, chat, mid, obunaXabari(yoq));
   }
 
+  if (d.startsWith("my:")) return milliyYechim(env, chat, from.id, Number(d.slice(3)), cb.id);
   if (d.startsWith("j:")) {
     const [, i, k] = d.split(":");
     return javob(env, chat, mid, from.id, Number(i), Number(k), cb.id);

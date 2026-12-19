@@ -9,6 +9,7 @@
 - milliy: Milliy sertifikat imtihonlarida tushgan kimyo savollari (2023–2026), variantlar bo'yicha —
   kitob/milliy-sertifikat-kimyo.json. Yopiq testlar: matnlilari matn bo'lib, rasmli/jadvalli/moslashtirish
   savollari kitob/milliy-pdf/ dagi PDF bo'lib (protect_content — ulashib, saqlab bo'lmaydi). Ochiq savollar kirmaydi.
+  Har savolda "javob" (kalit) va "yechim" (to'liq yechim matni) bor — botda alohida tugma bilan chiqadi.
   Kalit yo'q: savolga "javob" ("A".."D") qo'shilsa, bot o'sha savolni tekshiradi va ball hisoblaydi.
 
 Deploy oldidan avtomatik ishga tushadi: python3 bot/build.py
@@ -125,9 +126,11 @@ def main():
                 j = q.get("javob")
                 t = "ABCDEF".index(j) if j in tuple("ABCDEF") else -1
                 if q.get("pdf"):  # rasmli/jadvalli savol: PDF (ulashib bo'lmaydigan) qilib yuboriladi
-                    qs.append({"pdf": q["pdf"], "s": q.get("s", ""), "v": list("ABCDEF"[:q.get("harf", 4)]), "t": t, "i": "", "teg": teg})
-                elif len(q.get("v", [])) == 4:
-                    qs.append({"s": q["s"], "v": q["v"], "t": t, "i": toza(q.get("izoh", "")), "teg": teg})
+                    qs.append({"pdf": q["pdf"], "s": q.get("s", ""), "v": list("ABCDEF"[:q.get("harf", 4)]), "t": t, "i": "", "teg": teg,
+                               "y": q.get("yechim", "")})
+                elif 4 <= len(q.get("v", [])) <= 6:
+                    qs.append({"s": q["s"], "v": q["v"], "t": t, "i": toza(q.get("izoh", "")), "teg": teg,
+                               "y": q.get("yechim", "")})
             if qs:
                 milliy.append({"id": f"ms{i}", "nomi": f"🏛 Milliy sertifikat · {v['nomi']}", "qisqa": v["nomi"],
                                "yil": int(v["yil"]), "milliy": True, "savollar": qs})
