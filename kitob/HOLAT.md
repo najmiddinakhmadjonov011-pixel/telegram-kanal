@@ -26,5 +26,7 @@ Jadval sana bo'yicha tartiblangan; dars raqami kitobdagi tartib (3- va 4-dars ke
 | 15 | 2026-12-29 | 5-bob | Mol. Molyar massa. Avogadro soni; Asosiy formulalar |
 | 16 | 2026-12-30 | 6-bob | Kirish; Normal sharoit va molyar hajm |
 | 17 | 2026-12-31 | 6-bob | Gazlarning zichligi va nisbiy zichligi |
+| 18 | 2027-01-01 | 6-bob | Ideal gaz qonunlari |
+| 19 | 2027-01-02 | 6-bob | Gaz aralashmalari |
 
-Keyingisi (18-dars): 6-bob. Ideal gaz qonunlari (keyin: Gaz aralashmalari; masala yechish usullari; Diagonal usuli).
+Keyingisi (20-dars, 2027-01-04): 6-bob. Gaz aralashmalariga doir masalalarni yechish usullari (keyin: Diagonal (konvert) usuli; 7-bob. Ekvivalent).

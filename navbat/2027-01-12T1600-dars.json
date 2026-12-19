@@ -1,7 +1,7 @@
 {
   "vaqt": "2027-01-12T16:00:00+05:00",
   "tur": "matn",
-  "matn": "📘 <b>Mini-dars: OQR turlari va muhit ta’siri</b>\n\n🔸 <b>Molekulalararo</b> — oksidlovchi va qaytaruvchi turli moddalarda:\n2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O\n🔸 <b>Ichki molekulyar</b> — bitta moddaning ichida:\n2KClO₃ → 2KCl + 3O₂\n🔸 <b>Disproporsiyalanish</b> — bitta element ham oksidlanadi, ham qaytariladi:\nCl₂ + H₂O → HCl + HClO\n🔸 <b>Sinproporsiyalanish</b> — turli darajadagi bitta element bir darajaga keladi:\n2H₂S + SO₂ → 3S + 2H₂O\n\n🧪 <b>KMnO₄ ning muhitga qarab qaytarilishi:</b>\n• Kislotali → Mn²⁺ (rangsiz), 5 e\n• Neytral → MnO₂ (qo‘ng‘ir cho‘kma), 3 e\n• Ishqoriy → MnO₄²⁻ (yashil), 1 e\n\n💡 Shu sababli KMnO₄ ning ekvivalent massasi muhitga bog‘liq: 158/5 = 31,6; 158/3 ≈ 52,7; 158/1 = 158 g/mol.\n\n#dars #OQR\n\n👉 @kimyo_noldann",
+  "matn": "📘 <b>Mini-dars: elektron balans usuli</b>\n\nOksidlanish-qaytarilish reaksiyasini tenglashtirishning asosiy qoidasi: <b>berilgan elektronlar = olingan elektronlar</b>.\n\n✏️ <b>Misol:</b> Cu + HNO₃(suyul.) → Cu(NO₃)₂ + NO + H₂O\n\n1️⃣ Darajasi o‘zgargan elementlarni topamiz: Cu⁰ → Cu⁺², N⁺⁵ → N⁺²\n2️⃣ Elektron balans:\nCu⁰ − 2e → Cu⁺² | 3\nN⁺⁵ + 3e → N⁺² | 2\n(EKUK = 6)\n3️⃣ Koeffitsientlarni qo‘yamiz: 3Cu, 2NO\n4️⃣ Tuz tarkibidagi NO₃ ni ham sanaymiz: 3Cu(NO₃)₂ da yana 6 ta N → jami HNO₃ = 2 + 6 = <b>8</b>\n5️⃣ Oxirida H va O ni tenglaymiz:\n<b>3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O</b>\n\n🔎 Tekshiruv: O chapda 24, o‘ngda 18 + 2 + 4 = 24 ✅\n\n💡 Diqqat: 8 ta HNO₃ dan faqat 2 tasi oksidlovchi, 6 tasi tuz hosil qiladi (muhit).\n\n#dars #elektron_balans\n\n👉 @kimyo_noldann",
   "kanallar": [
     "@kimyo_noldann"
   ]
