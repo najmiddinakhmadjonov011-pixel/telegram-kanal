@@ -13,5 +13,16 @@
   "tasdiq": "ha",
   "tasdiq_id": "2026-12-21T1600-reel-192156",
   "_korik": "2026-12-19T16:56:07.671553+00:00",
-  "_korik_iz": "4bf8e8be5a3afaf7"
+  "_korik_iz": "4bf8e8be5a3afaf7",
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        421
+      ],
+      "message_id": 421
+    }
+  }
 }
