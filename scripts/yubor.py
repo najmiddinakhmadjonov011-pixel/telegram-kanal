@@ -187,7 +187,7 @@ def yubor(post, chat, holat):
                                 "disable_web_page_preview": True})
     elif tur == "rasm":
         # Rasm + izoh (savol, variantlar, spoyler ichida javob). Izoh ≤ 1024 belgi.
-        # Ixtiyoriy: "tugma_matn" + "tugma_url" — rasm tagida havola tugmasi; "pin": true — pin qilinadi.
+        # Ixtiyoriy: "tugma_matn" + "tugma_url" — rasm (va video) tagida havola tugmasi; "pin": true — pin qilinadi.
         d = {"chat_id": chat, "caption": m(post.get("matn", "")), "parse_mode": "HTML"}
         if post.get("tugma_url"):
             d["reply_markup"] = json.dumps({"inline_keyboard": [[{"text": post["tugma_matn"], "url": post["tugma_url"]}]]})
@@ -209,7 +209,10 @@ def yubor(post, chat, holat):
                 (ROOT / post["fayl"]).write_bytes(r.read())
         r = yub("sendVideo", {"chat_id": chat, "caption": m(post.get("matn", "")),
                           "parse_mode": "HTML", "supports_streaming": "true",
-                          "width": post.get("eni", 720), "height": post.get("boyi", 1280)},
+                          "width": post.get("eni", 720), "height": post.get("boyi", 1280),
+                          **({"reply_markup": json.dumps({"inline_keyboard": [[{"text": post["tugma_matn"],
+                                                                                 "url": post["tugma_url"]}]]})}
+                             if post.get("tugma_url") else {})},
             files={"video": ROOT / post["fayl"]})
         holat["message_id"] = r["result"]["message_id"]  # keyin tahrirlash uchun
     elif tur == "video_tahrir":
