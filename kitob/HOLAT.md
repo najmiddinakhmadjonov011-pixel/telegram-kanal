@@ -28,5 +28,15 @@ Jadval sana bo'yicha tartiblangan; dars raqami kitobdagi tartib (3- va 4-dars ke
 | 17 | 2026-12-31 | 6-bob | Gazlarning zichligi va nisbiy zichligi |
 | 18 | 2027-01-01 | 6-bob | Ideal gaz qonunlari |
 | 19 | 2027-01-02 | 6-bob | Gaz aralashmalari |
+| 20 | 2027-01-05 | 6-bob | Gaz aralashmasi masalalari |
+| 21 | 2027-01-06 | 6-bob | Diagonal (konvert) usuli |
+| 22 | 2027-01-07 | 7-bob | Ekvivalent massani hisoblash |
+| 23 | 2027-01-08 | 7-bob | Ekvivalentlar qonuni |
+| 24 | 2027-01-09 | 8-bob | Oksidlar va ularning turlari |
+| 25 | 2027-01-11 | 8-bob | Oksidlarning olinishi va xossalari |
 
-Keyingisi (20-dars, 2027-01-04): 6-bob. Gaz aralashmalariga doir masalalarni yechish usullari (keyin: Diagonal (konvert) usuli; 7-bob. Ekvivalent).
+Keyingisi (26-dars, 2027-01-12): 9-bob. Asoslar (tasnifi, olinishi, kimyoviy xossalari).
+
+❗ Uslub (Najmiddin, 2026-12-23, 20-darsdan boshlab): darslar QISQA, 1 daqiqada o‘qiladigan bo‘lsin — asosiy qoida, "⚠️" tuzoq, bitta yechilgan misol
+va oxirida "❓ O‘zingiz toping" savoli, javobi `<tg-spoiler>` ichida. Namuna: navbat/2027-01-05 … 2027-01-11 dagi nazariya fayllari.
+2027-01-04 da 10:30 uyachasi reel bilan band (kunlik 3 ta post chegarasi), shuning uchun dars yo‘q.

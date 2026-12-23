@@ -1,0 +1,8 @@
+{
+  "vaqt": "2027-01-06T10:30:00+05:00",
+  "kanallar": [
+    "@kimyo_noldann"
+  ],
+  "tur": "matn",
+  "matn": "📖 <b>Nazariya · 21-dars: Diagonal (konvert) usuli</b>\n<i>6-bob. Gaz qonunlari. Molyar hajm. Gazlarning zichligi</i>\n\nIkki gaz aralashmasining o‘rtacha M si ma’lum bo‘lsa, nisbat tenglamasiz topiladi.\n\n<b>Qoida</b> (kattadan kichikni ayiring):\nOg‘ir gaz qismi = M(o‘rt) − M(yengil)\nYengil gaz qismi = M(og‘ir) − M(o‘rt)\n\n✏️ <b>Misol:</b> N₂ va CO₂ aralashmasi, D(H₂) = 17.\nM(o‘rt) = 17 · 2 = 34\nCO₂: 34 − 28 = 6 qism\nN₂: 44 − 34 = 10 qism\nφ(N₂) = 10 / 16 = <b>62,5%</b>\n\n⚠️ Gazlarda chiqqan nisbat — hajm (mol) nisbati, eritmalarda esa massa nisbati. Usul faqat <b>ikki</b> komponent uchun ishlaydi.\n\n❓ <b>O‘zingiz toping:</b> CH₄ va O₂ aralashmasi, M(o‘rt) = 20. φ(CH₄) = ?\nJavob: <tg-spoiler>CH₄: 32 − 20 = 12; O₂: 20 − 16 = 4 → 12 / 16 = 75%</tg-spoiler>\n\n#nazariya\n\n👉 @kimyo_noldann\n📸 Instagram: <a href=\"https://www.instagram.com/akhmadjonov_najmiddin/\">@akhmadjonov_najmiddin</a>"
+}
