@@ -235,6 +235,14 @@ async function kutilayotganTasdiqlar() {
   else await KV.delete("tasdiq_kutish");
 }
 
+// ---------- imtihon vaqti: tugashiga oz qolganda ogohlantirish, tugaganda testni yakunlash ----------
+async function imtihonVaqti() {
+  for (const k of Object.keys(kv)) {
+    if (!k.startsWith("s:")) continue;
+    try { await worker.vaqt(env, k.slice(2)); } catch (e) { console.log("imtihon vaqti:", String(e.stack || e).slice(0, 300)); }
+  }
+}
+
 // ---------- haftalik e'lon (Cloudflare cron o'rniga: yakshanba 19:00 Toshkent) ----------
 async function cronTekshir() {
   const d = new Date();
@@ -324,6 +332,7 @@ while (Date.now() < tugash) {
       console.log("yangilanishda xato:", e.stack || e);
     }
   }
+  await imtihonVaqti();
   await cronTekshir();
   await jadvalTurtki();
   try { await kutilayotganTasdiqlar(); } catch (e) { console.log("kutilayotgan tasdiq:", String(e.stderr || e.message).slice(0, 200)); }

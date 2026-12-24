@@ -1,5 +1,696 @@
 {
- "izoh": "Botdagi '✍️ Ochiq va yozma savollar' bo'limi uchun testlar/*.json dan tashqari to'plamlar (haftalik testlarniki o'zi olinadi). Formati testlar/*.json dagi kabi: 'ochiq' — javobdagi <b>son</b> ni bot tekshiradi; 'yozma' — yechim (va bo'lsa baholash) ko'rsatiladi.",
+ "izoh": "Botdagi 43 savollik yaxlit testlar uchun. 'variantlar' — kitob/milliy-sertifikat-kimyo.json dagi har bir variantning (nomi bo'yicha) 36–43-savollari: manba — Nekov va Jurayev diagnostik testlari (Word fayl, 28.01.2025), 36–43 o'sha imtihonlarda tushgan emas. 'toplamlar' — boshqa to'liq testlar. Formati testlar/*.json dagi kabi: 'ochiq' — javobdagi <b>son</b> ni bot tekshiradi; 'yozma' — yechim (va bo'lsa baholash) ko'rsatiladi. Zaxirada (ishlatilmagan) diagnostik testlar: 10, 13, 15, 16, 19.",
+ "manba": "Nekov va Jurayev diagnostik testlari",
+ "variantlar": [
+  {
+   "variant": "2023-yil 2-aprel",
+   "manba_test": 1,
+   "ochiq": [
+    {
+     "savol": "33,8 g ikki valentli metall gidridi va nitridi aralashmasi suvda eritilganda 13,44 l (n.sh.) gazlar aralashmasi hosil bo‘ldi. Gazlar HCl eritmasidan o‘tkazilganda ularning 1/3 qismi yutilmay qoldi. Dastlabki aralashmadagi gidridning massasini (g) aniqlang.",
+     "javob": "n(gaz) = 13,44 / 22,4 = 0,6 mol. HCl ga NH₃ yutiladi, H₂ yutilmaydi:\nn(H₂) = 0,2 mol; n(NH₃) = 0,4 mol.\nMeH₂ + 2H₂O → Me(OH)₂ + 2H₂\nMe₃N₂ + 6H₂O → 3Me(OH)₂ + 2NH₃\nn(MeH₂) = 0,1 mol; n(Me₃N₂) = 0,2 mol.\n0,1(M + 2) + 0,2(3M + 28) = 33,8 → 0,7M = 28 → M = 40 (Ca).\nm(CaH₂) = 0,1 · 42 = <b>4,2 g</b>"
+    },
+    {
+     "savol": "MeSO₄·xH₂O kristallogidrati 100 g 10% li MeSO₄ eritmasida eritildi va 20,8% li eritma olindi. Bu eritmaga mo‘l bariy nitrat eritmasi qo‘shilganda 37,86 g cho‘kma tushdi. Kristallogidrat suvsizlantirilganda ajralgan suv 11,2 l (n.sh.) etenni gidratlashga yetsa, kristallogidratning molyar massasini (g/mol) aniqlang.",
+     "javob": "n(H₂O) = n(C₂H₄) = 11,2 / 22,4 = 0,5 mol = 9 g.\nKristallogidratdagi suvsiz tuz a g: (10 + a) / (100 + a + 9) = 0,208 → a = 16 g.\nEritmadagi tuz: 10 + 16 = 26 g; n(BaSO₄) = 37,86 / 233 = 0,1625 mol.\nM(MeSO₄) = 26 / 0,1625 = 160 g/mol (CuSO₄).\nn(tuz) = 16 / 160 = 0,1 mol; x = 0,5 / 0,1 = 5.\nM(CuSO₄·5H₂O) = 160 + 90 = <b>250 g/mol</b>"
+    },
+    {
+     "savol": "15 sm³ (ρ = 1,2 g/sm³) kalsiy amalgamasi 1 l xlorid kislota eritmasiga qo‘shilganda eritmaning pH qiymati 1 dan 2 gacha ortdi. Amalgamadagi kalsiyning massa ulushini (%) aniqlang.",
+     "javob": "m(amalgama) = 15 · 1,2 = 18 g.\nSarflangan H⁺: 0,1 − 0,01 = 0,09 mol.\nCa + 2HCl → CaCl₂ + H₂\nn(Ca) = 0,045 mol; m(Ca) = 1,8 g.\nω(Ca) = 1,8 / 18 = <b>10%</b>"
+    },
+    {
+     "savol": "Etin, eten va vodorod aralashmasida etenning hajmiy ulushi 20%. Aralashma katalizator ustidan uglevodorodlar to‘liq gidrogenlanguncha o‘tkazilganda hajmi 26,88 l (n.sh.), geliyga nisbatan zichligi 5,75 bo‘ldi. Dastlabki aralashmadagi etinning hajmiy ulushini (%) aniqlang.",
+     "javob": "Oxirgi aralashma: n = 1,2 mol; M = 5,75 · 4 = 23 g/mol; m = 27,6 g (C₂H₆ va H₂).\n30a + 2(1,2 − a) = 27,6 → a = 0,9 mol C₂H₆; H₂ — 0,3 mol.\nEtin x, eten y: x + y = 0,9. Dastlabki miqdor = 1,2 + 2x + y (sarflangan H₂).\ny = 0,2(1,2 + 2x + y) → x = 0,4; y = 0,5; jami 2,5 mol.\nφ(C₂H₂) = 0,4 / 2,5 = <b>16%</b>"
+    },
+    {
+     "savol": "To‘yingan aldegid teng ikki qismga ajratildi. Birinchi qismi Cu(OH)₂ bilan 57,6 g qizil cho‘kma va karbon kislota hosil qildi. Ikkinchi qismi vodorod bilan qaytarilganda 29,6 g spirt hosil bo‘ldi. Dastlabki aldegidning massasini (g) aniqlang.",
+     "javob": "RCHO + 2Cu(OH)₂ → RCOOH + Cu₂O + 2H₂O\nn(Cu₂O) = 57,6 / 144 = 0,4 mol = n(aldegid), har bir qismda.\nM(spirt) = 29,6 / 0,4 = 74 g/mol → C₄H₉OH; aldegid C₃H₇CHO, M = 72.\nm = 2 · 0,4 · 72 = <b>57,6 g</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "x mol litiy gidrid va y mol alyuminiy fosfid aralashmasi 212 g suvda eritildi. Olingan eritmaning massasi aralashma va suvning umumiy massasidan 74 g kam bo‘lib, hosil bo‘lgan tuzning massa ulushi 25,5% ni tashkil qildi.\n1) x + y ni aniqlang.\n2) Aralashma massasini (g) aniqlang.\n3) Ajralgan gazlar hajmini (l, n.sh.) aniqlang.\n4) Ajralgan vodorodni to‘liq yondirish uchun sarflangan kislorod hajmini (l, n.sh.) aniqlang.\n5) Olingan eritmadagi suv massasini (g) aniqlang.\n6) Cho‘kma filtrlab, massasi o‘zgarmay qolguncha qizdirilsa, qattiq qoldiq massasini (g) aniqlang.",
+     "yechim": "LiH + H₂O → LiOH + H₂\nAlP + 3H₂O → Al(OH)₃ + PH₃\nAl(OH)₃ + LiOH → Li[Al(OH)₄]\nEritmadan chiqadi: H₂ (x mol), PH₃ (y mol), Al(OH)₃ (y − x mol).\n2x + 34y + 78(y − x) = 74 → 112y − 76x = 74.\nm(eritma) = 212 + 8x + 58y − 74 = 138 + 8x + 58y; tuz: 102x = 0,255(138 + 8x + 58y).\nYechim: x = 0,5; y = 1.\n\n1) x + y = 1,5 mol\n2) 0,5 · 8 + 1 · 58 = 62 g\n3) n = 0,5 + 1 = 1,5 mol; V = 33,6 l\n4) 2H₂ + O₂ → 2H₂O; n(O₂) = 0,25 mol; V = 5,6 l\n5) m(eritma) = 200 g; tuz 51 g; suv 149 g\n6) Cho‘kma 0,5 mol Al(OH)₃; 2Al(OH)₃ → Al₂O₃ + 3H₂O; m(Al₂O₃) = 0,25 · 102 = 25,5 g"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) C₂H₅OC₂H₅ + HI → ...\n2) ... → propandiol-1,2 + MnO₂ + KOH\n3) C₂H₅COONa + H₂O → (elektroliz) ...\n4) ... → Al(OH)₃ + CH₄\n5) benzol + CH₃–CH=CH₂ → (AlCl₃) ...\n6) C₆H₅CH=CH₂ + KMnO₄ → C₆H₅COOK + K₂CO₃ + ...",
+     "yechim": "1) C₂H₅OC₂H₅ + HI → C₂H₅I + C₂H₅OH (yig‘indi 4)\n2) 3CH₃CH=CH₂ + 2KMnO₄ + 4H₂O → 3CH₃CH(OH)CH₂OH + 2MnO₂ + 2KOH (yig‘indi 16)\n3) 2C₂H₅COONa + 2H₂O → C₄H₁₀ + 2CO₂ + H₂ + 2NaOH (yig‘indi 10)\n4) Al₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄ (yig‘indi 20)\n5) C₆H₆ + CH₃CH=CH₂ → C₆H₅CH(CH₃)₂ (yig‘indi 3)\n6) 3C₆H₅CH=CH₂ + 10KMnO₄ → 3C₆H₅COOK + 3K₂CO₃ + 10MnO₂ + KOH + 4H₂O (yig‘indi 34)"
+    },
+    {
+     "ball": 25,
+     "savol": "Temir(III) xlorid natriy karbonat eritmasi bilan ta’sirlashdi [1-tajriba]. Cho‘kma ajratib olinib, qizdirildi [2-tajriba]. Qattiq qoldiqning bir qismi is gazi bilan qizdirildi [3-tajriba], ikkinchi qismiga xlorid kislota ta’sir ettirildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 3-tajribada is gazi o‘rniga alyuminiy ishlatilsa, 0,2 mol oksidni qaytarish uchun necha g alyuminiy kerak?\n3) 4-tajribada 65 g tuz hosil bo‘lsa, sarflangan HCl miqdorini (mol) aniqlang.",
+     "yechim": "1) 2FeCl₃ + 3Na₂CO₃ + 3H₂O → 2Fe(OH)₃ + 6NaCl + 3CO₂\n2Fe(OH)₃ → Fe₂O₃ + 3H₂O\nFe₂O₃ + 3CO → 2Fe + 3CO₂\nFe₂O₃ + 6HCl → 2FeCl₃ + 3H₂O\n\n2) Fe₂O₃ + 2Al → Al₂O₃ + 2Fe\nn(Al) = 0,4 mol; m = 0,4 · 27 = 10,8 g\n\n3) n(FeCl₃) = 65 / 162,5 = 0,4 mol; n(HCl) = 0,4 · 3 = 1,2 mol"
+    }
+   ]
+  },
+  {
+   "variant": "2024-yil 28-yanvar",
+   "manba_test": 2,
+   "ochiq": [
+    {
+     "savol": "Sirka kislota kislorodda yondirilganda 234 kJ issiqlik ajralib, 4,48 l kislorod (bosim 202,6 kPa, harorat 273 K) ortib qoldi. CO₂, suv bug‘i va sirka kislotaning hosil bo‘lish issiqliklari mos ravishda 390, 240 va 480 kJ/mol bo‘lsa, dastlabki aralashmadagi kislorodning massa ulushini (%) aniqlang.",
+     "javob": "CH₃COOH + 2O₂ → 2CO₂ + 2H₂O\nQ = 2 · 390 + 2 · 240 − 480 = 780 kJ; n(kislota) = 234 / 780 = 0,3 mol = 18 g.\nBosim 2 atm: ortgan O₂ = 2 · 4,48 / 22,4 = 0,4 mol; sarflangani 0,6 mol; jami 1 mol = 32 g.\nω(O₂) = 32 / (32 + 18) = <b>64%</b>"
+    },
+    {
+     "savol": "500 g bariy xlorid eritmasidagi barcha atomlar yadrolari massasining 53% ini protonlar tashkil etadi. Eritma orqali anodda 8,96 l (n.sh.) gaz ajralguncha tok o‘tkazildi. So‘ng eritmaga 63,6 g natriy karbonat qo‘shildi. Yakuniy eritmadagi tuzlarning umumiy massasini (g) aniqlang.",
+     "javob": "Proton ulushi: suvda 10/18, BaCl₂ da 90/208. Tuz m g:\n(500 − m) · 10/18 + m · 90/208 = 265 → m = 104 g = 0,5 mol.\nBaCl₂ + 2H₂O → Ba(OH)₂ + H₂ + Cl₂\nn(Cl₂) = 0,4 mol: hosil bo‘ldi 0,4 mol Ba(OH)₂, qoldi 0,1 mol BaCl₂.\nn(Na₂CO₃) = 63,6 / 106 = 0,6 mol: 0,5 mol BaCO₃ cho‘kadi, 0,1 mol Na₂CO₃ ortadi; NaCl 0,2 mol, NaOH 0,8 mol.\nm(tuzlar) = 0,2 · 58,5 + 0,1 · 106 = <b>22,3 g</b>"
+    },
+    {
+     "savol": "75 g Al va Mg qotishmasi sulfat kislotada eritilganda 411 g sulfatlar aralashmasi hosil bo‘ldi. Xuddi shunday tarkibli qotishma olish uchun 540 g alyuminiyga necha g magniy qo‘shish kerak?",
+     "javob": "m(SO₄) = 411 − 75 = 336 g; n = 336 / 96 = 3,5 mol.\nAl — a, Mg — b mol: 27a + 24b = 75; 1,5a + b = 3,5 → a = 1; b = 2.\nQotishmada 27 g Al ga 48 g Mg to‘g‘ri keladi.\nm(Mg) = 540 · 48 / 27 = <b>960 g</b>"
+    },
+    {
+     "savol": "Mo‘l miqdordagi 2-brombutanga natriy metali ta’sir ettirildi. Tuz ajratib olingach, aralashmada 16 g brom (birikma tarkibida) qoldi va uchlamchi uglerod atomlari soni ikkilamchilaridan 3 marta kam ekani aniqlandi. Dastlabki galogenalkan massasini (g) aniqlang.",
+     "javob": "2CH₃CHBrC₂H₅ + 2Na → 3,4-dimetilgeksan + 2NaBr\nOrtib qolgan 2-brombutan: 16 / 80 = 0,2 mol; molekulasida 2 ta ikkilamchi C.\n3,4-dimetilgeksan n mol: 2 ta uchlamchi va 2 ta ikkilamchi C.\n(2n + 0,4) / 2n = 3 → n = 0,1 mol; unga 0,2 mol 2-brombutan sarflangan.\nm = (0,2 + 0,2) · 137 = <b>54,8 g</b>"
+    },
+    {
+     "savol": "35,2 g o‘zaro izomer to‘yingan murakkab efirlar gidrolizidan olingan to‘yingan bir atomli spirtlar degidratlanganda vodorodga nisbatan zichligi 15,75 bo‘lgan 8,96 l (n.sh.) alkenlar aralashmasi hosil bo‘ldi. Yengil spirtning molyar massasini (g/mol) aniqlang.",
+     "javob": "n(alkenlar) = 0,4 mol = n(efirlar); M(efir) = 35,2 / 0,4 = 88 g/mol → C₄H₈O₂.\nM(o‘rtacha, alkenlar) = 31,5: eten (28) va propen (42).\nSpirtlar: C₂H₅OH (etilatsetatdan) va C₃H₇OH (propilformiatdan).\nYengil spirt — etanol, M = <b>46 g/mol</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "x mol alyuminiy va y mol uglerod inert atmosferada qizdirildi. Qattiq mahsulot teng ikki qismga bo‘lindi. Birinchi qismi mo‘l HCl eritmasida eritilganda 10,08 l (n.sh.), ikkinchi qismi suv bilan ishlanganda 6,72 l (n.sh.) gaz ajraldi.\n1) x + y ni aniqlang.\n2) Dastlabki aralashma massasini (g) aniqlang.\n3) Birinchi qismdagi amfoter metallni eritish uchun necha mol HCl sarflangan?\n4) Hosil bo‘lgan jami alkanni to‘liq xlorlashga yetadigan xlorni olish uchun necha mol KMnO₄ xlorid kislota bilan reaksiyaga kirishi kerak?\n5) Vyoler usulida x mol alyuminiy olish uchun sarflangan metall (kaliy) massasini (g) aniqlang.\n6) y mol uglerodni to‘liq eritish uchun necha mol konsentrlangan sulfat kislota kerak?",
+     "yechim": "4Al + 3C → Al₄C₃\nIkkinchi qism (suv): Al₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄; n(CH₄) = 0,3 mol → Al₄C₃ 0,1 mol.\nBirinchi qism (HCl): 0,45 mol gaz = 0,3 mol CH₄ + 0,15 mol H₂ → ortiqcha Al 0,1 mol.\nJami Al: 2(0,4 + 0,1) = 1 mol; C: 2 · 0,3 = 0,6 mol.\n\n1) x + y = 1,6 mol\n2) 27 + 7,2 = 34,2 g\n3) 2Al + 6HCl → 2AlCl₃ + 3H₂\nn(HCl) = 0,3 mol\n4) CH₄ + 4Cl₂ → CCl₄ + 4HCl; n(CH₄) = 0,6; n(Cl₂) = 2,4 mol\n2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O\nn(KMnO₄) = 0,96 mol\n5) AlCl₃ + 3K → Al + 3KCl\nn(K) = 3 mol; m = 117 g\n6) C + 2H₂SO₄ → CO₂ + 2SO₂ + 2H₂O\nn(H₂SO₄) = 1,2 mol"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) CH₃COONa + H₂O → (elektroliz) ...\n2) HCOOH + K → ...\n3) CH₃CH₂CH₂COOCH₃ + H₂ → ... (spirtlar)\n4) C₃H₅(OH)₃ + Na → ...\n5) ... → glyukon kislota + 2Ag\n6) CH₃–CH=CH–CH₃ + KMnO₄ + H₂SO₄ → CH₃COOH + ...",
+     "yechim": "1) 2CH₃COONa + 2H₂O → C₂H₆ + 2CO₂ + H₂ + 2NaOH (yig‘indi 10)\n2) 2HCOOH + 2K → 2HCOOK + H₂ (yig‘indi 7)\n3) CH₃CH₂CH₂COOCH₃ + 2H₂ → CH₃CH₂CH₂CH₂OH + CH₃OH (yig‘indi 5)\n4) 2C₃H₅(OH)₃ + 6Na → 2C₃H₅(ONa)₃ + 3H₂ (yig‘indi 13)\n5) CH₂OH(CHOH)₄CHO + Ag₂O → CH₂OH(CHOH)₄COOH + 2Ag (yig‘indi 5)\n6) 5CH₃CH=CHCH₃ + 8KMnO₄ + 12H₂SO₄ → 10CH₃COOH + 8MnSO₄ + 4K₂SO₄ + 12H₂O (yig‘indi 59)"
+    },
+    {
+     "ball": 25,
+     "savol": "Ammoniy yodid quruq natriy gidroksid bilan qizdirildi [1-tajriba]. Olingan tuz suvda eritilib, mis(II) nitrat eritmasiga qo‘shildi [2-tajriba]. Cho‘kmadagi tuz ajratib olinib, konsentrlangan sulfat kislotada eritilganda rangli oddiy modda va o‘tkir hidli gaz hosil bo‘ldi [3-tajriba]. Oddiy modda natriy gidroksidning qaynoq eritmasiga solindi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 3-tajribada 0,2 mol oddiy modda hosil bo‘lsa, u bilan birga ajralgan gaz hajmini (l, n.sh.) aniqlang.\n3) 4-tajribada 0,3 mol oddiy modda reaksiyaga kirishsa, hosil bo‘lgan tuzlar massalari farqini (g) aniqlang.",
+     "yechim": "1) NH₄I + NaOH → NaI + NH₃ + H₂O\n4NaI + 2Cu(NO₃)₂ → 2CuI + I₂ + 4NaNO₃\n2CuI + 4H₂SO₄ → 2CuSO₄ + I₂ + 2SO₂ + 4H₂O\n3I₂ + 6NaOH → 5NaI + NaIO₃ + 3H₂O\n\n2) n(SO₂) = 2 · 0,2 = 0,4 mol; V = 8,96 l\n\n3) 0,3 mol I₂ dan 0,5 mol NaI (75 g) va 0,1 mol NaIO₃ (19,8 g).\nFarqi: 75 − 19,8 = 55,2 g"
+    }
+   ]
+  },
+  {
+   "variant": "2024-yil 26-may, I smena",
+   "manba_test": 3,
+   "ochiq": [
+    {
+     "savol": "33,8 g ikki valentli metall gidridi va nitridi aralashmasi suvda eritilganda 13,44 l (n.sh.) gazlar aralashmasi hosil bo‘ldi. Gazlar HCl eritmasidan o‘tkazilganda ularning 1/3 qismi yutilmay qoldi. Dastlabki aralashmadagi nitridning massasini (g) aniqlang.",
+     "javob": "n(gaz) = 0,6 mol: yutilmagani H₂ — 0,2 mol, yutilgani NH₃ — 0,4 mol.\nMeH₂ + 2H₂O → Me(OH)₂ + 2H₂\nMe₃N₂ + 6H₂O → 3Me(OH)₂ + 2NH₃\nn(MeH₂) = 0,1 mol; n(Me₃N₂) = 0,2 mol.\n0,1(M + 2) + 0,2(3M + 28) = 33,8 → M = 40 (Ca).\nm(Ca₃N₂) = 0,2 · 148 = <b>29,6 g</b>"
+    },
+    {
+     "savol": "200 g natriy fosfat va 231 g kalsiy xlorid eritmalari aralashtirildi. Hosil bo‘lgan eritmada fosfat ionlari miqdori 1,5 marta, natriy ionlarining massa ulushi 2 marta kamaydi. Dastlabki eritmalardagi natriy fosfat va kalsiy xloridning miqdorlarini (mol) aniqlang.",
+     "javob": "Natriy ioni miqdori o‘zgarmaydi, ulushi 2 marta kamaygan → eritma massasi 200 · 2 = 400 g.\nCho‘kma: 200 + 231 − 400 = 31 g; n(Ca₃(PO₄)₂) = 31 / 310 = 0,1 mol.\n2Na₃PO₄ + 3CaCl₂ → Ca₃(PO₄)₂ + 6NaCl\nSarflandi: 0,2 mol Na₃PO₄, 0,3 mol CaCl₂.\nFosfat: a − 0,2 = a / 1,5 → a = 0,6.\nNa₃PO₄ — <b>0,6</b> mol; CaCl₂ — <b>0,3</b> mol"
+    },
+    {
+     "savol": "64 g mis plastinkasi uzoq vaqt nam havoda qoldirildi. Hosil bo‘lgan qattiq qoldiq konsentrlangan sulfat kislotada eritilganda eritma massasi 71,2 g ga ortdi. Nam havo ta’sirida plastinka massasi necha g ortgan?",
+     "javob": "2Cu + O₂ + H₂O + CO₂ → (CuOH)₂CO₃\nCu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O: 64 g eriydi, 64 g SO₂ chiqadi — eritma massasi o‘zgarmaydi.\n(CuOH)₂CO₃ (222 g/mol) erib, 44 g CO₂ chiqadi: 1 mol uchun +178 g.\nn(malaxit) = 71,2 / 178 = 0,4 mol; unga 0,8 mol Cu sarflangan.\nPlastinka: 0,4 · 222 + 0,2 · 64 = 101,6 g; ortishi 101,6 − 64 = <b>37,6 g</b>"
+    },
+    {
+     "savol": "43,6 g butan, propen va 2-metilpropen aralashmasi bromli suvdan o‘tkazilganda 56 g brom reaksiyaga kirishdi. Aralashmaning o‘rtacha molyar massasi 54,5 g/mol bo‘lsa, undagi 2-metilpropenning hajmiy ulushini (%) aniqlang.",
+     "javob": "n(aralashma) = 43,6 / 54,5 = 0,8 mol; n(Br₂) = 56 / 160 = 0,35 mol = alkenlar.\nButan: 0,8 − 0,35 = 0,45 mol = 26,1 g; alkenlar 17,5 g.\nPropen a, 2-metilpropen b: a + b = 0,35; 42a + 56b = 17,5 → b = 0,2.\nφ = 0,2 / 0,8 = <b>25%</b>"
+    },
+    {
+     "savol": "To‘yingan monokarbon kislota to‘liq yondirilganda 11,2 l (n.sh.) CO₂ hosil bo‘ldi. Shuncha miqdor kislotani neytrallash uchun 32 ml (ρ = 1,25 g/ml) 12,5% li NaOH eritmasi sarflandi. Kislotaning molyar massasini (g/mol) aniqlang.",
+     "javob": "n(CO₂) = 0,5 mol.\nm(NaOH) = 32 · 1,25 · 0,125 = 5 g; n = 0,125 mol = n(kislota).\nC atomlari: 0,5 / 0,125 = 4 → C₃H₇COOH.\nM = <b>88 g/mol</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "Havo (hajman 20% kislorod, qolgani azot) bilan n.sh. da to‘ldirilgan 56 l li yopiq reaktorga x mol uglerod va y mol oltingugurt solindi. Aralashma to‘liq yondirilganda harorat 273 °C ga yetdi. Reaktordagi gazlarning geliyga nisbatan zichligi 8,2 (kislorod va aralashma qoldiqsiz sarflangan, CO₂ va SO₂ hosil bo‘lgan).\n1) Yonishdan so‘ng idishdagi bosimni (atm) aniqlang.\n2) Yongan uglerod va oltingugurt massalari yig‘indisini (g) aniqlang.\n3) y mol oltingugurtni eritish uchun necha mol konsentrlangan nitrat kislota kerak?\n4) CO₂ dan x mol uglerod olish uchun necha g magniy yonishi kerak?\n5) y mol oltingugurt bilan to‘liq reaksiyaga kirishgan ftor hajmini (l, n.sh.) aniqlang (SF₆ hosil bo‘ladi).\n6) Dastlabki aralashmadagi uglerodning massa ulushini (%) aniqlang.",
+     "yechim": "n(havo) = 56 / 22,4 = 2,5 mol: O₂ — 0,5; N₂ — 2 mol.\nC + O₂ → CO₂\nS + O₂ → SO₂\nx + y = 0,5. Gazlar soni o‘zgarmaydi: 2,5 mol; M = 8,2 · 4 = 32,8; m = 82 g.\n2 · 28 + 44x + 64y = 82 → x = 0,3; y = 0,2.\n\n1) Hajm o‘zgarmas, T ikki marta ortgan (273 → 546 K): P = 2 atm\n2) 0,3 · 12 + 0,2 · 32 = 3,6 + 6,4 = 10 g\n3) S + 6HNO₃ → H₂SO₄ + 6NO₂ + 2H₂O\nn(HNO₃) = 1,2 mol\n4) CO₂ + 2Mg → C + 2MgO\nn(Mg) = 0,6 mol; m = 14,4 g\n5) S + 3F₂ → SF₆\nn(F₂) = 0,6 mol; V = 13,44 l\n6) 3,6 / 10 = 36%"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) CH₃–CCl₃ + H₂O → ...\n2) C₆H₅OH + Na → ...\n3) CH₂Br–CH₂Br + NaOH (spirtli) → ...\n4) C₂H₅–O–C₂H₅ + HI (1 : 1) → ...\n5) triolein + H₂ (mo‘l) → ...\n6) C₂H₅OH + K₂Cr₂O₇ + H₂SO₄ → CH₃COOH + ...",
+     "yechim": "1) CH₃CCl₃ + 2H₂O → CH₃COOH + 3HCl (yig‘indi 7)\n2) 2C₆H₅OH + 2Na → 2C₆H₅ONa + H₂ (yig‘indi 7)\n3) CH₂BrCH₂Br + 2NaOH → C₂H₂ + 2NaBr + 2H₂O (yig‘indi 8)\n4) C₂H₅OC₂H₅ + HI → C₂H₅I + C₂H₅OH (yig‘indi 4)\n5) C₃H₅(OCOC₁₇H₃₃)₃ + 3H₂ → C₃H₅(OCOC₁₇H₃₅)₃ (yig‘indi 5)\n6) 3C₂H₅OH + 2K₂Cr₂O₇ + 8H₂SO₄ → 3CH₃COOH + 2Cr₂(SO₄)₃ + 2K₂SO₄ + 11H₂O (yig‘indi 31)"
+    },
+    {
+     "ball": 25,
+     "savol": "Natriy peroksid bilan uglerod(IV) oksid reaksiyasidan [1-tajriba] olingan gaz qizdirilgan temir bilan ta’sirlashib magnitli temirtosh hosil qildi [2-tajriba]. Olingan modda konsentrlangan nitrat kislotada eritilganda qo‘ng‘ir gaz ajraldi [3-tajriba]. Hosil bo‘lgan tuz kaliy karbonat eritmasiga qo‘shilganda qo‘ng‘ir cho‘kma tushib, gaz ajraldi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 1-tajribada 31,2 g natriy peroksid sarflangan bo‘lsa, ajralgan gaz hajmini (l, n.sh.) aniqlang.\n3) 3-tajribada 0,2 mol qo‘ng‘ir gaz hosil bo‘lsa, reaksiyaga kirishgan magnitli temirtosh massasini (g) aniqlang.",
+     "yechim": "1) 2Na₂O₂ + 2CO₂ → 2Na₂CO₃ + O₂\n3Fe + 2O₂ → Fe₃O₄\nFe₃O₄ + 10HNO₃ → 3Fe(NO₃)₃ + NO₂ + 5H₂O\n2Fe(NO₃)₃ + 3K₂CO₃ + 3H₂O → 2Fe(OH)₃ + 3CO₂ + 6KNO₃\n\n2) n(Na₂O₂) = 31,2 / 78 = 0,4 mol; n(O₂) = 0,2 mol; V = 4,48 l\n\n3) n(Fe₃O₄) = n(NO₂) = 0,2 mol; m = 0,2 · 232 = 46,4 g"
+    }
+   ]
+  },
+  {
+   "variant": "2024-yil, namunaviy variant",
+   "manba_test": 4,
+   "ochiq": [
+    {
+     "savol": "Bariy karbonat qizdirilganda bir qismi parchalanib, 4,48 l (n.sh.) gaz va 50,3 g qattiq qoldiq hosil bo‘ldi. Qoldiq 106,4 ml suv va 126 g 30% li nitrat kislota eritmasi bilan aralashtirildi. Eritma 0 °C gacha sovitilganda tushgan cho‘kma massasini (g) aniqlang (bariy nitratning 0 °C dagi eruvchanligi 100 g suvda 5 g).",
+     "javob": "BaCO₃ → BaO + CO₂\nn(BaO) = 0,2 mol = 30,6 g; qolgan BaCO₃: 19,7 g = 0,1 mol.\nn(HNO₃) = 126 · 0,3 / 63 = 0,6 mol — hammasi sarflanadi, 0,3 mol Ba(NO₃)₂ = 78,3 g hosil bo‘ladi.\nBaO + 2HNO₃ → Ba(NO₃)₂ + H₂O\nBaCO₃ + 2HNO₃ → Ba(NO₃)₂ + CO₂ + H₂O\nSuv: 106,4 + 88,2 + 0,3 · 18 = 200 g; unda 10 g tuz eriydi.\nCho‘kma: 78,3 − 10 = <b>68,3 g</b>"
+    },
+    {
+     "savol": "CuSO₄ eritmasi orqali x F tok o‘tkazilganda dastlab massalari teng mis elektrodlarning massalari farqi y g bo‘ldi. Musbat elektrod konsentrlangan sulfat kislotada eritilganda 1 mol, manfiy elektrod eritilganda 3 mol gaz ajraladi. x + y ni aniqlang.",
+     "javob": "Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O\nAnodda qolgan mis 1 mol, katodda 3 mol. Farqi 2 mol: y = 2 · 64 = 128 g.\nAnoddan katodga 1 mol mis o‘tgan (anod −1, katod +1): x = 1 · 2 = 2 F.\nx + y = <b>130</b>"
+    },
+    {
+     "savol": "29,4 g alyuminiy va ikki valentli metall oksidi aralashmasi ishqorda ishlanganda ajralgan gaz shu oksidni erkin metallgacha qaytarishga yetadi. Shu gaz yonganda 5,4 g suv hosil bo‘ladi. Oksid ishqorda erimasa, metallning nisbiy atom massasini aniqlang.",
+     "javob": "n(H₂) = n(H₂O) = 5,4 / 18 = 0,3 mol.\n2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂\nn(Al) = 0,2 mol = 5,4 g; m(MeO) = 24 g.\nMeO + H₂ → Me + H₂O: n(MeO) = 0,3 mol; M(MeO) = 80.\nAr(Me) = 80 − 16 = <b>64</b> (mis)"
+    },
+    {
+     "savol": "19,2 g alken va butin-1 aralashmasi avval kumush oksidning ammiakli eritmasidan, so‘ng kaliy permanganatning neytral eritmasidan o‘tkazildi. Birinchi cho‘kma massasi ikkinchisidan 14,8 g ko‘p. Dastlabki aralashma 400 g 28% li bromli suvni rangsizlantiradi. Alkenning molyar massasini (g/mol) aniqlang.",
+     "javob": "n(Br₂) = 400 · 0,28 / 160 = 0,7 mol: a + 2b = 0,7 (a — alken, b — butin-1).\n1-cho‘kma: C₄H₅Ag, 161b g. 2-cho‘kma: 3 mol alkendan 2 mol MnO₂, (2/3)a · 87 = 58a g.\n161b − 58a = 14,8 → b = 0,2; a = 0,3 mol.\nm(alken) = 19,2 − 0,2 · 54 = 8,4 g; M = 8,4 / 0,3 = <b>28 g/mol</b> (eten)"
+    },
+    {
+     "savol": "44,4 g ikki xil to‘yingan monokarbon kislota aralashmasi teng ikki qismga ajratildi. Birinchi qismini neytrallashga 50 g 24% li NaOH eritmasi sarflandi. Ikkinchi qismi kumush oksidning ammiakli eritmasi bilan 21,6 g cho‘kma hosil qildi. Molyar massasi katta kislota molekulasidagi atomlar sonini aniqlang.",
+     "javob": "n(NaOH) = 12 / 40 = 0,3 mol — kislotalar jami (22,2 g da).\nKumush ko‘zgu beradigan kislota — HCOOH: n(Ag) = 0,2 mol → 0,1 mol HCOOH = 4,6 g.\nIkkinchi kislota: 0,2 mol, 17,6 g; M = 88 → C₄H₈O₂.\nAtomlar soni: 4 + 8 + 2 = <b>14</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "x mol rux oksid va y mol temir(III) oksid mo‘l alyuminiy qo‘shib qizdirildi. Olingan 113 g aralashma teng ikki qismga ajratildi. Birinchi qismi xlorid kislotada eritilganda 17,92 l (n.sh.), ikkinchi qismi ishqor bilan ishlanganda 13,44 l (n.sh.) gaz ajraldi.\n1) x + y ni aniqlang.\n2) Dastlab necha g alyuminiy qo‘shilgan?\n3) Birinchi qismni to‘liq eritish uchun necha mol HCl sarflanadi?\n4) Aralashmadagi jami alyuminiy oksid quruq NaOH bilan qizdirilsa, hosil bo‘lgan tuz massasini (g) aniqlang.\n5) x mol rux olish uchun kerak bo‘lgan rux shpati (ZnCO₃) massasini (g) aniqlang.\n6) Dastlabki temir(III) oksidni to‘liq qaytarish uchun necha litr (n.sh.) vodorod kerak?",
+     "yechim": "3ZnO + 2Al → Al₂O₃ + 3Zn\nFe₂O₃ + 2Al → Al₂O₃ + 2Fe\nHar bir qismda: HCl bilan Zn, Fe, Al → 0,8 mol H₂; ishqor bilan Zn, Al → 0,6 mol H₂.\nn(Fe) = 0,8 − 0,6 = 0,2 mol. Zn — z, Al — a: z + 1,5a = 0,6.\nn(Al₂O₃) = z/3 + 0,1. Massa: 65z + 27a + 0,2 · 56 + 102(z/3 + 0,1) = 56,5 → z = 0,3; a = 0,2.\nJami: ZnO 0,6 mol; Fe₂O₃ 0,2 mol.\n\n1) x + y = 0,8 mol\n2) Al: ortgani 0,4 + oksidga o‘tgani 0,8 = 1,2 mol; 32,4 g\n3) Zn 0,6 + Fe 0,4 + Al 0,6 + Al₂O₃ (0,2 mol) 1,2 = 2,8 mol HCl\n4) Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O\nn(Al₂O₃) = 0,4; n(NaAlO₂) = 0,8 mol; m = 65,6 g\n5) n(ZnCO₃) = 0,6 mol; m = 0,6 · 125 = 75 g\n6) Fe₂O₃ + 3H₂ → 2Fe + 3H₂O; n(H₂) = 0,6 mol; V = 13,44 l"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) 2CO + xH₂ → alkan + ...\n2) ... → butandiol-2,3 + MnO₂ + KOH\n3) C₃H₇Cl + KOH (spirtli) → ...\n4) ... → glitserin + C₁₅H₃₁COONa\n5) HCHO + Ag₂O (NH₃ li, mo‘l) → ...\n6) CH₃CHO + KMnO₄ + H₂SO₄ → CH₃COOH + ...",
+     "yechim": "1) 2CO + 5H₂ → C₂H₆ + 2H₂O (yig‘indi 10)\n2) 3CH₃CH=CHCH₃ + 2KMnO₄ + 4H₂O → 3CH₃CH(OH)CH(OH)CH₃ + 2MnO₂ + 2KOH (yig‘indi 16)\n3) C₃H₇Cl + KOH → C₃H₆ + KCl + H₂O (yig‘indi 5)\n4) C₃H₅(OCOC₁₅H₃₁)₃ + 3NaOH → C₃H₅(OH)₃ + 3C₁₅H₃₁COONa (yig‘indi 8)\n5) HCHO + 2Ag₂O → CO₂ + H₂O + 4Ag (yig‘indi 9)\n6) 5CH₃CHO + 2KMnO₄ + 3H₂SO₄ → 5CH₃COOH + 2MnSO₄ + K₂SO₄ + 3H₂O (yig‘indi 21)"
+    },
+    {
+     "ball": 25,
+     "savol": "Bromid kislota natriy karbonat bilan neytrallandi [1-tajriba]. Olingan eritma elektroliz qilindi [2-tajriba]. Katodda ajralgan gaz qizdirilgan mis(II) oksid ustidan o‘tkazildi [3-tajriba]. Hosil bo‘lgan qattiq qoldiq konsentrlangan nitrat kislotada eritildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 3-tajribada 4,48 l (n.sh.) gaz sarflansa, qattiq modda massasi necha g kamayadi?\n3) 4-tajribada 0,2 mol qattiq modda eritilsa, ajralgan gaz hajmini (l, n.sh.) aniqlang.",
+     "yechim": "1) 2HBr + Na₂CO₃ → 2NaBr + CO₂ + H₂O\n2NaBr + 2H₂O → H₂ + Br₂ + 2NaOH\nCuO + H₂ → Cu + H₂O\nCu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O\n\n2) n(H₂) = 0,2 mol; ketgan kislorod: 0,2 · 16 = 3,2 g\n\n3) n(NO₂) = 2 · 0,2 = 0,4 mol; V = 8,96 l"
+    }
+   ]
+  },
+  {
+   "variant": "2024-yil 22-sentabr, aprobatsiya",
+   "manba_test": 5,
+   "ochiq": [
+    {
+     "savol": "Ketma-ket ulangan ikki elektrolizyorda 1 l dan 0,1 mol/l li mis(II) sulfat (birinchisi) va kumush atsetat (ikkinchisi) eritmalari bor. Tok o‘tkazilganda ikkinchi elektrolizyor katodida 2,16 g metall ajraldi. Ikkala anodda ajralgan moddalarning umumiy massasini (g) aniqlang.",
+     "javob": "n(Ag) = 2,16 / 108 = 0,02 mol → 0,02 F tok o‘tgan (ikkala idishdan bir xil).\n1-anod: 2H₂O − 4e → O₂ + 4H⁺; n(O₂) = 0,005 mol; m = 0,16 g.\n2-anod: 2CH₃COO⁻ − 2e → C₂H₆ + 2CO₂; n(C₂H₆) = 0,01 mol (0,3 g); n(CO₂) = 0,02 mol (0,88 g).\nJami: 0,16 + 0,3 + 0,88 = <b>1,34 g</b>"
+    },
+    {
+     "savol": "c₁ mol/l li HCl va c₂ mol/l li NaOH eritmalari 3 : 2 hajmiy nisbatda aralashtirilsa pH = 1, 4 : 3 nisbatda aralashtirilsa pH = 7 bo‘ladi. pH = 0 bo‘lgan eritma olish uchun ularni qanday hajmiy nisbatda (HCl : NaOH) aralashtirish kerak?",
+     "javob": "4c₁ = 3c₂ → c₂ = 4c₁/3.\n(3c₁ − 2c₂) / 5 = 0,1 → 3c₁ − 8c₁/3 = 0,5 → c₁ = 1,5; c₂ = 2 mol/l.\npH = 0: (1,5a − 2b) / (a + b) = 1 → 0,5a = 3b.\na : b = <b>6</b> : <b>1</b>"
+    },
+    {
+     "savol": "126,4 g kaliy permanganat qizdirilib, 116,8 g qattiq qoldiq olindi. Qoldiq 520 g 36,5% li xlorid kislotada eritildi. Ajralgan xlor miqdorini (mol) aniqlang.",
+     "javob": "n(KMnO₄) = 0,8 mol; n(O₂) = 9,6 / 32 = 0,3 mol.\n2KMnO₄ → K₂MnO₄ + MnO₂ + O₂\nQoldiq: KMnO₄ 0,2; K₂MnO₄ 0,3; MnO₂ 0,3 mol. n(HCl) = 5,2 mol — aynan yetadi.\n2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O\nK₂MnO₄ + 8HCl → 2KCl + MnCl₂ + 2Cl₂ + 4H₂O\nMnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O\nn(Cl₂) = 0,5 + 0,6 + 0,3 = <b>1,4 mol</b>"
+    },
+    {
+     "savol": "O‘rtacha molyar massasi 28,8 g/mol bo‘lgan metan va metanol aralashmasini yondirishga 4,8 mol kislorod sarflandi. Dastlabki aralashma massasini (g) aniqlang.",
+     "javob": "1 mol aralashmada x mol CH₄: 16x + 32(1 − x) = 28,8 → x = 0,2.\nCH₄ + 2O₂ → CO₂ + 2H₂O\n2CH₃OH + 3O₂ → 2CO₂ + 4H₂O\n1 mol aralashmaga O₂: 0,2 · 2 + 0,8 · 1,5 = 1,6 mol.\nn = 4,8 / 1,6 = 3 mol; m = 3 · 28,8 = <b>86,4 g</b>"
+    },
+    {
+     "savol": "2,33 g sirka kislota, chumoli kislota va formaldegid aralashmasi (suvsiz) 20 g 8,4% li KOH eritmasi bilan to‘liq ta’sirlashadi. Olingan eritma kumush oksidning ammiakli eritmasidan 9,72 g cho‘kma hosil qiladi. Aralashmadagi formaldegidning mol ulushini (%) aniqlang.",
+     "javob": "n(KOH) = 1,68 / 56 = 0,03 mol = HCOOH (f) + CH₃COOH (a).\nn(Ag) = 9,72 / 108 = 0,09 mol: 2f + 4h = 0,09 (h — HCHO, 1 mol dan 4 mol Ag).\n46f + 60(0,03 − f) + 30h = 2,33.\nYechim: f = 0,005; a = 0,025; h = 0,02 mol.\nMol ulush: 0,02 / 0,05 = <b>40%</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "48 g MeH, Me₂O₂ va SiO₂ kukuni aralashmasi (Me — ishqoriy metall) 417,6 g suvga solindi. Reaksiya tugagach 462 g 10% li tuz (Me₂SiO₃) eritmasi hosil bo‘ldi, boshqa erigan modda qolmadi.\n1) Aralashmadagi SiO₂ massasini (g) aniqlang.\n2) Peroksid miqdorini (mol) aniqlang.\n3) 16 g MeH gidrolizidan ajralgan vodorod hajmini (l, n.sh.) aniqlang.\n4) MeH va Me₂O₂ bilan reaksiyaga kirishgan suv miqdorini (mol) aniqlang.\n5) Ajralgan gazlar aralashmasining o‘rtacha molyar massasini (g/mol) aniqlang.\n6) Shu miqdordagi SiO₂ plavik kislota (HF) bilan reaksiyaga kirishganda ajralgan gaz massasini (g) aniqlang.",
+     "yechim": "Gaz massasi: 48 + 417,6 − 462 = 3,6 g; tuz 46,2 g.\nMe = K deb olamiz: K₂SiO₃ (154 g/mol) — 0,3 mol → SiO₂ 0,3 mol (18 g), K 0,6 mol.\nKH + H₂O → KOH + H₂\n2K₂O₂ + 2H₂O → 4KOH + O₂\nSiO₂ + 2KOH → K₂SiO₃ + H₂O\nKH — h, K₂O₂ — p: h + 2p = 0,6; 2h + 16p = 3,6 → h = 0,2; p = 0,2.\nTekshiruv: 0,2 · 40 + 0,2 · 110 + 18 = 48 g. Demak, Me = K.\n\n1) 18 g\n2) 0,2 mol\n3) n(KH) = 16 / 40 = 0,4 mol; V(H₂) = 8,96 l\n4) 0,2 + 0,2 = 0,4 mol\n5) H₂ 0,2 mol + O₂ 0,1 mol: 3,6 / 0,3 = 12 g/mol\n6) SiO₂ + 4HF → SiF₄ + 2H₂O\nm(SiF₄) = 0,3 · 104 = 31,2 g"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) C₆H₆ + Cl₂ → (hν) ...\n2) CH₃–CH=CH₂ + KMnO₄ + H₂O → ...\n3) nitrobenzol + (NH₄)₂S → ...\n4) ... → CHI₃ + HCOONa + NaI + H₂O\n5) CH₃COOH + K → ...\n6) C₆H₅CH₃ + KMnO₄ + H₂SO₄ → C₆H₅COOH + ...",
+     "yechim": "1) C₆H₆ + 3Cl₂ → C₆H₆Cl₆ (yig‘indi 5)\n2) 3CH₃CH=CH₂ + 2KMnO₄ + 4H₂O → 3CH₃CH(OH)CH₂OH + 2MnO₂ + 2KOH (yig‘indi 16)\n3) C₆H₅NO₂ + 3(NH₄)₂S → C₆H₅NH₂ + 6NH₃ + 3S + 2H₂O (yig‘indi 16)\n4) C₂H₅OH + 4I₂ + 6NaOH → CHI₃ + HCOONa + 5NaI + 5H₂O (yig‘indi 23)\n5) 2CH₃COOH + 2K → 2CH₃COOK + H₂ (yig‘indi 7)\n6) 5C₆H₅CH₃ + 6KMnO₄ + 9H₂SO₄ → 5C₆H₅COOH + 6MnSO₄ + 3K₂SO₄ + 14H₂O (yig‘indi 48)"
+    },
+    {
+     "ball": 25,
+     "savol": "Mis(I) yodid konsentrlangan nitrat kislotada eritilganda qo‘ng‘ir gaz, tuz va rangli oddiy modda hosil bo‘ldi [1-tajriba]. Tuz ajratib olinib, quritildi va qizdirildi [2-tajriba]. Oddiy modda konsentrlangan nitrat kislotada qizdirildi [3-tajriba]. Ajralgan qo‘ng‘ir gaz kislorod bilan aralashtirilib, kaliy gidroksid eritmasiga yuttirildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 1-tajribada 0,4 mol mis(I) yodiddan necha g oddiy modda hosil bo‘ladi?\n3) 3-tajribada 0,4 mol oddiy modda eritilgan bo‘lsa, ajralgan gaz hajmini (l, n.sh.) aniqlang.",
+     "yechim": "1) 2CuI + 8HNO₃ → 2Cu(NO₃)₂ + I₂ + 4NO₂ + 4H₂O\n2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂\nI₂ + 10HNO₃ → 2HIO₃ + 10NO₂ + 4H₂O\n4NO₂ + O₂ + 4KOH → 4KNO₃ + 2H₂O\n\n2) n(I₂) = 0,2 mol; m = 0,2 · 254 = 50,8 g\n\n3) n(NO₂) = 10 · 0,4 = 4 mol; V = 89,6 l"
+    }
+   ]
+  },
+  {
+   "variant": "2025-yil 25-yanvar, I smena",
+   "manba_test": 6,
+   "ochiq": [
+    {
+     "savol": "Tuzning 20 °C va 35 °C dagi eruvchanliklari 15 va 40 ga teng. 20 °C da 13,5 g tuzdan to‘yingan eritma tayyorlandi. Eritma 35 °C gacha qizdirilib, tuz qo‘shib to‘yintirildi. So‘ng 10 °C gacha sovitilganda 28,8 g tuz cho‘kdi. Tuzning 10 °C dagi eruvchanligini (g / 100 g suv) aniqlang.",
+     "javob": "Suv: 13,5 · 100 / 15 = 90 g.\n35 °C da erigan tuz: 90 · 0,4 = 36 g.\n10 °C da eritmada qolgani: 36 − 28,8 = 7,2 g.\nS = 7,2 · 100 / 90 = <b>8</b>"
+    },
+    {
+     "savol": "0,8 mol (50,8 g) I va II valentli metallar aralashmasi suvda eritilganda 11,2 l (n.sh.) gaz ajraldi. Hosil bo‘lgan XOH massasi Y(OH)₂ massasidan 0,6 g kam. Ikki valentli metall massasini (g) aniqlang.",
+     "javob": "n(X) = a, n(Y) = b: a + b = 0,8; a/2 + b = 0,5 → a = 0,6; b = 0,2.\n0,6X + 0,2Y = 50,8\n0,6(X + 17) = 0,2(Y + 34) − 0,6 → 0,6X = 0,2Y − 4\n0,4Y = 54,8 → Y = 137 (Ba); X = 39 (K).\nm(Ba) = 0,2 · 137 = <b>27,4 g</b>"
+    },
+    {
+     "savol": "Argon to‘ldirilgan 4,48 l li idishga (n.sh.) 0,4 mol natriy nitrat va kalsiy karbonat aralashmasi solinib, og‘zi yopildi va tuzlar to‘liq parchalanguncha qizdirildi. Gazlar aralashmasining metanga nisbatan zichligi 2,5 bo‘lsa, undagi argonning massa ulushini (%) aniqlang.",
+     "javob": "2NaNO₃ → 2NaNO₂ + O₂\nCaCO₃ → CaO + CO₂\nn(Ar) = 0,2 mol = 8 g; M = 2,5 · 16 = 40 g/mol.\nNaNO₃ a, CaCO₃ b: 8 + 16a + 44b = 40(0,2 + 0,5a + b) → a = b = 0,2.\nGazlar: 8 + 3,2 + 8,8 = 20 g.\nω(Ar) = 8 / 20 = <b>40%</b>"
+    },
+    {
+     "savol": "Alkanga hajmidan 10 marta ko‘p azot va kislorod aralashmasi (vodorodga nisbatan zichligi 15,2) qo‘shib, yopiq idishda portlatildi. Alkan to‘liq yongach, gazlar aralashmasida (n.sh., suv suyuq) azotning hajmiy ulushi 50% bo‘ldi. Alkan molekulasidagi atomlar sonini aniqlang.",
+     "javob": "M = 30,4: 28 + 4φ = 30,4 → φ(O₂) = 0,6. 1 mol alkanga 6 mol O₂ va 4 mol N₂.\nOxirida gazlar 4 / 0,5 = 8 mol: N₂ 4, CO₂ + ortgan O₂ = 4 mol.\nCnH₂n+2 uchun O₂ sarfi (3n + 1)/2: n + 6 − (3n + 1)/2 = 4 → n = 3.\nC₃H₈ — <b>11</b> ta atom"
+    },
+    {
+     "savol": "37,4 g eng yaqin ikki gomolog to‘yingan monokarbon kislota mo‘l metanol va sulfat kislota bilan qizdirildi. 30,3 g murakkab efirlar aralashmasi hosil bo‘ldi. Yengil efir 70%, og‘ir efir 50% unum bilan hosil bo‘lgan. Quyi gomolog miqdori yuqorisidan 5 marta ko‘p. Quyi gomolog miqdorini (mol) aniqlang.",
+     "javob": "Yuqori gomolog a mol, quyi gomolog 5a mol (molyar massasi M).\nKislotalar: 5aM + a(M + 14) = 37,4\nEfirlar: 0,7 · 5a(M + 14) + 0,5a(M + 28) = 30,3 → 4aM + 63a = 30,3\nYechim: a = 0,1; M = 60 (sirka kislota).\nQuyi gomolog: 5 · 0,1 = <b>0,5 mol</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "31,3 g aralashmada x mol Cu, y mol Al va z mol Zn bor. Aralashma teng ikki qismga ajratildi. Birinchi qismi sovuq konsentrlangan nitrat kislotada eritilganda 8,96 l (n.sh.) azot(IV) oksid ajraldi. Ikkinchi qismining yarmi xlorid kislotada eritilganda 3,36 l (n.sh.) gaz ajraldi.\n1) x ni aniqlang.\n2) Dastlabki aralashmadagi ruxning mol ulushini (%) aniqlang.\n3) Dastlabki aralashma suyultirilgan nitrat kislotada eritilsa, necha g gaz ajraladi (faqat NO hosil bo‘ladi)?\n4) Vyoler usulida y mol alyuminiy olish uchun sarflangan metall (kaliy) massasini (g) aniqlang.\n5) Mis va alyuminiy mol nisbati 2 : 1 bo‘lishi uchun aralashmaga necha g mis qo‘shish kerak?\n6) Aralashmadagi Al va Zn ni to‘liq eritish uchun necha g 40% li NaOH eritmasi kerak (tetragidroksokomplekslar hosil bo‘ladi)?",
+     "yechim": "Sovuq konsentrlangan HNO₃ da Al passivlashadi:\nCu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O\nZn + 4HNO₃ → Zn(NO₃)₂ + 2NO₂ + 2H₂O\nYarmida n(NO₂) = 0,4 → x + z = 0,4.\nChoragida HCl bilan 0,15 mol H₂ → 1,5y + z = 0,6.\n64x + 27y + 65z = 31,3 → x = 0,1; y = 0,2; z = 0,3.\n\n1) x = 0,1 mol\n2) 0,3 / 0,6 = 50%\n3) Elektronlar: 0,1 · 2 + 0,2 · 3 + 0,3 · 2 = 1,4 mol; n(NO) = 1,4 / 3; m = 14 g\n4) AlCl₃ + 3K → Al + 3KCl\nn(K) = 0,6 mol; m = 23,4 g\n5) Kerakli Cu 0,4 mol, bori 0,1 mol; 0,3 · 64 = 19,2 g\n6) 2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂\nZn + 2NaOH + 2H₂O → Na₂[Zn(OH)₄] + H₂\nn(NaOH) = 0,2 + 0,6 = 0,8 mol = 32 g; 32 / 0,4 = 80 g eritma"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) CH₃CH(OH)COOH + Na (mo‘l) → ...\n2) ... → H₂N–CH₂–COOH + NH₄Cl\n3) C₂H₅Br + Na → ...\n4) ... → (ferment) etanol + CO₂\n5) ... → (t, kat.) divinil + H₂O + H₂\n6) CH≡CH + KMnO₄ → KOOC–COOK + ...",
+     "yechim": "1) CH₃CH(OH)COOH + 2Na → CH₃CH(ONa)COONa + H₂ (yig‘indi 5)\n2) ClCH₂COOH + 2NH₃ → H₂NCH₂COOH + NH₄Cl (yig‘indi 5)\n3) 2C₂H₅Br + 2Na → C₄H₁₀ + 2NaBr (yig‘indi 7)\n4) C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (yig‘indi 5)\n5) 2C₂H₅OH → CH₂=CHCH=CH₂ + 2H₂O + H₂ (yig‘indi 6)\n6) 3C₂H₂ + 8KMnO₄ → 3KOOCCOOK + 8MnO₂ + 2KOH + 2H₂O (yig‘indi 26)"
+    },
+    {
+     "ball": 25,
+     "savol": "Alyuminiy kaliy gidroksid eritmasida eritildi [1-tajriba]. Hosil bo‘lgan eritmaga mo‘l vodorod sulfid yuttirildi [2-, 3-tajribalar: avval o‘rta, so‘ng nordon tuz hosil bo‘ladi]. Cho‘kma ajratib olinib, natriy gidroksid bilan qizdirildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 1-tajribada 0,4 mol alyuminiy eritilsa, ajralgan gaz hajmini (l, n.sh.) aniqlang.\n3) 4-tajribada 0,2 mol cho‘kmadan necha g tuz hosil bo‘ladi?",
+     "yechim": "1) 2Al + 2KOH + 6H₂O → 2K[Al(OH)₄] + 3H₂\n2K[Al(OH)₄] + H₂S → 2Al(OH)₃ + K₂S + 2H₂O\nK₂S + H₂S → 2KHS\nAl(OH)₃ + NaOH → NaAlO₂ + 2H₂O\n\n2) n(H₂) = 0,4 · 1,5 = 0,6 mol; V = 13,44 l\n\n3) n(NaAlO₂) = 0,2 mol; m = 0,2 · 82 = 16,4 g"
+    }
+   ]
+  },
+  {
+   "variant": "2025-yil 25-yanvar, II smena",
+   "manba_test": 7,
+   "ochiq": [
+    {
+     "savol": "Germetik idishga 232 g mis kukuni solinib, idish 140 l (n.sh.) havo (20% O₂, M = 28,8 g/mol) bilan to‘ldirildi. Kukun qizdirilganda gazning zichligi 16% ga kamaydi (T = const). Qattiq qoldiq massasini (g) aniqlang.",
+     "javob": "n(havo) = 140 / 22,4 = 6,25 mol; m = 6,25 · 28,8 = 180 g.\nHajm o‘zgarmaydi, zichlik 16% kamaygan → yutilgan O₂ massasi 180 · 0,16 = 28,8 g (0,9 mol).\n2Cu + O₂ → 2CuO\nMis 232 / 64 = 3,625 mol — yetarli.\nQoldiq: 232 + 28,8 = <b>260,8 g</b>"
+    },
+    {
+     "savol": "40 g toza kislota bor B idishdan ma’lum massada kislota olinib, o‘rniga shuncha massa suv qo‘shildi. Hosil bo‘lgan eritmadan yana shuncha massa eritma olinib, bo‘sh A idishga quyildi (birinchi olingan kislota A ga quyilmagan). B idishda 14,4 g kislota qoldi. A idishdagi kislota massasini (g) aniqlang.",
+     "javob": "Har safar m g olingan: 40 · (1 − m/40)² = 14,4 → 1 − m/40 = 0,6 → m = 16 g.\nBirinchi olishdan so‘ng B da 24 g kislota va 16 g suv, ω = 60%.\nA idishga 16 g eritma quyilgan: 16 · 0,6 = <b>9,6 g</b>"
+    },
+    {
+     "savol": "113 g MnO₂ va XO₂ aralashmasi (1 : 2 mol nisbatda) yetarli HCl eritmasida eritilganda 13,44 l (n.sh.) gaz ajraldi. XO₂ HCl bilan MnO₂ kabi reaksiyaga kirishsa, aralashmadagi X ning massasini (g) aniqlang.",
+     "javob": "MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O\nn(Cl₂) = 0,6 mol: MnO₂ — 0,2 mol (17,4 g), XO₂ — 0,4 mol (95,6 g).\nM(XO₂) = 95,6 / 0,4 = 239 → X = 207 (Pb).\nm(Pb) = 0,4 · 207 = <b>82,8 g</b>"
+    },
+    {
+     "savol": "Ozon va kislorod aralashmasining vodorodga nisbatan zichligi 18. Geliyga nisbatan zichligi 10,5 bo‘lgan etan, butadiyen-1,3 va butin-1 aralashmasining 84 g miqdorini CO₂ gacha to‘liq oksidlashga yetadigan ozon-kislorod aralashmasining minimal hajmini (l, n.sh.) aniqlang.",
+     "javob": "Uglevodorodlar: M = 42; n = 84 / 42 = 2 mol. C₂H₆ (30) va C₄H₆ (54): 30x + 54(2 − x) = 84 → x = 1; C₄H₆ — 1 mol.\nO₂ sarfi: 3,5 + 5,5 = 9 mol = 18 mol O atomi.\nOzon-kislorod: M = 36 → φ(O₃) = 0,25; 1 mol da 0,25 · 3 + 0,75 · 2 = 2,25 mol O.\nn = 18 / 2,25 = 8 mol; V = 8 · 22,4 = <b>179,2 l</b>"
+    },
+    {
+     "savol": "Etanol, fenol va sirka kislota aralashmasiga mo‘l Na qo‘shilganda 8,96 l (n.sh.) gaz ajraldi. Aralashmani 200 g NaOH eritmasi (suvning massa ulushi ishqornikidan 84% ko‘p) to‘liq neytrallaydi. Aralashma bromli suv bilan 66,2 g cho‘kma hosil qilsa, uning massasini (g) aniqlang.",
+     "javob": "n(H₂) = 0,4 → moddalar jami 0,8 mol.\nω(NaOH) = 8%: 16 g = 0,4 mol = fenol + kislota; etanol 0,4 mol.\nC₆H₂Br₃OH: 66,2 / 331 = 0,2 mol = fenol; kislota 0,2 mol.\nm = 0,4 · 46 + 0,2 · 94 + 0,2 · 60 = <b>49,2 g</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "Ikki idishda rangsiz, yoqimsiz hidli A va B gazlar bor, umumiy massasi 6,8 g. A gaz yonganda 5,4 g suv va kam faol, suvda erimaydigan oddiy modda — C gaz hosil bo‘ladi. B gaz mo‘l kislorodda yonganda suv va 16 g bromni rangsizlantiradigan, suvda eriydigan D gaz hosil bo‘ladi. B gaz Pb(NO₃)₂ eritmasidan o‘tkazilsa, 23,9 g qora cho‘kma tushadi. Hosil bo‘lgan C va D gazlarning 4,48 l (n.sh.) aralashmasi massasi 9,2 g.\n1) A gazning molyar massasini (g/mol) aniqlang.\n2) B ning massasini (g) aniqlang.\n3) Necha g C gaz hosil bo‘ladi?\n4) D gazning formulasini ko‘rsating.\n5) D bilan reaksiyaga kirishish uchun necha g 8% li bromli suv kerak?\n6) 6,72 l (n.sh.) D gazga necha g C gaz qo‘shilsa, aralashmaning o‘rtacha molyar massasi 46 g/mol bo‘ladi?",
+     "yechim": "Qora cho‘kma PbS: 23,9 / 239 = 0,1 mol → B — H₂S, 0,1 mol = 3,4 g.\nA: 6,8 − 3,4 = 3,4 g; C — N₂, demak A — NH₃ (0,2 mol, 0,3 mol suv = 5,4 g beradi).\n4NH₃ + 3O₂ → 2N₂ + 6H₂O\n2H₂S + 3O₂ → 2SO₂ + 2H₂O\nSO₂ + Br₂ + 2H₂O → H₂SO₄ + 2HBr\nPb(NO₃)₂ + H₂S → PbS + 2HNO₃\nTekshiruv: 0,1 mol N₂ + 0,1 mol SO₂ = 4,48 l; 2,8 + 6,4 = 9,2 g.\n\n1) 17 g/mol\n2) 3,4 g\n3) 0,1 mol N₂ = 2,8 g\n4) SO₂\n5) 16 / 0,08 = 200 g\n6) 0,3 mol SO₂ (19,2 g): 19,2 + 28n = 46(0,3 + n) → n = 0,3; m(N₂) = 8,4 g"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) C₂H₅OH → (450 °C, ZnO, Al₂O₃) divinil + ...\n2) CS₂ + H₂S + Cu → CH₄ + ...\n3) butin-1 + Ag₂O → ...\n4) CH₃CCl₃ + H₂O → ...\n5) CH≡CH + KMnO₄ → KOOC–COOK + ...",
+     "yechim": "1) 2C₂H₅OH → CH₂=CHCH=CH₂ + 2H₂O + H₂ (yig‘indi 6)\n2) CS₂ + 2H₂S + 8Cu → CH₄ + 4Cu₂S (yig‘indi 16)\n3) 2CH₃CH₂C≡CH + Ag₂O → 2CH₃CH₂C≡CAg + H₂O (yig‘indi 6)\n4) CH₃CCl₃ + 2H₂O → CH₃COOH + 3HCl (yig‘indi 7)\n5) 3C₂H₂ + 8KMnO₄ → 3KOOCCOOK + 8MnO₂ + 2KOH + 2H₂O (yig‘indi 26)"
+    },
+    {
+     "ball": 25,
+     "savol": "Fosfor va kalsiy aralashmasi qizdirildi [1-tajriba]. Hosil bo‘lgan modda suvda eritildi [2-tajriba]. Ajralgan gaz natriy permanganatning NaOH dagi eritmasidan o‘tkazilib qizdirilganda yashil eritma hosil bo‘ldi, gaz fosfatgacha oksidlandi [3-tajriba]. Yashil tuz ajratib olinib, natriy sulfit eritmasiga qo‘shildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 2-tajribada 0,2 mol qattiq moddadan ajralgan gaz hajmini (l, n.sh.) aniqlang.\n3) 4-tajribada 0,4 mol natriy sulfit sarflangan bo‘lsa, cho‘kma massasini (g) aniqlang.",
+     "yechim": "1) 3Ca + 2P → Ca₃P₂\nCa₃P₂ + 6H₂O → 3Ca(OH)₂ + 2PH₃\nPH₃ + 8NaMnO₄ + 11NaOH → Na₃PO₄ + 8Na₂MnO₄ + 7H₂O\nNa₂MnO₄ + Na₂SO₃ + H₂O → MnO₂ + Na₂SO₄ + 2NaOH\n\n2) n(PH₃) = 0,4 mol; V = 8,96 l\n\n3) n(MnO₂) = 0,4 mol; m = 0,4 · 87 = 34,8 g"
+    }
+   ]
+  },
+  {
+   "variant": "2025-yil 15-mart, I smena",
+   "manba_test": 8,
+   "ochiq": [
+    {
+     "savol": "Mis va mis(II) oksid aralashmasi konsentrlangan nitrat kislotada eritilganda 27,6 g qo‘ng‘ir gaz va 470 g 20% li tuz eritmasi olindi. Dastlabki aralashma massasini (g) aniqlang.",
+     "javob": "Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O\nCuO + 2HNO₃ → Cu(NO₃)₂ + H₂O\nn(NO₂) = 27,6 / 46 = 0,6 → n(Cu) = 0,3 mol.\nn(Cu(NO₃)₂) = 94 / 188 = 0,5 mol → n(CuO) = 0,2 mol.\nm = 0,3 · 64 + 0,2 · 80 = <b>35,2 g</b>"
+    },
+    {
+     "savol": "36,4 g ikki metall aralashmasi sovuq konsentrlangan nitrat kislota bilan ishlanganda metall(II) nitrat, azot(IV) oksid va erimay qolgan 10,8 g uch valentli metall (ishqorda eriydi, 13,44 l (n.sh.) xlor bilan reaksiyaga kirishadi) olindi. Ajralgan NO₂ KOH eritmasiga yuttirilganda ikki xil tuz hosil bo‘ldi; ulardan biri qizdirilganda 4,48 l (n.sh.) kislorod ajraladi. Og‘irroq metallning nisbiy atom massasini aniqlang.",
+     "javob": "2NO₂ + 2KOH → KNO₃ + KNO₂ + H₂O\n2KNO₃ → 2KNO₂ + O₂\nn(O₂) = 0,2 → KNO₃ 0,4 → NO₂ 0,8 mol.\nMe + 4HNO₃ → Me(NO₃)₂ + 2NO₂ + 2H₂O: n(Me) = 0,4 mol; m = 36,4 − 10,8 = 25,6 g.\nAr = 25,6 / 0,4 = <b>64</b> (mis; erimay qolgani — alyuminiy)"
+    },
+    {
+     "savol": "NaH va Al₄C₃ aralashmasi suvda eritilganda 15,6 g cho‘kma hosil bo‘ldi va gaz ajraldi. Eritmaga (cho‘kmasi bilan) asta-sekin HCl qo‘shilganda cho‘kma massasi 31,2 g gacha ortib, so‘ng kamaydi. Ajralgan gazlar aralashmasining o‘rtacha molyar massasini (g/mol) aniqlang.",
+     "javob": "NaH + H₂O → NaOH + H₂\nAl₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄\nCho‘kma 0,2 mol; HCl Na[Al(OH)₄] dan yana 0,2 mol cho‘ktiradi → jami Al 0,4 mol.\nn(Al₄C₃) = 0,1 mol; n(NaH) = n(Na[Al(OH)₄]) = 0,2 mol.\nGazlar: 0,2 mol H₂ va 0,3 mol CH₄.\nM = (0,4 + 4,8) / 0,5 = <b>10,4 g/mol</b>"
+    },
+    {
+     "savol": "0,6 mol etanol va propandiol-1,2 aralashmasiga mo‘l Na ta’sir ettirildi. Ajralgan gaz o‘rtacha molyar massasi 27,5 g/mol bo‘lgan 0,4 mol etilen va asetilen aralashmasini to‘liq gidrogenlashga yetadi. Dastlabki aralashmadagi etanol massasini (g) aniqlang.",
+     "javob": "Etilen x: 28x + 26(1 − x) = 27,5 → x = 0,75: C₂H₄ 0,3 mol, C₂H₂ 0,1 mol.\nn(H₂) = 0,3 + 2 · 0,1 = 0,5 mol.\nEtanol a, diol b: a + b = 0,6; 0,5a + b = 0,5 → a = 0,2 mol.\nm = 0,2 · 46 = <b>9,2 g</b>"
+    },
+    {
+     "savol": "m-krezol va noma’lum to‘yinmagan (aromatik) amindan iborat 15,06 g aralashma 1344 ml (n.sh.) HCl yoki 40 g 8% li NaOH eritmasi bilan ta’sirlasha oladi. Amin tarkibiga mos keladigan, benzol halqasi bor aminlar (izomerlar) sonini aniqlang.",
+     "javob": "NaOH bilan krezol: 40 · 0,08 / 40 = 0,08 mol; m = 0,08 · 108 = 8,64 g.\nHCl bilan amin: 1,344 / 22,4 = 0,06 mol; m = 6,42 g; M = 107 → C₇H₉N.\nIzomerlari: benzilamin, N-metilanilin, o-, m- va p-toluidin — <b>5</b> ta"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "x mol natriy suyultirilgan nitrat kislota eritmasida to‘liq eritildi. Natijada geliyga nisbatan zichligi 6,5 bo‘lgan 0,7 mol gazlar aralashmasi (N₂O va H₂) olindi: natriyning bir qismi kislota bilan, ortiqchasi suv bilan reaksiyaga kirishgan.\n1) x ni aniqlang.\n2) Reaksiyaga kirishgan suv miqdorini (mol) aniqlang.\n3) Nitrat kislota bilan reaksiyaga kirishgan natriy miqdorini (mol) aniqlang.\n4) Eritmadagi suv massasi necha g ortgan?\n5) Olingan eritma necha g Al bilan ta’sirlashib, tetragidroksokompleks hosil qiladi?\n6) Eritma bug‘latilib, quruq qoldiq qizdirilsa (NaOH parchalanmaydi), massasi necha g kamayadi?",
+     "yechim": "M = 26: 44a + 2(0,7 − a) = 0,7 · 26 → a = 0,4 mol N₂O; 0,3 mol H₂.\n8Na + 10HNO₃ → 8NaNO₃ + N₂O + 5H₂O\n2Na + 2H₂O → 2NaOH + H₂\n\n1) 3,2 + 0,6 = 3,8 mol\n2) 0,6 mol\n3) 0,4 · 8 = 3,2 mol\n4) Hosil bo‘lgani 5 · 0,4 = 2 mol, sarflangani 0,6 mol; 1,4 · 18 = 25,2 g\n5) 2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂\nn(Al) = n(NaOH) = 0,6 mol; m = 16,2 g\n6) 2NaNO₃ → 2NaNO₂ + O₂\nn(O₂) = 1,6 mol; 51,2 g"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) HCHO + Cu(OH)₂ (mo‘l) → (t) CO₂ + ...\n2) butanol-2 → (Al₂O₃, t) buten-2 + ...\n3) 2C₂H₅Cl + O₂ → CO₂ + H₂O + HCl (2 mol C₂H₅Cl uchun)\n4) CH₃COOH + Ca → ...\n5) ... → 2,4,6-tribromanilin + HBr\n6) stirol + KMnO₄ + H₂O → feniletilenglikol + ...",
+     "yechim": "1) HCHO + 4Cu(OH)₂ → CO₂ + 2Cu₂O + 5H₂O (yig‘indi 13)\n2) CH₃CH(OH)CH₂CH₃ → CH₃CH=CHCH₃ + H₂O (yig‘indi 3)\n3) 2C₂H₅Cl + 6O₂ → 4CO₂ + 4H₂O + 2HCl (yig‘indi 18)\n4) 2CH₃COOH + Ca → (CH₃COO)₂Ca + H₂ (yig‘indi 5)\n5) C₆H₅NH₂ + 3Br₂ → C₆H₂Br₃NH₂ + 3HBr (yig‘indi 8)\n6) 3C₆H₅CH=CH₂ + 2KMnO₄ + 4H₂O → 3C₆H₅CH(OH)CH₂OH + 2MnO₂ + 2KOH (yig‘indi 16)"
+    },
+    {
+     "ball": 25,
+     "savol": "Alyuminiy kaliy gidroksid eritmasida eritildi [1-tajriba]. Olingan eritmaga mo‘l miqdorda sulfid kislota qo‘shildi [2-, 3-tajribalar: avval o‘rta, so‘ng nordon tuz hosil bo‘ladi]. Cho‘kma filtrlab olinib, natriy gidroksid bilan qizdirildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 1-tajribada necha mol Al eritilsa, 6,72 l (n.sh.) gaz ajraladi?\n3) 4-tajribada 0,2 mol natriy gidroksid sarflangan bo‘lsa, hosil bo‘lgan tuz massasini (g) aniqlang.",
+     "yechim": "1) 2Al + 2KOH + 6H₂O → 2K[Al(OH)₄] + 3H₂\n2K[Al(OH)₄] + H₂S → 2Al(OH)₃ + K₂S + 2H₂O\nK₂S + H₂S → 2KHS\nAl(OH)₃ + NaOH → NaAlO₂ + 2H₂O\n\n2) n(H₂) = 0,3 mol; n(Al) = 0,3 · 2 / 3 = 0,2 mol\n\n3) n(NaAlO₂) = 0,2 mol; m = 0,2 · 82 = 16,4 g"
+    }
+   ]
+  },
+  {
+   "variant": "2025-yil 15-mart, II smena",
+   "manba_test": 9,
+   "ochiq": [
+    {
+     "savol": "y mol havoga (20% O₂, M = 28,8 g/mol) x mol O₃ qo‘shildi. Aralashma KI eritmasidan o‘tkazilganda 508 g I₂ ajraldi va qolgan gazlarning umumiy hajmi 100,8 l (n.sh.) bo‘ldi. Havoning massasini (g) toping.",
+     "javob": "O₃ + 2KI + H₂O → I₂ + O₂ + 2KOH\nn(I₂) = 508 / 254 = 2 mol → O₃ 2 mol; hosil bo‘lgan O₂ 2 mol.\nQolgan gazlar: 100,8 / 22,4 = 4,5 mol = y + 2 → y = 2,5 mol.\nm(havo) = 2,5 · 28,8 = <b>72 g</b>"
+    },
+    {
+     "savol": "80 g 20% li to‘yingan CuSO₄ eritmasiga 2,75 g CuSO₄ qo‘shilib, to‘liq eriguncha qizdirildi. Eritma dastlabki haroratgacha sovitilganda tushgan CuSO₄·5H₂O massasini (g) aniqlang.",
+     "javob": "Dastlab 16 g tuz va 64 g suv: 100 g suvda 25 g eriydi.\nQo‘shilgach tuz 18,75 g. m g kristallgidrat tushsa (tuz 0,64m; suv 0,36m):\n(18,75 − 0,64m) / (64 − 0,36m) = 0,25 → 0,55m = 2,75\nm = <b>5 g</b>"
+    },
+    {
+     "savol": "CaCO₃ va noma’lum A tuz aralashmasi to‘liq parchalanganda 43,2 g qattiq qoldiq, 7,2 g suv va 13,44 l (n.sh., 24,8 g) ikki gaz aralashmasi hosil bo‘ldi. Gazlardan biri suvda erimaydi va kam faol. Qoldiq suv bilan ishlangach, 15,2 g erimaydigan oksid qoldi, unda 68,4% uch valentli metall bor. Dastlabki aralashma massasini (g) aniqlang.",
+     "javob": "Massa saqlanish qonuni: 43,2 + 7,2 + 24,8 = 75,2 g.\nTekshiruv: gazlar 0,6 mol, 28a + 44b = 24,8 → N₂ 0,1 mol, CO₂ 0,5 mol.\nOksid Cr₂O₃: 15,2 / 152 = 0,1 mol (Cr — 68,4%); A — (NH₄)₂Cr₂O₇.\n(NH₄)₂Cr₂O₇ → N₂ + Cr₂O₃ + 4H₂O\nCaCO₃ → CaO + CO₂\nm = 0,5 · 100 + 0,1 · 252 = <b>75,2 g</b>"
+    },
+    {
+     "savol": "Vodorodga nisbatan zichligi 12 bo‘lgan metan, asetilen va propen aralashmasini yondirishga 1,8 mol kislorod kerak. Shuncha aralashmani to‘liq gidrogenlashga esa unga teng hajmda vodorod kerak. Aralashmadagi propen miqdorini (mol) aniqlang.",
+     "javob": "CH₄ a, C₂H₂ b, C₃H₆ c. H₂: 2b + c = a + b + c → a = b.\nM = 24: 16a + 26a + 42c = 24(2a + c) → a = 3c.\nO₂: 2a + 2,5b + 4,5c = 18c = 1,8\nc = <b>0,1 mol</b>"
+    },
+    {
+     "savol": "0,5 mol sirka va glutar kislota aralashmasiga tarkibida 110 g KHCO₃ bo‘lgan eritma qo‘shildi. So‘ng gaz ajralishi to‘xtaguncha 0,8 mol/l li xlorid kislotadan 375 ml sarflandi. Dastlabki aralashmadagi sirka kislota massasini (g) aniqlang.",
+     "javob": "n(KHCO₃) = 110 / 100 = 1,1 mol; n(HCl) = 0,375 · 0,8 = 0,3 mol.\nKislotalar 0,8 mol KHCO₃ ni parchalagan.\nSirka a, glutar (ikki asosli) b: a + b = 0,5; a + 2b = 0,8 → b = 0,3; a = 0,2 mol.\nm = 0,2 · 60 = <b>12 g</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "Yod soni — 100 g moyga birikadigan yodning massasi (g). Gidrolizlanish (sovunlanish) soni — 1 g yog‘ni sovunlashga sarflanadigan KOH massasi (mg).\nPalmitin va stearin kislota qoldiqlari 1 : 2 mol nisbatda bo‘lgan triglitseridning yog‘dagi massa ulushi 43,1%. Shu yog‘ning 400 kg miqdori KOH bilan sovunlandi (unum 100%; yog‘da boshqa triglitserid yo‘q).\n1) Hosil bo‘lgan kaliyli tuzlar massalari yig‘indisini (kg) aniqlang.\n2) Yog‘ning gidrolizlanish sonini (mg/g) aniqlang.\n3) Yog‘ning degidrogenlanish mahsuloti bo‘lgan moyning yod soni 101,6. 200 g shu moyni to‘liq bromlash uchun sarflanadigan brom massasini (g) aniqlang.\n4) Triglitserid molekulasidagi atomlar sonini aniqlang.\n5) Triglitserid yonish tenglamasida (eng kichik butun koeffitsiyentlar) kislorod oldidagi koeffitsiyentni aniqlang.\n6) 200 g shu moy to‘liq gidrogenlansa, necha g mahsulot hosil bo‘ladi?",
+     "yechim": "Triglitserid C₅₅H₁₀₆O₆, M = 862 g/mol. m = 400 · 0,431 = 172,4 kg = 0,2 kmol.\nC₃H₅(OCOC₁₅H₃₁)(OCOC₁₇H₃₅)₂ + 3KOH → C₃H₅(OH)₃ + C₁₅H₃₁COOK + 2C₁₇H₃₅COOK\n\n1) 0,2 · 294 + 0,4 · 322 = 58,8 + 128,8 = 187,6 kg\n2) 1 g yog‘da 0,431 g triglitserid = 0,0005 mol; KOH 0,0015 mol = 0,084 g = 84 mg\n3) 200 g moyga 203,2 g I₂ = 0,8 mol; n(Br₂) = 0,8 mol; m = 128 g\n4) 55 + 106 + 6 = 167\n5) 2C₅₅H₁₀₆O₆ + 157O₂ → 110CO₂ + 106H₂O\nJavob: 157\n6) n(H₂) = 0,8 mol = 1,6 g; 200 + 1,6 = 201,6 g"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) ... → propandiol-1,2 + MnO₂ + KOH\n2) 2CH₄ + 3O₂ → (t, kat.) CO + ...\n3) 2C₄H₁₀ (butan) + 5O₂ → (t, p, kat.) CH₃COOH + ...\n4) 1,2-dixlorpropan + KOH (spirtli, mo‘l) → ...\n5) propanol-1 + CuO → (t) ...\n6) CH₃–C≡C–CH₃ + KMnO₄ + H₂SO₄ → CH₃COOH + ...",
+     "yechim": "1) 3CH₃CH=CH₂ + 2KMnO₄ + 4H₂O → 3CH₃CH(OH)CH₂OH + 2MnO₂ + 2KOH (yig‘indi 16)\n2) 2CH₄ + 3O₂ → 2CO + 4H₂O (yig‘indi 11)\n3) 2C₄H₁₀ + 5O₂ → 4CH₃COOH + 2H₂O (yig‘indi 13)\n4) CH₃CHClCH₂Cl + 2KOH → CH₃C≡CH + 2KCl + 2H₂O (yig‘indi 8)\n5) CH₃CH₂CH₂OH + CuO → CH₃CH₂CHO + Cu + H₂O (yig‘indi 5)\n6) 5CH₃C≡CCH₃ + 6KMnO₄ + 9H₂SO₄ → 10CH₃COOH + 6MnSO₄ + 3K₂SO₄ + 4H₂O (yig‘indi 43)"
+    },
+    {
+     "ball": 25,
+     "savol": "Kalsiy fosfat koks va qum bilan suyuqlantirildi [1-tajriba]. Olingan oddiy modda Bertole tuzi bilan qizdirildi [2-tajriba]. Hosil bo‘lgan oksid mo‘l natriy gidroksid eritmasida eritildi [3-tajriba]. Eritmaga bir valentli metall nitrati qo‘shilganda och sariq cho‘kma tushdi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 2-tajribada 0,5 mol kaliy xloratdan necha g oksid hosil bo‘ladi?\n3) 4-tajribada 0,6 mol nitrat sarflangan bo‘lsa, och sariq cho‘kma massasini (g) aniqlang.",
+     "yechim": "1) Ca₃(PO₄)₂ + 5C + 3SiO₂ → 3CaSiO₃ + 2P + 5CO\n5KClO₃ + 6P → 5KCl + 3P₂O₅\nP₂O₅ + 6NaOH → 2Na₃PO₄ + 3H₂O\nNa₃PO₄ + 3AgNO₃ → Ag₃PO₄ + 3NaNO₃\n\n2) n(P₂O₅) = 0,5 · 3 / 5 = 0,3 mol; m = 0,3 · 142 = 42,6 g\n\n3) n(Ag₃PO₄) = 0,2 mol; m = 0,2 · 419 = 83,8 g"
+    }
+   ]
+  },
+  {
+   "variant": "2025-yil 3-may, I smena",
+   "manba_test": 11,
+   "ochiq": [
+    {
+     "savol": "Ammoniy dixromat va kaliy dixromat aralashmasining 1/4 qismi xlorid kislotada eritilganda 0,75 mol xlor ajraldi. Qolgan qismi qizdirilganda 0,6 mol gaz ajraldi (suv suyuq holda, gaz deb hisoblanmaydi). Dastlabki aralashmadagi kaliy dixromat massasini (g) aniqlang.",
+     "javob": "1 mol dixromat 3 mol Cl₂ beradi: 1/4 qismda 0,25 mol, jami 1 mol. Qizdirilgani 0,75 mol.\n(NH₄)₂Cr₂O₇ → N₂ + Cr₂O₃ + 4H₂O\n4K₂Cr₂O₇ → 4K₂CrO₄ + 2Cr₂O₃ + 3O₂\na + b = 0,75; a + 0,75b = 0,6 → b = 0,6 mol K₂Cr₂O₇.\nJami: 0,6 · 4/3 = 0,8 mol; m = 0,8 · 294 = <b>235,2 g</b>"
+    },
+    {
+     "savol": "MeSO₄·xH₂O kristallogidrati 190 g 8,42% li MeSO₄ eritmasida eritilib, 20% li eritma olindi. Bu eritmaga mo‘l bariy xlorid qo‘shilganda 69,9 g cho‘kma tushdi. Kristallogidrat suvsizlantirilganda ajralgan suv 22,4 l (n.sh.) etenni gidratlashga yetadi. Kristallogidratning molyar massasini (g/mol) aniqlang.",
+     "javob": "n(H₂O) = 1 mol = 18 g; eritmadagi tuz 190 · 0,0842 = 16 g.\nKristallogidratda a g suvsiz tuz: (16 + a) / (190 + a + 18) = 0,2 → a = 32 g.\nTuz jami 48 g; n(BaSO₄) = 69,9 / 233 = 0,3 mol → M(MeSO₄) = 160 (CuSO₄).\nn = 32 / 160 = 0,2 mol; x = 1 / 0,2 = 5.\nM = 160 + 90 = <b>250 g/mol</b>"
+    },
+    {
+     "savol": "18 sm³ (ρ = 1,2 g/sm³) natriy amalgamasi 1 l xlorid kislota eritmasiga qo‘shilganda pH 1 dan 2 gacha ortdi. Amalgamadagi natriyning massa ulushini (%) aniqlang.",
+     "javob": "m(amalgama) = 21,6 g; sarflangan H⁺: 0,1 − 0,01 = 0,09 mol.\n2Na + 2HCl → 2NaCl + H₂\nn(Na) = 0,09 mol; m = 2,07 g.\nω = 2,07 / 21,6 = <b>9,58%</b>"
+    },
+    {
+     "savol": "Etin, eten va vodorod aralashmasida etenning hajmiy ulushi 20%. Uglevodorodlar to‘liq gidrogenlangach, aralashma hajmi 26,88 l (n.sh.), geliyga nisbatan zichligi 5,75 bo‘ldi. Dastlabki aralashmadagi vodorod massasini (g) aniqlang.",
+     "javob": "Oxirida 1,2 mol, M = 23, m = 27,6 g: 30a + 2(1,2 − a) = 27,6 → C₂H₆ 0,9 mol; H₂ 0,3 mol.\nEtin x, eten y: x + y = 0,9; y = 0,2(1,2 + 2x + y) → x = 0,4; y = 0,5.\nDastlabki H₂: 0,3 + 2 · 0,4 + 0,5 = 1,6 mol.\nm(H₂) = <b>3,2 g</b>"
+    },
+    {
+     "savol": "To‘yingan aldegid teng ikki qismga ajratildi. Birinchi qismi Cu(OH)₂ bilan 28,8 g qizil cho‘kma va karbon kislota, ikkinchi qismi vodorod bilan 14,8 g spirt hosil qildi. Shu kislota va spirtdan (unum 100%) olingan murakkab efir massasini (g) aniqlang.",
+     "javob": "n(Cu₂O) = 28,8 / 144 = 0,2 mol = aldegid, kislota va spirt miqdori.\nM(spirt) = 14,8 / 0,2 = 74 → C₄H₉OH; kislota C₃H₇COOH.\nC₃H₇COOH + C₄H₉OH → C₃H₇COOC₄H₉ + H₂O\nm = 0,2 · 144 = <b>28,8 g</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "x mol natriy gidrid va y mol alyuminiy karbid aralashmasi 211,6 g suvda eritildi. Olingan eritma massasi aralashma va suvning umumiy massasidan 28,4 g kam, tuzning massa ulushi 5,9%.\n1) x + y ni aniqlang.\n2) Dastlabki aralashma massasini (g) aniqlang.\n3) Ajralgan gazlar miqdorini (mol) aniqlang.\n4) Ajralgan vodorodni to‘liq yondirish uchun sarflangan kislorod hajmini (l, n.sh.) aniqlang.\n5) Hosil bo‘lgan alkanni to‘liq xlorlashga yetadigan xlorni olish uchun necha mol MnO₂ xlorid kislota bilan reaksiyaga kirishi kerak?\n6) Cho‘kma filtrlanib, massasi o‘zgarmay qolguncha qizdirilsa, qoldiq massasini (g) aniqlang.",
+     "yechim": "NaH + H₂O → NaOH + H₂\nAl₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄\nAl(OH)₃ + NaOH → Na[Al(OH)₄]\nChiqib ketgani: 2x + 48y + 78(4y − x) = 28,4 → 360y − 76x = 28,4.\nTuz: 118x = 0,059(183,2 + 24x + 144y). Yechim: x = 0,1; y = 0,1.\n\n1) 0,2 mol\n2) 2,4 + 14,4 = 16,8 g\n3) H₂ 0,1 + CH₄ 0,3 = 0,4 mol\n4) n(O₂) = 0,05 mol; V = 1,12 l\n5) CH₄ + 4Cl₂ → CCl₄ + 4HCl; n(Cl₂) = 1,2 mol\nMnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O\nn(MnO₂) = 1,2 mol\n6) Al(OH)₃ 0,3 mol → Al₂O₃ 0,15 mol; m = 15,3 g"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) CH₃OCH₃ + Na → ...\n2) ... → etandiol-1,2 + MnO₂ + KOH\n3) CH₃COONa + H₂O → (elektroliz) ...\n4) ... → Ca(OH)₂ + C₂H₂\n5) benzol + CH₂=CH₂ → (AlCl₃) ...\n6) C₆H₅CH=CH₂ + KMnO₄ + H₂SO₄ → C₆H₅COOH + CO₂ + ...",
+     "yechim": "1) CH₃OCH₃ + 2Na → CH₃ONa + CH₃Na (yig‘indi 5)\n2) 3CH₂=CH₂ + 2KMnO₄ + 4H₂O → 3CH₂OHCH₂OH + 2MnO₂ + 2KOH (yig‘indi 16)\n3) 2CH₃COONa + 2H₂O → C₂H₆ + 2CO₂ + H₂ + 2NaOH (yig‘indi 10)\n4) CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ (yig‘indi 5)\n5) C₆H₆ + CH₂=CH₂ → C₆H₅C₂H₅ (yig‘indi 3)\n6) C₆H₅CH=CH₂ + 2KMnO₄ + 3H₂SO₄ → C₆H₅COOH + CO₂ + 2MnSO₄ + K₂SO₄ + 4H₂O (yig‘indi 15)"
+    },
+    {
+     "ball": 25,
+     "savol": "Mis(II) sulfat va bariy xlorid eritmalari aralashtirildi [1-tajriba]. Cho‘kma ajratilib, qolgan eritma elektroliz qilindi [2-tajriba]. Katodda ajralgan modda qaynoq konsentrlangan sulfat kislotada eritildi [3-tajriba]. Hosil bo‘lgan gaz kaliy permanganatning KOH li eritmasiga yuttirildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 3-tajribada 12,8 g mis eritilsa, ajralgan gaz hajmini (l, n.sh.) aniqlang.\n3) 4-tajribada 11,2 l (n.sh.) gaz bilan reaksiyaga kirishgan kaliy gidroksid miqdorini (mol) aniqlang.",
+     "yechim": "1) CuSO₄ + BaCl₂ → BaSO₄ + CuCl₂\nCuCl₂ → Cu + Cl₂\nCu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O\nSO₂ + 2KMnO₄ + 4KOH → 2K₂MnO₄ + K₂SO₄ + 2H₂O\n\n2) n(Cu) = 0,2 mol = n(SO₂); V = 4,48 l\n\n3) n(SO₂) = 0,5 mol; n(KOH) = 4 · 0,5 = 2 mol"
+    }
+   ]
+  },
+  {
+   "variant": "2025-yil 3-may, II smena",
+   "manba_test": 12,
+   "ochiq": [
+    {
+     "savol": "250 g 19,5% li simob(II) nitrat eritmasi elektroliz qilinganda eritma massasi 50,55 g ga kamaydi. Elektroliz uchun sarflangan tok miqdorini (F) aniqlang.",
+     "javob": "n(Hg(NO₃)₂) = 48,75 / 325 = 0,15 mol.\n2Hg(NO₃)₂ + 2H₂O → 2Hg + O₂ + 4HNO₃\nKamayish: 0,15 · 201 + 0,075 · 32 = 32,55 g; tok 0,15 · 2 = 0,3 F.\nQolgani suv elektrolizi: 50,55 − 32,55 = 18 g = 1 mol H₂O; tok 2 F.\nJami: <b>2,3 F</b>"
+    },
+    {
+     "savol": "Elektronlar soni Avogadro sonidan 11 marta katta bo‘lgan 22,5 g rux va qattiq natriy gidroksid aralashmasi massasi o‘zgarmay qolguncha qizdirildi. Qoldiq 98 g 30% li sulfat kislota eritmasida eritildi. Oxirgi eritmadagi tuzlarning umumiy massasini (g) aniqlang.",
+     "javob": "Zn — a, NaOH — b: 65a + 40b = 22,5; 30a + 20b = 11 → a = 0,1; b = 0,4.\nZn + 2NaOH → Na₂ZnO₂ + H₂\nQoldiq: 0,1 mol Na₂ZnO₂ va 0,2 mol NaOH. n(H₂SO₄) = 0,3 mol — aynan yetadi.\nNa₂ZnO₂ + 2H₂SO₄ → Na₂SO₄ + ZnSO₄ + 2H₂O\n2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O\nTuzlar: Na₂SO₄ 0,2 mol (28,4 g) + ZnSO₄ 0,1 mol (16,1 g) = <b>44,5 g</b>"
+    },
+    {
+     "savol": "80 g oltin-mis qotishmasiga oltin va mis 1 : 2 massa nisbatda bo‘lgan 120 g qotishma qo‘shildi. Natijada oltinning massa ulushi 5% ga (foiz birlikda, masalan 40% dan 35% ga) kamaydi. Dastlabki qotishmadagi oltinning massa ulushini (%) aniqlang.",
+     "javob": "Qo‘shilgan qotishmada oltin: 120 / 3 = 40 g.\nDastlabki ulush w: (80w + 40) / 200 = w − 0,05\n80w + 40 = 200w − 10 → 120w = 50\nw = 0,4167 = <b>41,67%</b>"
+    },
+    {
+     "savol": "Mo‘l miqdordagi 2-brombutanga natriy metali ta’sir ettirildi. Tuz ajratib olingach, aralashmada 32 g brom (birikma tarkibida) qoldi va uchlamchi uglerod atomlari soni ikkilamchilaridan 2 marta kam ekani aniqlandi. Dastlabki galogenalkan massasini (g) aniqlang.",
+     "javob": "Ortgan 2-brombutan: 32 / 80 = 0,4 mol, unda 0,8 mol ikkilamchi C.\n3,4-dimetilgeksan n mol: 2n uchlamchi va 2n ikkilamchi C.\n(2n + 0,8) / 2n = 2 → n = 0,4 mol; unga 0,8 mol 2-brombutan sarflangan.\nm = (0,4 + 0,8) · 137 = <b>164,4 g</b>"
+    },
+    {
+     "savol": "To‘yingan aldegid teng ikki qismga ajratildi. Birinchi qismi Cu(OH)₂ bilan 14,4 g qizil cho‘kma va karbon kislota, ikkinchi qismi vodorod bilan 6 g spirt hosil qildi. Shu kislota va spirtdan (unum 100%) olingan murakkab efir massasini (g) aniqlang.",
+     "javob": "n(Cu₂O) = 14,4 / 144 = 0,1 mol; M(spirt) = 6 / 0,1 = 60 → C₃H₇OH; kislota C₂H₅COOH.\nC₂H₅COOH + C₃H₇OH → C₂H₅COOC₃H₇ + H₂O\nm = 0,1 · 116 = <b>11,6 g</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "x mol alyuminiy va y mol fosfor inert atmosferada qizdirildi. Qattiq mahsulot teng ikki qismga bo‘lindi. Birinchi qismi mo‘l HCl eritmasida eritilganda 13,44 l (n.sh.), ikkinchi qismi suv bilan ishlanganda 6,72 l (n.sh.) gaz ajraldi.\n1) x + y ni aniqlang.\n2) Dastlabki aralashma massasini (g) aniqlang.\n3) Birinchi qismdagi erkin amfoter metallni eritish uchun necha mol HCl sarflangan?\n4) Jami fosfinni to‘liq yondirishga (H₃PO₄ gacha) yetadigan kislorodni olish uchun necha mol KMnO₄ parchalanishi kerak?\n5) Vyoler usulida x mol alyuminiy olish uchun sarflangan metall (kaliy) massasini (g) aniqlang.\n6) y mol fosforni to‘liq eritish uchun necha mol konsentrlangan nitrat kislota kerak?",
+     "yechim": "Al + P → AlP\nSuv: AlP + 3H₂O → Al(OH)₃ + PH₃; n(PH₃) = 0,3 → AlP 0,3 mol (har qismda).\nHCl: 0,6 mol gaz = 0,3 PH₃ + 0,3 H₂ → erkin Al 0,2 mol.\nJami: Al 1 mol; P 0,6 mol.\n\n1) 1,6 mol\n2) 27 + 18,6 = 45,6 g\n3) 2Al + 6HCl → 2AlCl₃ + 3H₂\nn(HCl) = 0,6 mol\n4) PH₃ + 2O₂ → H₃PO₄\n2KMnO₄ → K₂MnO₄ + MnO₂ + O₂\nn(O₂) = 1,2 mol; n(KMnO₄) = 2,4 mol\n5) AlCl₃ + 3K → Al + 3KCl; n(K) = 3 mol; m = 117 g\n6) P + 5HNO₃ → H₃PO₄ + 5NO₂ + H₂O\nn(HNO₃) = 3 mol"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) C₂H₅COONa + H₂O → (elektroliz) ...\n2) HCOOH + Na → ...\n3) CH₃CH₂COOC₂H₅ + H₂ → ... (spirtlar)\n4) C₄H₇(OH)₃ + K → ...\n5) ... → glyukon kislota + Cu₂O + H₂O\n6) C₂H₅–CH=CH–C₂H₅ + KMnO₄ + H₂SO₄ → CH₃CH₂COOH + ...",
+     "yechim": "1) 2C₂H₅COONa + 2H₂O → C₄H₁₀ + 2CO₂ + H₂ + 2NaOH (yig‘indi 10)\n2) 2HCOOH + 2Na → 2HCOONa + H₂ (yig‘indi 7)\n3) CH₃CH₂COOC₂H₅ + 2H₂ → CH₃CH₂CH₂OH + C₂H₅OH (yig‘indi 5)\n4) 2C₄H₇(OH)₃ + 6K → 2C₄H₇(OK)₃ + 3H₂ (yig‘indi 13)\n5) CH₂OH(CHOH)₄CHO + 2Cu(OH)₂ → CH₂OH(CHOH)₄COOH + Cu₂O + 2H₂O (yig‘indi 7)\n6) 5C₂H₅CH=CHC₂H₅ + 8KMnO₄ + 12H₂SO₄ → 10C₂H₅COOH + 8MnSO₄ + 4K₂SO₄ + 12H₂O (yig‘indi 59)"
+    },
+    {
+     "ball": 25,
+     "savol": "Kalsiy fosfat koks va qum bilan qizdirildi [1-tajriba]. Hosil bo‘lgan oddiy modda Bertole tuzi bilan reaksiyaga kirishdi [2-tajriba]. Olingan tuzning suvli eritmasi elektroliz qilinganda ikki xil gaz ajraldi [3-tajriba]. Shu gazlardan biri mis(II) oksidni to‘liq qaytardi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 3-tajribada anodda 6,72 l (n.sh.) gaz ajralgan bo‘lsa, o‘tgan tok miqdorini (F) aniqlang.\n3) 4-tajribada 0,2 mol gaz sarflansa, qattiq modda massasi necha g kamayadi?",
+     "yechim": "1) Ca₃(PO₄)₂ + 5C + 3SiO₂ → 3CaSiO₃ + 2P + 5CO\n5KClO₃ + 6P → 5KCl + 3P₂O₅\n2KCl + 2H₂O → 2KOH + H₂ + Cl₂\nCuO + H₂ → Cu + H₂O\n\n2) n(Cl₂) = 0,3 mol; Q = 0,3 · 2 = 0,6 F\n\n3) Ketgan kislorod: 0,2 · 16 = 3,2 g"
+    }
+   ]
+  },
+  {
+   "variant": "2025-yil 4-may, I smena",
+   "manba_test": 14,
+   "ochiq": [
+    {
+     "savol": "50 g natriy fosfid gidrolizidan ajralgan gaz kislorodda yondirildi. Hosil bo‘lgan fosfat kislota 320 g 20% li issiq NaOH eritmasiga quyildi. Eritma 20 °C gacha sovitilganda tushgan suvsiz tuz massasini (g) aniqlang (Na₃PO₄ ning 20 °C dagi eruvchanligi 100 g suvda 10 g).",
+     "javob": "n(Na₃P) = 50 / 100 = 0,5 mol → PH₃ → H₃PO₄ 0,5 mol.\nn(NaOH) = 64 / 40 = 1,6 mol (0,1 mol ortiqcha).\nH₃PO₄ + 3NaOH → Na₃PO₄ + 3H₂O\nm(Na₃PO₄) = 0,5 · 164 = 82 g; suv: 256 + 1,5 · 18 = 283 g.\nErigan holda qoladi: 28,3 g. Cho‘kma: 82 − 28,3 = <b>53,7 g</b>"
+    },
+    {
+     "savol": "CuSO₄ eritmasi orqali x F tok o‘tkazilganda dastlab massalari teng mis elektrodlarning massalari farqi y g bo‘ldi. Musbat elektrod konsentrlangan sulfat kislotada eritilganda 0,5 mol, manfiy elektrod eritilganda 3 mol gaz ajraladi. x + y ni aniqlang.",
+     "javob": "Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O\nAnodda 0,5 mol, katodda 3 mol mis bor. Farqi 2,5 mol: y = 160 g.\nAnoddan katodga 1,25 mol o‘tgan: x = 1,25 · 2 = 2,5 F.\nx + y = <b>162,5</b>"
+    },
+    {
+     "savol": "29,4 g alyuminiy va ikki valentli metall oksidi (ishqorda erimaydi) aralashmasi ishqor bilan ishlanganda ajralgan gaz shu oksidni metallgacha qaytarishga aynan yetadi. Gaz yonganda 5,4 g suv hosil bo‘ladi. Aralashmadagi alyuminiy va metall oksidining mol nisbatini (Al : MeO, eng kichik butun sonlar) aniqlang.",
+     "javob": "n(H₂) = 5,4 / 18 = 0,3 mol.\n2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂\nn(Al) = 0,2 mol.\nMeO + H₂ → Me + H₂O: n(MeO) = 0,3 mol (24 g, M = 80 — CuO).\nAl : MeO = 0,2 : 0,3 = <b>2</b> : <b>3</b>"
+    },
+    {
+     "savol": "13,8 g alken va butin-1 aralashmasi avval kumush oksidning ammiakli eritmasidan, so‘ng kaliy permanganatning neytral eritmasidan o‘tkazildi. Birinchi cho‘kma massasi ikkinchisidan 1,3 g kam. Dastlabki aralashma 500 g 16% li bromli suvni rangsizlantiradi. Alkenning molyar massasini (g/mol) aniqlang.",
+     "javob": "n(Br₂) = 80 / 160 = 0,5 mol: a + 2b = 0,5 (a — alken, b — butin-1).\n1-cho‘kma C₄H₅Ag: 161b g; 2-cho‘kma MnO₂: (2/3)a · 87 = 58a g.\n58a − 161b = 1,3 → b = 0,1; a = 0,3 mol.\nm(alken) = 13,8 − 5,4 = 8,4 g; M = <b>28 g/mol</b> (eten)"
+    },
+    {
+     "savol": "62,8 g ikki xil to‘yingan monokarbon kislota aralashmasi teng ikki qismga ajratildi. Birinchi qismini neytrallashga 200 g 10% li NaOH eritmasi sarflandi. Ikkinchi qismi kumush oksidning ammiakli eritmasi bilan 43,2 g cho‘kma hosil qildi. Molyar massasi katta kislota molekulasidagi atomlar sonini aniqlang.",
+     "javob": "n(NaOH) = 20 / 40 = 0,5 mol — kislotalar jami (31,4 g da).\nn(Ag) = 0,4 mol → HCOOH 0,2 mol = 9,2 g.\nIkkinchi kislota: 0,3 mol, 22,2 g; M = 74 → C₃H₆O₂.\nAtomlar soni: 3 + 6 + 2 = <b>11</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "x mol rux oksid va y mol temir(III) oksid mo‘l alyuminiy qo‘shib qizdirildi. Olingan 91,6 g aralashma teng ikki qismga ajratildi. Birinchi qismi xlorid kislotada eritilganda 15,68 l (n.sh.), ikkinchi qismi ishqor bilan ishlanganda 13,44 l (n.sh.) gaz ajraldi.\n1) x + y ni aniqlang.\n2) Dastlab necha g alyuminiy qo‘shilgan?\n3) Birinchi qismni to‘liq eritish uchun necha mol HCl sarflanadi?\n4) Aralashmadagi jami alyuminiy oksid quruq NaOH bilan qizdirilsa, hosil bo‘lgan tuz massasini (g) aniqlang.\n5) x mol rux olish uchun kerak bo‘lgan rux shpati (ZnCO₃) massasini (g) aniqlang.\n6) Dastlabki temir(III) oksidni to‘liq qaytarish uchun necha litr (n.sh.) vodorod kerak?",
+     "yechim": "3ZnO + 2Al → Al₂O₃ + 3Zn\nFe₂O₃ + 2Al → Al₂O₃ + 2Fe\nHar bir qismda: HCl bilan 0,7 mol, ishqor bilan 0,6 mol H₂ → n(Fe) = 0,1 mol.\nZn — z, Al — a: z + 1,5a = 0,6; n(Al₂O₃) = z/3 + 0,05.\n65z + 27a + 5,6 + 102(z/3 + 0,05) = 45,8 → z = 0,3; a = 0,2.\nJami: ZnO 0,6 mol; Fe₂O₃ 0,1 mol.\n\n1) 0,7 mol\n2) Al: ortgani 0,4 + oksidga o‘tgani 0,6 = 1 mol; 27 g\n3) Zn 0,6 + Fe 0,2 + Al 0,6 + Al₂O₃ (0,15 mol) 0,9 = 2,3 mol HCl\n4) Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O\nn(Al₂O₃) = 0,3; n(NaAlO₂) = 0,6 mol; m = 49,2 g\n5) 0,6 · 125 = 75 g\n6) Fe₂O₃ + 3H₂ → 2Fe + 3H₂O; n(H₂) = 0,3 mol; V = 6,72 l"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) 3CO + xH₂ → alkan + ...\n2) ... → propandiol-1,2 + MnO₂ + KOH\n3) C₂H₅Cl + NaOH (spirtli) → ...\n4) ... → glitserin + C₁₇H₃₅COONa\n5) CH₃CHO + Ag₂O (NH₃ li) → ...\n6) CH₃COCH₃ + KMnO₄ + H₂SO₄ → CH₃COOH + CO₂ + ...",
+     "yechim": "1) 3CO + 7H₂ → C₃H₈ + 3H₂O (yig‘indi 14)\n2) 3CH₃CH=CH₂ + 2KMnO₄ + 4H₂O → 3CH₃CH(OH)CH₂OH + 2MnO₂ + 2KOH (yig‘indi 16)\n3) C₂H₅Cl + NaOH → C₂H₄ + NaCl + H₂O (yig‘indi 5)\n4) C₃H₅(OCOC₁₇H₃₅)₃ + 3NaOH → C₃H₅(OH)₃ + 3C₁₇H₃₅COONa (yig‘indi 8)\n5) CH₃CHO + Ag₂O → CH₃COOH + 2Ag (yig‘indi 5)\n6) 5CH₃COCH₃ + 8KMnO₄ + 12H₂SO₄ → 5CH₃COOH + 5CO₂ + 8MnSO₄ + 4K₂SO₄ + 17H₂O (yig‘indi 64)"
+    },
+    {
+     "ball": 25,
+     "savol": "Juda suyultirilgan nitrat kislotada natriy eritildi [1-tajriba]. Eritma bug‘latilib, quruq qoldiq qaynoq kaliy gidroksid eritmasiga solinganda o‘tkir hidli gaz ajraldi [2-tajriba]. Gaz qizdirilgan mis(II) oksid ustidan o‘tkazildi [3-tajriba]. Hosil bo‘lgan metall temir(III) sulfat eritmasiga solindi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 1-tajribada 1,6 mol Na eritilgan bo‘lsa, hosil bo‘lgan tuzlarning umumiy miqdorini (mol) aniqlang.\n3) 4-tajribada 0,2 mol metall eritilgan bo‘lsa, hosil bo‘lgan temir tuzi massasini (g) aniqlang.",
+     "yechim": "1) 8Na + 10HNO₃ → 8NaNO₃ + NH₄NO₃ + 3H₂O\nNH₄NO₃ + KOH → KNO₃ + NH₃ + H₂O\n2NH₃ + 3CuO → 3Cu + N₂ + 3H₂O\nCu + Fe₂(SO₄)₃ → CuSO₄ + 2FeSO₄\n\n2) NaNO₃ 1,6 mol + NH₄NO₃ 0,2 mol = 1,8 mol\n\n3) n(FeSO₄) = 0,4 mol; m = 0,4 · 152 = 60,8 g"
+    }
+   ]
+  },
+  {
+   "variant": "2026-yil 21-fevral, I smena",
+   "manba_test": 17,
+   "ochiq": [
+    {
+     "savol": "Germetik idishga 220 g mis kukuni solinib, idish 140 l (n.sh.) havo (20% O₂, M = 28,8 g/mol) bilan to‘ldirildi. Kukun qizdirilganda gazning zichligi 16% ga kamaydi (T = const). Qattiq qoldiq massasini (g) aniqlang.",
+     "javob": "n(havo) = 6,25 mol; m = 180 g.\nYutilgan O₂: 180 · 0,16 = 28,8 g.\n2Cu + O₂ → 2CuO\nQoldiq: 220 + 28,8 = <b>248,8 g</b>"
+    },
+    {
+     "savol": "50 g toza kislota bor B idishdan ma’lum massada kislota olinib, o‘rniga shuncha massa suv qo‘shildi. Hosil bo‘lgan eritmadan yana shuncha massa eritma olinib, bo‘sh A idishga quyildi (birinchi olingan kislota A ga quyilmagan). B idishda 18 g kislota qoldi. A idishdagi kislota massasini (g) aniqlang.",
+     "javob": "50 · (1 − m/50)² = 18 → 1 − m/50 = 0,6 → m = 20 g.\nBirinchi olishdan so‘ng B dagi eritmada kislota ulushi 30 / 50 = 60%.\nA idishda: 20 · 0,6 = <b>12 g</b>"
+    },
+    {
+     "savol": "2 : 1 : 3 mol nisbatdagi Al, Cu va Ag aralashmasi mo‘l xlorid kislota bilan ishlanganda ajralgan gaz hajmi shu aralashma sovuq konsentrlangan nitrat kislotada eritilganda ajralgan gaz hajmidan 22,4 l (n.sh.) kam. Dastlabki aralashmadagi misning massasini (g) aniqlang.",
+     "javob": "Al 2n, Cu n, Ag 3n mol.\nHCl bilan faqat Al: 3n mol H₂.\nSovuq konsentrlangan HNO₃ da Al passiv; Cu → 2n mol, Ag → 3n mol NO₂, jami 5n.\n5n − 3n = 1 → n = 0,5 mol.\nm(Cu) = 0,5 · 64 = <b>32 g</b>"
+    },
+    {
+     "savol": "Ozon va kislorod aralashmasining vodorodga nisbatan zichligi 19,2. Geliyga nisbatan zichligi 7 bo‘lgan 42 g metan, etilen va propin aralashmasini CO₂ gacha to‘liq oksidlashga yetadigan ozon-kislorod aralashmasining minimal hajmini (l, n.sh.) aniqlang.",
+     "javob": "Uglevodorodlar: M = 28; n = 1,5 mol. CH₄, C₂H₄, C₃H₄ — hammasida 4 ta H, M = 28 dan o‘rtacha C soni 2: o‘rtacha C₂H₄.\nO₂ sarfi: 1,5 · 3 = 4,5 mol = 9 mol O atomi.\nM = 38,4 → φ(O₃) = 0,4; 1 mol da 0,4 · 3 + 0,6 · 2 = 2,4 mol O.\nn = 9 / 2,4 = 3,75 mol; V = <b>84 l</b>"
+    },
+    {
+     "savol": "Uglerod atomlari soni teng aldegid va ikki atomli spirtning ekvimolyar aralashmasi mo‘l natriy bilan 4,48 l (n.sh.) vodorod ajratdi. Shunday aralashma kumush oksidning ammiakli eritmasi bilan 18,2 g ammoniyli tuz hosil qildi. Spirtning molyar massasini (g/mol) aniqlang.",
+     "javob": "Natriy bilan faqat diol: 1 mol dan 1 mol H₂ → n(diol) = 0,2 mol = n(aldegid).\nM(RCOONH₄) = 18,2 / 0,2 = 91 → R = 91 − 62 = 29 (C₂H₅); aldegid C₂H₅CHO.\nDiol C₃H₆(OH)₂: M = <b>76 g/mol</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "Ikki idishda rangsiz, yoqimsiz hidli A va B gazlar bor, umumiy massasi 10,2 g. A gaz yonganda 10,8 g suv va kam faol, suvda erimaydigan oddiy modda — C gaz hosil bo‘ladi. B gaz mo‘l kislorodda yonganda suv va 16 g bromni rangsizlantiradigan, suvda eriydigan D gaz hosil bo‘ladi. B gaz Cu(NO₃)₂ eritmasidan o‘tkazilsa, 9,6 g qora cho‘kma tushadi. Hosil bo‘lgan C va D gazlarning umumiy hajmi 6,72 l (n.sh.), massasi 12 g.\n1) A gazning molyar massasini (g/mol) aniqlang.\n2) A ning massasini (g) aniqlang.\n3) C gazning formulasini ko‘rsating.\n4) Necha g D gaz hosil bo‘ladi?\n5) D bilan reaksiyaga kirishish uchun necha g 16% li bromli suv kerak?\n6) 2,24 l (n.sh.) D gazga necha g C gaz qo‘shilsa, aralashmaning o‘rtacha molyar massasi 40 g/mol bo‘ladi?",
+     "yechim": "Qora cho‘kma CuS: 9,6 / 96 = 0,1 mol → B — H₂S, 0,1 mol = 3,4 g.\nA: 10,2 − 3,4 = 6,8 g; yonganda 0,6 mol suv va N₂ beradi → NH₃, 0,4 mol.\n4NH₃ + 3O₂ → 2N₂ + 6H₂O\n2H₂S + 3O₂ → 2SO₂ + 2H₂O\nSO₂ + Br₂ + 2H₂O → H₂SO₄ + 2HBr\nCu(NO₃)₂ + H₂S → CuS + 2HNO₃\nTekshiruv: 0,2 mol N₂ + 0,1 mol SO₂ = 6,72 l; 5,6 + 6,4 = 12 g.\n\n1) 17 g/mol\n2) 6,8 g\n3) N₂\n4) 0,1 mol SO₂ = 6,4 g\n5) 16 / 0,16 = 100 g\n6) 6,4 + 28n = 40(0,1 + n) → n = 0,2; m(N₂) = 5,6 g"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) CH₄ → (1500 °C) ...\n2) ... → (450 °C, ZnO, Al₂O₃) butadiyen-1,3 + H₂ + H₂O\n3) ... → CH₄ + Cu₂S\n4) propin + Ag₂O → ...\n5) CH₃CHCl₂ + NaOH (suvli) → ...\n6) CH₃CH=CH–CH₂–CH₃ + KMnO₄ + H₂SO₄ → CH₃COOH + ...",
+     "yechim": "1) 2CH₄ → C₂H₂ + 3H₂ (yig‘indi 6)\n2) 2C₂H₅OH → CH₂=CHCH=CH₂ + H₂ + 2H₂O (yig‘indi 6)\n3) CS₂ + 2H₂S + 8Cu → CH₄ + 4Cu₂S (yig‘indi 16)\n4) 2CH₃C≡CH + Ag₂O → 2CH₃C≡CAg + H₂O (yig‘indi 6)\n5) CH₃CHCl₂ + 2NaOH → CH₃CHO + 2NaCl + H₂O (yig‘indi 7)\n6) 5CH₃CH=CHC₂H₅ + 8KMnO₄ + 12H₂SO₄ → 5CH₃COOH + 5C₂H₅COOH + 8MnSO₄ + 4K₂SO₄ + 12H₂O (yig‘indi 59)"
+    },
+    {
+     "ball": 25,
+     "savol": "Kaliy xlorat katalizator ishtirokida qizdirildi [1-tajriba]. Ajralgan gaz oqimida qizdirilgan temir plastinka avval qora [2-tajriba], so‘ng qizil tusga kirdi [3-tajriba]. Hosil bo‘lgan qizil modda yodid kislotada eritildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 1-tajribada 0,4 mol kaliy xlorat parchalansa, ajralgan gaz hajmini (l, n.sh.) aniqlang.\n3) 4-tajribada 0,6 mol yodid kislota sarflangan bo‘lsa, hosil bo‘lgan tuz massasini (g) aniqlang.",
+     "yechim": "1) 2KClO₃ → 2KCl + 3O₂\n3Fe + 2O₂ → Fe₃O₄\n4Fe₃O₄ + O₂ → 6Fe₂O₃\nFe₂O₃ + 6HI → 2FeI₂ + I₂ + 3H₂O\n\n2) n(O₂) = 0,6 mol; V = 13,44 l\n\n3) n(FeI₂) = 0,6 / 3 = 0,2 mol; m = 0,2 · 310 = 62 g"
+    }
+   ]
+  },
+  {
+   "variant": "2026-yil 21-fevral, II smena",
+   "manba_test": 18,
+   "ochiq": [
+    {
+     "savol": "Mis va mis(II) oksid aralashmasi konsentrlangan nitrat kislotada eritilganda 18,4 g qo‘ng‘ir gaz va 470 g 20% li tuz eritmasi olindi. Dastlabki aralashma massasini (g) aniqlang.",
+     "javob": "Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O\nCuO + 2HNO₃ → Cu(NO₃)₂ + H₂O\nn(NO₂) = 0,4 → n(Cu) = 0,2 mol; n(tuz) = 94 / 188 = 0,5 → n(CuO) = 0,3 mol.\nm = 12,8 + 24 = <b>36,8 g</b>"
+    },
+    {
+     "savol": "70 g ikki metall aralashmasi sovuq konsentrlangan nitrat kislota bilan ishlanganda metall(II) nitrat, azot(IV) oksid va erimay qolgan 54 g uch valentli metall (ishqorda eriydi, 67,2 l (n.sh.) xlor bilan reaksiyaga kirishadi) olindi. NO₂ KOH eritmasiga yuttirilganda hosil bo‘lgan tuzlardan biri qizdirilganda 2,8 l (n.sh.) kislorod ajraladi. Yengilroq metallning nisbiy atom massasini aniqlang.",
+     "javob": "n(Cl₂) = 3 mol: 2M + 3Cl₂ → 2MCl₃ → n(M) = 2 mol; Ar = 54 / 2 = 27 (Al).\nIkkinchi metall: 16 g; O₂ 0,125 → KNO₃ 0,25 → NO₂ 0,5 → 0,25 mol; Ar = 64 (Cu).\nYengilroq metall — alyuminiy, Ar = <b>27</b>"
+    },
+    {
+     "savol": "NaH va Al₄C₃ aralashmasi suvda eritilganda 78 g cho‘kma hosil bo‘ldi va gaz ajraldi. Eritmaga (cho‘kmasi bilan) asta-sekin HCl qo‘shilganda cho‘kma massasi 312 g gacha ortib, so‘ng kamaydi. Ajralgan gazlar aralashmasining o‘rtacha molyar massasini (g/mol) aniqlang.",
+     "javob": "NaH + H₂O → NaOH + H₂\nAl₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄\nJami Al: 312 / 78 = 4 mol → Al₄C₃ 1 mol, CH₄ 3 mol.\nNa[Al(OH)₄]: 4 − 1 = 3 mol → NaH 3 mol, H₂ 3 mol.\nM = (3 · 2 + 3 · 16) / 6 = <b>9 g/mol</b>"
+    },
+    {
+     "savol": "35,2 g moy kislotaga stexiometrik miqdorda natriy ta’sir ettirildi. Ajralgan gaz 8,96 l (n.sh.) C₂H₂ bilan aralashtirildi. Hosil bo‘lgan aralashmani to‘liq yondirish uchun necha mol havo kerak? φ(O₂) = 0,2.",
+     "javob": "n(C₃H₇COOH) = 35,2 / 88 = 0,4 mol.\n2C₃H₇COOH + 2Na → 2C₃H₇COONa + H₂\nn(H₂) = 0,2 mol; n(C₂H₂) = 0,4 mol.\nO₂: 0,4 · 2,5 + 0,2 · 0,5 = 1,1 mol.\nn(havo) = 1,1 / 0,2 = <b>5,5 mol</b>"
+    },
+    {
+     "savol": "Fenol va noma’lum aromatik amindan iborat 15,95 g aralashma 1568 ml (n.sh.) HCl yoki 24 g 15% li NaOH eritmasi bilan ta’sirlasha oladi. Amin tarkibiga mos keladigan, benzol halqasi bor aminlar (izomerlar) sonini aniqlang.",
+     "javob": "Fenol: 24 · 0,15 / 40 = 0,09 mol = 8,46 g.\nAmin: 1,568 / 22,4 = 0,07 mol; m = 7,49 g; M = 107 → C₇H₉N.\nBenzilamin, N-metilanilin, o-, m- va p-toluidin — <b>5</b> ta"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "x mol litiy suyultirilgan nitrat kislota eritmasida to‘liq eritildi. Natijada geliyga nisbatan zichligi 7,5 bo‘lgan 0,6 mol gazlar aralashmasi (N₂O va H₂) olindi: litiyning bir qismi kislota bilan, ortiqchasi suv bilan reaksiyaga kirishgan.\n1) x ni aniqlang.\n2) Reaksiyaga kirishgan suv miqdorini (mol) aniqlang.\n3) Nitrat kislota bilan reaksiyaga kirishgan litiy miqdorini (mol) aniqlang.\n4) Eritmadagi suv massasi necha g ortgan?\n5) Olingan eritma necha g Al bilan ta’sirlashib, tetragidroksokompleks hosil qiladi?\n6) Eritma bug‘latilib, quruq qoldiq Li₂O gacha qizdirilsa, massasi necha g kamayadi?",
+     "yechim": "M = 30: 44a + 2(0,6 − a) = 18 → a = 0,4 mol N₂O; 0,2 mol H₂.\n8Li + 10HNO₃ → 8LiNO₃ + N₂O + 5H₂O\n2Li + 2H₂O → 2LiOH + H₂\n\n1) 3,2 + 0,4 = 3,6 mol\n2) 0,4 mol\n3) 3,2 mol\n4) 2 − 0,4 = 1,6 mol; 28,8 g\n5) n(Al) = n(LiOH) = 0,4 mol; m = 10,8 g\n6) 4LiNO₃ → 2Li₂O + 4NO₂ + O₂\n2LiOH → Li₂O + H₂O\nLiNO₃: 3,2 · 69 − 1,6 · 30 = 172,8 g; LiOH: 0,2 · 18 = 3,6 g; jami 176,4 g"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) CH₃CHO + Cu(OH)₂ → (t) ...\n2) butanol-2 → (Al₂O₃, t) buten-2 + ...\n3) C₂H₅Cl + O₂ → 2CO₂ + ...\n4) C₂H₅COOH + Na → ...\n5) ... → 2,4,6-tribromfenol + HBr\n6) stirol + KMnO₄ → kaliy benzoat + K₂CO₃ + ...",
+     "yechim": "1) CH₃CHO + 2Cu(OH)₂ → CH₃COOH + Cu₂O + 2H₂O (yig‘indi 7)\n2) CH₃CH(OH)CH₂CH₃ → CH₃CH=CHCH₃ + H₂O (yig‘indi 3)\n3) C₂H₅Cl + 3O₂ → 2CO₂ + 2H₂O + HCl (yig‘indi 9)\n4) 2C₂H₅COOH + 2Na → 2C₂H₅COONa + H₂ (yig‘indi 7)\n5) C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr (yig‘indi 8)\n6) 3C₆H₅CH=CH₂ + 10KMnO₄ → 3C₆H₅COOK + 3K₂CO₃ + 10MnO₂ + KOH + 4H₂O (yig‘indi 34)"
+    },
+    {
+     "ball": 25,
+     "savol": "Alyuminiy oksid natriy gidroksid eritmasida eritildi [1-tajriba]. Eritmaga mo‘l nitrat kislota qo‘shildi [2-tajriba]. Hosil bo‘lgan alyuminiy tuzi ajratib olinib, qizdirildi [3-tajriba]. Ajralgan gazlar aralashmasi kalsiy gidroksid eritmasiga to‘liq yuttirildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 3-tajribada 1 mol tuz parchalansa, qattiq modda massasi necha g kamayadi?\n3) 4-tajribada 4,48 l (n.sh.) gazlar aralashmasi yutilgan bo‘lsa, hosil bo‘lgan tuz massasini (g) aniqlang.",
+     "yechim": "1) Al₂O₃ + 2NaOH + 3H₂O → 2Na[Al(OH)₄]\nNa[Al(OH)₄] + 4HNO₃ → Al(NO₃)₃ + NaNO₃ + 4H₂O\n4Al(NO₃)₃ → 2Al₂O₃ + 12NO₂ + 3O₂\n4NO₂ + O₂ + 2Ca(OH)₂ → 2Ca(NO₃)₂ + 2H₂O\n\n2) 213 g Al(NO₃)₃ dan 51 g Al₂O₃ qoladi: 213 − 51 = 162 g\n\n3) Gazlar 0,2 mol, NO₂ : O₂ = 4 : 1 → NO₂ 0,16 mol; n(Ca(NO₃)₂) = 0,08 mol; m = 0,08 · 164 = 13,12 g"
+    }
+   ]
+  },
+  {
+   "variant": "2026-yil 22-fevral, I smena",
+   "manba_test": 20,
+   "ochiq": [
+    {
+     "savol": "0,4 mol alyuminiy karbid va bariy sulfit aralashmasi xlorid kislotada eritilganda geliyga nisbatan zichligi 5,2 bo‘lgan gazlar aralashmasi hosil bo‘ldi. Dastlabki aralashma massasini (g) aniqlang.",
+     "javob": "Al₄C₃ + 12HCl → 4AlCl₃ + 3CH₄\nBaSO₃ + 2HCl → BaCl₂ + SO₂ + H₂O\nM = 20,8; Al₄C₃ a, BaSO₃ b: 48a + 64b = 20,8(3a + b) → a = 3b.\na = 0,3; b = 0,1 mol.\nm = 0,3 · 144 + 0,1 · 217 = <b>64,9 g</b>"
+    },
+    {
+     "savol": "Natriy xlorid eritmasi tuz to‘liq parchalanguncha elektroliz qilindi. Olingan eritmaga 250 ml 2 M sulfat kislota quyildi. Hosil bo‘lgan natriy gidrosulfat massasi natriy sulfatnikidan 7,6 g ko‘p. Elektrolizga sarflangan tok miqdorini (F) aniqlang.",
+     "javob": "2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂\nn(H₂SO₄) = 0,5 mol: NaHSO₄ a, Na₂SO₄ b: a + b = 0,5; 120a − 142b = 7,6 → a = 0,3; b = 0,2.\nn(NaOH) = 0,3 + 0,4 = 0,7 mol.\nQ = <b>0,7 F</b>"
+    },
+    {
+     "savol": "1040 g 20% li bariy xlorid eritmasiga 100 g oleum qo‘shildi. Eritmada 6,5 g sulfat kislota, 73 g HCl va 827,5 g suv borligi ma’lum. Oleumdagi SO₃ ning massa ulushini (%) aniqlang.",
+     "javob": "Dastlabki suv: 1040 · 0,8 = 832 g. SO₃ ga sarflangan suv: 832 − 827,5 = 4,5 g = 0,25 mol.\nSO₃ + H₂O → H₂SO₄\nm(SO₃) = 0,25 · 80 = 20 g.\nω = 20 / 100 = <b>20%</b>"
+    },
+    {
+     "savol": "To‘yingan karbon kislotaning kaliyli tuzi KOH bilan suyuqlantirilganda 17,4 g A uglevodorod hosil bo‘ldi. Shuncha miqdor tuzning suvli eritmasi elektroliz qilinganda 17,1 g B uglevodorod olindi. A moddaning molyar massasini (g/mol) aniqlang.",
+     "javob": "RCOOK + KOH → RH + K₂CO₃ (A = RH)\n2RCOOK + 2H₂O → R–R + 2CO₂ + H₂ + 2KOH (B = R–R)\nR ning massasi M, tuz n mol: n(M + 1) = 17,4; (n/2) · 2M = nM = 17,1 → n = 0,3; M = 57 (C₄H₉).\nA — C₄H₁₀, M = <b>58 g/mol</b>"
+    },
+    {
+     "savol": "Etanal bug‘i va vodorod 1 : 2 mol nisbatda aralashtirilib, 300 kPa bosim va 400 °C da yopiq idishda etanolga aylantirildi. Jarayon oxirida bosim 20% ga kamaygan bo‘lsa (T = const), etanalning etanolga aylanish unumini (%) aniqlang.",
+     "javob": "CH₃CHO + H₂ → C₂H₅OH\nDastlab 1 + 2 = 3 mol gaz; bosim 20% kamaygan → 3 · 0,2 = 0,6 mol kamaygan.\nReaksiyaga kirgan etanal 0,6 mol (1 mol dan).\nUnum = <b>60%</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "y g mis x g 25,2% li nitrat kislota eritmasida to‘liq, kislota qoldiqsiz eritildi. Tarkibida 0,8 mol kislorod atomi bo‘lgan NO va NO₂ aralashmasi hosil bo‘ldi. Olingan tuz qizdirilganda 56 g qattiq qoldiq qoldi.\n1) x ni aniqlang.\n2) y ni aniqlang.\n3) NO hajmini (l, n.sh.) aniqlang.\n4) Mis eriganda hosil bo‘lgan NO₂ massasini (g) aniqlang.\n5) Oxirgi eritmadagi suv massasini (g) toping.\n6) y g misni eritish uchun necha mol konsentrlangan H₂SO₄ sarflanadi?",
+     "yechim": "2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂\nn(CuO) = 56 / 80 = 0,7 mol = n(Cu).\nElektronlar: 0,7 · 2 = 1,4 mol. NO a, NO₂ b: a + 2b = 0,8; 3a + b = 1,4 → a = 0,4; b = 0,2.\n\n1) HNO₃ = 2 · 0,7 + 0,4 + 0,2 = 2 mol = 126 g; x = 126 / 0,252 = 500 g\n2) y = 0,7 · 64 = 44,8 g\n3) 0,4 · 22,4 = 8,96 l\n4) 0,2 · 46 = 9,2 g\n5) 500 − 126 = 374 g; reaksiyada 1 mol suv (18 g) hosil bo‘ladi; 392 g\n6) Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O\nn(H₂SO₄) = 1,4 mol"
+    },
+    {
+     "ball": 25,
+     "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) C₂H₅I + Na → ...\n2) C₆H₅OH + Br₂ → ...\n3) C₆H₅Cl + 2NaOH → (t, Cu) ...\n4) C₂H₅OH → (Al₂O₃, 300 °C) ...\n5) CH₃CHCl₂ + 2NaOH (suvli) → ...\n6) C₂H₅OH + K₂Cr₂O₇ + H₂SO₄ → CH₃COOH + ...",
+     "yechim": "1) 2C₂H₅I + 2Na → C₄H₁₀ + 2NaI (yig‘indi 7)\n2) C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr (yig‘indi 8)\n3) C₆H₅Cl + 2NaOH → C₆H₅ONa + NaCl + H₂O (yig‘indi 6)\n4) C₂H₅OH → C₂H₄ + H₂O (yig‘indi 3)\n5) CH₃CHCl₂ + 2NaOH → CH₃CHO + 2NaCl + H₂O (yig‘indi 7)\n6) 3C₂H₅OH + 2K₂Cr₂O₇ + 8H₂SO₄ → 3CH₃COOH + 2Cr₂(SO₄)₃ + 2K₂SO₄ + 11H₂O (yig‘indi 31)"
+    },
+    {
+     "ball": 25,
+     "savol": "Natriy kislorodda yondirildi [1-tajriba]. Hosil bo‘lgan modda kaliy permanganatning sulfat kislotali eritmasi bilan ta’sirlashdi [2-tajriba]. Ajralgan gaz piritni yondirishga sarflandi [3-tajriba]. Olingan qattiq qoldiq natriy gidroksid bilan suyuqlantirildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 1-tajribada 9,2 g natriydan necha g mahsulot olinadi?\n3) 4-tajribada 16 g natriy gidroksid sarflangan bo‘lsa, hosil bo‘lgan tuz massasini (g) aniqlang.",
+     "yechim": "1) 2Na + O₂ → Na₂O₂\n5Na₂O₂ + 2KMnO₄ + 8H₂SO₄ → 5O₂ + 2MnSO₄ + K₂SO₄ + 5Na₂SO₄ + 8H₂O\n4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂\nFe₂O₃ + 2NaOH → 2NaFeO₂ + H₂O\n\n2) n(Na) = 0,4 mol; n(Na₂O₂) = 0,2 mol; m = 15,6 g\n\n3) n(NaOH) = 0,4 mol = n(NaFeO₂); m = 0,4 · 111 = 44,4 g"
+    }
+   ]
+  },
+  {
+   "variant": "2026-yil 22-fevral, II smena",
+   "manba_test": 21,
+   "ochiq": [
+    {
+     "savol": "114,8 g rux kuporosidan (ZnSO₄·7H₂O) tayyorlangan 10% li eritmaga 12 g magniy qo‘shildi. So‘ng 365 g 20% li xlorid kislota eritmasi qo‘shildi. Oxirgi eritma massasini (g) hisoblang.",
+     "javob": "n(ZnSO₄·7H₂O) = 114,8 / 287 = 0,4 mol; ZnSO₄ 64,4 g → eritma 644 g.\nMg + ZnSO₄ → MgSO₄ + Zn\nMg 0,5 mol: 0,4 mol Zn ajraladi, 0,1 mol Mg ortadi. HCl 2 mol — ortiqcha.\nZn va Mg eriydi: H₂ = 0,4 + 0,1 = 0,5 mol = 1 g.\nm = 644 + 12 + 365 − 1 = <b>1020 g</b>"
+    },
+    {
+     "savol": "Mis(II) sulfatning to‘yingan eritmasida foiz konsentratsiya va eruvchanlik koeffitsiyenti (g / 100 g suv) 5 : 7 nisbatda. Eritmaning molyal konsentratsiyasini (mol/kg) aniqlang.",
+     "javob": "ω = 100S / (100 + S); ω / S = 100 / (100 + S) = 5/7 → S = 40 g.\n1 kg suvda 400 g CuSO₄: 400 / 160 = <b>2,5 mol/kg</b>"
+    },
+    {
+     "savol": "Molyar massasi 126 g/mol bo‘lgan binar birikma (rangsiz gaz) to‘liq parchalanganda o‘rtacha molyar massasi 63 g/mol bo‘lgan ikki gaz hosil bo‘ldi: biri ikki atomli oddiy modda, ikkinchisi murakkab modda. Binar birikma molekulasidagi atomlar sonini aniqlang.",
+     "javob": "O‘rtacha molyar massa 2 marta kamaygan → 1 mol dan 2 mol gaz hosil bo‘lgan.\nM = 126: PF₅ (31 + 5 · 19 = 126).\nPF₅ → PF₃ + F₂\nTekshiruv: (88 + 38) / 2 = 63.\nPF₅ da <b>6</b> ta atom"
+    },
+    {
+     "savol": "13,95 g organik modda to‘liq yonganda 0,25 mol CO₂ va 0,3 mol HCl hosil bo‘ldi. Molekulasida 1 ta to‘rtlamchi uglerod atomi va 2 ta metil radikali bor. Moddaning mo‘l NaOH bilan gidrolizidan hosil bo‘ladigan organik tuzning molyar massasini (g/mol) aniqlang.",
+     "javob": "m(C) + m(H) + m(Cl) = 3 + 0,3 + 10,65 = 13,95 g — kislorod yo‘q.\nC : H : Cl = 0,25 : 0,3 : 0,3 = 5 : 6 : 6 → C₅H₆Cl₆: (CH₃)₂C(CCl₃)₂.\n(CH₃)₂C(CCl₃)₂ + 8NaOH → (CH₃)₂C(COONa)₂ + 6NaCl + 4H₂O\nM(C₅H₆O₄Na₂) = 60 + 6 + 64 + 46 = <b>176 g/mol</b>"
+    },
+    {
+     "savol": "46,8 g organik modda to‘liq yonganda 44,8 l (n.sh.) CO₂, 4,48 l (n.sh.) N₂ va 2,2 mol suv hosil bo‘ldi. Modda xlorid kislota bilan qizdirilganda C₂H₆NO₂Cl tarkibli tuz va spirt hosil bo‘ldi. Spirtning molyar massasini (g/mol) aniqlang.",
+     "javob": "C 2 mol, H 4,4 mol, N 0,4 mol; O: (46,8 − 24 − 4,4 − 5,6) / 16 = 0,8 mol.\nC : H : N : O = 5 : 11 : 1 : 2 → C₅H₁₁NO₂.\nTuz — glitsin gidroxloridi, demak modda glitsinning efiri: H₂NCH₂COOC₃H₇.\nH₂NCH₂COOC₃H₇ + HCl + H₂O → ClH₃NCH₂COOH + C₃H₇OH\nM(C₃H₇OH) = <b>60 g/mol</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "0,8 mol/l li 625 ml sulfat kislota eritmasiga (ρ = 1,04 g/ml) 37,4 g oleum — SO₃·nH₂SO₄ qo‘shildi [1-eritma]. Unga mo‘l bariy gidroksid qo‘shilsa, 209,7 g cho‘kma tushadi. Xuddi shuncha oleum stexiometrik miqdorda NaOH bo‘lgan 189,8 g eritma bilan to‘liq neytrallandi [2-eritma].\n1) n ning qiymatini aniqlang.\n2) 1-eritmadagi suv massasini (g) aniqlang.\n3) 2-eritmadagi tuzning massa ulushini (%) aniqlang.\n4) 2-eritmadan necha g suv bug‘latilsa, faqat Glauber tuzi (Na₂SO₄·10H₂O) qoladi?",
+     "yechim": "n(H₂SO₄) = 0,625 · 0,8 = 0,5 mol (49 g); eritma 650 g.\nn(BaSO₄) = 209,7 / 233 = 0,9 mol → oleumda 0,4 mol S.\nSO₃ a, H₂SO₄ b: a + b = 0,4; 80a + 98b = 37,4 → a = 0,1; b = 0,3.\n\n1) n = 3\n2) SO₃ + H₂O → H₂SO₄ ga 0,1 mol suv ketadi: 650 − 49 − 1,8 = 599,2 g\n3) H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O\nNa₂SO₄ 0,4 mol = 56,8 g; eritma 37,4 + 189,8 = 227,2 g; ω = 25%\n4) Na₂SO₄·10H₂O: 0,4 · 322 = 128,8 g; bug‘latiladi 227,2 − 128,8 = 98,4 g"
+    },
+    {
+     "ball": 25,
+     "savol": "Quyidagi reaksiyalarni tenglashtirilgan holda yozing.\n1) CH₃COOAg → (suvli eritma elektrolizi) ...\n2) CH₂=C(CH₃)₂ + KMnO₄ + H₂SO₄ → CO₂ + CH₃COCH₃ + ...\n3) C₆H₅COONa + NaOH → (t) ...\n4) ... + ... (suvli) → CH₃COCH₃ + 2NaCl + ...\n5) CH₃CH₂CHO + 2Cl₂ → ...\n6) CH₃COOH + PCl₅ → ...",
+     "yechim": "1) 2CH₃COOAg → 2Ag + C₂H₆ + 2CO₂\n2) 5CH₂=C(CH₃)₂ + 8KMnO₄ + 12H₂SO₄ → 5CO₂ + 5CH₃COCH₃ + 8MnSO₄ + 4K₂SO₄ + 17H₂O\n3) C₆H₅COONa + NaOH → C₆H₆ + Na₂CO₃\n4) CH₃CCl₂CH₃ + 2NaOH → CH₃COCH₃ + 2NaCl + H₂O\n5) CH₃CH₂CHO + 2Cl₂ → CH₃CCl₂CHO + 2HCl\n6) CH₃COOH + PCl₅ → CH₃COCl + POCl₃ + HCl"
+    },
+    {
+     "ball": 25,
+     "savol": "Qizil rangli A oddiy modda B tuz bilan reaksiyaga kirishib, C oksid va D tuzni hosil qiladi. D tuz alangani binafsha rangga bo‘yaydi va kumush nitrat bilan oq cho‘kma beradi. A tarkibidagi element suyak mustahkamligini ta’minlaydi.\n1) A ning konsentrlangan sulfat kislota bilan reaksiyasini tenglashtirib yozing.\n2) B ning katalizatorsiz parchalanish reaksiyasini tenglashtirib yozing.\n3) C va iliq suv orasidagi reaksiyani tenglashtirib yozing.\n4) B ning xlorid kislota bilan reaksiyasini tenglashtirib yozing.",
+     "yechim": "A — qizil fosfor P; B — KClO₃; C — P₂O₅; D — KCl.\n6P + 5KClO₃ → 3P₂O₅ + 5KCl\n\n1) 2P + 5H₂SO₄ → 2H₃PO₄ + 5SO₂ + 2H₂O\n2) 4KClO₃ → 3KClO₄ + KCl\n3) P₂O₅ + 3H₂O → 2H₃PO₄\n4) KClO₃ + 6HCl → KCl + 3Cl₂ + 3H₂O"
+    }
+   ]
+  }
+ ],
  "toplamlar": [
   {
    "id": "v02",
@@ -7,6 +698,377 @@
    "mavzu": "Milliy sertifikat formatida, aralash mavzular",
    "ochilish": "2026-12-20T11:00:00+05:00",
    "manba": "R. Bo‘riyev, «Kimyo. Yechimlar» (BioKimyo, 2026), 2-variant (V-02)",
+   "yopiq": [
+    {
+     "savol": "ˣMn va ʸFe atomlari o‘zaro izoton bo‘lsa, x va y (massa sonlari) uchun quyidagi munosabatlardan qaysi biri o‘rinli hisoblanadi?",
+     "variantlar": [
+      "x = y + 1",
+      "y = x − 2",
+      "x = y − 1",
+      "y = x"
+     ],
+     "javob": "C",
+     "yechim": "Izotonlarda neytronlar soni teng\nN(Mn) = x − 25\nN(Fe) = y − 26\nx − 25 = y − 26\nx = y − 1"
+    },
+    {
+     "savol": "Elektron pog‘onasida jami 81 ta orbital mavjud. Ushbu pog‘onaning harf bilan belgilanishini aniqlang.",
+     "variantlar": [
+      "R",
+      "T",
+      "Q",
+      "S"
+     ],
+     "javob": "D",
+     "yechim": "Pog‘onadagi orbitallar soni = n²\nn² = 81\nn = 9\nK(1), L(2), M(3), N(4), O(5), P(6), Q(7), R(8), S(9)\nn = 9 → S"
+    },
+    {
+     "savol": "Ikkita pog‘onaning bosh kvant sonlari qiymatlari o‘rtasidagi farq 3 ga teng, ularning maksimal elektronlar soni va orbitallar soni yig‘indisi 87 ga teng bo‘lsa, bosh kvant soni qiymati katta bo‘lgan pog‘onani toping.",
+     "variantlar": [
+      "4",
+      "6",
+      "2",
+      "5"
+     ],
+     "javob": "D",
+     "yechim": "Pog‘onada elektronlar 2n², orbitallar n² → birgalikda 3n²\n3n₁² + 3n₂² = 87\nn₁² + n₂² = 29\nn₁ − n₂ = 3\nn₁ = 5, n₂ = 2 (25 + 4 = 29)"
+    },
+    {
+     "savol": "Orbital kvant soni 8 ga teng bo‘lgan pog‘onachaga eng ko‘pi bilan nechta elektron sig‘adi?",
+     "variantlar": [
+      "34",
+      "32",
+      "16",
+      "17"
+     ],
+     "javob": "A",
+     "yechim": "Orbitallar soni = 2l + 1 = 2 · 8 + 1 = 17\nElektronlar = 2 · 17 = 34"
+    },
+    {
+     "savol": "Quyidagilardan qaysi biri amfoter elektrolit hisoblanadi?",
+     "variantlar": [
+      "NH₄OH",
+      "H₂O",
+      "H₃PO₄",
+      "HNO₃"
+     ],
+     "javob": "B",
+     "yechim": "Suv ham H⁺ beradi, ham H⁺ biriktiradi\nH₂O ⇄ H⁺ + OH⁻\nH₂O + H⁺ → H₃O⁺\nNH₄OH — asos, H₃PO₄ va HNO₃ — kislota"
+    },
+    {
+     "savol": "Suvda sp³ orbitallar soni qancha?",
+     "variantlar": [
+      "4",
+      "12",
+      "8",
+      "0"
+     ],
+     "javob": "A",
+     "yechim": "Suvda faqat O atomi gibridlangan (sp³)\nBitta sp³ atomda 4 ta gibrid orbital"
+    },
+    {
+     "savol": "Zichligi va foiz konsentratsiyasi 1:8 bo‘lgan eritmaning titri 0,125 g/ml bo‘lsa eritmaning massa ulushini (%) toping.",
+     "variantlar": [
+      "0,1",
+      "0,2",
+      "10",
+      "2"
+     ],
+     "javob": "C",
+     "yechim": "ω(%) = 8ρ\nTitr T = ρ · ω(%) / 100\n0,125 = ρ · 8ρ / 100\nρ² = 1,5625\nρ = 1,25 g/ml\nω = 8 · 1,25 = 10%"
+    },
+    {
+     "savol": "Quyidagi usullarning qaysilari tuz eritmasidagi erigan moddaning massa ulushini oshiradi?\n1) eritmaga suv qo‘shish;\n2) eritmada shu tuzdan yana eritish;\n3) eritmadan suvni bug‘latish;\n4) eritmaning bir qismini quyib olish.",
+     "variantlar": [
+      "1, 4",
+      "1, 2",
+      "faqat 4",
+      "2, 3"
+     ],
+     "javob": "D",
+     "yechim": "1) suv qo‘shish — ω kamayadi\n2) tuz qo‘shish — ω ortadi\n3) suvni bug‘latish — ω ortadi\n4) bir qismini quyib olish — ω o‘zgarmaydi"
+    },
+    {
+     "savol": "Suvda eriydigan tuzning 240 ml 1,5 M li eritmasiga uning 2,5 M 200 g (ρ = 1,25 g/ml) eritmasi aralashtirilganda 15,2% li (ρ = 1,175 g/ml) eritmasi hosil bo‘ldi, suvda eriydigan tuzning molyar massasini aniqlang. Aralashtirishda eritmalar hajmlari qo‘shiladi deb hisoblang.",
+     "variantlar": [
+      "98",
+      "114",
+      "104",
+      "94"
+     ],
+     "javob": "D",
+     "yechim": "n₁ = 0,240 · 1,5 = 0,36 mol\nV₂ = 200 / 1,25 = 160 ml\nn₂ = 0,160 · 2,5 = 0,40 mol\nn(jami) = 0,36 + 0,40 = 0,76 mol\nV(jami) = 240 + 160 = 400 ml\nm(eritma) = 400 · 1,175 = 470 g\nm(tuz) = 470 · 0,152 = 71,44 g\nM = 71,44 / 0,76 = 94 g/mol"
+    },
+    {
+     "savol": "60 °C dagi tezligi 1,6 mol/(l·min) bo‘lgan reaksiyani 40 °C da 1,5 mol/l konsentratsiya 5 marta kamayishi uchun qancha vaqt (sek) talab etiladi? (γ = 2) Berilgan konsentratsiya oralig‘ida reaksiya tezligini o‘zgarmas deb hisoblang.",
+     "variantlar": [
+      "180",
+      "0,4",
+      "3",
+      "1,2"
+     ],
+     "javob": "A",
+     "yechim": "v₄₀ = v₆₀ / 2^((60 − 40) / 10) = 1,6 / 2² = 0,4 mol/(l·min)\nc(oxirgi) = 1,5 / 5 = 0,3 mol/l\nΔc = 1,5 − 0,3 = 1,2 mol/l\nt = 1,2 / 0,4 = 3 min\nt = 3 · 60 = 180 s"
+    },
+    {
+     "savol": "Qaysi uglevodorod to‘liq yonganda hosil bo‘lgan karbonat angidrid va suvning modda miqdorlari teng bo‘ladi?",
+     "variantlar": [
+      "propen",
+      "propan",
+      "propin",
+      "metan"
+     ],
+     "javob": "A",
+     "yechim": "CₙH₂ₙ + 1,5nO₂ → nCO₂ + nH₂O\nn(CO₂) = n(H₂O) faqat CₙH₂ₙ da\n2C₃H₆ + 9O₂ → 6CO₂ + 6H₂O"
+    },
+    {
+     "savol": "Mis(II) nitratning 18,8% li suvli eritmasi elektrodlarda ajralayotgan gazlar hajmlari teng bo‘lguncha elektroliz qilindi. Olingan eritmadagi erigan modda konsentratsiyasini (%) aniqlang. Elektrodlar inert deb hisoblang.",
+     "variantlar": [
+      "12,6",
+      "18,9",
+      "13,97",
+      "14,4"
+     ],
+     "javob": "C",
+     "yechim": "100 g eritma olamiz: m(Cu(NO₃)₂) = 18,8 g\nn(Cu(NO₃)₂) = 18,8 / 188 = 0,1 mol\n1-bosqich: 2Cu(NO₃)₂ + 2H₂O → 2Cu + O₂ + 4HNO₃\nReaksiyadan: 0,1 mol Cu, 0,05 mol O₂ va 0,2 mol HNO₃ hosil bo‘ladi\nEritmadan chiqqan: 6,4 g Cu + 1,6 g O₂ = 8 g\nKatodda hali gaz yo‘q, shuning uchun suv elektrolizi davom etadi\n2-bosqich: 2H₂O → 2H₂ + O₂\nn(O₂) = y, n(H₂) = 2y\nGazlar teng: 2y = 0,05 + y\ny = 0,05 mol\nn(H₂O) parchalangan = 2y = 0,1 mol → 1,8 g\nm(eritma) = 100 − 8 − 1,8 = 90,2 g\nm(HNO₃) = 0,2 · 63 = 12,6 g\nω(HNO₃) = 12,6 / 90,2 · 100% = 13,97%"
+    },
+    {
+     "savol": "Noma’lum alken Pt katalizator ishtirokida 75% unum bilan gidrogenlanganda olingan aralashma tarkibidagi sp² gibridlangan orbitallarning sp³ orbitallarga nisbati 1 : 9,333 bo‘lsa, to‘yinmagan uglevodorodni aniqlang.",
+     "variantlar": [
+      "C₃H₆",
+      "C₄H₆",
+      "C₄H₈",
+      "C₂H₄"
+     ],
+     "javob": "C",
+     "yechim": "1 mol CₙH₂ₙ olamiz\nCₙH₂ₙ + H₂ → CₙH₂ₙ₊₂\nQolgan alken: 0,25 mol; alkan: 0,75 mol\nAlken molekulasida: 2 ta sp² C · 3 = 6 sp² orbital; (n − 2) ta sp³ C · 4 orbital\nAlkan molekulasida: n ta sp³ C · 4 orbital\nsp² orbitallar: 0,25 · 6 = 1,5\nsp³ orbitallar: 0,25 · 4(n − 2) + 0,75 · 4n = 4n − 2\n1,5 : (4n − 2) = 1 : 9,333\n4n − 2 = 14\nn = 4 → C₄H₈"
+    },
+    {
+     "savol": "Propen (CH₂=CH–CH₃) polimerlanganda monomer molekulasidagi qaysi uglerod atomlarining gibridlanish turi o‘zgaradi?",
+     "variantlar": [
+      "faqat 1-uglerod atomining",
+      "1- va 2-uglerod atomlarining",
+      "faqat 3-uglerod atomining",
+      "uchala uglerod atomining"
+     ],
+     "javob": "B",
+     "yechim": "nCH₂=CH–CH₃ → (–CH₂–CH(CH₃)–)n\nC₁ va C₂: sp² → sp³ (qo‘sh bog‘ uziladi)\nC₃ (metil): sp³ bo‘lib qoladi"
+    },
+    {
+     "savol": "25 °C dagi toza suvga NaOH qo‘shilganda pH qiymati 4 birlikka ortdi. Hosil bo‘lgan eritmada pH − pOH ayirmasini toping.",
+     "variantlar": [
+      "5",
+      "6",
+      "8",
+      "7"
+     ],
+     "javob": "C",
+     "yechim": "Toza suvda pH = 7\npH = 7 + 4 = 11\npOH = 14 − 11 = 3\npH − pOH = 11 − 3 = 8"
+    },
+    {
+     "savol": "Osh tuzi tibbiyotda qanday maqsadda ishlatiladi?",
+     "variantlar": [
+      "natriy metallini olishda",
+      "suyuq sovun olishda",
+      "fiziologik eritma tayyorlashda",
+      "dezinfeksiyalashda"
+     ],
+     "javob": "C",
+     "yechim": "Tibbiyotda 0,9% li NaCl eritmasi — fiziologik eritma\nNa olish va sovun ishlab chiqarish — sanoatga oid"
+    },
+    {
+     "savol": "1,03 g natriy galogenidni kislotali sharoitda oksidlash uchun 0,5 mol/l li KMnO₄ eritmasidan 4 ml sarflandi. Tuz formulasini toping.",
+     "variantlar": [
+      "NaCl",
+      "NaBr",
+      "NaI",
+      "NaF"
+     ],
+     "javob": "B",
+     "yechim": "10NaX + 2KMnO₄ + 8H₂SO₄ → 5X₂ + 2MnSO₄ + K₂SO₄ + 5Na₂SO₄ + 8H₂O\nn(KMnO₄) = 0,5 · 0,004 = 0,002 mol\nn(NaX) = 5 · 0,002 = 0,01 mol\nM(NaX) = 1,03 / 0,01 = 103 g/mol\nAr(X) = 103 − 23 = 80 → Br"
+    },
+    {
+     "savol": "500 ml 2·10⁻³ mol/l RbOH eritmasiga 0,16 g noma’lum qattiq ishqor qo‘shildi. 25 °C da eritmaning pH qiymati 12 bo‘ldi. Eritma hajmi o‘zgarmagan deb hisoblab, qo‘shilgan ishqor formulasini toping.",
+     "variantlar": [
+      "TlOH",
+      "KOH",
+      "NaOH",
+      "LiOH"
+     ],
+     "javob": "C",
+     "yechim": "n(RbOH) = 0,5 · 2 · 10⁻³ = 0,001 mol\npOH = 14 − 12 = 2 → [OH⁻] = 0,01 mol/l\nn(OH⁻) jami = 0,01 · 0,5 = 0,005 mol\nn(qo‘shilgan MeOH) = 0,005 − 0,001 = 0,004 mol\nM(MeOH) = 0,16 / 0,004 = 40 g/mol → NaOH"
+    },
+    {
+     "savol": "Temperatura 60 °C bo‘lganida birinchi reaksiya ikkinchi reaksiyaga nisbatan uch marta tezroq ketadi, agar birinchi va ikkinchi reaksiyalarning temperatura koeffitsiyenti tegishlicha 3 va 2 ga teng bo‘lsa, 30 °C da bu reaksiyalar tezliklari nisbatini toping.",
+     "variantlar": [
+      "0,667",
+      "0,45",
+      "0,889",
+      "1,5"
+     ],
+     "javob": "C",
+     "yechim": "60 °C da: v₁ : v₂ = 3\n60 → 30 °C: Δt = −30 °C (3 ta o‘n daraja)\nv₁ kamayadi: 3³ = 27 marta\nv₂ kamayadi: 2³ = 8 marta\n30 °C da: v₁ : v₂ = 3 · 8 : 27 = 0,889"
+    },
+    {
+     "savol": "H₂(g) + I₂(g) ⇄ 2HI(g) sistemada qaysi omil o‘zgartirilganda kimyoviy muvozanat siljimaydi?",
+     "variantlar": [
+      "harorat",
+      "bosim",
+      "vodorod konsentratsiyasi",
+      "vodorod yodid konsentratsiyasi"
+     ],
+     "javob": "B",
+     "yechim": "Chapda 1 + 1 = 2 mol gaz, o‘ngda 2 mol gaz\nGaz miqdori o‘zgarmaydi → bosim muvozanatni siljitmaydi\nHarorat va konsentratsiyalar muvozanatni siljitadi"
+    },
+    {
+     "savol": "Massasi 7,9 g bo‘lgan piridinni yoqish uchun zarur bo‘lgan kislorodni olish uchun necha gramm kaliy permanganatni parchalash zarur? Piridin formulasi C₅H₅N; yonishda azot N₂ holida ajraladi.",
+     "variantlar": [
+      "31,6",
+      "197,5",
+      "93,75",
+      "211,5"
+     ],
+     "javob": "B",
+     "yechim": "4C₅H₅N + 25O₂ → 20CO₂ + 10H₂O + 2N₂\nn(C₅H₅N) = 7,9 / 79 = 0,1 mol\nn(O₂) = 0,1 · 25 / 4 = 0,625 mol\n2KMnO₄ → K₂MnO₄ + MnO₂ + O₂ (t°)\nn(KMnO₄) = 2 · 0,625 = 1,25 mol\nm(KMnO₄) = 1,25 · 158 = 197,5 g"
+    },
+    {
+     "savol": "Butan katalizator ishtirokida qizdirildi. Muvozanat qaror topganda dastlabki butanning 75% i izobutanga aylandi. Butanning izomerlanish muvozanat konstantasini toping.",
+     "variantlar": [
+      "5",
+      "2",
+      "4",
+      "3"
+     ],
+     "javob": "D",
+     "yechim": "n-C₄H₁₀ ⇄ i-C₄H₁₀\n1 mol butan olamiz: muvozanatda i-C₄H₁₀ = 0,75 mol, n-C₄H₁₀ = 0,25 mol\nK = [i-C₄H₁₀] / [n-C₄H₁₀] = 0,75 / 0,25 = 3"
+    },
+    {
+     "savol": "Noma’lum metall tuzining 39,4 g miqdori to‘liq termik parchalanganda ikkita modda: hajmi 4,88 l (t = 25 °C, normal bosimda) bo‘lgan gazsimon modda va massasi 30,6 g qattiq modda hosil bo‘ldi. Tuzning formulasini aniqlang.",
+     "variantlar": [
+      "SrCO₃",
+      "BaCO₃",
+      "CaCO₃",
+      "MgCO₃"
+     ],
+     "javob": "B",
+     "yechim": "MeCO₃ → MeO + CO₂↑ (t°)\nm(gaz) = 39,4 − 30,6 = 8,8 g\nn(gaz) = 4,88 / 24,4 = 0,2 mol (25 °C da Vm ≈ 24,4 l/mol)\nM(gaz) = 8,8 / 0,2 = 44 g/mol → CO₂\nn(MeCO₃) = 0,2 mol\nM(MeCO₃) = 39,4 / 0,2 = 197 g/mol\nAr(Me) = 197 − 60 = 137 → Ba"
+    },
+    {
+     "savol": "Hajmi 100 ml 12,33% li (ρ = 1,03 g/ml) temir(II) xlorid eritmasi orqali xlor gazi eritmada temir(III) xlorid massasi temir(II) xlorid massasiga teng bo‘lguncha o‘tkazildi. Qancha hajm xlor gazi o‘tkazildi? Xlor hajmini litrda, normal sharoit uchun hisoblang.",
+     "variantlar": [
+      "0,672",
+      "0,553",
+      "0,448",
+      "0,491"
+     ],
+     "javob": "D",
+     "yechim": "m(eritma) = 100 · 1,03 = 103 g\nm(FeCl₂) = 103 · 0,1233 = 12,7 g\nn(FeCl₂) = 12,7 / 127 = 0,1 mol\n2FeCl₂ + Cl₂ → 2FeCl₃\nx mol FeCl₂ oksidlansin → x mol FeCl₃ hosil bo‘ladi\n162,5x = 127 · (0,1 − x)\n289,5x = 12,7\nx = 0,04387 mol\nn(Cl₂) = x / 2 = 0,02193 mol\nV(Cl₂) = 0,02193 · 22,4 = 0,491 l"
+    },
+    {
+     "savol": "Qaysi kislota to‘yingan bir asosli karbon kislotalarning gomologik qatoriga kirmaydi?",
+     "variantlar": [
+      "chumoli kislota",
+      "propion kislota",
+      "moy kislota",
+      "benzoy kislota"
+     ],
+     "javob": "D",
+     "yechim": "To‘yingan bir asosli kislotalar: CₙH₂ₙ₊₁COOH\nHCOOH, C₂H₅COOH, C₃H₇COOH — shu qatorga kiradi\nC₆H₅COOH — aromatik kislota"
+    },
+    {
+     "savol": "Metallmas oksidning 7,62 g massasi kaliy gidroksidning 125 g 13,44% li eritmasiga qo‘shilishi natijasida hosil bo‘lgan tuzning massa ulushi 10% ga teng bo‘ldi. Oksid va tuzning formulasini va oxirgi eritmadagi ishqorning massa ulushini aniqlang.",
+     "variantlar": [
+      "SO₂; K₂SO₃; 6,67%",
+      "SeO₃; K₂SeO₄; 7,6%",
+      "SO₃; K₂SO₄; 8,4%",
+      "N₂O₅; KNO₃; 10,1%"
+     ],
+     "javob": "B",
+     "yechim": "m(KOH) = 125 · 0,1344 = 16,8 g\nn(KOH) = 16,8 / 56 = 0,3 mol\nm(eritma) = 125 + 7,62 = 132,62 g\nm(tuz) = 132,62 · 0,10 = 13,262 g\nSeO₃ ni tekshiramiz: n(SeO₃) = 7,62 / 127 = 0,06 mol\nSeO₃ + 2KOH → K₂SeO₄ + H₂O\nm(K₂SeO₄) = 0,06 · 221 = 13,26 g\nn(KOH) qolgan = 0,3 − 0,12 = 0,18 mol\nm(KOH) qolgan = 0,18 · 56 = 10,08 g\nω(KOH) = 10,08 / 132,62 · 100% = 7,6%\n(SO₂ uchun: 0,119 mol K₂SO₃ = 18,8 g; SO₃ uchun: 16,6 g K₂SO₄ — 10% ga mos emas)"
+    },
+    {
+     "savol": "Azot(IV) oksidi o‘z tarkibidagi kislorod massasiga teng massali kislorod ishtirokida suvda eritilganda olingan eritmani to‘la neytrallash uchun 200 g 32% li NaOH eritmasidan sarflangan bo‘lsa, reaksiya uchun olingan kislorod hajmini (litr, n.sh.) aniqlang.",
+     "variantlar": [
+      "8,96",
+      "35,84",
+      "53,76",
+      "26,88"
+     ],
+     "javob": "B",
+     "yechim": "m(NaOH) = 200 · 0,32 = 64 g\nn(NaOH) = 64 / 40 = 1,6 mol\nHNO₃ + NaOH → NaNO₃ + H₂O\nn(HNO₃) = 1,6 mol\n4NO₂ + O₂ + 2H₂O → 4HNO₃\nn(NO₂) = 1,6 mol\nNO₂ dagi kislorod massasi = 1,6 · 2 · 16 = 51,2 g\nOlingan O₂ massasi = 51,2 g\nn(O₂) = 51,2 / 32 = 1,6 mol\nV(O₂) = 1,6 · 22,4 = 35,84 l"
+    },
+    {
+     "savol": "K. Sheele tomonidan kashf qilingan bu elementning EO₂ va E₃O₄ tarkibli birikmalari pirolyuzit va gausmanit deb nomlanadi. Bu moddalar 2:3 mol nisbatda aralashtirilganda E ning massa ulushi nechaga (%) teng bo‘ladi?",
+     "variantlar": [
+      "70,3",
+      "60,2",
+      "57,6",
+      "77,5"
+     ],
+     "javob": "A",
+     "yechim": "E — marganes: MnO₂ (pirolyuzit), Mn₃O₄ (gausmanit)\n2 mol MnO₂ : m = 2 · 87 = 174 g\n3 mol Mn₃O₄ : m = 3 · 229 = 687 g\nm(aralashma) = 174 + 687 = 861 g\nn(Mn) = 2 + 3 · 3 = 11 mol\nm(Mn) = 11 · 55 = 605 g\nω(Mn) = 605 : 861 · 100% = 70,3%"
+    },
+    {
+     "savol": "Molekulasida ikkita asimmetrik uglerod atomi mavjud C₈H₁₈ alkanni xalqaro nomenklatura bo‘yicha nomlang.",
+     "variantlar": [
+      "2,4-dimetilgeksan",
+      "2,3-dimetilgeksan",
+      "2,5-dimetilgeksan",
+      "3,4-dimetilgeksan"
+     ],
+     "javob": "D",
+     "yechim": "Asimmetrik C — to‘rt xil o‘rinbosarli\n3,4-dimetilgeksan: CH₃CH₂–C*H(CH₃)–C*H(CH₃)–CH₂CH₃ — C₃ va C₄ asimmetrik (2 ta)\n2,3-dimetilgeksan: faqat C₃ asimmetrik (C₂ da ikkita CH₃)\n2,4-dimetilgeksan: faqat C₄ asimmetrik\n2,5-dimetilgeksan: asimmetrik atom yo‘q"
+    },
+    {
+     "savol": "Uchta probirkada NaNO₃, (NH₄)₂SO₄ va NH₄Cl eritmalari bor. Ularga reagentlar qo‘shilganda kuzatilgan natijalar jadvalda keltirilgan. 1, 2 va 3-probirkalardagi moddalarni mos ravishda aniqlang.\n\n1-probirka: NaOH (qizdirib) — o‘zgarish yo‘q; AgNO₃ — o‘zgarish yo‘q\n2-probirka: NaOH (qizdirib) — o‘tkir hidli gaz; AgNO₃ — o‘zgarish yo‘q\n3-probirka: NaOH (qizdirib) — o‘tkir hidli gaz; AgNO₃ — oq cho‘kma",
+     "variantlar": [
+      "1 – NH₄Cl; 2 – NaNO₃; 3 – (NH₄)₂SO₄",
+      "1 – NaNO₃; 2 – (NH₄)₂SO₄; 3 – NH₄Cl",
+      "1 – NH₄Cl; 2 – (NH₄)₂SO₄; 3 – NaNO₃",
+      "1 – (NH₄)₂SO₄; 2 – NaNO₃; 3 – NH₄Cl"
+     ],
+     "javob": "B",
+     "yechim": "NH₄⁺ + OH⁻ → NH₃↑ + H₂O (t°, o‘tkir hid) → 2 va 3 da ammoniy tuzi\nNaNO₃ na NaOH, na AgNO₃ bilan o‘zgarish bermaydi → 1-probirka\nNH₄Cl + AgNO₃ → AgCl↓ (oq) + NH₄NO₃ → 3-probirka\n(NH₄)₂SO₄ AgNO₃ bilan cho‘kma bermaydi → 2-probirka"
+    },
+    {
+     "savol": "Ma’lum massali Zn bo‘lagi mo‘l miqdordagi xlorid kislota bilan to‘liq reaksiyaga kirishdi. Ajralgan vodorod hajmining (n.sh.) vaqtga bog‘liqligi grafikda keltirilgan (egri chiziq V(H₂) = 224 ml da gorizontal bo‘lib qoladi). Reaksiyaga kirishgan metall massasini (g) aniqlang.",
+     "variantlar": [
+      "0,812",
+      "1,3",
+      "0,65",
+      "0,975"
+     ],
+     "javob": "C",
+     "yechim": "Zn + 2HCl → ZnCl₂ + H₂↑\nGrafikdan: V(H₂) = 224 ml = 0,224 l\nn(H₂) = 0,224 / 22,4 = 0,01 mol\nn(Zn) = 0,01 mol\nm(Zn) = 0,01 · 65 = 0,65 g"
+    },
+    {
+     "savol": "",
+     "pdf": "https://raw.githubusercontent.com/najmiddinakhmadjonov011-pixel/telegram-kanal/main/kitob/milliy-pdf/v02-32.pdf",
+     "harf": 4,
+     "javob": "D",
+     "yechim": "C₁ : Cl dan +1, 2 ta H dan −2, C dan 0 → −1\nC₂ : O dan +1, 2 ta H dan −2, C dan 0 → −1\nFormula: C₈H₁₁ClO\nAtomlar soni: 8 + 11 + 1 + 1 = 21\nσ-bog‘lar = 21 − 1 = 20 (halqasiz molekula)\nπ-bog‘lar: C=C da 1 + C≡C da 2 = 3\nsp³ uglerodlar (C₁, CH₃, CH₂, C₂): 4 · 4 = 16 orbital\nsp² uglerodlar (CH=, =C): 2 · 3 = 6 orbital\nsp uglerodlar (C≡C): 2 · 2 = 4 orbital\nJami: 16 + 6 + 4 = 26"
+    },
+    {
+     "savol": "33–35-savollar bitta shartga tegishli. Hozir 33-savolga javob bering.",
+     "pdf": "https://raw.githubusercontent.com/najmiddinakhmadjonov011-pixel/telegram-kanal/main/kitob/milliy-pdf/v02-33-35.pdf",
+     "harf": 6,
+     "javob": "E",
+     "yechim": "CH₃–CHCl–CHCl–CH₂CH₂CH₃ + 2NaNH₂ → CH₃–C≡C–CH₂CH₂CH₃ (X, geksin-2) + 2NaCl + 2NH₃\n5CH₃C≡CC₃H₇ + 6KMnO₄ + 9H₂SO₄ → 5CH₃COOH + 5C₃H₇COOH + 6MnSO₄ + 3K₂SO₄ + 4H₂O\nY va Z: sirka kislota va moy kislota\nC₆H₁₄ → C₂H₆ + C₄H₈ (K — buten-1)\nCH₂=CH–CH₂CH₃ + BH₃, so‘ng H₂O₂ / OH⁻ → CH₃CH₂CH₂CH₂OH (T, butanol-1)\nC₄H₉OH + CuO → C₃H₇CHO (E, butanal) + Cu + H₂O\nC₃H₇CHO + Ag₂O → C₃H₇COOH (Y, moy kislota) + 2Ag\nC₂H₆ → C₂H₂ (L) + 2H₂ (t°)\nC₂H₂ + H₂O → CH₃CHO (M) (Hg²⁺, H⁺)\nCH₃CHO + 2Cu(OH)₂ → CH₃COOH (Z) + Cu₂O + 2H₂O\n33: Y = C₄H₈O₂ → 4 + 8 + 2 = 14 atom\n34: Z = C₂H₄O₂ → 2 + 4 + 2 = 8 atom\n35: E = C₄H₈O → 4 + 8 + 1 = 13 atom"
+    },
+    {
+     "savol": "33–35-savollar bitta shartga tegishli. Hozir 34-savolga javob bering.",
+     "pdf": "https://raw.githubusercontent.com/najmiddinakhmadjonov011-pixel/telegram-kanal/main/kitob/milliy-pdf/v02-33-35.pdf",
+     "harf": 6,
+     "javob": "B",
+     "yechim": "CH₃–CHCl–CHCl–CH₂CH₂CH₃ + 2NaNH₂ → CH₃–C≡C–CH₂CH₂CH₃ (X, geksin-2) + 2NaCl + 2NH₃\n5CH₃C≡CC₃H₇ + 6KMnO₄ + 9H₂SO₄ → 5CH₃COOH + 5C₃H₇COOH + 6MnSO₄ + 3K₂SO₄ + 4H₂O\nY va Z: sirka kislota va moy kislota\nC₆H₁₄ → C₂H₆ + C₄H₈ (K — buten-1)\nCH₂=CH–CH₂CH₃ + BH₃, so‘ng H₂O₂ / OH⁻ → CH₃CH₂CH₂CH₂OH (T, butanol-1)\nC₄H₉OH + CuO → C₃H₇CHO (E, butanal) + Cu + H₂O\nC₃H₇CHO + Ag₂O → C₃H₇COOH (Y, moy kislota) + 2Ag\nC₂H₆ → C₂H₂ (L) + 2H₂ (t°)\nC₂H₂ + H₂O → CH₃CHO (M) (Hg²⁺, H⁺)\nCH₃CHO + 2Cu(OH)₂ → CH₃COOH (Z) + Cu₂O + 2H₂O\n33: Y = C₄H₈O₂ → 4 + 8 + 2 = 14 atom\n34: Z = C₂H₄O₂ → 2 + 4 + 2 = 8 atom\n35: E = C₄H₈O → 4 + 8 + 1 = 13 atom"
+    },
+    {
+     "savol": "33–35-savollar bitta shartga tegishli. Hozir 35-savolga javob bering.",
+     "pdf": "https://raw.githubusercontent.com/najmiddinakhmadjonov011-pixel/telegram-kanal/main/kitob/milliy-pdf/v02-33-35.pdf",
+     "harf": 6,
+     "javob": "D",
+     "yechim": "CH₃–CHCl–CHCl–CH₂CH₂CH₃ + 2NaNH₂ → CH₃–C≡C–CH₂CH₂CH₃ (X, geksin-2) + 2NaCl + 2NH₃\n5CH₃C≡CC₃H₇ + 6KMnO₄ + 9H₂SO₄ → 5CH₃COOH + 5C₃H₇COOH + 6MnSO₄ + 3K₂SO₄ + 4H₂O\nY va Z: sirka kislota va moy kislota\nC₆H₁₄ → C₂H₆ + C₄H₈ (K — buten-1)\nCH₂=CH–CH₂CH₃ + BH₃, so‘ng H₂O₂ / OH⁻ → CH₃CH₂CH₂CH₂OH (T, butanol-1)\nC₄H₉OH + CuO → C₃H₇CHO (E, butanal) + Cu + H₂O\nC₃H₇CHO + Ag₂O → C₃H₇COOH (Y, moy kislota) + 2Ag\nC₂H₆ → C₂H₂ (L) + 2H₂ (t°)\nC₂H₂ + H₂O → CH₃CHO (M) (Hg²⁺, H⁺)\nCH₃CHO + 2Cu(OH)₂ → CH₃COOH (Z) + Cu₂O + 2H₂O\n33: Y = C₄H₈O₂ → 4 + 8 + 2 = 14 atom\n34: Z = C₂H₄O₂ → 2 + 4 + 2 = 8 atom\n35: E = C₄H₈O → 4 + 8 + 1 = 13 atom"
+    }
+   ],
    "ochiq": [
     {
      "savol": "xCaCO₃ → yCaO + yCO₂ + zCaCO₃ reaksiyada 5 mol ohaktosh qizdirildi va 2y − x qiymat z + 2 qiymatga teng bo‘lsa, ajralgan gaz hajmini (litr, n.sh.) aniqlang. Tenglamadagi x, y, z moddalar miqdorini (mol) ifodalaydi.",

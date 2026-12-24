@@ -111,12 +111,20 @@ for k, kim in savollar.items():
 _ochiq = [(f.name, json.loads(f.read_text(encoding="utf-8"))) for f in sorted((ROOT / "testlar").glob("*.json"))]
 _oy = ROOT / "kitob" / "ochiq-yozma.json"
 if _oy.exists():
-    _ochiq += [(f"{_oy.name} {t['id']}", t) for t in json.loads(_oy.read_text(encoding="utf-8"))["toplamlar"]]
+    _oyd = json.loads(_oy.read_text(encoding="utf-8"))
+    _ochiq += [(f"{_oy.name} {t.get('id') or t['variant']}", t) for t in _oyd["variantlar"] + _oyd["toplamlar"]]
 for nom, t in _ochiq:
     for i, q in enumerate(t.get("ochiq", []), 36):
         kalit = re.findall(r"<b>(.+?)</b>", q["javob"])
         if not kalit or not all(re.match(r"\d", k) for k in kalit):
             xatolar.append(f"{nom} {i}-savol: javobda kalit son <b>...</b> ichida bo'lishi kerak, hozir: {kalit}")
+
+# Kimyo haftalik testi va kitob/ochiq-yozma.json to'plamlari botda 43 savollik yaxlit test bo'ladi: 1–40, keyin 41–43
+for nom, t in _ochiq:
+    if t.get("ochiq") and t.get("yozma"):
+        bir = 35 if "variant" in t else len(t.get("yopiq", [])) + len(t.get("moslashtirish", []))
+        if (bir, len(t["ochiq"]), len(t["yozma"])) != (35, 5, 3):
+            xatolar.append(f"{nom}: 35 + 5 ochiq + 3 yozma bo'lishi kerak, hozir {bir} + {len(t['ochiq'])} + {len(t['yozma'])}")
 
 print(f"Tekshirildi: {sum(len(x) for x in vaqtlar.values())} ta post")
 for x in xatolar:

@@ -8,10 +8,11 @@
 - adaptiv: adaptiv test savollari banki — kitob/testlar-2-qism.json (58 mavzu, bo'lim va daraja bilan)
 - milliy: Milliy sertifikat imtihonlarida tushgan kimyo savollari (2023–2026), variantlar bo'yicha —
   kitob/milliy-sertifikat-kimyo.json. Yopiq testlar: matnlilari matn bo'lib, rasmli/jadvalli/moslashtirish
-  savollari kitob/milliy-pdf/ dagi PDF bo'lib (protect_content — ulashib, saqlab bo'lmaydi). Ochiq savollar kirmaydi.
-  Har savolda "javob" (kalit) va "yechim" (to'liq yechim matni) bor — botda alohida tugma bilan chiqadi.
-  Kalit yo'q: savolga "javob" ("A".."D") qo'shilsa, bot o'sha savolni tekshiradi va ball hisoblaydi.
-- ochiq: ochiq (36–40) va yozma (41–43) savollar — testlar/*.json va kitob/ochiq-yozma.json.
+  savollari kitob/milliy-pdf/ dagi PDF bo'lib (protect_content — ulashib, saqlab bo'lmaydi).
+  Har savolda "javob" (kalit) va "yechim" (to'liq yechim matni) bor — test tugagach ochiladi.
+- to'liq testlar (imtihon): milliy variantlar, haftalik kimyo testi va kitob/ochiq-yozma.json dagi to'plamlar 43 savoldan:
+  1–40 (yopiq, moslashtirish, ochiq), so'ng 41–43 (yozma ish). Bot ularni vaqt bilan beradi (100 + 80 daqiqa).
+  Milliy variantlarning 36–43-savollari kitob/ochiq-yozma.json dagi "variantlar" dan (variant nomi bo'yicha) qo'shiladi.
   Ochiq savol javobidagi <b>...</b> ichidagi sonlar kalit bo'ladi, bot o'quvchi yozgan sonni shu bilan solishtiradi.
 
 Deploy oldidan avtomatik ishga tushadi: python3 bot/build.py
@@ -35,29 +36,41 @@ def savol(q):
     return {"s": toza(q["savol"]), "v": v, "t": int(q["togri"]), "i": toza(q.get("izoh", ""))}
 
 
-def ochiq_toplam(d, tid, nomi, ochilish):
-    """Ochiq va yozma savollar: o — bot sonni tekshiradi, y — yechim va baholash ko'rsatiladi."""
+def tekshir(tid, qs):
+    """To'liq test 43 savol bo'lishi, 41–43 yozma bo'lishi va Telegram xabariga sig'ishi shart."""
+    if len(qs) != 43 or [q.get("tur") == "y" for q in qs] != [False] * 40 + [True] * 3:
+        raise SystemExit(f"{tid}: to'liq test 40 + 3 savol bo'lishi kerak, hozir {len(qs)} ta")
+    for q in qs:
+        uzun = len(q["s"]) + sum(len(x) + 4 for k in ("v", "chap", "ong") for x in q.get(k, []))
+        if uzun > (600 if q.get("pdf") else 3500):
+            raise SystemExit(f"{tid}, {q['teg']}: matn Telegram xabariga sig'maydi ({uzun} belgi)")
+    return qs
+
+
+def moslashtirish(q, n):
+    ch, o = [toza(x) for x in q["chap"]], [toza(x) for x in q["ong"]]
+    kalit = dict(re.findall(r"(\d)\s*[–-]\s*([A-F])", q["javob"]))
+    t = ["ABCDEF".index(kalit[str(i + 1)]) for i in range(len(ch))]
+    if max(t) >= len(o):
+        raise SystemExit(f"{n}-savol: moslashtirish kaliti variantlarga mos emas")
+    return {"tur": "m", "teg": f"{n}-savol · moslashtirish", "s": toza(q["savol"]), "chap": ch, "ong": o, "t": t,
+            "i": toza(q.get("izoh", ""))}
+
+
+def ochiq_yozma(d):
+    """36–43-savollar: o — bot sonni tekshiradi, y — yechim va baholash test tugagach ko'rsatiladi."""
     qs = []
-    n = 36
-    for q in d.get("ochiq", []):
+    for n, q in enumerate(d["ochiq"], 36):
         qs.append({"tur": "o", "teg": f"{n}-savol · ochiq savol", "s": toza(q["savol"]),
                    "k": [toza(x) for x in re.findall(r"<b>(.+?)</b>", q["javob"])], "y": toza(q["javob"])})
-        n += 1
-    n = 41
-    for q in d.get("yozma", []):
+    for n, q in enumerate(d["yozma"], 41):
         qs.append({"tur": "y", "teg": f"{n}-savol · yozma ish · {q.get('ball', 25)} ball", "s": toza(q["savol"]),
                    "y": toza(q["yechim"]), "b": toza(q.get("baholash", ""))})
-        n += 1
-    for q in qs:
-        if len(q["s"]) > 3500 or len(q["y"]) + len(q.get("b", "")) > 3500:
-            raise SystemExit(f"{tid}, {q['teg']}: matn Telegram xabariga sig'maydi (max 3500)")
-    return {"id": tid, "nomi": nomi, "mavzu": toza(d.get("mavzu", "")), "manba": toza(d.get("manba", "")),
-            "ochilish": ochilish, "savollar": qs}
+    return qs
 
 
 def main():
     testlar = []
-    ochiq = []
     for f in sorted((ROOT / "testlar").glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         m = re.search(r"(\d{4}-\d{2}-\d{2})", f.stem)
@@ -65,20 +78,22 @@ def main():
             continue
         fan = "🧬 Biologiya" if d.get("format_nomi") == "biologiya" else "🧪 Kimyo"
         savollar = [s for s in (savol(q) for q in d["yopiq"]) if s]
+        imtihon = bool(d.get("ochiq") and d.get("yozma"))
+        if imtihon:
+            try:
+                toliq = [{**q, "teg": f"{n}-savol"} for n, q in enumerate(savollar, 1)]
+                toliq += [moslashtirish(q, n) for n, q in enumerate(d.get("moslashtirish", []), len(toliq) + 1)]
+                savollar = tekshir(f.stem, toliq + ochiq_yozma(d))
+            except (SystemExit, KeyError, ValueError) as e:  # bitta haftalik test xatosi butun botni to'xtatmasin
+                print(f"OGOHLANTIRISH {f.name}: to'liq test bo'lmadi, faqat yopiq savollari chiqadi: {e}")
+                imtihon = False
         testlar.append({
-            "id": f.stem,
+            "id": f.stem, "imtihon": imtihon,
             "nomi": f"{fan} · Haftalik test №{d.get('raqam', '')}",
             "mavzu": toza(d.get("mavzu", "")),
             "ochilish": f"{m.group(1)}T20:00:00+05:00",
             "savollar": savollar,
         })
-        if d.get("ochiq") or d.get("yozma"):
-            ochiq.append(ochiq_toplam(d, f.stem, testlar[-1]["nomi"], testlar[-1]["ochilish"]))
-    of = ROOT / "kitob" / "ochiq-yozma.json"
-    if of.exists():
-        for d in json.loads(of.read_text(encoding="utf-8"))["toplamlar"]:
-            ochiq.append(ochiq_toplam(d, d["id"], d["nomi"], d["ochilish"]))
-    ochiq.sort(key=lambda t: t["ochilish"])
 
     bank = []
     korilgan = set()
@@ -149,6 +164,8 @@ def main():
     mf = ROOT / "kitob" / "milliy-sertifikat-kimyo.json"
     if mf.exists():
         md = json.loads(mf.read_text(encoding="utf-8"))
+        oy = json.loads((ROOT / "kitob" / "ochiq-yozma.json").read_text(encoding="utf-8"))
+        davom = {x["variant"]: x for x in oy["variantlar"]}
         for i, v in enumerate(md["variantlar"]):
             qs = []
             for q in v["savollar"]:
@@ -161,19 +178,29 @@ def main():
                 elif 4 <= len(q.get("v", [])) <= 6:
                     qs.append({"s": q["s"], "v": q["v"], "t": t, "i": toza(q.get("izoh", "")), "teg": teg,
                                "y": q.get("yechim", "")})
-            if qs:
-                milliy.append({"id": f"ms{i}", "nomi": f"🏛 Milliy sertifikat · {v['nomi']}", "qisqa": v["nomi"],
-                               "yil": int(v["yil"]), "milliy": True, "savollar": qs})
+            milliy.append({"id": f"ms{i}", "nomi": f"🏛 Milliy sertifikat · {v['nomi']}", "qisqa": v["nomi"],
+                           "yil": int(v["yil"]), "milliy": True, "imtihon": True,
+                           "izoh": "1–35-savollar shu variantning o‘ziniki. 36–43-savollar Nekov va Jurayevning "
+                                    "diagnostik testlaridan qo‘shilgan, ular bu imtihonda tushgan emas.",
+                           "savollar": tekshir(v["nomi"], qs + ochiq_yozma(davom[v["nomi"]]))})
+        for d in oy["toplamlar"]:
+            qs = []
+            for n, q in enumerate(d["yopiq"], 1):
+                qs.append({"s": toza(q["savol"]), "v": q.get("variantlar") or list("ABCDEF"[:q["harf"]]),
+                           "t": "ABCDEF".index(q["javob"]), "i": "", "teg": f"{n}-savol", "y": q["yechim"],
+                           **({"pdf": q["pdf"]} if q.get("pdf") else {})})
+            milliy.append({"id": d["id"], "nomi": d["nomi"], "qisqa": d["nomi"], "mavzu": toza(d["mavzu"]),
+                           "milliy": True, "imtihon": True, "izoh": f"Manba: {d['manba']}",
+                           "savollar": tekshir(d["id"], qs + ochiq_yozma(d))})
 
     out = {"testlar": testlar, "bank": bank, "materiallar": materiallar,
-           "sertifikatlar": sertifikatlar, "adaptiv": adaptiv, "milliy": milliy, "ochiq": ochiq}
+           "sertifikatlar": sertifikatlar, "adaptiv": adaptiv, "milliy": milliy}
     (ROOT / "bot" / "src" / "data.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     sn = sum(len(b["ids"]) for y in sertifikatlar for b in y["bolimlar"])
     print(f"testlar: {len(testlar)}, bank: {len(bank)} savol, materiallar: {len(materiallar)}, "
           f"sertifikat natijalari: {sn} post, adaptiv: {len(adaptiv)} mavzu, "
-          f"{sum(len(m['q']) for m in adaptiv)} savol, milliy sertifikat: {len(milliy)} variant, "
-          f"{sum(len(v['savollar']) for v in milliy)} savol, ochiq va yozma: {len(ochiq)} to'plam, "
-          f"{sum(len(t['savollar']) for t in ochiq)} savol")
+          f"{sum(len(m['q']) for m in adaptiv)} savol, to'liq testlar: milliy sertifikat: {len(milliy)} variant, "
+          f"{sum(len(v['savollar']) for v in milliy)} savol")
 
 
 if __name__ == "__main__":
