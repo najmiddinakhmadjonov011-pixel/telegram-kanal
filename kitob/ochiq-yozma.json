@@ -1,0 +1,51 @@
+{
+ "izoh": "Botdagi '✍️ Ochiq va yozma savollar' bo'limi uchun testlar/*.json dan tashqari to'plamlar (haftalik testlarniki o'zi olinadi). Formati testlar/*.json dagi kabi: 'ochiq' — javobdagi <b>son</b> ni bot tekshiradi; 'yozma' — yechim (va bo'lsa baholash) ko'rsatiladi.",
+ "toplamlar": [
+  {
+   "id": "v02",
+   "nomi": "🏛 Sinov testi · 2-variant (V-02)",
+   "mavzu": "Milliy sertifikat formatida, aralash mavzular",
+   "ochilish": "2026-12-20T11:00:00+05:00",
+   "manba": "R. Bo‘riyev, «Kimyo. Yechimlar» (BioKimyo, 2026), 2-variant (V-02)",
+   "ochiq": [
+    {
+     "savol": "xCaCO₃ → yCaO + yCO₂ + zCaCO₃ reaksiyada 5 mol ohaktosh qizdirildi va 2y − x qiymat z + 2 qiymatga teng bo‘lsa, ajralgan gaz hajmini (litr, n.sh.) aniqlang. Tenglamadagi x, y, z moddalar miqdorini (mol) ifodalaydi.",
+     "javob": "x = 5 mol. Kalsiy bo‘yicha: x = y + z → z = 5 − y.\n2y − 5 = (5 − y) + 2 → 3y = 12 → y = 4 mol.\nn(CO₂) = 4 mol; V = 4 · 22,4 = <b>89,6 l</b>"
+    },
+    {
+     "savol": "Bir xil tarkib va massaga ega ikkita sulfat kislota eritmasidan birinchisiga 108 ml suv qo‘shilganda 58,8% li, ikkinchisiga esa 49 g sof sulfat kislota qo‘shilganda 700/9% li eritma hosil bo‘ldi. Dastlabki eritmalardan bittasining massasini (g) toping. Suv zichligi 1 g/ml.",
+     "javob": "Eritma massasi m, undagi H₂SO₄ massasi a.\n1) a / (m + 108) = 0,588 → a = 0,588m + 63,504\n2) (a + 49) / (m + 49) = 7/9 → 9a + 441 = 7m + 343\n5,292m + 571,536 + 98 = 7m → 1,708m = 669,536 → m = <b>392 g</b>\nTekshiruv: a = 0,588 · 392 + 63,504 = 294 g (ω = 75%)."
+    },
+    {
+     "savol": "Co₂O₃ + HCl → CoCl₂ + Cl₂ + H₂O reaksiyasini eng kichik butun koeffitsiyentlar bilan tenglang. Mahsulotlar oldidagi koeffitsiyentlar yig‘indisini toping.",
+     "javob": "2Co⁺³ + 2e⁻ → 2Co⁺² | 1\n2Cl⁻ − 2e⁻ → Cl₂ | 1\nCo₂O₃ + 6HCl → 2CoCl₂ + Cl₂ + 3H₂O\nMahsulotlar: 2 + 1 + 3 = <b>6</b>"
+    },
+    {
+     "savol": "200 g sulfat kislota eritmasida mis metalli eritilganda 13,44 litr (n.sh.) SO₂ ajraldi. Eritmadagi tuz va ortib qolgan kislota massalari farqi 66,6 g bo‘lsa, dastlabki eritma konsentratsiyasini (%) aniqlang. Tuzning massasi ortib qolgan kislota massasidan katta deb hisoblang.",
+     "javob": "Cu + 2H₂SO₄ → CuSO₄ + SO₂↑ + 2H₂O\nn(SO₂) = 13,44 / 22,4 = 0,6 mol = n(CuSO₄); m(CuSO₄) = 0,6 · 160 = 96 g\nSarflangan H₂SO₄: 2 · 0,6 = 1,2 mol\nQolgan H₂SO₄: 96 − 66,6 = 29,4 g = 0,3 mol\nJami: 1,5 mol · 98 = 147 g; ω = 147 / 200 · 100% = <b>73,5%</b>"
+    },
+    {
+     "savol": "Sirka kislota 5,55 g metall gidroksidi bilan qoldiqsiz reaksiyaga kirishganda 11,85 g o‘rta tuz va suv hosil bo‘ldi. Hosil bo‘lgan suv hajmini (ml) toping. Suv zichligini 1 g/ml deb oling.",
+     "javob": "Me(OH)ₙ + nCH₃COOH → Me(CH₃COO)ₙ + nH₂O\nHar bir OH⁻ (17) o‘rniga CH₃COO⁻ (59) keladi: farq 42 g/mol.\nΔm = 11,85 − 5,55 = 6,3 g → n(OH⁻) = 6,3 / 42 = 0,15 mol = n(H₂O)\nm(H₂O) = 0,15 · 18 = 2,7 g → V = <b>2,7 ml</b>"
+    }
+   ],
+   "yozma": [
+    {
+     "ball": 25,
+     "savol": "Barcha reaksiya tenglamalarini yozing, hisoblashlarni uzviy ketma-ketlikda bajaring.\n\n10 l li reaktorga 2 mol CO va 3 mol suv bug‘i kiritildi: CO(g) + H₂O(g) ⇄ CO₂(g) + H₂(g). 20 minutda muvozanat qaror topdi, bunda CO₂ ning hajmiy ulushi 24% bo‘ldi. So‘ng harorat va hajm o‘zgarmagan holda qo‘shimcha suv bug‘i kiritildi va yangi muvozanatda dastlabki CO ning 80% i reaksiyaga kirishdi. Shu muvozanatdagi CO₂ 480 g 20% li NaOH eritmasiga to‘liq yuttirildi.\n1) Muvozanat konstantasini toping.\n2) CO sarflanishining o‘rtacha tezligini (mol/(l·min)) toping.\n3) Qo‘shimcha kiritilgan suv bug‘i miqdorini (mol) toping.\n4) NaOH eritmasida hosil bo‘lgan tuzlar massalarini (g) toping.",
+     "yechim": "1) Gazlar jami 5 mol (reaksiyada o‘zgarmaydi).\nn(CO₂) = n(H₂) = 5 · 0,24 = 1,2 mol; n(CO) = 0,8 mol; n(H₂O) = 1,8 mol.\nKc = 1,2 · 1,2 / (0,8 · 1,8) = 1 (hajm qisqaradi).\n\n2) Δc(CO) = 1,2 / 10 = 0,12 mol/l; v = 0,12 / 20 = 0,006 mol/(l·min).\n\n3) Reaksiyaga kirgan CO = 2 · 0,8 = 1,6 mol; qolgan CO = 0,4 mol; n(CO₂) = n(H₂) = 1,6 mol.\nQo‘shilgan suv x mol: n(H₂O) = 3 + x − 1,6 = 1,4 + x.\n1,6 · 1,6 / (0,4 · (1,4 + x)) = 1 → 1,4 + x = 6,4 → x = 5 mol.\n\n4) m(NaOH) = 480 · 0,2 = 96 g → 2,4 mol. n(NaOH) : n(CO₂) = 2,4 : 1,6 = 1,5 — ikkita tuz hosil bo‘ladi.\nCO₂ + 2NaOH → Na₂CO₃ + H₂O (a mol tuz)\nCO₂ + NaOH → NaHCO₃ (b mol tuz)\na + b = 1,6; 2a + b = 2,4 → a = 0,8; b = 0,8 mol.\nm(Na₂CO₃) = 0,8 · 106 = 84,8 g; m(NaHCO₃) = 0,8 · 84 = 67,2 g."
+    },
+    {
+     "ball": 25,
+     "savol": "O‘zgarishlar sxemasini tahlil qiling. Reaksiya tenglamalarini yozing va tenglang, organik moddalarning tuzilish formulasini yozing va nomlang.\n\nW —(+HBr; −H₂O)→ A\nA —(+2Na; −2NaBr)→ H —(Cr₂O₃, t°; −2H₂)→ I\nA —(+KOH, spirt; −KBr, −H₂O)→ B —(+O₂, Pd²⁺)→ C\nC —(+HCN)→ D —(+H₂O, H⁺; −NH₄⁺)→ G\nC —(+I₂ + NaOH)→ F\nW —(+CuO, t°; −Cu, −H₂O)→ C\nW —(+Na; −H₂)→ E —(+CH₃I; −NaI)→ J\n\nW — to‘yingan bir atomli spirt, undagi kislorodning massa ulushi 26,67%; W oksidlanganda keton hosil bo‘ladi.\n1) W, A, H, I, B, C, D, G, F, E va J moddalarni aniqlang, tuzilish formulalarini yozing va nomlang.\n2) Sxemadagi barcha reaksiya tenglamalarini yozing va tenglang.\n3) C ning yod va ishqor bilan reaksiyasini yozing (yodoform reaksiyasi). Bu reaksiya qanday maqsadda qo‘llanadi?\n4) I polimerlanganda qanday modda hosil bo‘ladi? J ning izomerlari bo‘lgan spirtlarni yozing.",
+     "yechim": "M(W) = 16 / 0,2667 = 60 g/mol; 14n + 18 = 60 → n = 3 → C₃H₇OH. Ketonga oksidlanadi — ikkilamchi spirt.\n\n1) W — CH₃CH(OH)CH₃, propan-2-ol\nA — CH₃CHBrCH₃, 2-brompropan\nH — (CH₃)₂CH–CH(CH₃)₂, 2,3-dimetilbutan\nI — CH₂=C(CH₃)–C(CH₃)=CH₂, 2,3-dimetilbutadien-1,3\nB — CH₂=CH–CH₃, propen\nC — CH₃COCH₃, atseton (propanon)\nD — (CH₃)₂C(OH)CN, atseton siangidrini\nG — (CH₃)₂C(OH)COOH, 2-gidroksi-2-metilpropan kislota\nF — CHI₃, yodoform (triyodmetan)\nE — (CH₃)₂CHONa, natriy izopropilat\nJ — (CH₃)₂CH–O–CH₃, 2-metoksipropan\n\n2) CH₃CH(OH)CH₃ + HBr → CH₃CHBrCH₃ + H₂O\n2CH₃CHBrCH₃ + 2Na → (CH₃)₂CH–CH(CH₃)₂ + 2NaBr (Vyurs)\n(CH₃)₂CH–CH(CH₃)₂ → CH₂=C(CH₃)–C(CH₃)=CH₂ + 2H₂ (Cr₂O₃, t°)\nCH₃CHBrCH₃ + KOH → CH₂=CH–CH₃ + KBr + H₂O (spirtli eritma)\n2CH₂=CH–CH₃ + O₂ → 2CH₃COCH₃ (PdCl₂, CuCl₂)\nCH₃COCH₃ + HCN → (CH₃)₂C(OH)CN\n(CH₃)₂C(OH)CN + 2H₂O + H⁺ → (CH₃)₂C(OH)COOH + NH₄⁺\nCH₃CH(OH)CH₃ + CuO → CH₃COCH₃ + Cu + H₂O (t°)\n2CH₃CH(OH)CH₃ + 2Na → 2(CH₃)₂CHONa + H₂↑\n(CH₃)₂CHONa + CH₃I → (CH₃)₂CH–O–CH₃ + NaI (Vilyamson)\n\n3) CH₃COCH₃ + 3I₂ + 4NaOH → CHI₃↓ + CH₃COONa + 3NaI + 3H₂O\nSariq, o‘ziga xos hidli cho‘kma tushadi. CH₃CO– va CH₃CH(OH)– guruhli birikmalarni (etanol, propan-2-ol, atseton, atsetaldegid) aniqlashda qo‘llanadi.\n\n4) nCH₂=C(CH₃)–C(CH₃)=CH₂ → (–CH₂–C(CH₃)=C(CH₃)–CH₂–)ₙ, metil kauchuk.\nJ — C₄H₁₀O; izomer spirtlar: butan-1-ol, butan-2-ol, 2-metilpropan-1-ol, 2-metilpropan-2-ol."
+    },
+    {
+     "ball": 25,
+     "savol": "Barcha reaksiya tenglamalarini yozing va aniqlash bosqichlarini ketma-ket ko‘rsating.\n\nOltita probirkaning har birida juftlikdagi moddalardan biri bor:\n• 1: Na₂CO₃ yoki NaHCO₃\n• 2: AgNO₃ yoki Pb(NO₃)₂\n• 3: ZnSO₄ yoki KI\n• 4: CuCl₂ yoki CuSO₄\n• 5: ZnCl₂ yoki Al(NO₃)₃\n• 6: NH₄NO₃ yoki Ba(NO₃)₂\nTashqi reagentlardan faqat NaOH eritmasi berilgan. Har bir keyingi bosqichda faqat oldin aniqlangan probirkadagi eritmadan foydalanish mumkin.\n\n1-bosqich. 6-eritmaga NaOH qo‘shilib qizdirildi: gaz ajralmadi.\n2-bosqich. 6-eritma sovuq 1-eritmaga qo‘shildi: darhol oq cho‘kma tushdi.\n3-bosqich. 6-eritma 3-eritmaga qo‘shildi: o‘zgarish yo‘q.\n4-bosqich. 3-eritma 2-eritmaga qo‘shildi: yorqin sariq cho‘kma tushdi, qaynatilganda eridi, sovitilganda oltinsimon kristallar hosil bo‘ldi.\n5-bosqich. 6-eritma 4-eritmaga qo‘shildi: oq cho‘kma tushdi.\n6-bosqich. 2-eritma 5-eritmaga qo‘shildi: oq kristall cho‘kma tushdi.\n7-bosqich (nazorat). 1-eritma 4- va 5-eritmalarga qo‘shildi: 4-eritmada ko‘kimtir-yashil, 5-eritmada oq cho‘kma tushdi, ikkalasida ham gaz pufakchalari kuzatildi.\n\n1) Har bir probirkadagi moddani aniqlang.\n2) Har bir bosqichda qaysi modda nima asosida rad etilganini ko‘rsating.\n3) 4-, 5- va 6-bosqichlardagi cho‘kmalar formulalarini va reaksiya tenglamalarini yozing.\n4) 7-bosqichda nima uchun gaz ajraladi?",
+     "yechim": "1–2) 1-bosqich: NH₄NO₃ bo‘lsa, NH₄NO₃ + NaOH → NaNO₃ + NH₃↑ + H₂O — gaz chiqardi. Gaz yo‘q → 6 — Ba(NO₃)₂.\n2-bosqich: Ba²⁺ + CO₃²⁻ → BaCO₃↓. NaHCO₃ sovuqda darhol cho‘kma bermaydi → 1 — Na₂CO₃.\n3-bosqich: ZnSO₄ bo‘lsa, BaSO₄ cho‘kardi. O‘zgarish yo‘q → 3 — KI.\n4-bosqich: AgI ham sariq, lekin qaynoq suvda erimaydi; PbI₂ qaynoqda eriydi, sovuqda «oltin yomg‘ir» beradi → 2 — Pb(NO₃)₂.\n5-bosqich: CuCl₂ Ba²⁺ bilan cho‘kma bermaydi → 4 — CuSO₄.\n6-bosqich: Al(NO₃)₃ Pb²⁺ bilan cho‘kma bermaydi → 5 — ZnCl₂.\n\n3) 4-bosqich: Pb(NO₃)₂ + 2KI → PbI₂↓ + 2KNO₃\n5-bosqich: Ba(NO₃)₂ + CuSO₄ → BaSO₄↓ + Cu(NO₃)₂\n6-bosqich: Pb(NO₃)₂ + ZnCl₂ → PbCl₂↓ + Zn(NO₃)₂\n\n4) Cu²⁺ va Zn²⁺ (kuchsiz asos kationlari) CO₃²⁻ bilan birgalikda gidrolizlanadi, CO₂ ajraladi:\n2CuSO₄ + 2Na₂CO₃ + H₂O → (CuOH)₂CO₃↓ + 2Na₂SO₄ + CO₂↑\n2ZnCl₂ + 2Na₂CO₃ + H₂O → (ZnOH)₂CO₃↓ + 4NaCl + CO₂↑"
+    }
+   ]
+  }
+ ]
+}

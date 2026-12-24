@@ -11,6 +11,8 @@
   savollari kitob/milliy-pdf/ dagi PDF bo'lib (protect_content — ulashib, saqlab bo'lmaydi). Ochiq savollar kirmaydi.
   Har savolda "javob" (kalit) va "yechim" (to'liq yechim matni) bor — botda alohida tugma bilan chiqadi.
   Kalit yo'q: savolga "javob" ("A".."D") qo'shilsa, bot o'sha savolni tekshiradi va ball hisoblaydi.
+- ochiq: ochiq (36–40) va yozma (41–43) savollar — testlar/*.json va kitob/ochiq-yozma.json.
+  Ochiq savol javobidagi <b>...</b> ichidagi sonlar kalit bo'ladi, bot o'quvchi yozgan sonni shu bilan solishtiradi.
 
 Deploy oldidan avtomatik ishga tushadi: python3 bot/build.py
 """
@@ -33,8 +35,29 @@ def savol(q):
     return {"s": toza(q["savol"]), "v": v, "t": int(q["togri"]), "i": toza(q.get("izoh", ""))}
 
 
+def ochiq_toplam(d, tid, nomi, ochilish):
+    """Ochiq va yozma savollar: o — bot sonni tekshiradi, y — yechim va baholash ko'rsatiladi."""
+    qs = []
+    n = 36
+    for q in d.get("ochiq", []):
+        qs.append({"tur": "o", "teg": f"{n}-savol · ochiq savol", "s": toza(q["savol"]),
+                   "k": [toza(x) for x in re.findall(r"<b>(.+?)</b>", q["javob"])], "y": toza(q["javob"])})
+        n += 1
+    n = 41
+    for q in d.get("yozma", []):
+        qs.append({"tur": "y", "teg": f"{n}-savol · yozma ish · {q.get('ball', 25)} ball", "s": toza(q["savol"]),
+                   "y": toza(q["yechim"]), "b": toza(q.get("baholash", ""))})
+        n += 1
+    for q in qs:
+        if len(q["s"]) > 3500 or len(q["y"]) + len(q.get("b", "")) > 3500:
+            raise SystemExit(f"{tid}, {q['teg']}: matn Telegram xabariga sig'maydi (max 3500)")
+    return {"id": tid, "nomi": nomi, "mavzu": toza(d.get("mavzu", "")), "manba": toza(d.get("manba", "")),
+            "ochilish": ochilish, "savollar": qs}
+
+
 def main():
     testlar = []
+    ochiq = []
     for f in sorted((ROOT / "testlar").glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         m = re.search(r"(\d{4}-\d{2}-\d{2})", f.stem)
@@ -49,6 +72,13 @@ def main():
             "ochilish": f"{m.group(1)}T20:00:00+05:00",
             "savollar": savollar,
         })
+        if d.get("ochiq") or d.get("yozma"):
+            ochiq.append(ochiq_toplam(d, f.stem, testlar[-1]["nomi"], testlar[-1]["ochilish"]))
+    of = ROOT / "kitob" / "ochiq-yozma.json"
+    if of.exists():
+        for d in json.loads(of.read_text(encoding="utf-8"))["toplamlar"]:
+            ochiq.append(ochiq_toplam(d, d["id"], d["nomi"], d["ochilish"]))
+    ochiq.sort(key=lambda t: t["ochilish"])
 
     bank = []
     korilgan = set()
@@ -136,13 +166,14 @@ def main():
                                "yil": int(v["yil"]), "milliy": True, "savollar": qs})
 
     out = {"testlar": testlar, "bank": bank, "materiallar": materiallar,
-           "sertifikatlar": sertifikatlar, "adaptiv": adaptiv, "milliy": milliy}
+           "sertifikatlar": sertifikatlar, "adaptiv": adaptiv, "milliy": milliy, "ochiq": ochiq}
     (ROOT / "bot" / "src" / "data.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     sn = sum(len(b["ids"]) for y in sertifikatlar for b in y["bolimlar"])
     print(f"testlar: {len(testlar)}, bank: {len(bank)} savol, materiallar: {len(materiallar)}, "
           f"sertifikat natijalari: {sn} post, adaptiv: {len(adaptiv)} mavzu, "
           f"{sum(len(m['q']) for m in adaptiv)} savol, milliy sertifikat: {len(milliy)} variant, "
-          f"{sum(len(v['savollar']) for v in milliy)} savol")
+          f"{sum(len(v['savollar']) for v in milliy)} savol, ochiq va yozma: {len(ochiq)} to'plam, "
+          f"{sum(len(t['savollar']) for t in ochiq)} savol")
 
 
 if __name__ == "__main__":

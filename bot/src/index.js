@@ -134,11 +134,13 @@ function menyu(ism) {
       "🎓 <b>Sertifikat</b> — testdan " + SERT_FOIZ + "% va undan yuqori natija uchun\n" +
       "🎁 <b>Materiallar</b> — bepul qo‘llanmalar\n" +
       "🏅 <b>Sertifikat natijalari</b> — o‘quvchilarimiz natijalari, yillar bo‘yicha\n" +
+      "✍️ <b>Ochiq va yozma savollar</b> — javobni o‘zingiz yozasiz (36–43-savollar)\n" +
       "🏛 <b>Milliy sertifikat savollari</b> — 2023–2026 imtihonlarida tushgan original savollar",
     reply_markup: {
       inline_keyboard: [
         [{ text: "🎯 Adaptiv test (sizga moslashadi)", callback_data: "ad" }],
         [{ text: "🏛 Milliy sertifikat savollari (2023–2026)", callback_data: "ms" }],
+        [{ text: "✍️ Ochiq va yozma savollar", callback_data: "oy" }],
         [{ text: "📝 Kunlik test", callback_data: "kun" }, { text: "📚 Haftalik testlar", callback_data: "hft" }],
         [{ text: "🏆 Reyting", callback_data: "rey" }, { text: "👤 Natijalarim", callback_data: "nat" }],
         [{ text: "🎓 Sertifikat", callback_data: "srt" }, { text: "🎁 Materiallar", callback_data: "mat" }],
@@ -269,6 +271,7 @@ async function yakunla(env, chat, msgId, from) {
   const baho = foiz >= 90 ? "🏆 A’lo!" : foiz >= SERT_FOIZ ? "🔥 Juda yaxshi!" : foiz >= 60 ? "👍 Yaxshi" : "📖 Yana mashq qiling";
   const tugmalar = [];
   if (!test.kunlik && foiz >= SERT_FOIZ) tugmalar.push([{ text: "🎓 Sertifikat olish", callback_data: `c:${test.id}` }]);
+  if (oyTop(test.id)) tugmalar.push([{ text: "✍️ Davomi: ochiq va yozma savollar", callback_data: `oyb:${test.id}` }]);
   tugmalar.push([{ text: "🔁 Qayta yechish", callback_data: `t:${test.id}` }], ORQAGA);
   return edit(env, chat, msgId, {
     text:
@@ -382,8 +385,135 @@ async function milliyKirish(env, chat, msgId, id) {
       `${esc(t.nomi)}\n\n📝 Savollar: <b>${t.savollar.length} ta</b> (yopiq testlar)` +
       (ball ? `\n⚖️ Jami: <b>${Math.round(ball * 10) / 10} ball</b>` : "") +
       (t.savollar.some((q) => q.pdf) ? `\n📄 Rasmli va jadvalli savollar (${t.savollar.filter((q) => q.pdf).length} ta) PDF bo‘lib chiqadi.` : "") +
-      "\nYozma (ochiq) savollar kiritilmagan.\n🔑 Har savolning javobi va to‘liq yechimi alohida tugmada.\n\nTayyor bo‘lsangiz, boshlang!",
+      "\n✍️ Bu variantning ochiq va yozma savollari hali yo‘q, mashq uchun menyudagi «Ochiq va yozma savollar» bo‘limiga kiring.\n🔑 Har savolning javobi va to‘liq yechimi alohida tugmada.\n\nTayyor bo‘lsangiz, boshlang!",
     reply_markup: { inline_keyboard: [[{ text: "▶️ Boshlash", callback_data: `t:${t.id}` }], [{ text: `⬅️ ${t.yil}-yil`, callback_data: `msy:${t.yil}` }, ...ORQAGA]] },
+  });
+}
+
+// ---------- ochiq va yozma savollar ----------
+// Ochiq savol (36–40): o'quvchi javobni son qilib yozadi, bot kalit bilan solishtiradi (0,5% yaxlitlash farqi mumkin).
+// Yozma ish (41–43): o'quvchi daftarda yechadi, so'ng yechim va baholash mezonini ko'rib, o'zini baholaydi.
+// Holat: oy:<uid> = { id, i, jv }, jv[i]: 2 — to'g'ri/yechdi, 1 — qisman, 0 — yecholmadi yoki yechimni ochdi.
+// Reyting va sertifikatga kirmaydi.
+const OY = () => (DATA.ochiq || []).filter((t) => new Date(t.ochilish).getTime() <= Date.now());
+const oyTop = (id) => OY().find((t) => t.id === id);
+const OY_BELGI = ["❌", "➖", "✅"];
+
+// Matndagi sonlar: "1,4448·10²⁴", "1.4448*10^24", "89,6 l"; formuladagi indekslar (H2O, N₂) hisobga olinmaydi
+function sonlar(matn) {
+  const daraja = "⁰¹²³⁴⁵⁶⁷⁸⁹";
+  const t = String(matn)
+    .replace(/[₀-₉]/g, "")
+    .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/g, (m) => "^" + [...m].map((c) => (c === "⁻" ? "-" : daraja.indexOf(c))).join(""))
+    .replace(/(\d),(?=\d)/g, "$1.")
+    .replace(/[−–]/g, "-");
+  const re = /(?<![\p{L}\d.^])(?<!\^-)(\d+(?:\.\d+)?)(?:\s*[·•*xх×]\s*10\s*\^?\s*(-?\d+)|[eE]\+?(-?\d+))?/gu;
+  return [...t.matchAll(re)].map((m) => Number(m[1]) * 10 ** Number(m[2] ?? m[3] ?? 0));
+}
+const oyKalit = (q) => q.k.flatMap(sonlar);
+
+async function oyBolim(env, chat, msgId) {
+  const ts = OY().reverse();
+  return edit(env, chat, msgId, {
+    text:
+      "✍️ <b>Ochiq va yozma savollar</b>\n\nMilliy sertifikatning variantsiz qismi:\n" +
+      "▫️ <b>36–40, ochiq savollar</b> — javobni son qilib yozasiz, bot tekshiradi;\n" +
+      "▫️ <b>41–43, yozma ish</b> — daftarda yechasiz, keyin to‘liq yechim bilan solishtirasiz.\n\n" +
+      (ts.length ? "To‘plamni tanlang:\n" + ts.map((t) => `• <b>${esc(t.nomi)}</b> — ${esc(t.mavzu)}`).join("\n") : "Hozircha savollar yo‘q."),
+    reply_markup: { inline_keyboard: [...ts.map((t) => [{ text: `${t.nomi} · ${t.savollar.length} ta`, callback_data: `oyb:${t.id}` }]), ORQAGA] },
+  });
+}
+
+async function oyKorsat(env, chat, msgId, t, i) {
+  const q = t.savollar[i];
+  const n = q.tur === "o" ? oyKalit(q).length : 0;
+  const yol = q.tur === "y"
+    ? "📓 Daftarda to‘liq yeching, so‘ng yechim bilan solishtiring."
+    : n > 1 ? `✏️ Javobingizni yozib yuboring: ${n} ta son, savoldagi tartibda, orasida bo‘sh joy bilan.`
+      : "✏️ Javobingizni son qilib yozib yuboring.";
+  return edit(env, chat, msgId, {
+    text: `<b>${esc(t.nomi)}</b>\nSavol ${i + 1}/${t.savollar.length}\n<i>${esc(q.teg)}</i>\n\n${esc(q.s)}\n\n${yol}`,
+    reply_markup: { inline_keyboard: [[{ text: "🔑 Javob va yechim", callback_data: `oyy:${i}` }], [{ text: "⏹ To‘xtatish", callback_data: "oys" }]] },
+  });
+}
+
+async function oyBoshla(env, chat, msgId, uid, id) {
+  const t = oyTop(id);
+  if (!t) return oyBolim(env, chat, msgId);
+  await env.KV.delete(`s:${uid}`);
+  await kvPut(env, `oy:${uid}`, { id, i: 0, jv: [] }, SESS_TTL);
+  return oyKorsat(env, chat, msgId, t, 0);
+}
+
+const oyKeyingi = (t, i) => ({ text: i + 1 < t.savollar.length ? "Keyingi savol ➡️" : "🏁 Natijani ko‘rish", callback_data: `oyn:${i}` });
+
+// O'quvchi yozgan matn. Ochiq savol bo'lmasa false qaytaradi (oddiy menyu chiqadi).
+async function oyMatn(env, chat, uid, text) {
+  const sess = await kvGet(env, `oy:${uid}`);
+  const t = sess && oyTop(sess.id);
+  const q = t && t.savollar[sess.i];
+  if (!q) return false;
+  const i = sess.i;
+  const yechim = { text: "🔑 Javob va yechim", callback_data: `oyy:${i}` };
+  const xabar = async (matn, kb) => { await edit(env, chat, null, { text: matn, reply_markup: { inline_keyboard: kb } }); return true; };
+  if (q.tur === "y") return xabar("📓 Yozma ishni bot tekshira olmaydi. Yechib bo‘lgach, yechim bilan solishtiring.", [[yechim]]);
+  if (sess.jv[i] != null) return xabar("Bu savolga javob berilgan.", [[oyKeyingi(t, i)]]);
+  const kalit = oyKalit(q);
+  const a = sonlar(text);
+  if (a.length !== kalit.length)
+    return xabar(kalit.length > 1 ? `Javobda ${kalit.length} ta son bo‘lishi kerak, savoldagi tartibda. Qayta yozing.` : "Javobni bitta son qilib yozing, masalan: <b>4,48</b>", [[yechim]]);
+  if (!kalit.every((k, n) => Math.abs(a[n] - k) <= Math.abs(k) * 0.005 + 1e-12))
+    return xabar("❌ <b>Noto‘g‘ri.</b> Yana urinib ko‘ring yoki yechimni oching.", [[yechim]]);
+  sess.jv[i] = 2;
+  await kvPut(env, `oy:${uid}`, sess, SESS_TTL);
+  return xabar("✅ <b>To‘g‘ri!</b>", [[yechim], [oyKeyingi(t, i)]]);
+}
+
+async function oyTugma(env, chat, mid, uid, d) {
+  if (d === "oy") return oyBolim(env, chat, mid);
+  if (d === "oys") { await env.KV.delete(`oy:${uid}`); return oyBolim(env, chat, mid); }
+  const [tur, x, baho] = d.split(":");
+  if (tur === "oyt") return oyBoshla(env, chat, mid, uid, x);
+  if (tur === "oyb") {
+    const t = oyTop(x);
+    if (!t) return oyBolim(env, chat, mid);
+    const soni = (k) => t.savollar.filter((q) => q.tur === k).length;
+    return edit(env, chat, mid, {
+      text: `✍️ <b>${esc(t.nomi)}</b>\n${esc(t.mavzu)}\n\nOchiq savollar: <b>${soni("o")} ta</b>\nYozma ish: <b>${soni("y")} ta</b>` +
+        (t.manba ? `\n\n<i>Manba: ${esc(t.manba)}</i>` : "") + "\n\nReytingga kirmaydi. Daftar va kalkulyatorni tayyorlang!",
+      reply_markup: { inline_keyboard: [[{ text: "▶️ Boshlash", callback_data: `oyt:${t.id}` }], [{ text: "⬅️ To‘plamlar", callback_data: "oy" }, ...ORQAGA]] },
+    });
+  }
+  const sess = await kvGet(env, `oy:${uid}`);
+  const t = sess && oyTop(sess.id);
+  const i = Number(x);
+  if (!t || i !== sess.i) return edit(env, chat, null, { text: "Bu savol eskirgan.", reply_markup: { inline_keyboard: [[{ text: "✍️ Ochiq va yozma savollar", callback_data: "oy" }], ORQAGA] } });
+  const q = t.savollar[i];
+  if (tur === "oyy") {
+    if (q.tur === "o" && sess.jv[i] == null) { sess.jv[i] = 0; await kvPut(env, `oy:${uid}`, sess, SESS_TTL); }
+    return edit(env, chat, null, {
+      text: `🔑 <b>${esc(q.teg)}</b>\n\n` + (q.tur === "o" ? `Javob: <b>${esc(q.k.join("; "))}</b>\n\n` : "") + `📖 <b>Yechim</b>\n${esc(q.y)}` +
+        (q.b ? `\n\n📏 <b>Baholash</b>\n${esc(q.b)}` : "") + (q.tur === "y" ? "\n\nO‘zingizni baholang:" : ""),
+      reply_markup: { inline_keyboard: q.tur === "o" ? [[oyKeyingi(t, i)]] : [
+        [{ text: "✅ Yechdim", callback_data: `oyn:${i}:2` }, { text: "➖ Qisman", callback_data: `oyn:${i}:1` }, { text: "❌ Yecholmadim", callback_data: `oyn:${i}:0` }]] },
+    });
+  }
+  if (tur !== "oyn") return;
+  if (baho != null) sess.jv[i] = Number(baho);
+  sess.i++;
+  // yechim va natija xabari suhbatda qoladi, faqat tugmalari olinadi
+  await tg(env, "editMessageReplyMarkup", { chat_id: chat, message_id: mid, reply_markup: { inline_keyboard: [] } });
+  if (sess.i < t.savollar.length) {
+    await kvPut(env, `oy:${uid}`, sess, SESS_TTL);
+    return oyKorsat(env, chat, null, t, sess.i);
+  }
+  await env.KV.delete(`oy:${uid}`);
+  const och = t.savollar.map((q, n) => n).filter((n) => t.savollar[n].tur === "o");
+  return edit(env, chat, null, {
+    text: `🏁 <b>${esc(t.nomi)}</b>\nOchiq va yozma savollar\n\n` +
+      t.savollar.map((q, n) => `${OY_BELGI[sess.jv[n] ?? 0]} ${esc(q.teg)}`).join("\n") +
+      (och.length ? `\n\nOchiq savollar: <b>${och.filter((n) => sess.jv[n] === 2).length}/${och.length}</b>` : ""),
+    reply_markup: { inline_keyboard: [[{ text: "🔁 Qayta yechish", callback_data: `oyt:${t.id}` }], [{ text: "✍️ Boshqa to‘plam", callback_data: "oy" }], ORQAGA] },
   });
 }
 
@@ -707,7 +837,8 @@ async function haftalikBolim(env, chat, msgId, uid) {
         const n = u?.natijalar?.[t.id];
         return `• <b>${esc(t.nomi)}</b> — ${esc(t.mavzu)} (${t.savollar.length} savol)` + (n ? ` · ✅ ${n.ball}/${n.jami}` : "");
       }).join("\n"),
-    reply_markup: { inline_keyboard: [...ts.map((t) => [{ text: t.nomi, callback_data: `t:${t.id}` }]), ORQAGA] },
+    reply_markup: { inline_keyboard: [...ts.map((t) => [{ text: t.nomi, callback_data: `t:${t.id}` }]),
+      [{ text: "✍️ Ochiq va yozma savollar", callback_data: "oy" }], ORQAGA] },
   });
 }
 
@@ -857,6 +988,8 @@ async function onMessage(env, msg) {
 
   const yoq = await obunami(env, from.id, text.startsWith("/start"));
   if (yoq.length) return edit(env, chat, null, obunaXabari(yoq));
+  if (text.startsWith("/")) await env.KV.delete(`oy:${from.id}`);
+  else if (await oyMatn(env, chat, from.id, text)) return;
   return menyuniKorsat(env, chat, null, from.id);
 }
 
@@ -892,6 +1025,8 @@ async function onCallback(env, cb) {
     return edit(env, chat, mid, obunaXabari(yoq));
   }
 
+  // boshqa bo'limga o'tilsa, yozilgan matn ochiq savolga javob deb olinmasin
+  if (!d.startsWith("oy") && (await env.KV.get(`oy:${from.id}`))) await env.KV.delete(`oy:${from.id}`);
   if (d.startsWith("my:")) return milliyYechim(env, chat, from.id, Number(d.slice(3)), cb.id);
   if (d.startsWith("j:")) {
     const [, i, k] = d.split(":");
@@ -899,6 +1034,7 @@ async function onCallback(env, cb) {
   }
   await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
   if (d === "men") return menyuniKorsat(env, chat, mid, from.id);
+  if (d.startsWith("oy")) return oyTugma(env, chat, mid, from.id, d);
   if (d === "kun") return kunlikBolim(env, chat, mid, from.id);
   if (d === "ad") return adaptivBolim(env, chat, mid, from.id);
   if (d === "ms") return milliyBolim(env, chat, mid);

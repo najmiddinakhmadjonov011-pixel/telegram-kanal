@@ -107,6 +107,17 @@ for k, kim in savollar.items():
     if len(set(kim)) > 1 and any(not x.startswith("yuborilgan/") for x in kim):
         xatolar.append(f"takroriy savol: {', '.join(sorted(set(kim)))} — «{k[:60]}…»")
 
+# Botdagi ochiq savollar: bot faqat javobdagi <b>son</b> ni tekshiradi (bot/build.py, bot/src/index.js)
+_ochiq = [(f.name, json.loads(f.read_text(encoding="utf-8"))) for f in sorted((ROOT / "testlar").glob("*.json"))]
+_oy = ROOT / "kitob" / "ochiq-yozma.json"
+if _oy.exists():
+    _ochiq += [(f"{_oy.name} {t['id']}", t) for t in json.loads(_oy.read_text(encoding="utf-8"))["toplamlar"]]
+for nom, t in _ochiq:
+    for i, q in enumerate(t.get("ochiq", []), 36):
+        kalit = re.findall(r"<b>(.+?)</b>", q["javob"])
+        if not kalit or not all(re.match(r"\d", k) for k in kalit):
+            xatolar.append(f"{nom} {i}-savol: javobda kalit son <b>...</b> ichida bo'lishi kerak, hozir: {kalit}")
+
 print(f"Tekshirildi: {sum(len(x) for x in vaqtlar.values())} ta post")
 for x in xatolar:
     print("XATO", x)
