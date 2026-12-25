@@ -5,7 +5,7 @@
   ],
   "tur": "matn",
   "matn": "📖 <b>Nazariya · 18-dars: Ideal gaz qonunlari</b>\n<i>6-bob. Gaz qonunlari. Molyar hajm. Gazlarning zichligi</i>\n\n🌡 Gaz holatini uchta kattalik belgilaydi: <b>P</b> (bosim), <b>V</b> (hajm), <b>T</b> (harorat).\nHarorat doim kelvinda: T (K) = t (°C) + 273.\n\n1️⃣ <b>Boyl–Mariott</b> (T = const): P₁V₁ = P₂V₂\nSiqilsa — bosim ortadi. 10 l, 1 atm → 5 l: P₂ = 2 atm.\n2️⃣ <b>Gey-Lyussak</b> (P = const): V₁ / T₁ = V₂ / T₂\nQizdirilsa — kengayadi. 300 K da 10 l → 600 K da 20 l.\n3️⃣ <b>Sharl</b> (V = const): P₁ / T₁ = P₂ / T₂\nYopiq idish qizisa — bosim ortadi (aerozol balonchasi shuning uchun xavfli).\n4️⃣ <b>Birlashgan qonun</b>: P₁V₁ / T₁ = P₂V₂ / T₂ — qaysi kattalik o‘zgarmasa, o‘sha qisqaradi.\n\n⚙️ <b>Mendeleyev–Klapeyron</b>: PV = nRT = (m / M)·RT\nR = 8,314 (kPa, l) · 0,082 (atm, l) · 62 400 (mm sim. ust., ml)\nIxtiyoriy sharoitda zichlik: ρ = PM / (RT).\n\n✏️ <b>Misol:</b> 300 K va 83,1 kPa da 1 mol gaz: V = 1 · 8,314 · 300 / 83,1 ≈ 30 l.\n\n⚠️ 27 °C → 327 °C (P = const): T 300 K dan 600 K ga — hajm <b>2</b> marta ortadi. °C da hisoblasangiz «12 marta» degan xato chiqadi!\n\n💡 Uchta qonunni alohida yodlash shart emas — birlashgan formulani bilsangiz kifoya.\n\n#nazariya\n\n👉 @kimyo_noldann\n📸 Instagram: <a href=\"https://www.instagram.com/akhmadjonov_najmiddin/\">@akhmadjonov_najmiddin</a>",
-  "tasdiq": "kutilmoqda",
+  "tasdiq": "ha",
   "tasdiq_id": "2027-01-01T1030-nazariya-250224",
   "_korik": "2026-12-24T21:24:27.636468+00:00",
   "_korik_iz": "747e0549e523046b"
