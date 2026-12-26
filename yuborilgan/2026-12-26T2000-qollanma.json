@@ -10,5 +10,15 @@
   "tasdiq": "ha",
   "tasdiq_id": "2026-12-26T2000-qollanma-190143",
   "_korik": "2026-12-18T20:43:25.255524+00:00",
-  "_korik_iz": "7704f7e7d4b56031"
+  "_korik_iz": "7704f7e7d4b56031",
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        439
+      ]
+    }
+  }
 }
