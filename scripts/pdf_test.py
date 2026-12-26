@@ -121,7 +121,7 @@ def test_pdf(d, el):
         ("ALIGN", (0, 0), (-1, -1), "CENTER"), ("GRID", (0, 0), (-1, -1), 0.4, CHIZIQ),
         ("BACKGROUND", (0, 0), (-1, 0), FON), ("LINEAFTER", (4, 0), (4, -1), 1.2, ASOSIY)]))
     el += [jt, Spacer(1, 4 * mm),
-           Paragraph("Javoblar va yechimlar kanalda shu kuni soat 20:00 da e’lon qilinadi.", kichik)]
+           Paragraph("Javoblar va to‘liq yechimlar ertaga kanalda e’lon qilinadi.", kichik)]
 
 
 def javob_pdf(d, el):

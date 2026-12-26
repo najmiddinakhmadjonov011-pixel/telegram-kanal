@@ -1,0 +1,489 @@
+{
+  "raqam": 5,
+  "sana": "10-yanvar 2027",
+  "mavzu": "Elektrolitik dissotsiatsiya. Ion almashinish reaksiyalari",
+  "yopiq": [
+    {
+      "savol": "0,5 mol bir negizli kuchsiz kislota HA suvda eritildi, dissotsilanish darajasi α = 20%. Eritmadagi zarrachalarning (HA, H⁺, A⁻) umumiy sonini toping.",
+      "variantlar": [
+        "6,02·10²²",
+        "3,01·10²³",
+        "3,612·10²³",
+        "4,214·10²³"
+      ],
+      "togri": 2,
+      "izoh": "Dissotsilangan: 0,1 mol → 0,1 H⁺ + 0,1 A⁻; qolgan HA 0,4 mol. Jami 0,6 mol · 6,02·10²³ = 3,612·10²³.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 16-savol"
+    },
+    {
+      "savol": "HA eritmasida 2·10²² ta dissotsilanmagan molekula va 4·10²¹ ta ion bor. HA ning dissotsilanish darajasini (%) toping.",
+      "variantlar": [
+        "16,7",
+        "9,1",
+        "10",
+        "20"
+      ],
+      "togri": 1,
+      "izoh": "4·10²¹ ion = 2·10²¹ ta dissotsilangan molekula. Jami molekulalar 2,2·10²² → α = 0,2 / 2,2 = 9,1%.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 17-savol"
+    },
+    {
+      "savol": "0,05 M MOH kuchsiz asos eritmasida K = 2·10⁻⁵. Dissotsilanish darajasini (%) toping.",
+      "variantlar": [
+        "2",
+        "4",
+        "0,2",
+        "0,1"
+      ],
+      "togri": 0,
+      "izoh": "α = √(K / C) = √(2·10⁻⁵ / 0,05) = √(4·10⁻⁴) = 0,02 = 2%.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 18-savol"
+    },
+    {
+      "savol": "0,1 M HCl va 0,1 M CH₃COOH (α = 1%) eritmalaridagi H⁺ ionlari konsentratsiyalarining nisbatini toping.",
+      "variantlar": [
+        "1000",
+        "100",
+        "10",
+        "1"
+      ],
+      "togri": 1,
+      "izoh": "[H⁺](HCl) = 0,1 M (to‘liq dissotsilanadi); [H⁺](CH₃COOH) = 0,01 · 0,1 = 0,001 M → 0,1 / 0,001 = 100.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 20-savol"
+    },
+    {
+      "savol": "K₂SO₄ va KCl dan iborat 0,2 mol aralashma to‘liq dissotsilanganda 0,5 mol ion hosil bo‘ldi. Aralashma massasini (g) toping.",
+      "variantlar": [
+        "22,5",
+        "32,3",
+        "24,85",
+        "17,4"
+      ],
+      "togri": 2,
+      "izoh": "x + y = 0,2; 3x + 2y = 0,5 → x = y = 0,1. m = 0,1 · 174 + 0,1 · 74,5 = 24,85 g.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 31-savol"
+    },
+    {
+      "savol": "Al₂(SO₄)₃ eritmasida SO₄²⁻ ionlari Al³⁺ ionlaridan 1,204·10²³ ta ko‘p. Eritmadagi tuz massasini (g) toping.",
+      "variantlar": [
+        "136,8",
+        "22,8",
+        "68,4",
+        "34,2"
+      ],
+      "togri": 2,
+      "izoh": "n mol tuzda 3n SO₄²⁻ va 2n Al³⁺: farq n = 1,204·10²³ / 6,02·10²³ = 0,2 mol → 0,2 · 342 = 68,4 g.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 32-savol"
+    },
+    {
+      "savol": "200 ml 0,1 M CaCl₂ va 300 ml 0,2 M AlCl₃ eritmalari aralashtirildi. Cl⁻ ionlarining konsentratsiyasini (mol/l) toping.",
+      "variantlar": [
+        "0,5",
+        "0,22",
+        "0,3",
+        "0,44"
+      ],
+      "togri": 3,
+      "izoh": "n(Cl⁻) = 0,02 · 2 + 0,06 · 3 = 0,22 mol; V = 0,5 l → 0,44 M. (0,22 — hajmni qo‘shmaslik xatosi.)",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 34-savol"
+    },
+    {
+      "savol": "24,6 g MgSO₄·7H₂O suvda eritilib 200 ml eritma tayyorlandi. Mg²⁺ ionlarining konsentratsiyasini va eritmadagi ionlarning umumiy sonini toping.",
+      "variantlar": [
+        "0,5 M; 6,02·10²²",
+        "0,25 M; 1,204·10²³",
+        "1 M; 1,204·10²³",
+        "0,5 M; 1,204·10²³"
+      ],
+      "togri": 3,
+      "izoh": "M(MgSO₄·7H₂O) = 246 → 0,1 mol; C = 0,1 / 0,2 = 0,5 M; ionlar 0,2 mol = 1,204·10²³.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 35-savol"
+    },
+    {
+      "savol": "Qisqa ionli tenglamasi NH₄⁺ + OH⁻ = NH₃↑ + H₂O bo‘lgan reaksiyalar nechta (qizdirilganda)? 1) NH₄Cl + NaOH; 2) (NH₄)₂SO₄ + KOH; 3) NH₄NO₃ + Ba(OH)₂; 4) (NH₄)₂SO₄ + Ba(OH)₂; 5) NH₄Cl + AgNO₃",
+      "variantlar": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "togri": 2,
+      "izoh": "1, 2, 3 — mos. 4) da BaSO₄ ham cho‘kadi (boshqa tenglama), 5) da AgCl cho‘kadi, NH₃ ajralmaydi.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 52-savol"
+    },
+    {
+      "savol": "(NH₄)₂SO₄ + Ba(OH)₂ (qizdirilganda) reaksiyasining qisqa ionli tenglamasidagi koeffitsiyentlar yig‘indisini toping.",
+      "variantlar": [
+        "11",
+        "9",
+        "7",
+        "5"
+      ],
+      "togri": 0,
+      "izoh": "Ba²⁺ + SO₄²⁻ + 2NH₄⁺ + 2OH⁻ = BaSO₄↓ + 2NH₃↑ + 2H₂O → 1 + 1 + 2 + 2 + 1 + 2 + 2 = 11.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 53-savol"
+    },
+    {
+      "savol": "CaCO₃ + 2CH₃COOH reaksiyasining qisqa ionli tenglamasini ko‘rsating.",
+      "variantlar": [
+        "CaCO₃ + 2CH₃COOH = Ca²⁺ + 2CH₃COO⁻ + CO₂↑ + H₂O",
+        "CaCO₃ + 2H⁺ = Ca²⁺ + CO₂↑ + H₂O",
+        "Ca²⁺ + 2CH₃COO⁻ = Ca(CH₃COO)₂",
+        "2H⁺ + CO₃²⁻ = CO₂↑ + H₂O"
+      ],
+      "togri": 0,
+      "izoh": "CaCO₃ — cho‘kma, CH₃COOH — kuchsiz elektrolit: ikkalasi ham molekula holida yoziladi.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 54-savol"
+    },
+    {
+      "savol": "Mg(HCO₃)₂ eritmasiga mo‘l NaOH qo‘shilgandagi reaksiyaning qisqa ionli tenglamasini ko‘rsating.",
+      "variantlar": [
+        "HCO₃⁻ + OH⁻ = CO₃²⁻ + H₂O",
+        "Mg²⁺ + CO₃²⁻ = MgCO₃↓",
+        "Mg²⁺ + 2OH⁻ = Mg(OH)₂↓",
+        "Mg²⁺ + 2HCO₃⁻ + 4OH⁻ = Mg(OH)₂↓ + 2CO₃²⁻ + 2H₂O"
+      ],
+      "togri": 3,
+      "izoh": "Mo‘l ishqorda Mg(OH)₂ (MgCO₃ dan kam eriydi) cho‘kadi, HCO₃⁻ esa CO₃²⁻ ga aylanadi.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 55-savol"
+    },
+    {
+      "savol": "Quyidagi reaksiyalarning nechtasi gaz ajralishi bilan boradi? 1) Na₂CO₃ + HCl; 2) NH₄Cl + NaOH (qizdirilganda); 3) Na₂S + H₂SO₄; 4) NaHCO₃ + HCl; 5) Na₂SO₃ + HCl; 6) NaNO₃ + HCl",
+      "variantlar": [
+        "3",
+        "6",
+        "5",
+        "4"
+      ],
+      "togri": 2,
+      "izoh": "Gazlar: CO₂ (1, 4), NH₃ (2), H₂S (3), SO₂ (5). 6) da reaksiya bormaydi → 5 ta.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 56-savol"
+    },
+    {
+      "savol": "Qaysi reaksiyada bir vaqtda ham cho‘kma, ham gaz hosil bo‘ladi?",
+      "variantlar": [
+        "BaCl₂ + Na₂SO₄",
+        "(NH₄)₂SO₄ + Ba(OH)₂ (qizdirilganda)",
+        "NH₄Cl + NaOH (qizdirilganda)",
+        "Na₂CO₃ + HCl"
+      ],
+      "togri": 1,
+      "izoh": "BaSO₄↓ cho‘kadi va NH₃↑ ajraladi. Qolganlarida faqat cho‘kma yoki faqat gaz.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 57-savol"
+    },
+    {
+      "savol": "Quyidagi ion juftliklarining nechtasi eritmada birga bo‘la olmaydi? H⁺ va HCO₃⁻; Ba²⁺ va NO₃⁻; Fe³⁺ va OH⁻; NH₄⁺ va OH⁻; K⁺ va SO₄²⁻; Ag⁺ va I⁻",
+      "variantlar": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "togri": 3,
+      "izoh": "Bog‘lanadi: H⁺/HCO₃⁻ (CO₂), Fe³⁺/OH⁻ (cho‘kma), NH₄⁺/OH⁻ (NH₃·H₂O), Ag⁺/I⁻ (AgI) → 4 ta.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 58-savol"
+    },
+    {
+      "savol": "100 ml 0,2 M AgNO₃ va 100 ml 0,3 M NaCl eritmalari aralashtirildi. Hosil bo‘lgan eritmada Cl⁻ ionlarining konsentratsiyasini (mol/l) toping.",
+      "variantlar": [
+        "0,05",
+        "0,15",
+        "0,025",
+        "0,1"
+      ],
+      "togri": 0,
+      "izoh": "Ag⁺ 0,02 mol, Cl⁻ 0,03 mol → 0,01 mol Cl⁻ qoladi; V = 0,2 l → 0,05 M.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 59-savol"
+    },
+    {
+      "savol": "Teng hajmdagi 0,2 M H₂SO₄ va 0,2 M NaOH eritmalari aralashtirildi. Hosil bo‘lgan eritmaning muhiti va undagi asosiy ionlarni ko‘rsating.",
+      "variantlar": [
+        "neytral; Na⁺, H⁺, OH⁻",
+        "kislotali; Na⁺, H⁺, SO₄²⁻",
+        "ishqoriy; Na⁺, OH⁻, SO₄²⁻",
+        "neytral; Na⁺, SO₄²⁻"
+      ],
+      "togri": 1,
+      "izoh": "n(H₂SO₄) = n(NaOH) → NaHSO₄ hosil bo‘ladi: HSO₄⁻ ham dissotsilanib H⁺ beradi → kislotali muhit.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 61-savol"
+    },
+    {
+      "savol": "0,1 mol AlCl₃ eritmasiga 0,35 mol NaOH qo‘shildi. Necha gramm cho‘kma hosil bo‘ladi?",
+      "variantlar": [
+        "3,9",
+        "5,85",
+        "0",
+        "7,8"
+      ],
+      "togri": 0,
+      "izoh": "0,3 mol OH⁻ → 0,1 mol Al(OH)₃; ortiqcha 0,05 mol OH⁻ 0,05 mol Al(OH)₃ ni eritadi → 0,05 · 78 = 3,9 g.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 62-savol"
+    },
+    {
+      "savol": "100 ml 0,1 M FeCl₃ va 100 ml 0,4 M NaOH eritmalari aralashtirildi. Hosil bo‘lgan eritmada OH⁻ ionlarining konsentratsiyasini (mol/l) toping.",
+      "variantlar": [
+        "0,1",
+        "0,05",
+        "0,2",
+        "0,01"
+      ],
+      "togri": 1,
+      "izoh": "Fe³⁺ 0,01 mol 0,03 mol OH⁻ ni bog‘laydi; 0,04 − 0,03 = 0,01 mol qoladi; V = 0,2 l → 0,05 M.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 63-savol"
+    },
+    {
+      "savol": "BaCl₂ va NaCl dan iborat 26,65 g aralashma eritmasiga mo‘l sulfat kislota qo‘shilganda 23,3 g cho‘kma hosil bo‘ldi. Aralashmadagi NaCl massasini (g) toping.",
+      "variantlar": [
+        "3,35",
+        "5,85",
+        "20,8",
+        "11,7"
+      ],
+      "togri": 1,
+      "izoh": "BaSO₄ 0,1 mol → BaCl₂ 0,1 · 208 = 20,8 g; NaCl = 26,65 − 20,8 = 5,85 g.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 75-savol"
+    },
+    {
+      "savol": "CaCl₂ va NaCl dan iborat 16,95 g aralashma eritmasiga mo‘l soda eritmasi qo‘shilganda 10 g cho‘kma hosil bo‘ldi. Aralashmadagi NaCl massasini (g) toping.",
+      "variantlar": [
+        "6,95",
+        "5,85",
+        "11,1",
+        "4,45"
+      ],
+      "togri": 1,
+      "izoh": "CaCO₃ 0,1 mol → CaCl₂ 11,1 g; NaCl = 16,95 − 11,1 = 5,85 g.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 77-savol"
+    },
+    {
+      "savol": "171 g 20% li Ba(OH)₂ eritmasiga 200 g 9,8% li sulfat kislota qo‘shildi. Cho‘kma massasini va filtratda erigan moddani ko‘rsating.",
+      "variantlar": [
+        "46,6 g; filtratda Ba(OH)₂ qoladi",
+        "23,3 g; filtratda H₂SO₄ qoladi",
+        "23,3 g; filtratda Ba(OH)₂ qoladi",
+        "46,6 g; filtratda erigan modda qolmaydi"
+      ],
+      "togri": 3,
+      "izoh": "Ba(OH)₂ 34,2 g = 0,2 mol; H₂SO₄ 19,6 g = 0,2 mol → teng: 0,2 mol BaSO₄ = 46,6 g, filtrat — suv.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 79-savol"
+    },
+    {
+      "savol": "0,1 mol H₃PO₄ eritmasiga 0,25 mol NaOH qo‘shildi. Hosil bo‘lgan tuzlar va ularning miqdorini ko‘rsating.",
+      "variantlar": [
+        "0,1 mol Na₃PO₄",
+        "0,05 mol Na₂HPO₄ va 0,05 mol Na₃PO₄",
+        "0,1 mol Na₂HPO₄ va 0,05 mol NaOH",
+        "0,05 mol NaH₂PO₄ va 0,05 mol Na₂HPO₄"
+      ],
+      "togri": 1,
+      "izoh": "n(NaOH) : n(H₃PO₄) = 2,5 → Na₂HPO₄ (x) + Na₃PO₄ (y): x + y = 0,1; 2x + 3y = 0,25 → x = y = 0,05.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 82-savol"
+    },
+    {
+      "savol": "0,2 mol H₂SO₄ eritmasiga 0,3 mol NaOH qo‘shildi. Hosil bo‘lgan tuzlarning miqdorini ko‘rsating.",
+      "variantlar": [
+        "0,3 mol NaHSO₄",
+        "0,2 mol NaHSO₄",
+        "0,15 mol Na₂SO₄",
+        "0,1 mol NaHSO₄ va 0,1 mol Na₂SO₄"
+      ],
+      "togri": 3,
+      "izoh": "Nisbat 1,5 → NaHSO₄ (x) + Na₂SO₄ (y): x + y = 0,2; x + 2y = 0,3 → x = y = 0,1.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 83-savol"
+    },
+    {
+      "savol": "34 g AgNO₃ tutgan eritmaga 0,1 mol CaCl₂ va 0,05 mol NaCl dan iborat aralashma eritmasi qo‘shildi. Necha gramm cho‘kma hosil bo‘ladi?",
+      "variantlar": [
+        "28,7",
+        "21,525",
+        "35,875",
+        "14,35"
+      ],
+      "togri": 0,
+      "izoh": "Ag⁺ 0,2 mol, Cl⁻ 0,25 mol → Ag⁺ kam: 0,2 mol AgCl · 143,5 = 28,7 g.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 84-savol"
+    },
+    {
+      "savol": "K₂SO₄ va Na₂SO₄ dan iborat 31,6 g aralashma eritmasiga mo‘l BaCl₂ qo‘shilganda 46,6 g cho‘kma hosil bo‘ldi. Aralashmadagi K₂SO₄ massasini (g) toping.",
+      "variantlar": [
+        "21,3",
+        "17,4",
+        "14,2",
+        "8,7"
+      ],
+      "togri": 1,
+      "izoh": "BaSO₄ 0,2 mol → x + y = 0,2; 174x + 142y = 31,6 → x = 0,1 → K₂SO₄ 17,4 g.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 85-savol"
+    },
+    {
+      "savol": "NaOH va KOH dan iborat 9,6 g aralashmani neytrallash uchun 0,2 mol HCl sarflandi. Aralashmadagi KOH massasini (g) toping.",
+      "variantlar": [
+        "5,6",
+        "2,8",
+        "6,4",
+        "4"
+      ],
+      "togri": 0,
+      "izoh": "x + y = 0,2; 40x + 56y = 9,6 → y = 0,1 mol KOH = 5,6 g.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 87-savol"
+    },
+    {
+      "savol": "BaCO₃ va BaSO₄ dan iborat 43 g aralashmaga mo‘l xlorid kislota qo‘shilganda 2,24 l (n.sh.) gaz ajraldi. Erimay qolgan qoldiq massasini (g) toping.",
+      "variantlar": [
+        "21,5",
+        "43",
+        "23,3",
+        "19,7"
+      ],
+      "togri": 2,
+      "izoh": "CO₂ 0,1 mol → BaCO₃ 19,7 g eriydi; BaSO₄ kislotada erimaydi: 43 − 19,7 = 23,3 g.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 88-savol"
+    },
+    {
+      "savol": "Uchta probirkada NaCl, Na₂CO₃ va Na₂SO₄ eritmalari bor (tartibi noma’lum). 1-probirkaga HCl qo‘shilganda gaz ajraldi; 2-probirkada HCl bilan o‘zgarish bo‘lmadi, BaCl₂ bilan oq cho‘kma tushdi; 3-probirkada ikkala reaktiv bilan ham o‘zgarish bo‘lmadi. Moddalarni aniqlang.",
+      "variantlar": [
+        "1 — NaCl; 2 — Na₂SO₄; 3 — Na₂CO₃",
+        "1 — Na₂SO₄; 2 — Na₂CO₃; 3 — NaCl",
+        "1 — Na₂CO₃; 2 — Na₂SO₄; 3 — NaCl",
+        "1 — Na₂CO₃; 2 — NaCl; 3 — Na₂SO₄"
+      ],
+      "togri": 2,
+      "izoh": "CO₃²⁻ + 2H⁺ → CO₂↑ (1); Ba²⁺ + SO₄²⁻ → BaSO₄↓ (2); NaCl ikkalasi bilan ham o‘zgarmaydi (3).",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 95-savol"
+    },
+    {
+      "savol": "Y tuzi eritmasi NaOH bilan qizdirilganda o‘tkir hidli gaz ajratadi, AgNO₃ bilan oq cho‘kma beradi. Y ni aniqlang.",
+      "variantlar": [
+        "NaCl",
+        "(NH₄)₂SO₄",
+        "NH₄NO₃",
+        "NH₄Cl"
+      ],
+      "togri": 3,
+      "izoh": "O‘tkir hidli gaz NH₃ → NH₄⁺; AgNO₃ bilan oq cho‘kma (AgCl) → Cl⁻. Y — NH₄Cl.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 109-savol"
+    },
+    {
+      "savol": "Quyidagi fikrlardan nechtasi noto‘g‘ri? 1) kuchsiz elektrolitning dissotsilanish konstantasi suyultirilganda ortadi; 2) H₂SO₄ ning ikkinchi bosqich dissotsilanishi birinchisiga nisbatan kuchsizroq; 3) NaHCO₃ eritmasi ham kislota, ham ishqor bilan reaksiyaga kirishadi; 4) ion almashinish reaksiyalarida oksidlanish darajalari o‘zgaradi; 5) umumiy ion qo‘shilganda kuchsiz elektrolitning α si kamayadi.",
+      "variantlar": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "togri": 1,
+      "izoh": "Noto‘g‘ri: 1) K suyultirishdan o‘zgarmaydi (α ortadi); 4) ion almashinishda oksidlanish darajasi o‘zgarmaydi.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 112-savol"
+    },
+    {
+      "savol": "Eritmada Ag⁺, Ba²⁺ va Cu²⁺ ionlari bor. Ularni ketma-ket alohida cho‘ktirish uchun reaktivlarni qanday tartibda qo‘shish kerak?",
+      "variantlar": [
+        "H₂SO₄, so‘ng NaOH, so‘ng HCl",
+        "NaOH, so‘ng HCl, so‘ng H₂SO₄",
+        "HCl, so‘ng H₂SO₄, so‘ng NaOH",
+        "NaOH, so‘ng H₂SO₄, so‘ng HCl"
+      ],
+      "togri": 2,
+      "izoh": "HCl faqat AgCl ni, H₂SO₄ faqat BaSO₄ ni, NaOH oxirida Cu(OH)₂ ni cho‘ktiradi. Teskarisida bir necha cho‘kma birga tushadi.",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 113-savol"
+    }
+  ],
+  "vaqt": "180 daqiqa",
+  "moslashtirish": [
+    {
+      "savol": "Qisqa ionli tenglamani unga mos reagentlar bilan moslashtiring.",
+      "chap": [
+        "HCO₃⁻ + OH⁻ = CO₃²⁻ + H₂O",
+        "Ba²⁺ + SO₄²⁻ = BaSO₄↓",
+        "NH₄⁺ + OH⁻ = NH₃↑ + H₂O",
+        "CO₃²⁻ + 2H⁺ = CO₂↑ + H₂O"
+      ],
+      "ong": [
+        "Ba(NO₃)₂ + K₂SO₄",
+        "Na₂CO₃ + HNO₃",
+        "NaHCO₃ + KOH",
+        "NH₄Cl + NaOH (qizdirilganda)"
+      ],
+      "javob": "1–C, 2–A, 3–D, 4–B"
+    },
+    {
+      "savol": "Teng miqdorda (0,1 mol dan) olingan moddalar eritmalari aralashtirildi. Reagentlarni cho‘kma ajratilgach filtratda qolgan asosiy ionlar bilan moslashtiring.",
+      "chap": [
+        "BaCl₂ + Na₂SO₄",
+        "Ba(OH)₂ + H₂SO₄",
+        "AgNO₃ + NaCl",
+        "NaHCO₃ + NaOH"
+      ],
+      "ong": [
+        "Na⁺, NO₃⁻",
+        "Na⁺, CO₃²⁻",
+        "Na⁺, Cl⁻",
+        "deyarli ion yo‘q (faqat suv)"
+      ],
+      "javob": "1–C, 2–D, 3–A, 4–B"
+    },
+    {
+      "savol": "Bir xil 0,1 M konsentratsiyali eritmalarni undagi erigan zarrachalarning (molekula + ionlar) umumiy konsentratsiyasi bilan moslashtiring (suv molekulalari hisobga olinmaydi, tuzlar to‘liq dissotsilanadi).",
+      "chap": [
+        "glyukoza",
+        "HA (α = 10%)",
+        "NaCl",
+        "MgCl₂"
+      ],
+      "ong": [
+        "0,3 M",
+        "0,11 M",
+        "0,1 M",
+        "0,2 M"
+      ],
+      "javob": "1–C, 2–B, 3–D, 4–A"
+    }
+  ],
+  "ochiq": [
+    {
+      "savol": "200 ml 0,1 M BaCl₂ va 200 ml 0,15 M Na₂SO₄ eritmalari aralashtirildi. Cho‘kma ajratilgach, filtratdagi Na⁺, Cl⁻ va SO₄²⁻ ionlarining molyar konsentratsiyalarini (mol/l) toping.",
+      "javob": "Ba²⁺ 0,02 mol, SO₄²⁻ 0,03 mol → 0,02 mol BaSO₄ cho‘kadi, 0,01 mol SO₄²⁻ qoladi. V = 0,4 l: Na⁺ 0,06 / 0,4 = <b>0,15</b> M; Cl⁻ 0,04 / 0,4 = <b>0,1</b> M; SO₄²⁻ 0,01 / 0,4 = <b>0,025</b> M",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 60-savol"
+    },
+    {
+      "savol": "MgCl₂ va AlCl₃ dan iborat 22,85 g aralashma eritmasiga mo‘l AgNO₃ qo‘shilganda 71,75 g cho‘kma hosil bo‘ldi. Aralashmadagi AlCl₃ massasini (g) va MgCl₂ ning massa ulushini (%) toping.",
+      "javob": "n(AgCl) = 71,75 / 143,5 = 0,5 mol. 95x + 133,5y = 22,85; 2x + 3y = 0,5 → x = y = 0,1. m(AlCl₃) = <b>13,35</b> g; ω(MgCl₂) = 9,5 / 22,85 = <b>41,6</b>%",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 76-savol"
+    },
+    {
+      "savol": "CuSO₄ va FeSO₄ dan iborat 31,2 g aralashma eritmasiga (havosiz sharoitda) mo‘l NaOH qo‘shilganda 18,8 g cho‘kma hosil bo‘ldi. Aralashmadagi CuSO₄ massasini (g) va FeSO₄ ning mol ulushini (%) toping.",
+      "javob": "160x + 152y = 31,2; 98x + 90y = 18,8 (Cu(OH)₂ va Fe(OH)₂) → x = y = 0,1. m(CuSO₄) = <b>16</b> g; χ(FeSO₄) = <b>50</b>%",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 78-savol"
+    },
+    {
+      "savol": "HCl va H₂SO₄ aralashmasini neytrallash uchun 0,1 mol NaOH sarflandi; shu aralashmaga mo‘l BaCl₂ qo‘shilganda 4,66 g cho‘kma hosil bo‘ldi. Aralashmadagi HCl va H₂SO₄ massalarini (g) toping.",
+      "javob": "BaSO₄ 0,02 mol → H₂SO₄ 0,02 mol (0,04 mol NaOH). HCl = 0,1 − 0,04 = 0,06 mol → m(HCl) = <b>2,19</b> g; m(H₂SO₄) = <b>1,96</b> g",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 86-savol"
+    },
+    {
+      "savol": "Fe₂(SO₄)₃ va FeSO₄ aralashmasi eritmasida n(Fe³⁺) : n(Fe²⁺) = 2 : 1, SO₄²⁻ ionlari esa 0,4 mol. Aralashma massasini (g) va undagi Fe₂(SO₄)₃ ning massa ulushini (%) toping.",
+      "javob": "Fe₂(SO₄)₃ a mol (2a Fe³⁺), FeSO₄ b mol: 2a = 2b → a = b; 3a + b = 0,4 → a = b = 0,1. m = 40 + 15,2 = <b>55,2</b> g; ω(Fe₂(SO₄)₃) = 40 / 55,2 = <b>72,5</b>%",
+      "manba": "kitob/testlar-2-qism.json, 29-mavzu, 33-savol"
+    }
+  ],
+  "yozma": [
+    {
+      "ball": 25,
+      "savol": "Tarkibida 0,1 mol AlCl₃ va 0,05 mol MgCl₂ bo‘lgan 200 ml eritmaga 0,42 mol NaOH tutgan 300 ml eritma qo‘shildi.\na) Sodir bo‘lgan reaksiyalarning molekulyar va qisqa ionli tenglamalarini yozing. Hosil bo‘lgan cho‘kma massasini toping.\nb) Cho‘kma ajratilgach filtratdagi barcha ionlarning molyar konsentratsiyalarini toping (hajmlar qo‘shiladi). Zaryad balansi bilan tekshiring.\nc) Cho‘kmada faqat bitta modda qolishi uchun yana necha mol NaOH qo‘shish kerak va qolgan cho‘kma massasi qancha?",
+      "yechim": "a) Mg²⁺ + 2OH⁻ → Mg(OH)₂↓ (0,05 mol, 0,1 mol OH⁻);\nAl³⁺ + 3OH⁻ → Al(OH)₃↓ (0,1 mol, 0,3 mol OH⁻);\nortiqcha OH⁻: 0,42 − 0,4 = 0,02 mol → Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻ (0,02 mol eriydi).\nCho‘kma: Mg(OH)₂ 0,05 · 58 = 2,9 g; Al(OH)₃ (0,1 − 0,02) · 78 = 6,24 g → jami 9,14 g.\nb) V = 0,5 l. Na⁺ 0,42 mol → 0,84 M; Cl⁻ 0,3 + 0,1 = 0,4 mol → 0,8 M; [Al(OH)₄]⁻ 0,02 mol → 0,04 M.\nTekshiruv: musbat 0,84 = manfiy 0,8 + 0,04 ✓.\nc) Qolgan 0,08 mol Al(OH)₃ ni eritish uchun yana 0,08 mol NaOH kerak; cho‘kmada faqat Mg(OH)₂ — 2,9 g qoladi.\nTekshiruv: jami OH⁻ 0,1 + 0,3 + 0,1 = 0,5 mol = 0,42 + 0,08 ✓.",
+      "baholash": "a) to‘rt tenglama (molekulyar va ionli) — 6, Al(OH)₃ ning qisman erishini hisobga olish — 3, cho‘kma massasi — 2 (11); b) uchta konsentratsiya — 2 + 2 + 2, zaryad balansi — 1 (7); c) NaOH miqdori — 4, qolgan massa — 3 (7)."
+    },
+    {
+      "ball": 25,
+      "savol": "Na₂CO₃ va NaHCO₃ dan iborat 19 g aralashma qizdirilganda uning massasi 3,1 g ga kamaydi.\na) Reaksiya tenglamasini yozing va aralashma tarkibini (massa va massa ulushlari) toping.\nb) Xuddi shunday 19 g (qizdirilmagan) aralashma 81 g suvda eritildi va unga 7,3% li xlorid kislota tomchilab qo‘shildi. Gaz ajrala boshlaguncha necha gramm kislota eritmasi sarflanadi? Bosqichlarning qisqa ionli tenglamalarini yozing.\nc) Gaz ajralishi to‘xtaguncha jami necha gramm kislota eritmasi sarflanadi, necha litr (n.sh.) CO₂ ajraladi va oxirgi eritmada NaCl ning massa ulushi qancha?",
+      "yechim": "a) 2NaHCO₃ → Na₂CO₃ + CO₂↑ + H₂O; 2 mol NaHCO₃ da massa 44 + 18 = 62 g ga kamayadi.\nn(NaHCO₃) = 2 · 3,1 / 62 = 0,1 mol = 8,4 g; Na₂CO₃ = 19 − 8,4 = 10,6 g (0,1 mol).\nω(Na₂CO₃) = 55,8%; ω(NaHCO₃) = 44,2%.\nb) Tomchilab qo‘shilganda avval CO₃²⁻ + H⁺ → HCO₃⁻ (gaz yo‘q), so‘ng HCO₃⁻ + H⁺ → CO₂↑ + H₂O.\n1-bosqich: 0,1 mol HCl = 3,65 g → 3,65 / 0,073 = 50 g eritma.\nc) HCO₃⁻ jami 0,1 + 0,1 = 0,2 mol → yana 0,2 mol HCl; jami 0,3 mol = 10,95 g → 150 g eritma.\nCO₂ 0,2 mol → 0,2 · 22,4 = 4,48 l (8,8 g).\nm(eritma) = 100 + 150 − 8,8 = 241,2 g; NaCl 0,3 mol = 17,55 g → ω = 17,55 / 241,2 = 7,28%.\nTekshiruv: Na balansi 0,2 + 0,1 = 0,3 mol = n(NaCl) ✓.",
+      "baholash": "a) tenglama — 2, massa kamayishining sababi (CO₂ + H₂O) — 2, tarkib va ω — 4 (8); b) ikki bosqich tenglamasi — 4, 50 g — 3 (7); c) kislota eritmasi massasi — 3, V(CO₂) — 3, eritma massasidan CO₂ ni ayirish va ω(NaCl) — 4 (10)."
+    },
+    {
+      "ball": 25,
+      "savol": "Bir negizli kuchsiz kislota HA ning 0,2 M eritmasida dissotsilanish darajasi α = 1,5%. (K ≈ α²·C taxminidan foydalaning.)\na) HA ning dissotsilanish konstantasini, [H⁺] ni va 1 l eritmadagi barcha erigan zarrachalar (HA, H⁺, A⁻) sonini toping.\nb) Eritma 9 marta suyultirildi. Yangi α va [H⁺] ni toping. Nega α ortsa ham [H⁺] kamayadi?\nc) Dastlabki 0,2 M eritmaning 100 ml iga 0,01 mol NaA tuzi qo‘shildi (hajm o‘zgarmaydi, tuz to‘liq dissotsilanadi). [H⁺] va α ni toping; α necha marta kamaydi?",
+      "yechim": "a) K = α²·C = 0,015² · 0,2 = 4,5·10⁻⁵. [H⁺] = α·C = 0,015 · 0,2 = 3·10⁻³ M.\nZarrachalar: HA 0,197 mol, H⁺ 0,003, A⁻ 0,003 → 0,203 mol · 6,02·10²³ = 1,222·10²³ ta.\nb) C = 0,2 / 9 = 0,0222 M; α = √(K / C) = √(4,5·10⁻⁵ / 0,0222) = 0,045 = 4,5% (3 marta ortdi, Ostvald qonuni).\n[H⁺] = 0,045 · 0,0222 = 1·10⁻³ M — α 3 marta ortdi, C esa 9 marta kamaydi, shuning uchun [H⁺] 3 marta kamayadi.\nc) [A⁻] ≈ 0,01 / 0,1 = 0,1 M (umumiy ion), [HA] ≈ 0,2 M.\n[H⁺] = K · [HA] / [A⁻] = 4,5·10⁻⁵ · 0,2 / 0,1 = 9·10⁻⁵ M; α = 9·10⁻⁵ / 0,2 = 4,5·10⁻⁴ = 0,045%.\nα 1,5 / 0,045 = 33,3 marta kamaydi.\nTekshiruv: [H⁺] ≪ 0,1, demak taxmin to‘g‘ri ✓.",
+      "baholash": "a) K — 3, [H⁺] — 2, zarrachalar soni — 3 (8); b) α — 3, [H⁺] — 2, izoh — 2 (7); c) umumiy ion ta’sirini yozish — 3, [H⁺] — 3, α va nisbat — 4 (10)."
+    }
+  ]
+}

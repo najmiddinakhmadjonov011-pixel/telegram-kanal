@@ -1,0 +1,9 @@
+{
+  "vaqt": "2027-01-09T20:00:00+05:00",
+  "tur": "matn",
+  "kanallar": [
+    "@kimyo_noldann"
+  ],
+  "manba": "kitob/testlar-2-qism.json, 29-mavzu: 111, 80",
+  "matn": "🎓 <b>Sertifikat uslubidagi masalalar · 3-daraja</b>\n<i>Ion almashinish reaksiyalari</i>\n\n<b>1.</b> 0,1 mol KAl(SO₄)₂ eritmasiga 0,2 mol Ba(OH)₂ tutgan eritma qo‘shildi. Hosil bo‘lgan cho‘kma massasini (g) toping.\nA) 23,3  B) 46,6  C) 50,5  D) 54,4\n\n<tg-spoiler>✅ Javob: B — 46,6 g\n1) Eritmada: Al³⁺ 0,1 mol, SO₄²⁻ 0,2 mol; qo‘shildi: Ba²⁺ 0,2 mol, OH⁻ 0,4 mol.\n2) Ba²⁺ + SO₄²⁻ → BaSO₄↓: 0,2 mol · 233 = 46,6 g.\n3) Al³⁺ + 3OH⁻ → Al(OH)₃↓: 0,1 mol Al(OH)₃, 0,3 mol OH⁻ sarflandi.\n4) Ortiqcha 0,1 mol OH⁻: Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻ — 0,1 mol Al(OH)₃ to‘liq eriydi!\nCho‘kmada faqat BaSO₄ → 46,6 g.\n⚠️ 54,4 (46,6 + 7,8) — Al(OH)₃ ning amfoterligini unutgan javob.</tg-spoiler>\n\n<b>2.</b> 0,2 mol Na₂CO₃ eritmasiga 0,3 mol HCl tomchilab qo‘shildi. Necha litr (n.sh.) gaz ajraladi?\nA) 3,36  B) 2,24  C) 6,72  D) 4,48\n\n<tg-spoiler>✅ Javob: B — 2,24 l\n1) Tomchilab qo‘shilganda soda mo‘l: avval CO₃²⁻ + H⁺ → HCO₃⁻ (gaz yo‘q) — 0,2 mol HCl sarflandi.\n2) Qolgan 0,1 mol HCl: HCO₃⁻ + H⁺ → CO₂↑ + H₂O → 0,1 mol CO₂.\n3) V = 0,1 · 22,4 = 2,24 l.\n⚠️ 3,36 — CO₃²⁻ + 2H⁺ → CO₂ deb birdaniga hisoblash xatosi (0,3 / 2 = 0,15 mol).</tg-spoiler>\n\n💡 <b>Usul:</b> Ortiqcha reagent «qayerga ketishini» oxirigacha kuzating: mo‘l ishqor amfoter gidroksidni eritadi, kislota tomchilatilganda karbonat avval gidrokarbonatga aylanadi.\n\n📝 Ertaga 20:00 da — haftalik test №5 (milliy sertifikat formatida)!\n\n#sertifikat #masala\n\n👉 @kimyo_noldann\n📸 Instagram: <a href=\"https://www.instagram.com/akhmadjonov_najmiddin/\">@akhmadjonov_najmiddin</a>"
+}
