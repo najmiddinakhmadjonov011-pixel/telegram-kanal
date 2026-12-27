@@ -47,6 +47,11 @@ def br(t):
     return t.replace("\n", "<br/>")
 
 
+def umumiy_shartli(m):
+    """33–35 bitta umumiy shart va bitta javoblar ro'yxati bilan berilganmi (har birida bitta topshiriq)."""
+    return len(m) > 1 and all(len(q["chap"]) == 1 and (q["savol"], q["ong"]) == (m[0]["savol"], m[0]["ong"]) for q in m)
+
+
 def bosh(d, el, javoblar=False):
     nom = "Javoblar va yechimlar" if javoblar else "Haftalik test"
     fmt = d.get("format_nomi", "milliy sertifikat formatida")
@@ -76,10 +81,22 @@ def test_pdf(d, el):
     if n2:
         el.append(Paragraph("2-qism. Moslashtirish", bolim))
     if n2:
-        el.append(Paragraph("Chap ustundagi har bir bandga o‘ng ustundan mos javobni tanlang "
+        el.append(Paragraph("Shart uchala topshiriq uchun umumiy. Har bir topshiriqqa A–F dan mos javobni tanlang."
+                        if umumiy_shartli(d["moslashtirish"]) else
+                        "Chap ustundagi har bir bandga o‘ng ustundan mos javobni tanlang "
                         "(javoblar takrorlanishi mumkin, ba’zilari ortiqcha).", kichik))
     el.append(Spacer(1, 2 * mm))
-    for k, q in enumerate(d["moslashtirish"], n1 + 1):
+    if umumiy_shartli(d["moslashtirish"]):  # rasmiy format: bitta shart, 3 ta topshiriq, bitta A–F ro'yxat
+        q0 = d["moslashtirish"][0]
+        chap = [Paragraph(f"<b>{k}.</b> {q['chap'][0]}<br/>Javob: ______", var_s)
+                for k, q in enumerate(d["moslashtirish"], n1 + 1)]
+        ong = [Paragraph(f"<b>{H[r]})</b> {x}", var_s) for r, x in enumerate(q0["ong"])]
+        bosh_q = [Paragraph("<b>Topshiriqlar</b>", var_s), Paragraph("<b>Javob variantlari</b>", var_s)]
+        t = Table([bosh_q, [[y for x in chap for y in (x, Spacer(1, 2.5 * mm))], ong]], colWidths=[124 * mm, 50 * mm])
+        t.setStyle(TableStyle([("GRID", (0, 0), (-1, -1), 0.4, CHIZIQ), ("BACKGROUND", (0, 0), (-1, 0), FON),
+                               ("VALIGN", (0, 0), (-1, -1), "TOP")]))
+        el.append(KeepTogether([Paragraph(f"{n1 + 1}–{n1 + n2}. {br(q0['savol'])}", savol_s), t, Spacer(1, 4 * mm)]))
+    for k, q in enumerate([] if umumiy_shartli(d["moslashtirish"]) else d["moslashtirish"], n1 + 1):
         qator = []
         for r in range(max(len(q["chap"]), len(q["ong"]))):
             c = f"{r + 1}) {q['chap'][r]}" if r < len(q["chap"]) else ""
@@ -150,7 +167,7 @@ def javob_pdf(d, el):
     if n2:
         el.append(Paragraph("2-qism. Moslashtirish", bolim))
     for k, q in enumerate(d["moslashtirish"], n1 + 1):
-        el.append(Paragraph(f"<b>{k}.</b> {q['javob']}", var_s))
+        el.append(Paragraph(f"<b>{k}.</b> {q['javob'][2:] if len(q['chap']) == 1 else q['javob']}", var_s))
     if n3:
         el.append(Paragraph("3-qism. Javobni yozing", bolim))
     for k, q in enumerate(d["ochiq"], n1 + n2 + 1):

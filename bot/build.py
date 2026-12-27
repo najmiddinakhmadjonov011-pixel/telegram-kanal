@@ -53,6 +53,9 @@ def moslashtirish(q, n):
     t = ["ABCDEF".index(kalit[str(i + 1)]) for i in range(len(ch))]
     if max(t) >= len(o):
         raise SystemExit(f"{n}-savol: moslashtirish kaliti variantlarga mos emas")
+    if len(ch) == 1:  # umumiy shartli 33–35: har topshiriq — A–F tugmali oddiy savol
+        return {"teg": f"{n}-savol · 33–35 umumiy shart", "s": f"33–35-savollar uchun umumiy shart:\n{toza(q['savol'])}\n\n{n}. {ch[0]}",
+                "v": o, "t": t[0], "i": toza(q.get("izoh", ""))}
     return {"tur": "m", "teg": f"{n}-savol · moslashtirish", "s": toza(q["savol"]), "chap": ch, "ong": o, "t": t,
             "i": toza(q.get("izoh", ""))}
 
