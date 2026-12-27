@@ -1,0 +1,367 @@
+{
+ "nomi": "7-sinf kimyo · 30 savol",
+ "mavzu": "7-sinf kimyo kursi boshidan oxirigacha",
+ "manba": "Mavzular tartibi: Asqarov, To‘xtaboyev, G‘opirov. Kimyo, 7-sinf, 2017 (savollar yangi tuzilgan)",
+ "savollar": [
+  {
+   "par": "1-§",
+   "savol": "Kimyo fani nimani o‘rganadi?",
+   "variantlar": [
+    "Faqat tirik organizmlarni",
+    "Osmon jismlarining harakatini",
+    "Moddalarning tarkibi, tuzilishi, xossalari va bir-biriga aylanishini",
+    "Yer yuzasining tuzilishini"
+   ],
+   "togri": 2,
+   "izoh": "Kimyo — moddalar, ularning tarkibi, tuzilishi, xossalari va bir-biriga aylanishi haqidagi fan. Tirik organizmlarni biologiya, osmon jismlarini astronomiya, Yer yuzasini geografiya o‘rganadi."
+  },
+  {
+   "par": "2-§",
+   "savol": "Qaysi qatorda faqat moddalar berilgan?",
+   "variantlar": [
+    "Suv, temir, shakar",
+    "Mix, stakan, qoshiq",
+    "Temir, mix, suv",
+    "Shisha, stakan, tuz"
+   ],
+   "togri": 0,
+   "izoh": "Jism moddadan yasaladi. Suv, temir, shakar — moddalar. Mix, stakan va qoshiq esa jismlar."
+  },
+  {
+   "par": "3-§",
+   "savol": "Kislorod, temir va natriyning kimyoviy belgilari qaysi qatorda to‘g‘ri tartibda berilgan?",
+   "variantlar": [
+    "K, Te, Na",
+    "O, F, N",
+    "O, Fe, Ne",
+    "O, Fe, Na"
+   ],
+   "togri": 3,
+   "izoh": "Kislorod — O, temir — Fe, natriy — Na. K — kaliy, F — ftor, N — azot, Ne — neon."
+  },
+  {
+   "par": "6-§",
+   "savol": "Quyidagilardan qaysi biri aralashma?",
+   "variantlar": [
+    "Distillangan suv",
+    "Havo",
+    "Kislorod",
+    "Temir"
+   ],
+   "togri": 1,
+   "izoh": "Havo azot, kislorod va boshqa gazlardan iborat aralashma. Distillangan suv, kislorod va temir — sof moddalar."
+  },
+  {
+   "par": "6-§ (amaliy mashg‘ulot)",
+   "savol": "Osh tuziga qum aralashib qoldi. Toza tuzni olish uchun ishlar qaysi tartibda bajariladi?",
+   "variantlar": [
+    "Filtrlash, suvda eritish, bug‘latish",
+    "Bug‘latish, filtrlash, suvda eritish",
+    "Suvda eritish, filtrlash, bug‘latish",
+    "Magnit bilan ajratish, bug‘latish"
+   ],
+   "togri": 2,
+   "izoh": "Tuz suvda eriydi, qum erimaydi. Avval aralashma suvda eritiladi, filtrlab qum ajratiladi, so‘ng eritma bug‘latilsa, toza tuz qoladi."
+  },
+  {
+   "par": "7-§",
+   "savol": "Qaysi qatorda faqat oddiy moddalar berilgan?",
+   "variantlar": [
+    "H₂O, O₂, Fe",
+    "O₂, Fe, S",
+    "CO₂, NaCl, H₂O",
+    "N₂, CuO, H₂"
+   ],
+   "togri": 1,
+   "izoh": "Oddiy modda bitta element atomlaridan tuzilgan: O₂, Fe, S. H₂O, CO₂, NaCl va CuO murakkab moddalar."
+  },
+  {
+   "par": "9-§",
+   "savol": "Al₂O₃ birikmasida alyuminiyning valentligi nechaga teng? (Kislorodning valentligi II)",
+   "variantlar": [
+    "I",
+    "II",
+    "IV",
+    "III"
+   ],
+   "togri": 3,
+   "izoh": "Kislorod bo‘yicha: 3 · 2 = 6. Alyuminiy atomi 2 ta, demak 6 : 2 = 3. Alyuminiyning valentligi III."
+  },
+  {
+   "par": "10-§",
+   "savol": "Sulfat kislota H₂SO₄ ning nisbiy molekular massasini toping. (H = 1, S = 32, O = 16)",
+   "variantlar": [
+    "98",
+    "49",
+    "82",
+    "96"
+   ],
+   "togri": 0,
+   "izoh": "Mr(H₂SO₄) = 2 · 1 + 32 + 4 · 16 = 98."
+  },
+  {
+   "par": "10-§",
+   "savol": "36 g suv necha mol bo‘ladi? (H = 1, O = 16)",
+   "variantlar": [
+    "1 mol",
+    "2 mol",
+    "3 mol",
+    "18 mol"
+   ],
+   "togri": 1,
+   "izoh": "M(H₂O) = 2 · 1 + 16 = 18 g/mol. n = m : M = 36 : 18 = 2 mol."
+  },
+  {
+   "par": "11-§",
+   "savol": "Quyidagilardan qaysi biri kimyoviy hodisa?",
+   "variantlar": [
+    "Muzning erishi",
+    "Shisha idishning sinishi",
+    "Suvning bug‘lanishi",
+    "Temirning zanglashi"
+   ],
+   "togri": 3,
+   "izoh": "Temir zanglaganda yangi modda (zang) hosil bo‘ladi, bu kimyoviy hodisa. Qolganlarida modda o‘zgarmaydi, faqat holati yoki shakli o‘zgaradi."
+  },
+  {
+   "par": "12-§",
+   "savol": "Al + O₂ → Al₂O₃ reaksiya tenglamasi tenglashtirilsa, koeffitsiyentlar yig‘indisi nechaga teng bo‘ladi?",
+   "variantlar": [
+    "9",
+    "5",
+    "7",
+    "6"
+   ],
+   "togri": 0,
+   "izoh": "4Al + 3O₂ = 2Al₂O₃. Koeffitsiyentlar yig‘indisi: 4 + 3 + 2 = 9."
+  },
+  {
+   "par": "14-§",
+   "savol": "4 g vodorod 32 g kislorod bilan to‘liq reaksiyaga kirishdi. Necha gramm suv hosil bo‘ladi?",
+   "variantlar": [
+    "28 g",
+    "32 g",
+    "36 g",
+    "18 g"
+   ],
+   "togri": 2,
+   "izoh": "Massaning saqlanish qonuniga ko‘ra, reaksiyaga kirishgan moddalar massasi hosil bo‘lgan modda massasiga teng: 4 + 32 = 36 g. Tenglama: 2H₂ + O₂ = 2H₂O."
+  },
+  {
+   "par": "15-§",
+   "savol": "Normal sharoitda 2 mol kislorod qancha hajmni egallaydi?",
+   "variantlar": [
+    "22,4 l",
+    "44,8 l",
+    "11,2 l",
+    "32 l"
+   ],
+   "togri": 1,
+   "izoh": "Normal sharoitda har qanday gazning 1 moli 22,4 l hajmni egallaydi. V = 2 · 22,4 = 44,8 l."
+  },
+  {
+   "par": "16-§",
+   "savol": "CaCO₃ = CaO + CO₂ reaksiyasi qaysi turga kiradi?",
+   "variantlar": [
+    "Birikish",
+    "O‘rin olish",
+    "Almashinish",
+    "Parchalanish"
+   ],
+   "togri": 3,
+   "izoh": "Bitta murakkab moddadan ikkita yangi modda hosil bo‘ldi, bu parchalanish reaksiyasi."
+  },
+  {
+   "par": "20-§",
+   "savol": "Havoda hajm jihatdan eng ko‘p bo‘lgan gaz qaysi?",
+   "variantlar": [
+    "Azot",
+    "Kislorod",
+    "Karbonat angidrid",
+    "Vodorod"
+   ],
+   "togri": 0,
+   "izoh": "Havoning hajm jihatdan taxminan 78% i azot, 21% i kislorod. Qolgan gazlar juda oz."
+  },
+  {
+   "par": "18-§",
+   "savol": "Laboratoriyada kislorod qaysi moddani qizdirib, parchalab olinadi?",
+   "variantlar": [
+    "Osh tuzi NaCl",
+    "Suyultirilgan havo",
+    "Kaliy permanganat KMnO₄",
+    "Ohaktosh CaCO₃"
+   ],
+   "togri": 2,
+   "izoh": "2KMnO₄ = K₂MnO₄ + MnO₂ + O₂. Suyultirilgan havodan kislorod sanoatda olinadi, ohaktosh parchalansa, CO₂ ajraladi."
+  },
+  {
+   "par": "19-§",
+   "savol": "Ko‘mir (uglerod) yetarli kislorodda to‘liq yonsa, qaysi modda hosil bo‘ladi?",
+   "variantlar": [
+    "CO",
+    "CO₂",
+    "H₂O",
+    "SO₂"
+   ],
+   "togri": 1,
+   "izoh": "C + O₂ = CO₂. Kislorod yetishmasa, CO (is gazi) hosil bo‘ladi."
+  },
+  {
+   "par": "23-§",
+   "savol": "Qaysi modda kislota hisoblanadi?",
+   "variantlar": [
+    "NaOH",
+    "CaO",
+    "NaCl",
+    "HCl"
+   ],
+   "togri": 3,
+   "izoh": "Kislota vodorod atomi va kislota qoldig‘idan tuzilgan: HCl — xlorid kislota. NaOH — asos, CaO — oksid, NaCl — tuz."
+  },
+  {
+   "par": "24-§",
+   "savol": "Zn + 2HCl = ZnCl₂ + X. Reaksiyada ajraladigan X gazini toping.",
+   "variantlar": [
+    "Kislorod",
+    "Xlor",
+    "Vodorod",
+    "Azot"
+   ],
+   "togri": 2,
+   "izoh": "Zn + 2HCl = ZnCl₂ + H₂. Rux kislotadagi vodorodning o‘rnini oladi va vodorod gazi ajraladi."
+  },
+  {
+   "par": "26-§",
+   "savol": "Nima uchun vodorod ekologik toza yonilg‘i deyiladi?",
+   "variantlar": [
+    "Yonganda faqat suv hosil bo‘ladi",
+    "U eng og‘ir gaz",
+    "U suvda yaxshi eriydi",
+    "Yonganda karbonat angidrid hosil bo‘ladi"
+   ],
+   "togri": 0,
+   "izoh": "2H₂ + O₂ = 2H₂O. Vodorod kislorodda yonganda zararli gaz emas, suv hosil bo‘ladi. Vodorod eng yengil gaz."
+  },
+  {
+   "par": "27-§",
+   "savol": "Suv molekulasi qanday atomlardan tuzilgan?",
+   "variantlar": [
+    "1 ta vodorod va 2 ta kislorod",
+    "2 ta vodorod va 2 ta kislorod",
+    "1 ta vodorod va 1 ta kislorod",
+    "2 ta vodorod va 1 ta kislorod"
+   ],
+   "togri": 3,
+   "izoh": "Suvning formulasi H₂O: 2 ta vodorod atomi va 1 ta kislorod atomi."
+  },
+  {
+   "par": "30-§",
+   "savol": "Qaysi modda suvda yaxshi eriydi?",
+   "variantlar": [
+    "Qum",
+    "Osh tuzi",
+    "Bo‘r",
+    "O‘simlik yog‘i"
+   ],
+   "togri": 1,
+   "izoh": "Osh tuzi NaCl suvda yaxshi eriydi. Qum, bo‘r va o‘simlik yog‘i suvda deyarli erimaydi."
+  },
+  {
+   "par": "32-§",
+   "savol": "20 g shakar 80 g suvda eritildi. Eritmadagi shakarning massa ulushi necha foiz?",
+   "variantlar": [
+    "25%",
+    "80%",
+    "20%",
+    "10%"
+   ],
+   "togri": 2,
+   "izoh": "Eritma massasi: 20 + 80 = 100 g. Massa ulushi: 20 : 100 · 100% = 20%."
+  },
+  {
+   "par": "32-§",
+   "savol": "200 g 10% li osh tuzi eritmasida necha gramm tuz bor?",
+   "variantlar": [
+    "20 g",
+    "10 g",
+    "180 g",
+    "2 g"
+   ],
+   "togri": 0,
+   "izoh": "m(tuz) = 200 · 0,1 = 20 g. Qolgan 180 g — suv."
+  },
+  {
+   "par": "34-§",
+   "savol": "Qaysi qatorda faqat oksidlar berilgan?",
+   "variantlar": [
+    "HCl, H₂SO₄, HNO₃",
+    "NaOH, CaO, KOH",
+    "NaCl, CuO, H₂O",
+    "CaO, CO₂, CuO"
+   ],
+   "togri": 3,
+   "izoh": "Oksid ikki elementdan tuzilgan, ulardan biri kislorod: CaO, CO₂, CuO."
+  },
+  {
+   "par": "38-§",
+   "savol": "Ca(OH)₂ qanday nomlanadi?",
+   "variantlar": [
+    "Kalsiy oksid",
+    "Kalsiy karbonat",
+    "Kalsiy gidroksid",
+    "Kalsiy xlorid"
+   ],
+   "togri": 2,
+   "izoh": "Metall atomi va OH guruhdan tuzilgan modda asos, u «metall nomi + gidroksid» deb nomlanadi: kalsiy gidroksid (so‘ndirilgan ohak)."
+  },
+  {
+   "par": "44-§",
+   "savol": "Ko‘k lakmus kislota eritmasiga tushirilsa, qanday rangga kiradi?",
+   "variantlar": [
+    "Yashil",
+    "Qizil",
+    "Rangi o‘zgarmaydi",
+    "Sariq"
+   ],
+   "togri": 1,
+   "izoh": "Lakmus kislotali muhitda qizaradi, ishqor eritmasida ko‘k bo‘ladi."
+  },
+  {
+   "par": "46-§",
+   "savol": "Na₂SO₄ qaysi sinfga kiradi va qanday nomlanadi?",
+   "variantlar": [
+    "Tuz, natriy sulfat",
+    "Kislota, sulfat kislota",
+    "Tuz, natriy sulfid",
+    "Asos, natriy gidroksid"
+   ],
+   "togri": 0,
+   "izoh": "Na₂SO₄ metall atomi (Na) va kislota qoldig‘idan (SO₄) tuzilgan, demak tuz: natriy sulfat. Natriy sulfidning formulasi Na₂S."
+  },
+  {
+   "par": "48-§",
+   "savol": "NaOH + HCl reaksiyasida qaysi moddalar hosil bo‘ladi?",
+   "variantlar": [
+    "Na va H₂O",
+    "NaCl va H₂",
+    "Na₂O va HCl",
+    "NaCl va H₂O"
+   ],
+   "togri": 3,
+   "izoh": "NaOH + HCl = NaCl + H₂O. Asos va kislotadan tuz va suv hosil bo‘ladi, bu neytrallanish reaksiyasi."
+  },
+  {
+   "par": "51-§",
+   "savol": "Ca → CaO → X → CaCl₂ o‘zgarishlar zanjiridagi X moddani toping. X modda CaO ga suv ta’sir ettirilganda hosil bo‘ladi.",
+   "variantlar": [
+    "CaCO₃",
+    "Ca(OH)₂",
+    "CaSO₄",
+    "H₂O"
+   ],
+   "togri": 1,
+   "izoh": "CaO + H₂O = Ca(OH)₂, keyin Ca(OH)₂ + 2HCl = CaCl₂ + 2H₂O. Demak, X — kalsiy gidroksid."
+  }
+ ]
+}

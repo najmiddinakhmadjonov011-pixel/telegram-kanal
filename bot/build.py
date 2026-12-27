@@ -6,6 +6,8 @@
 - materiallar: kanalga chiqqan PDF hujjatlar (yuborilgan/fayllar, GitHub raw havolasi orqali)
 - sertifikatlar: o'quvchilar sertifikat natijalari, yillar bo'yicha (bot/sertifikatlar.json)
 - adaptiv: adaptiv test savollari banki — kitob/testlar-2-qism.json (58 mavzu, bo'lim va daraja bilan)
+- guruh: o'qituvchi guruhga havola qilib tashlaydigan testlar (testlar/guruh/*.json), id: gr-<fayl nomi>,
+  havola: https://t.me/<bot>?start=gr-<fayl nomi>. Menyuda ko'rinmaydi, push qilingach darhol ochiq.
 - milliy: Milliy sertifikat imtihonlarida tushgan kimyo savollari (2023–2026), variantlar bo'yicha —
   kitob/milliy-sertifikat-kimyo.json. Yopiq testlar: matnlilari matn bo'lib, rasmli/jadvalli/moslashtirish
   savollari kitob/milliy-pdf/ dagi PDF bo'lib (protect_content — ulashib, saqlab bo'lmaydi).
@@ -97,6 +99,18 @@ def main():
             "ochilish": f"{m.group(1)}T20:00:00+05:00",
             "savollar": savollar,
         })
+
+    guruh = []
+    for f in sorted((ROOT / "testlar" / "guruh").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        qs = [savol(q) for q in d["savollar"]]
+        if not re.fullmatch(r"[A-Za-z0-9_-]{1,40}", f.stem) or not all(qs):
+            raise SystemExit(f"guruh testi {f.name}: fayl nomi yoki savol xato")
+        for s, q in zip(qs, d["savollar"]):
+            if q.get("par"):
+                s["i"] += f"\n📖 Darslik: {q['par']}"
+        guruh.append({"id": f"gr-{f.stem}", "guruh": True, "nomi": f"👥 {toza(d['nomi'])}",
+                      "mavzu": toza(d.get("mavzu", "")), "savollar": qs})
 
     bank = []
     korilgan = set()
@@ -196,11 +210,11 @@ def main():
                            "milliy": True, "imtihon": True, "izoh": f"Manba: {d['manba']}",
                            "savollar": tekshir(d["id"], qs + ochiq_yozma(d))})
 
-    out = {"testlar": testlar, "bank": bank, "materiallar": materiallar,
+    out = {"testlar": testlar, "guruh": guruh, "bank": bank, "materiallar": materiallar,
            "sertifikatlar": sertifikatlar, "adaptiv": adaptiv, "milliy": milliy}
     (ROOT / "bot" / "src" / "data.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     sn = sum(len(b["ids"]) for y in sertifikatlar for b in y["bolimlar"])
-    print(f"testlar: {len(testlar)}, bank: {len(bank)} savol, materiallar: {len(materiallar)}, "
+    print(f"testlar: {len(testlar)}, guruh testlari: {len(guruh)}, bank: {len(bank)} savol, materiallar: {len(materiallar)}, "
           f"sertifikat natijalari: {sn} post, adaptiv: {len(adaptiv)} mavzu, "
           f"{sum(len(m['q']) for m in adaptiv)} savol, to'liq testlar: milliy sertifikat: {len(milliy)} variant, "
           f"{sum(len(v['savollar']) for v in milliy)} savol")

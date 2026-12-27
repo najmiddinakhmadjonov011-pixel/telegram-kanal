@@ -126,6 +126,13 @@ for nom, t in _ochiq:
         if (bir, len(t["ochiq"]), len(t["yozma"])) != (35, 5, 3):
             xatolar.append(f"{nom}: 35 + 5 ochiq + 3 yozma bo'lishi kerak, hozir {bir} + {len(t['ochiq'])} + {len(t['yozma'])}")
 
+# Guruh testlari (botdagi havola orqali): variantlar, kalit va izoh to'liqligi
+for f in sorted((ROOT / "testlar" / "guruh").glob("*.json")):
+    for i, q in enumerate(json.loads(f.read_text(encoding="utf-8"))["savollar"], 1):
+        v = q["variantlar"]
+        if len(v) != 4 or len(set(v)) != 4 or not 0 <= q["togri"] < 4 or not q.get("izoh"):
+            xatolar.append(f"guruh/{f.name} {i}-savol: 4 xil variant, to'g'ri indeks va izoh bo'lishi kerak")
+
 print(f"Tekshirildi: {sum(len(x) for x in vaqtlar.values())} ta post")
 for x in xatolar:
     print("XATO", x)
