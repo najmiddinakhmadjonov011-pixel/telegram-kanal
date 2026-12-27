@@ -9,5 +9,15 @@
   "tasdiq": "ha",
   "tasdiq_id": "2026-12-27T0800-test-elon-200054",
   "_korik": "2026-12-19T19:54:59.620256+00:00",
-  "_korik_iz": "952ca3006b065b95"
+  "_korik_iz": "952ca3006b065b95",
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        440
+      ]
+    }
+  }
 }
