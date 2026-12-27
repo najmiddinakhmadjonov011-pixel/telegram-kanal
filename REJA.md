@@ -175,6 +175,8 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
   `["@kimyo_noldann"]`). `scripts/korik.py` dagi `PAUZA` uni baribir avtomatik chiqarib tashlaydi (eski postlarda qolgan
   bo'lsa ham). Navbatdagi bio postlar `kitob/bio-zaxira/` da. Biokimyo haftalik vazifasi o'chirilgan. Bot endi
   @biokimyoatm obunasini so'ramaydi. Quyidagi @biokimyoatm qoidalari Najmiddin qayta yoqmaguncha ishlamaydi.
+- @kimyo_noldann tavsifi `kanal/kimyo_noldann-tavsif.txt` da (push qilinsa kanalda yangilanadi). Unda boshqa kanal
+  havolasi BO'LMASIN (Najmiddin, 2026-12-27: "faqat kimyo noldan qolsin").
 - @kimyo_noldann — FAQAT kimyo. Har bir kimyo postiga `"kanallar": ["@kimyo_noldann"]` qo'y.
 - @biokimyoatm — haftada faqat 3 yangilik + 3 qo'llanma (REJA-BIOKIMYO.md). Kimyodan unga faqat quyidagilar boradi:
   - (18-dek dan test e'loni va bot reytingi @biokimyoatm ga forward QILINMAYDI — u kanalda haftada faqat 6 post);

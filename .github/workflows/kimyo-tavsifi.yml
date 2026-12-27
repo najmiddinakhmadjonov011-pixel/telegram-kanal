@@ -1,0 +1,37 @@
+name: Kimyo kanali tavsifi
+
+# kanal/kimyo_noldann-tavsif.txt o'zgarsa, @kimyo_noldann kanalining tavsifi (bio) yangilanadi.
+# Bot kanalda "Kanal ma'lumotlarini o'zgartirish" huquqiga ega admin bo'lishi kerak.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "kanal/kimyo_noldann-tavsif.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tavsif:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tavsifni yangilash
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          set -e
+          TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+          [ -n "$TOKEN" ] || { echo "::error::TELEGRAM_TOKEN secret topilmadi"; exit 1; }
+          API="https://api.telegram.org/bot${TOKEN}"
+          CURL="curl -s --retry 5 --retry-all-errors --connect-timeout 20"
+          echo "Eski tavsif:"; $CURL "$API/getChat?chat_id=@kimyo_noldann" | jq -r '.result.description // ""'
+          jq -n --arg chat "@kimyo_noldann" --rawfile d kanal/kimyo_noldann-tavsif.txt \
+            '{chat_id: $chat, description: ($d | rtrimstr("\n"))}' > body.json
+          javob=$($CURL -X POST "$API/setChatDescription" -H "Content-Type: application/json" -d @body.json)
+          echo "$javob"
+          echo "$javob" | jq -e '.ok == true' > /dev/null || echo "$javob" | grep -q "not modified" \
+            || { echo "::error::Tavsif yangilanmadi: $javob"; exit 1; }
+          echo "Yangi tavsif:"; $CURL "$API/getChat?chat_id=@kimyo_noldann" | jq -r '.result.description // ""'
