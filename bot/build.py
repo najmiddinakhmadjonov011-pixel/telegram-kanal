@@ -19,6 +19,7 @@
 
 Deploy oldidan avtomatik ishga tushadi: python3 bot/build.py
 """
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -219,8 +220,20 @@ def main():
                            "milliy": True, "imtihon": True, "izoh": f"Manba: {d['manba']}",
                            "savollar": tekshir(d["id"], qs + ochiq_yozma(d))})
 
+    # Video yechimlar: bot/yechimlar.json, videolar kitob/yechimlar/<variant>/<savol>.mp4
+    yechimlar = {}
+    yf = ROOT / "bot" / "yechimlar.json"
+    if yf.exists():
+        yechimlar = json.loads(yf.read_text(encoding="utf-8"))
+        for v in yechimlar["variantlar"]:
+            for q in v["savollar"]:
+                fp = ROOT / q["fayl"]
+                if fp.stat().st_size > 49_000_000:
+                    raise SystemExit(f"{q['fayl']}: 50 MB dan katta, bot yubora olmaydi")
+                q["h"] = hashlib.sha256(fp.read_bytes()).hexdigest()[:10]
+
     out = {"testlar": testlar, "guruh": guruh, "bank": bank, "materiallar": materiallar,
-           "sertifikatlar": sertifikatlar, "adaptiv": adaptiv, "milliy": milliy}
+           "sertifikatlar": sertifikatlar, "adaptiv": adaptiv, "milliy": milliy, "yechimlar": yechimlar}
     (ROOT / "bot" / "src" / "data.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     sn = sum(len(b["ids"]) for y in sertifikatlar for b in y["bolimlar"])
     print(f"testlar: {len(testlar)}, guruh testlari: {len(guruh)}, bank: {len(bank)} savol, materiallar: {len(materiallar)}, "

@@ -75,7 +75,9 @@ function saqla() {
 }
 
 const SECRET = "lokal";
-const env = { BOT_TOKEN: TOKEN, WEBHOOK_SECRET: SECRET, KV, ...(ADMIN_ENV ? { ADMIN_ID: ADMIN_ENV } : {}) };
+// Video yechimlar fayli (index.js, yeVideo): faqat kitob/yechimlar/ ichidan
+const FAYL = (yol) => { try { return /^kitob\/yechimlar\/[\w/-]+\.mp4$/.test(yol) ? fs.readFileSync(path.join(ROOT, yol)) : null; } catch { return null; } };
+const env = { BOT_TOKEN: TOKEN, WEBHOOK_SECRET: SECRET, KV, FAYL, ...(ADMIN_ENV ? { ADMIN_ID: ADMIN_ENV } : {}) };
 
 // ---------- tasdiqlash (korik.py tugmalari) ----------
 let adminCache = null;
@@ -290,7 +292,7 @@ function yangilandimi() {
   try {
     git("fetch", "-q", "origin", "main");
     const ozg = git("diff", "--name-only", BOSH, "FETCH_HEAD").split("\n");
-    return ozg.some((f) => /^(bot\/|testlar\/|kitob\/(testlar-2-qism|milliy-sertifikat-kimyo|ochiq-yozma)\.json$|kitob\/qoidalar\.txt$|yuborilgan\/[^/]+\.json$)/.test(f));
+    return ozg.some((f) => /^(bot\/|testlar\/|kitob\/(testlar-2-qism|milliy-sertifikat-kimyo|ochiq-yozma)\.json$|kitob\/qoidalar\.txt$|kitob\/yechimlar\/|yuborilgan\/[^/]+\.json$)/.test(f));
   } catch (e) {
     console.log("fetch xatosi:", String(e.message).slice(0, 200));
     return false;

@@ -181,7 +181,7 @@ async function bepulQosh(env, uid) {
 }
 function darhol(d) {
   d = d.replace(/^z:/, "");
-  if (/^(c|m|sb|e2):/.test(d)) return true;
+  if (/^(c|m|sb|e2|yk):/.test(d)) return true;
   return d.startsWith("t:") && !!testTop(d.slice(2))?.imtihon;
 }
 // Obuna kerak bo'lsa: so'raydi, bosilgan tugmani eslab qoladi (tekshirishdan keyin o'sha joydan davom etadi) va true qaytaradi
@@ -249,12 +249,14 @@ function menyu(ism, davom) {
       `🧪 <b>${esc(ism)}, nimadan boshlaymiz?</b>\n\n` +
       "📝 <b>Bugungi test</b>: 10 ta savol, har kuni yangi\n" +
       "📚 <b>Mavzu bo‘yicha</b>: mavzuni tanlaysiz, bot test tuzadi\n" +
-      "🏛 <b>Imtihon</b>: 43 savollik to‘liq variantlar, vaqt bilan",
+      "🏛 <b>Imtihon</b>: 43 savollik to‘liq variantlar, vaqt bilan" +
+      (YE().length ? `\n🎬 <b>${esc(DATA.yechimlar.nomi)}</b>: savollarning video yechimlari` : ""),
     reply_markup: {
       inline_keyboard: [
         ...(davom ? [DAVOM] : []),
         [{ text: "📝 Bugungi test", callback_data: "kun" }],
         [{ text: "📚 Mavzu bo‘yicha", callback_data: "mt" }, { text: "🏛 Imtihon", callback_data: "ms" }],
+        ...(YE().length ? [[{ text: `🎬 ${DATA.yechimlar.nomi}`, callback_data: "ye" }]] : []),
         [{ text: "👤 Natijalarim", callback_data: "nat" }, { text: "🏆 Reyting", callback_data: "rey" }],
         [{ text: "☰ Yana", callback_data: "yana" }],
       ],
@@ -1383,6 +1385,62 @@ async function materialBolim(env, chat, msgId) {
   });
 }
 
+// ---------- video yechimlar (bot/yechimlar.json): variant -> savollar -> video ----------
+// Tugmalar: ye — bo'lim, yv:<v> — variant savollari, yk:<v>:<n> — video.
+// Video birinchi marta fayldan yuklanadi (env.FAYL, poll.mjs beradi), keyin Telegram file_id si bilan darhol ketadi.
+// Fayl o'zgarsa build.py dagi "h" (fayl izi) ham o'zgaradi va video qaytadan yuklanadi.
+const YE = () => DATA.yechimlar?.variantlar || [];
+async function yeBolim(env, chat, msgId) {
+  if (YE().length === 1) return yeVariant(env, chat, msgId, 0);
+  return edit(env, chat, msgId, {
+    text: `🎬 <b>${esc(DATA.yechimlar?.nomi)}</b>\n\nVariantni tanlang:`,
+    reply_markup: { inline_keyboard: [...YE().map((v, i) => [{ text: `📘 ${v.nomi} (${v.savollar.length} ta video)`, callback_data: `yv:${i}` }]), ORQAGA] },
+  });
+}
+async function yeVariant(env, chat, msgId, vi) {
+  const v = YE()[vi];
+  if (!v) return menyuniKorsat(env, chat, msgId, chat);
+  return edit(env, chat, msgId, {
+    text: `🎬 <b>${esc(DATA.yechimlar.nomi)}</b>\n📘 ${esc(v.nomi)}\n\nSavolni tanlang, video yechimi shu yerga keladi:`,
+    reply_markup: { inline_keyboard: [
+      ...v.savollar.map((q, i) => [{ text: `${q.n}. ${q.nomi}`, callback_data: `yk:${vi}:${i}` }]),
+      ...(YE().length > 1 ? [[{ text: "⬅️ Variantlar", callback_data: "ye" }]] : []), ORQAGA] },
+  });
+}
+async function yeVideo(env, chat, vi, i) {
+  const v = YE()[vi], q = v?.savollar[i];
+  if (!q) return menyuniKorsat(env, chat, null, chat);
+  const yol = [];
+  if (i > 0) yol.push({ text: "⬅️ Oldingi", callback_data: `yk:${vi}:${i - 1}` });
+  if (i + 1 < v.savollar.length) yol.push({ text: "Keyingi ➡️", callback_data: `yk:${vi}:${i + 1}` });
+  const asos = {
+    chat_id: chat, parse_mode: "HTML", supports_streaming: true, width: 1080, height: 1920, duration: q.sek,
+    caption: `🎬 <b>${esc(v.nomi)} · ${q.n}-savol</b>\n${esc(q.nomi)}\n\n✅ Javob: <tg-spoiler>${esc(q.javob)}</tg-spoiler>\n\n👉 @kimyo_noldann`,
+    reply_markup: { inline_keyboard: [yol, [{ text: "📋 Savollar ro‘yxati", callback_data: `yv:${vi}` }]] },
+  };
+  const kalit = `vf:${q.fayl}:${q.h}`;
+  const id = await env.KV.get(kalit);
+  if (id) {
+    const r = await tg(env, "sendVideo", { ...asos, video: id });
+    if (r.ok || !/file/i.test(r.description || "")) return r;
+  }
+  const baytlar = env.FAYL?.(q.fayl);
+  if (!baytlar) return edit(env, chat, null, { text: "Video hozircha yuklanmadi. Birozdan keyin qayta urinib ko‘ring.", reply_markup: { inline_keyboard: [ORQAGA] } });
+  await tg(env, "sendChatAction", { chat_id: chat, action: "upload_video" });
+  const fd = new FormData();
+  for (const [k, x] of Object.entries(asos)) fd.append(k, typeof x === "object" ? JSON.stringify(x) : String(x));
+  fd.append("video", new Blob([baytlar], { type: "video/mp4" }), `${q.n}-savol.mp4`);
+  const base = env.TG_API || "https://api.telegram.org";
+  const r = await fetch(`${base}/bot${env.BOT_TOKEN}/sendVideo`, { method: "POST", body: fd }).then((x) => x.json())
+    .catch((e) => ({ ok: false, description: String(e?.message || e) }));
+  if (r.ok && r.result.video) await env.KV.put(kalit, r.result.video.file_id);
+  else if (!r.ok) {
+    console.log(`video ${q.fayl}: ${r.description}`);
+    await edit(env, chat, null, { text: "Video yuborilmadi. Birozdan keyin qayta urinib ko‘ring.", reply_markup: { inline_keyboard: [ORQAGA] } });
+  }
+  return r;
+}
+
 // O'quvchilarning milliy sertifikat natijalari: kanal postlari yillar bo'yicha (bot/sertifikatlar.json)
 const NATIJA_KANAL = "@biokimyoatm";
 const SN = () => DATA.sertifikatlar || [];
@@ -1587,6 +1645,12 @@ async function onCallback(env, cb) {
   if (d === "nat") return natijaBolim(env, chat, mid, from.id);
   if (d === "srt") return sertifikatBolim(env, chat, mid, from.id);
   if (d === "mat") return materialBolim(env, chat, mid);
+  if (d === "ye") return yeBolim(env, chat, cb.message.video ? null : mid);
+  if (d.startsWith("yv:")) return yeVariant(env, chat, cb.message.video ? null : mid, Number(d.slice(3)));
+  if (d.startsWith("yk:")) {
+    const [, vi, i] = d.split(":").map(Number);
+    return yeVideo(env, chat, vi, i);
+  }
   if (d === "sn") return natijaYillar(env, chat, mid);
   if (d.startsWith("sy:")) return natijaYil(env, chat, mid, Number(d.slice(3)));
   if (d.startsWith("sb:")) {

@@ -1,0 +1,122 @@
+{
+ "nomi": "Milliy sertifikat Kimyo Ziyo va yechimlari",
+ "variantlar": [
+  {
+   "nomi": "12-variant",
+   "savollar": [
+    {
+     "n": 1,
+     "nomi": "Ozon hosil bo‘lishi",
+     "javob": "C) molekula soni kamayadi",
+     "sek": 31,
+     "fayl": "kitob/yechimlar/12-variant/01.mp4"
+    },
+    {
+     "n": 2,
+     "nomi": "Kristallogidrat massasi",
+     "javob": "A) 502 g/mol",
+     "sek": 43,
+     "fayl": "kitob/yechimlar/12-variant/02.mp4"
+    },
+    {
+     "n": 3,
+     "nomi": "Oltingugurt atomlari hisobi",
+     "javob": "A) 4",
+     "sek": 55,
+     "fayl": "kitob/yechimlar/12-variant/03.mp4"
+    },
+    {
+     "n": 4,
+     "nomi": "Sehrli atomlar",
+     "javob": "B) Pb – 208",
+     "sek": 67,
+     "fayl": "kitob/yechimlar/12-variant/04.mp4"
+    },
+    {
+     "n": 5,
+     "nomi": "Izoton yadrolar",
+     "javob": "D) 1,204·10²³",
+     "sek": 150,
+     "fayl": "kitob/yechimlar/12-variant/05.mp4"
+    },
+    {
+     "n": 6,
+     "nomi": "To‘g‘ri fikrlarni topamiz",
+     "javob": "C) 2, 4",
+     "sek": 89,
+     "fayl": "kitob/yechimlar/12-variant/06.mp4"
+    },
+    {
+     "n": 7,
+     "nomi": "Reaksiya tezligidan vaqt",
+     "javob": "A) 42 sekund",
+     "sek": 53,
+     "fayl": "kitob/yechimlar/12-variant/07.mp4"
+    },
+    {
+     "n": 8,
+     "nomi": "Muvozanat konstantasi",
+     "javob": "D) 20",
+     "sek": 75,
+     "fayl": "kitob/yechimlar/12-variant/08.mp4"
+    },
+    {
+     "n": 9,
+     "nomi": "Tuz massasi qanday o‘zgaradi",
+     "javob": "D) AgNO₃; Na₂CO₃; Na₂SO₄",
+     "sek": 33,
+     "fayl": "kitob/yechimlar/12-variant/09.mp4"
+    },
+    {
+     "n": 10,
+     "nomi": "pOH va eritma hajmi",
+     "javob": "D) 0,45 litr",
+     "sek": 92,
+     "fayl": "kitob/yechimlar/12-variant/10.mp4"
+    },
+    {
+     "n": 11,
+     "nomi": "Uch atomli ion",
+     "javob": "C) NO₂⁻",
+     "sek": 23,
+     "fayl": "kitob/yechimlar/12-variant/11.mp4"
+    },
+    {
+     "n": 12,
+     "nomi": "Birikish va oksidlanish",
+     "javob": "A) C + O₂ → CO₂",
+     "sek": 26,
+     "fayl": "kitob/yechimlar/12-variant/12.mp4"
+    },
+    {
+     "n": 13,
+     "nomi": "Eritma turlari",
+     "javob": "B) 1-b, 2-a, 3-c",
+     "sek": 21,
+     "fayl": "kitob/yechimlar/12-variant/13.mp4"
+    },
+    {
+     "n": 14,
+     "nomi": "Beqaror asos",
+     "javob": "A) kumush",
+     "sek": 20,
+     "fayl": "kitob/yechimlar/12-variant/14.mp4"
+    },
+    {
+     "n": 15,
+     "nomi": "Qizdirishdagi massa farqi",
+     "javob": "C) 29,7 g",
+     "sek": 104,
+     "fayl": "kitob/yechimlar/12-variant/15.mp4"
+    },
+    {
+     "n": 16,
+     "nomi": "Galvanostegiya",
+     "javob": "B) 17,28 soat",
+     "sek": 80,
+     "fayl": "kitob/yechimlar/12-variant/16.mp4"
+    }
+   ]
+  }
+ ]
+}
