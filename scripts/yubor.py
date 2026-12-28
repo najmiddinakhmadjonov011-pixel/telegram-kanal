@@ -141,6 +141,11 @@ def yubor(post, chat, holat):
         holat.setdefault("ids", []).append(r["result"]["message_id"])
         return r
 
+    # Ixtiyoriy "tugma_matn" + "tugma_url": matn, rasm, video va hujjat tagida havola tugmasi
+    # (JSON matn sifatida: fayl yuborilganda ham, oddiy so'rovda ham Telegram qabul qiladi)
+    tugma = {"reply_markup": json.dumps({"inline_keyboard": [[{"text": post["tugma_matn"], "url": post["tugma_url"]}]]},
+                                        ensure_ascii=False)} if post.get("tugma_url") and tur != "video_tahrir" else {}
+
     if tur == "matn":
         matn = m(post["matn"])
         # @kimyo_noldann dan boshqa kanalga nusxa qilingan matn (kimyo yangiliklari) —
@@ -148,7 +153,7 @@ def yubor(post, chat, holat):
         if chat != CHAT_ID and CHAT_ID in post.get("kanallar", []):
             matn += f"\n👉 {CHAT_ID}"
         yub("sendMessage", {"chat_id": chat, "text": matn, "parse_mode": "HTML",
-                            "disable_web_page_preview": True})
+                            "disable_web_page_preview": True, **tugma})
     elif tur == "quiz":
         d = {"chat_id": chat, "question": post["savol"], "type": "quiz",
              "options": [{"text": v} for v in post["variantlar"]],
@@ -187,10 +192,8 @@ def yubor(post, chat, holat):
                                 "disable_web_page_preview": True})
     elif tur == "rasm":
         # Rasm + izoh (savol, variantlar, spoyler ichida javob). Izoh ≤ 1024 belgi.
-        # Ixtiyoriy: "tugma_matn" + "tugma_url" — rasm (va video) tagida havola tugmasi; "pin": true — pin qilinadi.
-        d = {"chat_id": chat, "caption": m(post.get("matn", "")), "parse_mode": "HTML"}
-        if post.get("tugma_url"):
-            d["reply_markup"] = json.dumps({"inline_keyboard": [[{"text": post["tugma_matn"], "url": post["tugma_url"]}]]})
+        # Ixtiyoriy: "pin": true — kanalda pin qilinadi.
+        d = {"chat_id": chat, "caption": m(post.get("matn", "")), "parse_mode": "HTML", **tugma}
         r = yub("sendPhoto", d, files={"photo": ROOT / post["fayl"]})
         if post.get("pin"):
             try:
@@ -210,9 +213,7 @@ def yubor(post, chat, holat):
         r = yub("sendVideo", {"chat_id": chat, "caption": m(post.get("matn", "")),
                           "parse_mode": "HTML", "supports_streaming": "true",
                           "width": post.get("eni", 720), "height": post.get("boyi", 1280),
-                          **({"reply_markup": json.dumps({"inline_keyboard": [[{"text": post["tugma_matn"],
-                                                                                 "url": post["tugma_url"]}]]})}
-                             if post.get("tugma_url") else {})},
+                          **tugma},
             files={"video": ROOT / post["fayl"]})
         holat["message_id"] = r["result"]["message_id"]  # keyin tahrirlash uchun
     elif tur == "video_tahrir":
@@ -243,7 +244,7 @@ def yubor(post, chat, holat):
         holat["message_id"] = mid
     elif tur == "hujjat":
         yub("sendDocument", {"chat_id": chat, "caption": m(post.get("matn", "")),
-                             "parse_mode": "HTML"}, files={"document": ROOT / post["fayl"]})
+                             "parse_mode": "HTML", **tugma}, files={"document": ROOT / post["fayl"]})
     else:
         raise ValueError(f"Noma'lum tur: {tur}")
 

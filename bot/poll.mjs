@@ -290,7 +290,7 @@ function yangilandimi() {
   try {
     git("fetch", "-q", "origin", "main");
     const ozg = git("diff", "--name-only", BOSH, "FETCH_HEAD").split("\n");
-    return ozg.some((f) => /^(bot\/|testlar\/|kitob\/(testlar-2-qism|milliy-sertifikat-kimyo|ochiq-yozma)\.json$|yuborilgan\/[^/]+\.json$)/.test(f));
+    return ozg.some((f) => /^(bot\/|testlar\/|kitob\/(testlar-2-qism|milliy-sertifikat-kimyo|ochiq-yozma)\.json$|kitob\/qoidalar\.txt$|yuborilgan\/[^/]+\.json$)/.test(f));
   } catch (e) {
     console.log("fetch xatosi:", String(e.message).slice(0, 200));
     return false;
@@ -302,7 +302,17 @@ let offset = 0;
 let oxirgiSaqlash = Date.now();
 let oxirgiTekshiruv = Date.now();
 console.log(`Bot ishga tushdi, ${DAQIQA} daqiqa ishlaydi`);
-await api("setMyCommands", { commands: [{ command: "start", description: "Menyu" }] });
+await api("setMyCommands", { commands: [
+  { command: "test", description: "Bugungi test (10 ta savol)" },
+  { command: "mavzu", description: "Mavzu bo‘yicha test" },
+  { command: "imtihon", description: "Milliy sertifikat variantlari" },
+  { command: "natija", description: "Natijalarim" },
+  { command: "reyting", description: "Haftalik reyting" },
+  { command: "start", description: "Menyu" },
+] });
+// "Start" bosishdan oldin ko'rinadigan matn (≤ 512) va profil/ulashishdagi qisqa matn (≤ 120)
+await api("setMyDescription", { description: "🧪 Kimyodan bepul testlar\n\n📝 Har kuni yangi 10 ta savol\n📚 58 mavzu bo‘yicha testlar\n🏛 Milliy sertifikat formatidagi to‘liq variantlar, yechimi bilan\n\nBoshlash uchun pastdagi tugmani bosing 👇" });
+await api("setMyShortDescription", { short_description: "Kimyodan bepul testlar: kunlik, mavzu bo‘yicha va milliy sertifikat variantlari. Kanal: @kimyo_noldann" });
 // Admin (kanal egasi) obuna tekshiruvisiz foydalanadi va /stat ko'ra oladi
 if (!env.ADMIN_ID) { const a = await adminId(); if (a) env.ADMIN_ID = String(a); }
 try { await eskiFayllar(); } catch (e) { console.log("eski fayllar:", String(e).slice(0, 300)); }
@@ -344,6 +354,7 @@ while (Date.now() < tugash) {
   // javoblar darhol faylga yoziladi: keyingi getUpdates ularni Telegram'dan o'chiradi, bot to'xtasa ham yo'qolmasin
   if (r.result.length) saqla();
   await imtihonVaqti();
+  try { await worker.eslatma(env); } catch (e) { console.log("eslatma:", String(e.stack || e).slice(0, 300)); }
   await cronTekshir();
   await jadvalTurtki();
   try { await kutilayotganTasdiqlar(); } catch (e) { console.log("kutilayotgan tasdiq:", String(e.stderr || e.message).slice(0, 200)); }

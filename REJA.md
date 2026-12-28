@@ -39,6 +39,21 @@ Najmiddinga shaxsiy xabar bo'lib boradi, u "✅ Tasdiqlash" ni bosgandan keyingi
 - Haftalik test (yakshanba 20:00, PDF) va dushanba javoblari quiz emas — ular qoladi.
 - Quyidagi bo'limlardagi quizlarga oid eski ko'rsatmalar shu qoida bilan bekor qilingan.
 
+## 🤖 BOT TUGMASI — dars va test postlarida (Najmiddin, 2026-12-28) — doimiy qoida
+
+Kanal o'quvchini @yosh_kimyogar_bot ga olib borishi uchun quyidagi HAR BIR yangi postga ikkita maydon qo'shiladi
+(matn, rasm, video va hujjat turlarida ishlaydi): `"tugma_matn"` va `"tugma_url": "https://t.me/yosh_kimyogar_bot?start=k-JOY"`.
+
+| Post | tugma_matn | JOY |
+|---|---|---|
+| nazariya, mini-dars, kun misoli, masala | 🤖 Shu mavzudan test yechish | `m<N>` — N: `kitob/testlar-2-qism.json` dagi mavzu raqami (1–58), post mavzusiga eng yaqini |
+| test e'loni | 🤖 Testgacha botda mashq qilish | `m<N>` — haftalik test mavzusi |
+| hafta yakuni | 🤖 Bugungi 10 ta savol | `kun` |
+| haftalik test PDF, javoblar PDF | 🤖 Testni botda yechish | `hafta` |
+
+Yangilik, qo'llanma, reel, so'rovnoma va o'qituvchilar postiga tugma qo'yilmaydi. Havolani `scripts/tekshir.py` tekshiradi.
+Allaqachon tasdiqlangan postga tugma qo'shma: o'zgargan post qayta tasdiqqa ketadi.
+
 ## Kunlik jadval (Toshkent vaqti, UTC+5) — 2026-12-17 dan, HAR KANALGA KUNIGA KO'PI BILAN 3 TA POST
 
 Najmiddin (2026-12-17): "kuniga 6–8 ta post ko'p". Qoidalar: har kanalga kuniga 3 tadan ortiq post yo'q, postlar orasida

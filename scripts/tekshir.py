@@ -133,6 +133,27 @@ for f in sorted((ROOT / "testlar" / "guruh").glob("*.json")):
         if len(v) != 4 or len(set(v)) != 4 or not 0 <= q["togri"] < 4 or not q.get("izoh"):
             xatolar.append(f"guruh/{f.name} {i}-savol: 4 xil variant, to'g'ri indeks va izoh bo'lishi kerak")
 
+# Bot tugmasi: matni va havolasi birga bo'lsin, botga havoladagi joy bot tushunadigan bo'lsin (HAVOLA, bot/src/index.js)
+for f in sorted((ROOT / "navbat").glob("*.json")):
+    p = json.loads(f.read_text(encoding="utf-8"))
+    if bool(p.get("tugma_matn")) != bool(p.get("tugma_url")):
+        xatolar.append(f"{f.name}: tugma_matn va tugma_url birga bo'lishi kerak")
+    u = p.get("tugma_url", "")
+    if "yosh_kimyogar_bot" in u:
+        j = re.fullmatch(r"https://t\.me/yosh_kimyogar_bot\?start=(?:k-(?:kun|hafta|imtihon|menyu|m(\d{1,2}))|gr-[\w-]+)", u)
+        if not j or (j[1] and not 1 <= int(j[1]) <= 58):
+            xatolar.append(f"{f.name}: bot havolasi noto'g'ri: {u}")
+
+# Mavzu testidagi qoidalar: har bir mavzuning umumiy qoidasi bor, uzunligi 200 belgigacha
+_q = dict(x.split("|", 1) for x in (ROOT / "kitob" / "qoidalar.txt").read_text(encoding="utf-8").splitlines()
+          if "|" in x and not x.startswith("#"))
+for n in range(1, 59):
+    if f"{n}.*" not in _q:
+        xatolar.append(f"qoidalar.txt: {n}-mavzuning umumiy qoidasi ({n}.*) yo'q")
+for k, v in _q.items():
+    if not v.strip() or len(v) > 200:
+        xatolar.append(f"qoidalar.txt {k}: qoida {len(v)} belgi (1–200 bo'lishi kerak)")
+
 print(f"Tekshirildi: {sum(len(x) for x in vaqtlar.values())} ta post")
 for x in xatolar:
     print("XATO", x)

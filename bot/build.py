@@ -155,6 +155,14 @@ def main():
                                  "kanal": b.get("kanal", sd["kanal"])})
             sertifikatlar.append({"yil": int(y["yil"]), "bolimlar": bolimlar})
 
+    # Javobdan keyin chiqadigan qoidalar: "26.A" -> matn, "26.*" — mavzuning umumiy qoidasi
+    qoida = {}
+    qf = ROOT / "kitob" / "qoidalar.txt"
+    for qator in qf.read_text(encoding="utf-8").splitlines() if qf.exists() else []:
+        if "|" in qator and not qator.startswith("#"):
+            k, matn = qator.split("|", 1)
+            qoida[k.strip()] = matn.strip()
+
     # Adaptiv test: mavzu -> bo'limlar (kichik mavzular) -> savollar [matn, variantlar, to'g'ri, bo'lim, daraja]
     adaptiv = []
     kf = ROOT / "kitob" / "testlar-2-qism.json"
@@ -175,7 +183,8 @@ def main():
                 d = int(q.get("daraja", 2))
                 qs.append([matn, v, "ABCD".index(q["javob"]), bolimlar.index(b), min(3, max(1, d))])
             if qs:
-                adaptiv.append({"n": int(n), "nom": toza(m["nom"]), "bolimlar": bolimlar, "q": qs})
+                adaptiv.append({"n": int(n), "nom": toza(m["nom"]), "bolimlar": bolimlar, "q": qs,
+                                "r": [qoida.get(f"{n}.{b[0]}") or qoida.get(f"{n}.*", "") for b in bolimlar]})
 
     milliy = []
     mf = ROOT / "kitob" / "milliy-sertifikat-kimyo.json"
