@@ -1431,7 +1431,7 @@ async function yeHammasi(env, chat, uid, vi) {
   // qayta-qayta bosilsa, videolar ikki marta ketmasin
   const band = `yb:${uid}:${vi}`;
   if (await env.KV.get(band)) return edit(env, chat, null, { text: "⏳ Bu variant hozirgina yuborildi. Bir ozdan keyin qayta urinib ko‘ring." });
-  await env.KV.put(band, "1", { expirationTtl: 120 });
+  await env.KV.put(band, "1", { expirationTtl: 120 + v.savollar.length * 10 });
   await edit(env, chat, null, { text: `📘 <b>${esc(v.nomi)}</b>\n${v.savollar.length} ta savolning video yechimi yuborilmoqda…` });
   const xato = [];
   for (let i = 0; i < v.savollar.length; i++) {

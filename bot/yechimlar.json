@@ -2,6 +2,242 @@
  "nomi": "Milliy sertifikat Kimyo Ziyo va yechimlari",
  "variantlar": [
   {
+   "nomi": "3-variant",
+   "savollar": [
+    {
+     "n": 1,
+     "nomi": "Metall va metallmas massasi",
+     "javob": "B) NaAlO₂",
+     "sek": 23,
+     "fayl": "kitob/yechimlar/3-variant/01.mp4"
+    },
+    {
+     "n": 2,
+     "nomi": "Kristallogidrat formulasi",
+     "javob": "D) MgSO₄·10H₂O",
+     "sek": 44,
+     "fayl": "kitob/yechimlar/3-variant/02.mp4"
+    },
+    {
+     "n": 3,
+     "nomi": "Temir izotopi",
+     "javob": "C) ⁵⁴Fe",
+     "sek": 44,
+     "fayl": "kitob/yechimlar/3-variant/03.mp4"
+    },
+    {
+     "n": 4,
+     "nomi": "Nordon va asosli tuzlar",
+     "javob": "C) HCN va RbOH",
+     "sek": 39,
+     "fayl": "kitob/yechimlar/3-variant/04.mp4"
+    },
+    {
+     "n": 5,
+     "nomi": "Qisqa ionli tenglama",
+     "javob": "C) faqat 2",
+     "sek": 55,
+     "fayl": "kitob/yechimlar/3-variant/05.mp4"
+    },
+    {
+     "n": 6,
+     "nomi": "Eritmadagi ionlar",
+     "javob": "A) 20000 mg",
+     "sek": 99,
+     "fayl": "kitob/yechimlar/3-variant/06.mp4"
+    },
+    {
+     "n": 7,
+     "nomi": "Sigma va pi bog‘lar",
+     "javob": "D) 34",
+     "sek": 97,
+     "fayl": "kitob/yechimlar/3-variant/07.mp4"
+    },
+    {
+     "n": 8,
+     "nomi": "Oqsil gidrolizi",
+     "javob": "A) 180",
+     "sek": 37,
+     "fayl": "kitob/yechimlar/3-variant/08.mp4"
+    },
+    {
+     "n": 9,
+     "nomi": "Glyukoza va unum",
+     "javob": "A) 36,4 g",
+     "sek": 138,
+     "fayl": "kitob/yechimlar/3-variant/09.mp4"
+    },
+    {
+     "n": 10,
+     "nomi": "Nordon tuz hosil qilmaydi",
+     "javob": "C) H₃PO₂",
+     "sek": 26,
+     "fayl": "kitob/yechimlar/3-variant/10.mp4"
+    },
+    {
+     "n": 11,
+     "nomi": "Kation, anion va neytral atom",
+     "javob": "C) X, T – kation; Y – neytral; Z – anion",
+     "sek": 57,
+     "fayl": "kitob/yechimlar/3-variant/11.mp4"
+    },
+    {
+     "n": 12,
+     "nomi": "Propin va propen aralashmasi",
+     "javob": "B) 1:2",
+     "sek": 91,
+     "fayl": "kitob/yechimlar/3-variant/12.mp4"
+    },
+    {
+     "n": 13,
+     "nomi": "Alkinni aniqlash",
+     "javob": "A) C₃H₄",
+     "sek": 238,
+     "fayl": "kitob/yechimlar/3-variant/13.mp4"
+    },
+    {
+     "n": 14,
+     "nomi": "Uglevodorod izomerlari",
+     "javob": "A) 3",
+     "sek": 128,
+     "fayl": "kitob/yechimlar/3-variant/14.mp4"
+    },
+    {
+     "n": 15,
+     "nomi": "Natriy va suv",
+     "javob": "C) oksid",
+     "sek": 37,
+     "fayl": "kitob/yechimlar/3-variant/15.mp4"
+    },
+    {
+     "n": 16,
+     "nomi": "Noma’lum amin",
+     "javob": "B) benzil amin",
+     "sek": 200,
+     "fayl": "kitob/yechimlar/3-variant/16.mp4"
+    },
+    {
+     "n": 17,
+     "nomi": "Sulfat kislota va SO₂",
+     "javob": "C) 12 g; 1,232 litr",
+     "sek": 319,
+     "fayl": "kitob/yechimlar/3-variant/17.mp4"
+    },
+    {
+     "n": 18,
+     "nomi": "Platina zar suvida",
+     "javob": "D) 0,3·Nₐ",
+     "sek": 35,
+     "fayl": "kitob/yechimlar/3-variant/18.mp4"
+    },
+    {
+     "n": 19,
+     "nomi": "Qaytaruvchi bo‘la olmaydi",
+     "javob": "C) 1s² 2s² 2p⁵",
+     "sek": 48,
+     "fayl": "kitob/yechimlar/3-variant/19.mp4"
+    },
+    {
+     "n": 20,
+     "nomi": "sp³ orbitallar soni",
+     "javob": "A) dietilamin",
+     "sek": 60,
+     "fayl": "kitob/yechimlar/3-variant/20.mp4"
+    },
+    {
+     "n": 21,
+     "nomi": "Fosfor va oltingugurt",
+     "javob": "B) 2,325",
+     "sek": 200,
+     "fayl": "kitob/yechimlar/3-variant/21.mp4"
+    },
+    {
+     "n": 22,
+     "nomi": "Elementni aniqlash",
+     "javob": "D) S",
+     "sek": 61,
+     "fayl": "kitob/yechimlar/3-variant/22.mp4"
+    },
+    {
+     "n": 23,
+     "nomi": "Oksidlanishda massa",
+     "javob": "A) Ca",
+     "sek": 44,
+     "fayl": "kitob/yechimlar/3-variant/23.mp4"
+    },
+    {
+     "n": 24,
+     "nomi": "Ozon va kislorod aralashmasi",
+     "javob": "A) 38,4",
+     "sek": 93,
+     "fayl": "kitob/yechimlar/3-variant/24.mp4"
+    },
+    {
+     "n": 26,
+     "nomi": "Uchinchi pog‘onada 14 elektron",
+     "javob": "B) 1, 3, 5",
+     "sek": 97,
+     "fayl": "kitob/yechimlar/3-variant/26.mp4"
+    },
+    {
+     "n": 27,
+     "nomi": "O‘rtacha tezlik",
+     "javob": "A) 1,6 mol/(l·min)",
+     "sek": 77,
+     "fayl": "kitob/yechimlar/3-variant/27.mp4"
+    },
+    {
+     "n": 28,
+     "nomi": "Muvozanat konstantasi",
+     "javob": "D) 4,5",
+     "sek": 72,
+     "fayl": "kitob/yechimlar/3-variant/28.mp4"
+    },
+    {
+     "n": 29,
+     "nomi": "Sulfat kislota va Na₂O",
+     "javob": "D) 387 g",
+     "sek": 164,
+     "fayl": "kitob/yechimlar/3-variant/29.mp4"
+    },
+    {
+     "n": 30,
+     "nomi": "A va B metallar",
+     "javob": "B) Al va Ba",
+     "sek": 125,
+     "fayl": "kitob/yechimlar/3-variant/30.mp4"
+    },
+    {
+     "n": "33–35",
+     "nomi": "Moslashtirish: Bertole tuzi",
+     "javob": "33 – B;  34 – D;  35 – F",
+     "sek": 121,
+     "fayl": "kitob/yechimlar/3-variant/33-35.mp4"
+    },
+    {
+     "n": 36,
+     "nomi": "Mis va mis (I) oksid",
+     "javob": "68,4 g",
+     "sek": 189,
+     "fayl": "kitob/yechimlar/3-variant/36.mp4"
+    },
+    {
+     "n": 41,
+     "nomi": "Yozma ish",
+     "javob": "16,4%;  400 ml;  59 soat;  8,5 mol/l",
+     "sek": 385,
+     "fayl": "kitob/yechimlar/3-variant/41.mp4"
+    },
+    {
+     "n": 43,
+     "nomi": "Yozma ish",
+     "javob": "n = 12;  0,24 va 0,02 mol;  9,2 va 0,8 g;  76%",
+     "sek": 380,
+     "fayl": "kitob/yechimlar/3-variant/43.mp4"
+    }
+   ]
+  },
+  {
    "nomi": "12-variant",
    "savollar": [
     {
