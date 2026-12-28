@@ -8,6 +8,8 @@
 //                  3 — webhook o'rnatilgan (Cloudflare ishlayapti), keyingi ish kerak emas.
 import fs from "node:fs";
 import path from "node:path";
+import net from "node:net";
+import dns from "node:dns";
 import { execFileSync } from "node:child_process";
 import worker from "./dist/worker.mjs";
 
@@ -18,6 +20,13 @@ const KV_FILE = process.env.KV_FILE || "kv.json";
 const DAQIQA = Number(process.env.ISHLASH_DAQIQA || 340);
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 if (!TOKEN) throw new Error("TELEGRAM_TOKEN yo'q");
+
+// Node har bir manzilga ulanishga atigi 250 ms beradi, Telegram sekinroq javob bersa "ETIMEDOUT" bo'lib qoladi.
+// GitHub serverlarida IPv6 yo'q, shuning uchun avval IPv4.
+net.setDefaultAutoSelectFamilyAttemptTimeout(4000);
+dns.setDefaultResultOrder("ipv4first");
+// Bitta kutilmagan xato (2026-12-27 da test paytida 14 marta) botni to'xtatmasin
+process.on("unhandledRejection", (e) => console.log("ushlanmagan xato:", String(e?.stack || e).slice(0, 300)));
 
 const tugash = Date.now() + DAQIQA * 60000;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -332,6 +341,8 @@ while (Date.now() < tugash) {
       console.log("yangilanishda xato:", e.stack || e);
     }
   }
+  // javoblar darhol faylga yoziladi: keyingi getUpdates ularni Telegram'dan o'chiradi, bot to'xtasa ham yo'qolmasin
+  if (r.result.length) saqla();
   await imtihonVaqti();
   await cronTekshir();
   await jadvalTurtki();

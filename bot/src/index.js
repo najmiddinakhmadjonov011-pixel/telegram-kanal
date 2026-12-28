@@ -14,13 +14,32 @@ const SESS_TTL = 6 * 3600; // imtihon (180 daqiqa) uchun ham yetarli
 const SESS_V = 2; // sessiya tuzilishi o'zgarsa oshiriladi: eski, tugallanmagan testlar bekor bo'ladi
 
 // ---------- yordamchilar ----------
-function tg(env, method, body) {
+// Aloqa uzilsa yoki Telegram "sekinroq" desa (429) qayta uriniladi. Hech qachon xato tashlamaydi: {ok:false} qaytaradi.
+// Ulanish umuman o'rnatilmagan bo'lsa so'rov bormagan — takrorlash xavfsiz. Aloqa o'rtada uzilsa, xabar borgan bo'lishi
+// mumkin, shuning uchun send*/copy* ikki marta chiqib ketmasligi uchun takrorlanmaydi.
+const ULANMADI = /ECONNREFUSED|ETIMEDOUT|ENETUNREACH|EHOSTUNREACH|EAI_AGAIN|ENOTFOUND|UND_ERR_CONNECT_TIMEOUT/;
+async function tg(env, method, body) {
   const base = env.TG_API || "https://api.telegram.org";
-  return fetch(`${base}/bot${env.BOT_TOKEN}/${method}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body),
-  }).then((r) => r.json());
+  for (let n = 0; ; n++) {
+    let kut;
+    try {
+      const r = await fetch(`${base}/bot${env.BOT_TOKEN}/${method}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      }).then((x) => x.json());
+      if (r.error_code !== 429 || n >= 3 || (r.parameters?.retry_after ?? 99) > 10) return r;
+      kut = r.parameters.retry_after * 1000;
+    } catch (e) {
+      const kod = String(e?.cause?.code || e?.message || e);
+      if (n >= 3 || (/^(send|copy)/.test(method) && !ULANMADI.test(kod))) {
+        console.log(`${method}: aloqa xatosi (${kod})`);
+        return { ok: false, description: "tarmoq" };
+      }
+      kut = 500 * 2 ** n;
+    }
+    await new Promise((r) => setTimeout(r, kut));
+  }
 }
 
 function esc(t) {
