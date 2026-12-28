@@ -118,9 +118,9 @@ function gitSaqla(ozgartir, xabar) {
 const javobBerilganGuruh = new Set();
 // Fayl yoki rasmni kanal/yuklangan/ ga yuklab oladi (Claude o'qib, postga aylantirishi uchun).
 async function faylniOl(m, id) {
-  const doc = m.document || (m.photo ? m.photo[m.photo.length - 1] : null);
+  const doc = m.document || m.video || (m.photo ? m.photo[m.photo.length - 1] : null);
   if (!doc) return null;
-  const nom = (m.document?.file_name || `rasm-${id}.jpg`).replace(/[^\p{L}\p{N}._-]+/gu, "_").slice(-80);
+  const nom = (m.document?.file_name || (m.video ? m.video.file_name || `video-${id}.mp4` : `rasm-${id}.jpg`)).replace(/[^\p{L}\p{N}._-]+/gu, "_").slice(-80);
   const f = await api("getFile", { file_id: doc.file_id });
   if (!f.ok) { console.log(`getFile ${id}: ${f.description}`); return { file_id: doc.file_id, fayl_nomi: nom }; }
   const r = await fetch(`https://api.telegram.org/file/bot${TOKEN}/${f.result.file_path}`);
@@ -158,11 +158,11 @@ async function eskiFayllar() {
 async function yuklash(msg) {
   const fp = path.join(ROOT, "kanal", "botga-yuklangan.json");
   const yozuv = {
-    chat: msg.chat.id, id: msg.message_id, tur: msg.photo ? "rasm" : "fayl",
+    chat: msg.chat.id, id: msg.message_id, tur: msg.photo ? "rasm" : msg.video ? "video" : "fayl",
     guruh: msg.media_group_id || null, izoh: msg.caption || "",
     sana: new Date(msg.date * 1000).toISOString(),
   };
-  if (yozuv.tur === "fayl") {
+  if (yozuv.tur !== "rasm") {
     try { Object.assign(yozuv, (await faylniOl(msg, msg.message_id)) || {}); }
     catch (e) { console.log("fayl yuklab olinmadi:", String(e).slice(0, 200)); }
   }
@@ -177,6 +177,9 @@ async function yuklash(msg) {
   console.log(`YUKLANDI ${yozuv.tur} ${yozuv.id}`);
   if (yozuv.guruh && javobBerilganGuruh.has(yozuv.guruh)) return;
   if (yozuv.guruh) javobBerilganGuruh.add(yozuv.guruh);
+  if (yozuv.tur === "video") return api("sendMessage", { chat_id: msg.chat.id, reply_to_message_id: msg.message_id, disable_notification: true,
+    text: yozuv.fayl ? "✅ Video saqlandi. Hammasini yuborib bo‘lgach, montaj uchun Claude'ga ayting."
+      : "⚠️ Video olinmadi: bot 20 MB dan katta faylni yuklay olmaydi. Uni Claude chatiga tashlang." });
   await api("sendMessage", { chat_id: msg.chat.id, reply_to_message_id: msg.message_id,
     text: "✅ Saqlandi. Natijalar kanaliga joylash uchun Claude'ga ayting." });
 }
@@ -341,7 +344,7 @@ while (Date.now() < tugash) {
       const d = u.callback_query?.data || "";
       const msg = u.message;
       if (/^(ok|no):/.test(d)) await tasdiq(u.callback_query);
-      else if (msg && msg.chat.type === "private" && (msg.photo || msg.document) && msg.from.id === (await adminId()))
+      else if (msg && msg.chat.type === "private" && (msg.photo || msg.document || msg.video) && msg.from.id === (await adminId()))
         await yuklash(msg);
       else
         await worker.fetch(
