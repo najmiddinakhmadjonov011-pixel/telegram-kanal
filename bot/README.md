@@ -18,7 +18,7 @@ Kanallar boti endi shaxsiy chatda ham ishlaydi. Birinchi 5 ta savol obunasiz, ke
 | 📚 Haftalik testlar | `testlar/*.json` dan olinadi. Test fayl nomidagi sanada soat 20:00 dan ochiladi. |
 | 🏆 Reyting | Haftalik reyting, unga faqat birinchi urinish kiradi. Yakshanba 19:00 da top-10 @kimyo_noldann'ga e'lon qilinadi va @biokimyoatm'ga forward qilinadi. |
 | 🎓 Sertifikat | Haftalik testdan 80%+ natija olganlarga ism-familiyasi yozilgan PDF sertifikat beriladi. |
-| 🎬 Milliy sertifikat Kimyo Ziyo va yechimlari | Bosh menyudagi alohida tugma: variant → savollar → video yechim (⬅️ ➡️ bilan keyingisiga o'tiladi). Ro'yxat: `bot/yechimlar.json`, videolar: `kitob/yechimlar/<variant>/<savol>.mp4` (50 MB gacha). Yangi savol yoki variant qo'shish uchun shu ikkisiga qo'shib push qilinadi. Video uchun obuna darhol so'raladi. |
+| 🎬 Milliy sertifikat Kimyo Ziyo va yechimlari | Bosh menyudagi alohida tugma: variantlar ro'yxati → variant bosilsa, hamma savolning video yechimi tartib bilan yuboriladi. Ro'yxat: `bot/yechimlar.json`, videolar: `kitob/yechimlar/<variant>/<savol>.mp4` (50 MB gacha). Yangi savol yoki variant qo'shish uchun shu ikkisiga qo'shib push qilinadi. Video uchun obuna darhol so'raladi. |
 | 🎁 Materiallar | Kanalga chiqqan PDF qo'llanmalar, bosilganda darhol yuboriladi. |
 | 🏅 Sertifikat natijalari | O'quvchilarning @biokimyoatm'ga tashlangan milliy sertifikat natijalari, yillar va bo'limlar bo'yicha. Bot ularni kanaldan nusxa qilib yuboradi. Ro'yxat: `bot/sertifikatlar.json` (post raqamlari). |
 | /stat | Faqat admin uchun: jami foydalanuvchilar, bugun va 7 kunda yangi, foydalangan, tugatilgan testlar, qayerdan kelgani, eslatma yoqqanlar. |

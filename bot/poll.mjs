@@ -77,7 +77,10 @@ function saqla() {
 const SECRET = "lokal";
 // Video yechimlar fayli (index.js, yeVideo): faqat kitob/yechimlar/ ichidan
 const FAYL = (yol) => { try { return /^kitob\/yechimlar\/[\w/-]+\.mp4$/.test(yol) ? fs.readFileSync(path.join(ROOT, yol)) : null; } catch { return null; } };
-const env = { BOT_TOKEN: TOKEN, WEBHOOK_SECRET: SECRET, KV, FAYL, ...(ADMIN_ENV ? { ADMIN_ID: ADMIN_ENV } : {}) };
+// Uzoq ishlar (hamma videoni yuborish) fonda ketadi; dastur tugashidan oldin kutib olinadi
+const fondagi = new Set();
+const FON = (p) => { const x = Promise.resolve(p).catch((e) => console.log("fon:", String(e?.stack || e).slice(0, 300))).finally(() => fondagi.delete(x)); fondagi.add(x); };
+const env = { BOT_TOKEN: TOKEN, WEBHOOK_SECRET: SECRET, KV, FAYL, FON, ...(ADMIN_ENV ? { ADMIN_ID: ADMIN_ENV } : {}) };
 
 // ---------- tasdiqlash (korik.py tugmalari) ----------
 let adminCache = null;
@@ -368,6 +371,7 @@ while (Date.now() < tugash) {
 }
 // o'qilgan yangilanishlarni tasdiqlab qo'yamiz, keyingi ish ularni qayta olmasin
 if (offset) await api("getUpdates", { offset, timeout: 0 });
+if (fondagi.size) await Promise.race([Promise.allSettled([...fondagi]), sleep(240000)]);
 saqla();
 console.log("Tugadi");
 process.exit(kod);
