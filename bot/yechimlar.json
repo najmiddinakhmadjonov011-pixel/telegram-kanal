@@ -238,6 +238,263 @@
    ]
   },
   {
+   "nomi": "4-variant",
+   "savollar": [
+    {
+     "n": 1,
+     "nomi": "Gidrogenlanish darajasi",
+     "javob": "A) 60%",
+     "sek": 79,
+     "fayl": "kitob/yechimlar/4-variant/01.mp4"
+    },
+    {
+     "n": 2,
+     "nomi": "NaCl elektrolizi",
+     "javob": "C) 3,2 g",
+     "sek": 89,
+     "fayl": "kitob/yechimlar/4-variant/02.mp4"
+    },
+    {
+     "n": 3,
+     "nomi": "Gazlar aralashmasi",
+     "javob": "B) 15,6 g",
+     "sek": 75,
+     "fayl": "kitob/yechimlar/4-variant/03.mp4"
+    },
+    {
+     "n": 4,
+     "nomi": "N₂O va NO aralashmasi",
+     "javob": "A) 19,2 litr",
+     "sek": 109,
+     "fayl": "kitob/yechimlar/4-variant/04.mp4"
+    },
+    {
+     "n": 5,
+     "nomi": "Alkanni aniqlash",
+     "javob": "D) C₃H₈",
+     "sek": 73,
+     "fayl": "kitob/yechimlar/4-variant/05.mp4"
+    },
+    {
+     "n": 6,
+     "nomi": "Protonlar soni",
+     "javob": "B) SiH₄",
+     "sek": 67,
+     "fayl": "kitob/yechimlar/4-variant/06.mp4"
+    },
+    {
+     "n": 7,
+     "nomi": "Noma’lum metall",
+     "javob": "D) Fe",
+     "sek": 111,
+     "fayl": "kitob/yechimlar/4-variant/07.mp4"
+    },
+    {
+     "n": 8,
+     "nomi": "Glukoza va unum",
+     "javob": "A) 109,2 g",
+     "sek": 110,
+     "fayl": "kitob/yechimlar/4-variant/08.mp4"
+    },
+    {
+     "n": 9,
+     "nomi": "Metilamin va alkan",
+     "javob": "C) 19,75",
+     "sek": 104,
+     "fayl": "kitob/yechimlar/4-variant/09.mp4"
+    },
+    {
+     "n": 10,
+     "nomi": "Kumolning yonishi",
+     "javob": "B) 24·Nₐ",
+     "sek": 57,
+     "fayl": "kitob/yechimlar/4-variant/10.mp4"
+    },
+    {
+     "n": 11,
+     "nomi": "Organik o‘zgarishlar",
+     "javob": "C) C₂H₄",
+     "sek": 66,
+     "fayl": "kitob/yechimlar/4-variant/11.mp4"
+    },
+    {
+     "n": 12,
+     "nomi": "Cho‘kma rangi",
+     "javob": "D) qora",
+     "sek": 20,
+     "fayl": "kitob/yechimlar/4-variant/12.mp4"
+    },
+    {
+     "n": 13,
+     "nomi": "Alkenning chala yonishi",
+     "javob": "D) 2,1 mol",
+     "sek": 69,
+     "fayl": "kitob/yechimlar/4-variant/13.mp4"
+    },
+    {
+     "n": 14,
+     "nomi": "Eritmadagi ionlar",
+     "javob": "A) 20000 mg",
+     "sek": 74,
+     "fayl": "kitob/yechimlar/4-variant/14.mp4"
+    },
+    {
+     "n": 15,
+     "nomi": "Metallarning siqib chiqarilishi",
+     "javob": "D) 197,25 g",
+     "sek": 78,
+     "fayl": "kitob/yechimlar/4-variant/15.mp4"
+    },
+    {
+     "n": 16,
+     "nomi": "Qaytaruvchi bo‘la olmaydi",
+     "javob": "A) 1s² 2s² 2p⁵",
+     "sek": 22,
+     "fayl": "kitob/yechimlar/4-variant/16.mp4"
+    },
+    {
+     "n": 17,
+     "nomi": "Reaksiya tezligi",
+     "javob": "C) 0,5 mol/(l·s)",
+     "sek": 58,
+     "fayl": "kitob/yechimlar/4-variant/17.mp4"
+    },
+    {
+     "n": 18,
+     "nomi": "Elektrolitlar dissotsiatsiyasi",
+     "javob": "A) a-2; b-1; c-3; d-1",
+     "sek": 76,
+     "fayl": "kitob/yechimlar/4-variant/18.mp4"
+    },
+    {
+     "n": 19,
+     "nomi": "Portlovchi gaz hajmi",
+     "javob": "A) 11200/3",
+     "sek": 84,
+     "fayl": "kitob/yechimlar/4-variant/19.mp4"
+    },
+    {
+     "n": 20,
+     "nomi": "Polipeptid gidrolizi",
+     "javob": "D) 24,5 mol",
+     "sek": 125,
+     "fayl": "kitob/yechimlar/4-variant/20.mp4"
+    },
+    {
+     "n": 21,
+     "nomi": "Glukoza va fruktoza",
+     "javob": "D) 5, 8, 9",
+     "sek": 37,
+     "fayl": "kitob/yechimlar/4-variant/21.mp4"
+    },
+    {
+     "n": 22,
+     "nomi": "Sulfat kislota hajmi",
+     "javob": "A) 250/3",
+     "sek": 131,
+     "fayl": "kitob/yechimlar/4-variant/22.mp4"
+    },
+    {
+     "n": 23,
+     "nomi": "Izopren polimeri",
+     "javob": "D) 6,8 g",
+     "sek": 87,
+     "fayl": "kitob/yechimlar/4-variant/23.mp4"
+    },
+    {
+     "n": 24,
+     "nomi": "Oleum tarkibi",
+     "javob": "A) H₂SO₄·2SO₃",
+     "sek": 155,
+     "fayl": "kitob/yechimlar/4-variant/24.mp4"
+    },
+    {
+     "n": 25,
+     "nomi": "Sublimatsiya jarayoni",
+     "javob": "C) 6",
+     "sek": 15,
+     "fayl": "kitob/yechimlar/4-variant/25.mp4"
+    },
+    {
+     "n": 26,
+     "nomi": "E va F moddalar",
+     "javob": "B) E = 2 va F = 4",
+     "sek": 70,
+     "fayl": "kitob/yechimlar/4-variant/26.mp4"
+    },
+    {
+     "n": 27,
+     "nomi": "Biuret reaksiyasi",
+     "javob": "A) peptid bog‘; ko‘k, binafsha, qizil",
+     "sek": 18,
+     "fayl": "kitob/yechimlar/4-variant/27.mp4"
+    },
+    {
+     "n": 28,
+     "nomi": "Hajm va reaksiya tezligi",
+     "javob": "D) 512 marta kamayadi",
+     "sek": 64,
+     "fayl": "kitob/yechimlar/4-variant/28.mp4"
+    },
+    {
+     "n": 29,
+     "nomi": "Kristallogidratlar aralashmasi",
+     "javob": "A) 75 g",
+     "sek": 89,
+     "fayl": "kitob/yechimlar/4-variant/29.mp4"
+    },
+    {
+     "n": 31,
+     "nomi": "Elektron qo‘zg‘alishi",
+     "javob": "A) ns¹ np³ nd⁰",
+     "sek": 75,
+     "fayl": "kitob/yechimlar/4-variant/31.mp4"
+    },
+    {
+     "n": 32,
+     "nomi": "Etan va eten aralashmasi",
+     "javob": "D) 0,75",
+     "sek": 87,
+     "fayl": "kitob/yechimlar/4-variant/32.mp4"
+    },
+    {
+     "n": "33–35",
+     "nomi": "Moslashtirish: A, B va D moddalar",
+     "javob": "33 – C;  34 – D;  35 – E",
+     "sek": 183,
+     "fayl": "kitob/yechimlar/4-variant/33-35.mp4"
+    },
+    {
+     "n": 36,
+     "nomi": "Aldegidni aniqlash",
+     "javob": "pentanal, C₅H₁₀O",
+     "sek": 148,
+     "fayl": "kitob/yechimlar/4-variant/36.mp4"
+    },
+    {
+     "n": 37,
+     "nomi": "Permanganat konsentratsiyasi",
+     "javob": "0,2 mol/l",
+     "sek": 58,
+     "fayl": "kitob/yechimlar/4-variant/37.mp4"
+    },
+    {
+     "n": 38,
+     "nomi": "Temir disulfid va HNO₃",
+     "javob": "38,32 g",
+     "sek": 290,
+     "fayl": "kitob/yechimlar/4-variant/38.mp4"
+    },
+    {
+     "n": 40,
+     "nomi": "KNO₃ va KClO₃ parchalanishi",
+     "javob": "0,12 mol",
+     "sek": 175,
+     "fayl": "kitob/yechimlar/4-variant/40.mp4"
+    }
+   ]
+  },
+  {
    "nomi": "12-variant",
    "savollar": [
     {
