@@ -724,6 +724,249 @@
    ]
   },
   {
+   "nomi": "6-variant",
+   "savollar": [
+    {
+     "n": 1,
+     "nomi": "To‘g‘ri hukmni topamiz",
+     "javob": "B) simob hajmi etanolnikidan kichik",
+     "sek": 74,
+     "fayl": "kitob/yechimlar/6-variant/01.mp4"
+    },
+    {
+     "n": 2,
+     "nomi": "Izoton nikel atomi",
+     "javob": "D) 60",
+     "sek": 116,
+     "fayl": "kitob/yechimlar/6-variant/02.mp4"
+    },
+    {
+     "n": 3,
+     "nomi": "Noma’lum X elementi",
+     "javob": "B) P",
+     "sek": 150,
+     "fayl": "kitob/yechimlar/6-variant/03.mp4"
+    },
+    {
+     "n": 4,
+     "nomi": "Pauli prinsipi",
+     "javob": "D) 4 ta kvant soni bir xil bo‘lolmaydi",
+     "sek": 64,
+     "fayl": "kitob/yechimlar/6-variant/04.mp4"
+    },
+    {
+     "n": 5,
+     "nomi": "Uran izotopi",
+     "javob": "A) 238",
+     "sek": 111,
+     "fayl": "kitob/yechimlar/6-variant/05.mp4"
+    },
+    {
+     "n": 6,
+     "nomi": "Ikki xil kation",
+     "javob": "B) KAl(SO₄)₂",
+     "sek": 39,
+     "fayl": "kitob/yechimlar/6-variant/06.mp4"
+    },
+    {
+     "n": 7,
+     "nomi": "Sigma va pi bog‘lar",
+     "javob": "D) o‘zgarmaydi; ortadi; kamayadi",
+     "sek": 60,
+     "fayl": "kitob/yechimlar/6-variant/07.mp4"
+    },
+    {
+     "n": 8,
+     "nomi": "Kislotali oksid hosil bo‘lishi",
+     "javob": "D) CrO₂ + S → SO₂",
+     "sek": 41,
+     "fayl": "kitob/yechimlar/6-variant/08.mp4"
+    },
+    {
+     "n": 9,
+     "nomi": "Bosim, harorat va tezlik",
+     "javob": "A) 8 marta ortadi",
+     "sek": 92,
+     "fayl": "kitob/yechimlar/6-variant/09.mp4"
+    },
+    {
+     "n": 10,
+     "nomi": "Muvozanatdagi hukmlar",
+     "javob": "B) 2, 3",
+     "sek": 101,
+     "fayl": "kitob/yechimlar/6-variant/10.mp4"
+    },
+    {
+     "n": 11,
+     "nomi": "Suyuq yog‘ kislotalari",
+     "javob": "C) olein, linol, linolein",
+     "sek": 33,
+     "fayl": "kitob/yechimlar/6-variant/11.mp4"
+    },
+    {
+     "n": 12,
+     "nomi": "Metall gidridi",
+     "javob": "B) 40%",
+     "sek": 141,
+     "fayl": "kitob/yechimlar/6-variant/12.mp4"
+    },
+    {
+     "n": 13,
+     "nomi": "Saxaroza unumi",
+     "javob": "D) 0,85",
+     "sek": 61,
+     "fayl": "kitob/yechimlar/6-variant/13.mp4"
+    },
+    {
+     "n": 14,
+     "nomi": "Eritmadagi ionlar miqdori",
+     "javob": "C) 0,8 mol",
+     "sek": 143,
+     "fayl": "kitob/yechimlar/6-variant/14.mp4"
+    },
+    {
+     "n": 15,
+     "nomi": "Hajm necha foizga kamayadi",
+     "javob": "B) 100/3",
+     "sek": 104,
+     "fayl": "kitob/yechimlar/6-variant/15.mp4"
+    },
+    {
+     "n": 16,
+     "nomi": "Alkanni aniqlash",
+     "javob": "A) pentan",
+     "sek": 41,
+     "fayl": "kitob/yechimlar/6-variant/16.mp4"
+    },
+    {
+     "n": 17,
+     "nomi": "Metall gidroksid va H₃PO₄",
+     "javob": "A) 13,5 g",
+     "sek": 92,
+     "fayl": "kitob/yechimlar/6-variant/17.mp4"
+    },
+    {
+     "n": 18,
+     "nomi": "Benzin va mazut",
+     "javob": "C) 84,8 kg",
+     "sek": 88,
+     "fayl": "kitob/yechimlar/6-variant/18.mp4"
+    },
+    {
+     "n": 19,
+     "nomi": "Aminokislota orbitallari",
+     "javob": "B) 4,8·Nₐ",
+     "sek": 172,
+     "fayl": "kitob/yechimlar/6-variant/19.mp4"
+    },
+    {
+     "n": 20,
+     "nomi": "Tuzlamadagi osh tuzi",
+     "javob": "C) 200/53",
+     "sek": 116,
+     "fayl": "kitob/yechimlar/6-variant/20.mp4"
+    },
+    {
+     "n": 21,
+     "nomi": "Polietilen uzunligi",
+     "javob": "A) 616 nm",
+     "sek": 203,
+     "fayl": "kitob/yechimlar/6-variant/21.mp4"
+    },
+    {
+     "n": 22,
+     "nomi": "Suv bilan asos hosil qilish",
+     "javob": "B) 4",
+     "sek": 34,
+     "fayl": "kitob/yechimlar/6-variant/22.mp4"
+    },
+    {
+     "n": 23,
+     "nomi": "Uglevodlar haqida fikrlar",
+     "javob": "B) 2",
+     "sek": 91,
+     "fayl": "kitob/yechimlar/6-variant/23.mp4"
+    },
+    {
+     "n": 24,
+     "nomi": "Propindan efir olish",
+     "javob": "B) 0,8 mol",
+     "sek": 59,
+     "fayl": "kitob/yechimlar/6-variant/24.mp4"
+    },
+    {
+     "n": 25,
+     "nomi": "Issiqlik va uglerod atomlari",
+     "javob": "C) 6,02·10²³",
+     "sek": 56,
+     "fayl": "kitob/yechimlar/6-variant/25.mp4"
+    },
+    {
+     "n": 26,
+     "nomi": "Cho‘kma miqdori",
+     "javob": "B) 0,25 mol",
+     "sek": 97,
+     "fayl": "kitob/yechimlar/6-variant/26.mp4"
+    },
+    {
+     "n": 27,
+     "nomi": "Noma’lum X ni topamiz",
+     "javob": "A) MnO₄⁻",
+     "sek": 65,
+     "fayl": "kitob/yechimlar/6-variant/27.mp4"
+    },
+    {
+     "n": 28,
+     "nomi": "Natriy karbonat gidrolizi",
+     "javob": "C) 63,6 g",
+     "sek": 71,
+     "fayl": "kitob/yechimlar/6-variant/28.mp4"
+    },
+    {
+     "n": 29,
+     "nomi": "Dixloralkanni aniqlash",
+     "javob": "B) 2-metil-1,1-dixlorpropan",
+     "sek": 113,
+     "fayl": "kitob/yechimlar/6-variant/29.mp4"
+    },
+    {
+     "n": 30,
+     "nomi": "Fenol reaksiyalari",
+     "javob": "A) Na; Br₂; HNO₃; FeCl₃",
+     "sek": 50,
+     "fayl": "kitob/yechimlar/6-variant/30.mp4"
+    },
+    {
+     "n": 31,
+     "nomi": "C moddani aniqlash",
+     "javob": "B) CH₃–O–CH₂–CH₂–O–CH₃",
+     "sek": 138,
+     "fayl": "kitob/yechimlar/6-variant/31.mp4"
+    },
+    {
+     "n": 32,
+     "nomi": "Sariq modda va mineral",
+     "javob": "A) pirit",
+     "sek": 92,
+     "fayl": "kitob/yechimlar/6-variant/32.mp4"
+    },
+    {
+     "n": "33–35",
+     "nomi": "Moslashtirish: Na, K va Ca",
+     "javob": "33 – A;  34 – C;  35 – E",
+     "sek": 331,
+     "fayl": "kitob/yechimlar/6-variant/33-35.mp4"
+    },
+    {
+     "n": 37,
+     "nomi": "Boshlang‘ich konsentratsiya",
+     "javob": "20%",
+     "sek": 180,
+     "fayl": "kitob/yechimlar/6-variant/37.mp4"
+    }
+   ]
+  },
+  {
    "nomi": "12-variant",
    "savollar": [
     {
