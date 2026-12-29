@@ -192,6 +192,7 @@ So'ng 1-mavzudan qayta, yangi savollar bilan.
   @biokimyoatm obunasini so'ramaydi. Quyidagi @biokimyoatm qoidalari Najmiddin qayta yoqmaguncha ishlamaydi.
 - @kimyo_noldann tavsifi `kanal/kimyo_noldann-tavsif.txt` da (push qilinsa kanalda yangilanadi). Unda boshqa kanal
   havolasi BO'LMASIN (Najmiddin, 2026-12-27: "faqat kimyo noldan qolsin").
+- @yosh_kimyogar_bot profil rasmi `kanal/bot-profil.jpg` da ("YK" belgisi; push qilinsa botda yangilanadi).
 - @kimyo_noldann — FAQAT kimyo. Har bir kimyo postiga `"kanallar": ["@kimyo_noldann"]` qo'y.
 - @biokimyoatm — haftada faqat 3 yangilik + 3 qo'llanma (REJA-BIOKIMYO.md). Kimyodan unga faqat quyidagilar boradi:
   - (18-dek dan test e'loni va bot reytingi @biokimyoatm ga forward QILINMAYDI — u kanalda haftada faqat 6 post);
