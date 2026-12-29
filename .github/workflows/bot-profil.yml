@@ -37,14 +37,14 @@ jobs:
             YOL=$($CURL "$API/getFile?file_id=$FID" | jq -r '.result.file_path')
             $CURL -f -o eski-profil.jpg "https://api.telegram.org/file/bot${TOKEN}/$YOL"
           fi
-          echo "Eski rasm: ${ESKI:-yo'q}"
+          echo "Eski rasm: ${ESKI:-topilmadi}"
           javob=$($CURL -X POST "$API/setMyProfilePhoto" \
             -F 'photo={"type":"static","photo":"attach://rasm"}' -F "rasm=@kanal/bot-profil.jpg;type=image/jpeg")
           echo "$javob"
           echo "$javob" | jq -e '.ok == true' > /dev/null || { echo "::error::Rasm qo'yilmadi: $javob"; exit 1; }
           sleep 5
           YANGI=$(rasm file_unique_id)
-          echo "Yangi rasm: ${YANGI:-yo'q}"
+          echo "Yangi rasm: ${YANGI:-topilmadi}"
           [ -n "$YANGI" ] && [ "$YANGI" != "$ESKI" ] || echo "::warning::getUserProfilePhotos hali yangi rasmni ko'rsatmadi"
 
       - uses: actions/upload-artifact@v4
