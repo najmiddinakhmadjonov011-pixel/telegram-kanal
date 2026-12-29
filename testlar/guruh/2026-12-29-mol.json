@@ -1,0 +1,337 @@
+{
+ "nomi": "Mol mavzusi · 30 savol",
+ "mavzu": "Modda miqdori, molyar massa, molyar hajm, Avogadro soni va tenglama bo‘yicha hisoblash",
+ "manba": "Savollar yangi tuzilgan, hisoblar Python bilan tekshirilgan",
+ "savollar": [
+  {
+   "savol": "Modda miqdorining o‘lchov birligi qaysi?",
+   "variantlar": [
+    "gramm",
+    "litr",
+    "mol",
+    "g/mol"
+   ],
+   "togri": 2,
+   "izoh": "Modda miqdori (n) molda o‘lchanadi. Gramm — massa, litr — hajm, g/mol — molyar massa birligi."
+  },
+  {
+   "savol": "1 mol moddada nechta zarracha (molekula, atom yoki ion) bo‘ladi?",
+   "variantlar": [
+    "6,02·10²³ ta",
+    "6,02·10²² ta",
+    "3,01·10²³ ta",
+    "22,4·10²³ ta"
+   ],
+   "togri": 0,
+   "izoh": "1 mol istalgan moddada 6,02·10²³ ta zarracha bor. Bu son Avogadro soni deyiladi."
+  },
+  {
+   "savol": "Molyar massaning o‘lchov birligi qaysi?",
+   "variantlar": [
+    "mol",
+    "g/mol",
+    "l/mol",
+    "gramm"
+   ],
+   "togri": 1,
+   "izoh": "Molyar massa — 1 mol moddaning massasi: M = m / n, birligi g/mol. l/mol — molyar hajm birligi."
+  },
+  {
+   "savol": "Normal sharoitda 1 mol gaz qancha hajmni egallaydi?",
+   "variantlar": [
+    "2,24 l",
+    "11,2 l",
+    "44,8 l",
+    "22,4 l"
+   ],
+   "togri": 3,
+   "izoh": "Normal sharoitda (0 °C, 1 atm) 1 mol istalgan gaz 22,4 l hajmni egallaydi. Bu molyar hajm (Vm) deyiladi."
+  },
+  {
+   "savol": "Moddaning massasi (m) va molyar massasi (M) ma’lum. Modda miqdori (n) qaysi formula bilan topiladi?",
+   "variantlar": [
+    "n = m / M",
+    "n = M / m",
+    "n = m · M",
+    "n = m / 22,4"
+   ],
+   "togri": 0,
+   "izoh": "n = m / M. Masalan, 36 g suv: 36 / 18 = 2 mol. 22,4 ga gazning massasi emas, hajmi bo‘linadi."
+  },
+  {
+   "savol": "Kalsiy karbonat CaCO₃ ning molyar massasini toping. (Ca = 40, C = 12, O = 16)",
+   "variantlar": [
+    "68 g/mol",
+    "100 g/mol",
+    "84 g/mol",
+    "116 g/mol"
+   ],
+   "togri": 1,
+   "izoh": "M(CaCO₃) = 40 + 12 + 3·16 = 100 g/mol."
+  },
+  {
+   "savol": "88 g karbonat angidrid CO₂ necha mol bo‘ladi? (C = 12, O = 16)",
+   "variantlar": [
+    "0,5 mol",
+    "1 mol",
+    "4 mol",
+    "2 mol"
+   ],
+   "togri": 3,
+   "izoh": "M(CO₂) = 12 + 2·16 = 44 g/mol. n = 88 / 44 = 2 mol."
+  },
+  {
+   "savol": "0,5 mol natriy gidroksid NaOH ning massasini toping. (Na = 23, O = 16, H = 1)",
+   "variantlar": [
+    "10 g",
+    "40 g",
+    "20 g",
+    "80 g"
+   ],
+   "togri": 2,
+   "izoh": "M(NaOH) = 23 + 16 + 1 = 40 g/mol. m = n · M = 0,5 · 40 = 20 g."
+  },
+  {
+   "savol": "Normal sharoitda 3 mol azot N₂ qancha hajmni egallaydi?",
+   "variantlar": [
+    "22,4 l",
+    "67,2 l",
+    "33,6 l",
+    "44,8 l"
+   ],
+   "togri": 1,
+   "izoh": "V = n · Vm = 3 · 22,4 = 67,2 l."
+  },
+  {
+   "savol": "Normal sharoitda o‘lchangan 5,6 l kislorod O₂ ning massasini toping. (O = 16)",
+   "variantlar": [
+    "8 g",
+    "4 g",
+    "16 g",
+    "32 g"
+   ],
+   "togri": 0,
+   "izoh": "n = 5,6 / 22,4 = 0,25 mol. M(O₂) = 32 g/mol. m = 0,25 · 32 = 8 g."
+  },
+  {
+   "savol": "1,204·10²⁴ ta suv molekulasining massasi necha gramm? (H = 1, O = 16)",
+   "variantlar": [
+    "9 g",
+    "18 g",
+    "72 g",
+    "36 g"
+   ],
+   "togri": 3,
+   "izoh": "n = 1,204·10²⁴ / 6,02·10²³ = 2 mol. m = 2 · 18 = 36 g."
+  },
+  {
+   "savol": "9 g suvda nechta molekula bor? (H = 1, O = 16)",
+   "variantlar": [
+    "1,505·10²³ ta",
+    "6,02·10²³ ta",
+    "3,01·10²³ ta",
+    "1,204·10²⁴ ta"
+   ],
+   "togri": 2,
+   "izoh": "n = 9 / 18 = 0,5 mol. N = 0,5 · 6,02·10²³ = 3,01·10²³ ta."
+  },
+  {
+   "savol": "0,5 mol sulfat kislota H₂SO₄ da necha mol kislorod atomi bor?",
+   "variantlar": [
+    "0,5 mol",
+    "2 mol",
+    "3,5 mol",
+    "4 mol"
+   ],
+   "togri": 1,
+   "izoh": "1 mol H₂SO₄ da 4 mol kislorod atomi bor. 0,5 mol da: 0,5 · 4 = 2 mol. 3,5 mol — barcha atomlarning umumiy miqdori."
+  },
+  {
+   "savol": "17 g ammiak NH₃ da jami nechta atom bor? (N = 14, H = 1)",
+   "variantlar": [
+    "2,408·10²⁴ ta",
+    "6,02·10²³ ta",
+    "1,806·10²⁴ ta",
+    "3,01·10²⁴ ta"
+   ],
+   "togri": 0,
+   "izoh": "n = 17 / 17 = 1 mol. Bitta NH₃ molekulasida 4 ta atom bor (1 ta N va 3 ta H). N = 4 · 6,02·10²³ = 2,408·10²⁴ ta."
+  },
+  {
+   "savol": "Massasi 1 g dan bo‘lgan gazlarning qaysi birida molekulalar soni eng ko‘p? (H = 1, C = 12, N = 14, O = 16)",
+   "variantlar": [
+    "N₂",
+    "O₂",
+    "CO₂",
+    "H₂"
+   ],
+   "togri": 3,
+   "izoh": "Massa bir xil bo‘lsa, molyar massasi eng kichik gazda mollar soni ko‘p bo‘ladi (n = m / M). M(H₂) = 2 g/mol, shuning uchun 1 g vodorod 0,5 mol."
+  },
+  {
+   "savol": "Normal sharoitda 22 g karbonat angidrid CO₂ qancha hajmni egallaydi? (C = 12, O = 16)",
+   "variantlar": [
+    "5,6 l",
+    "11,2 l",
+    "22,4 l",
+    "44,8 l"
+   ],
+   "togri": 1,
+   "izoh": "n = 22 / 44 = 0,5 mol. V = 0,5 · 22,4 = 11,2 l."
+  },
+  {
+   "savol": "Bir xil sharoitda teng hajmda olingan kislorod va karbonat angidrid gazlarida nima teng bo‘ladi?",
+   "variantlar": [
+    "Massasi",
+    "Zichligi",
+    "Molekulalar soni",
+    "Atomlar soni"
+   ],
+   "togri": 2,
+   "izoh": "Avogadro qonuni: bir xil sharoitda turli gazlarning teng hajmlarida molekulalar soni teng bo‘ladi. Atomlar soni teng emas: O₂ da 2 ta, CO₂ da 3 ta atom bor."
+  },
+  {
+   "savol": "Qaysi gazning normal sharoitdagi zichligi 1,25 g/l ga teng? (H = 1, C = 12, N = 14, O = 16)",
+   "variantlar": [
+    "N₂",
+    "H₂",
+    "O₂",
+    "CO₂"
+   ],
+   "togri": 0,
+   "izoh": "M = ρ · Vm = 1,25 · 22,4 = 28 g/mol. Bu — N₂ (2·14 = 28)."
+  },
+  {
+   "savol": "Gazning vodorodga nisbatan zichligi 22 ga teng. Uning molyar massasini toping. (H = 1)",
+   "variantlar": [
+    "11 g/mol",
+    "22 g/mol",
+    "88 g/mol",
+    "44 g/mol"
+   ],
+   "togri": 3,
+   "izoh": "M = D(H₂) · M(H₂) = 22 · 2 = 44 g/mol."
+  },
+  {
+   "savol": "Oltingugurt(IV) oksid SO₂ havodan taxminan necha marta og‘ir? (S = 32, O = 16, havoning o‘rtacha molyar massasi 29 g/mol)",
+   "variantlar": [
+    "1,1 marta",
+    "2,2 marta",
+    "2,8 marta",
+    "3,2 marta"
+   ],
+   "togri": 1,
+   "izoh": "M(SO₂) = 32 + 2·16 = 64 g/mol. D(havo) = 64 / 29 ≈ 2,2."
+  },
+  {
+   "savol": "Gazning 0,25 moli 16 g keladi. Bu qaysi gaz? (H = 1, C = 12, O = 16, S = 32)",
+   "variantlar": [
+    "CO₂",
+    "SO₃",
+    "SO₂",
+    "H₂S"
+   ],
+   "togri": 2,
+   "izoh": "M = m / n = 16 / 0,25 = 64 g/mol. SO₂: 32 + 2·16 = 64 g/mol."
+  },
+  {
+   "savol": "2H₂ + O₂ = 2H₂O. 4 mol vodorod to‘liq yonishi uchun necha mol kislorod kerak?",
+   "variantlar": [
+    "1 mol",
+    "4 mol",
+    "8 mol",
+    "2 mol"
+   ],
+   "togri": 3,
+   "izoh": "Tenglama bo‘yicha 2 mol H₂ ga 1 mol O₂ kerak. 4 mol H₂ ga: 4 / 2 = 2 mol O₂."
+  },
+  {
+   "savol": "CaCO₃ = CaO + CO₂. 50 g kalsiy karbonat to‘liq parchalansa, necha litr (n.sh.) CO₂ ajraladi? (Ca = 40, C = 12, O = 16)",
+   "variantlar": [
+    "11,2 l",
+    "5,6 l",
+    "22,4 l",
+    "44,8 l"
+   ],
+   "togri": 0,
+   "izoh": "n(CaCO₃) = 50 / 100 = 0,5 mol. Tenglama bo‘yicha n(CO₂) = 0,5 mol. V = 0,5 · 22,4 = 11,2 l."
+  },
+  {
+   "savol": "Zn + 2HCl = ZnCl₂ + H₂. 13 g rux xlorid kislotada to‘liq erisa, necha litr (n.sh.) vodorod ajraladi? (Zn = 65)",
+   "variantlar": [
+    "2,24 l",
+    "8,96 l",
+    "4,48 l",
+    "22,4 l"
+   ],
+   "togri": 2,
+   "izoh": "n(Zn) = 13 / 65 = 0,2 mol. n(H₂) = 0,2 mol. V = 0,2 · 22,4 = 4,48 l."
+  },
+  {
+   "savol": "4Al + 3O₂ = 2Al₂O₃. 10,8 g alyuminiy to‘liq yonganda necha gramm Al₂O₃ hosil bo‘ladi? (Al = 27, O = 16)",
+   "variantlar": [
+    "10,2 g",
+    "20,4 g",
+    "15,3 g",
+    "40,8 g"
+   ],
+   "togri": 1,
+   "izoh": "n(Al) = 10,8 / 27 = 0,4 mol. 4 mol Al dan 2 mol Al₂O₃ hosil bo‘ladi, demak n(Al₂O₃) = 0,2 mol. m = 0,2 · 102 = 20,4 g."
+  },
+  {
+   "savol": "0,25 mol N₂ va 0,75 mol H₂ dan iborat aralashmaning o‘rtacha molyar massasini toping. (N = 14, H = 1)",
+   "variantlar": [
+    "8,5 g/mol",
+    "15 g/mol",
+    "21,5 g/mol",
+    "30 g/mol"
+   ],
+   "togri": 0,
+   "izoh": "m(N₂) = 0,25 · 28 = 7 g, m(H₂) = 0,75 · 2 = 1,5 g. Umumiy massa 8,5 g, umumiy miqdor 1 mol. M = 8,5 / 1 = 8,5 g/mol."
+  },
+  {
+   "savol": "Fe + S = FeS. 5,6 g temir bilan 6,4 g oltingugurt aralashtirilib qizdirildi. Necha gramm FeS hosil bo‘ladi? (Fe = 56, S = 32)",
+   "variantlar": [
+    "5,6 g",
+    "12 g",
+    "17,6 g",
+    "8,8 g"
+   ],
+   "togri": 3,
+   "izoh": "n(Fe) = 5,6 / 56 = 0,1 mol, n(S) = 6,4 / 32 = 0,2 mol. Temir kam, hisob temir bo‘yicha: n(FeS) = 0,1 mol, m = 0,1 · 88 = 8,8 g. 3,2 g oltingugurt ortib qoladi."
+  },
+  {
+   "savol": "Bitta suv molekulasining massasi taxminan necha gramm? (H = 1, O = 16)",
+   "variantlar": [
+    "1,66·10⁻²⁴ g",
+    "3,34·10²² g",
+    "2,99·10⁻²³ g",
+    "18 g"
+   ],
+   "togri": 2,
+   "izoh": "1 mol suv 18 g va unda 6,02·10²³ ta molekula bor. Bitta molekula: 18 / 6,02·10²³ ≈ 2,99·10⁻²³ g."
+  },
+  {
+   "savol": "25 g mis kuporosi CuSO₄·5H₂O tarkibida necha mol suv bor? (Cu = 64, S = 32, O = 16, H = 1)",
+   "variantlar": [
+    "0,5 mol",
+    "0,1 mol",
+    "1 mol",
+    "5 mol"
+   ],
+   "togri": 0,
+   "izoh": "M(CuSO₄·5H₂O) = 160 + 5·18 = 250 g/mol. n = 25 / 250 = 0,1 mol. 1 mol kristallgidratda 5 mol suv bor: 0,1 · 5 = 0,5 mol."
+  },
+  {
+   "savol": "Tarkibida 1,806·10²⁴ ta kislorod atomi bo‘lgan kalsiy karbonat CaCO₃ ning massasini toping. (Ca = 40, C = 12, O = 16)",
+   "variantlar": [
+    "33,3 g",
+    "100 g",
+    "50 g",
+    "300 g"
+   ],
+   "togri": 1,
+   "izoh": "n(O) = 1,806·10²⁴ / 6,02·10²³ = 3 mol. 1 mol CaCO₃ da 3 mol O bor, demak n(CaCO₃) = 1 mol va m = 100 g."
+  }
+ ]
+}
