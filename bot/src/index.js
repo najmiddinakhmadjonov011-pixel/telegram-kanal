@@ -243,20 +243,20 @@ async function joyOch(env, chat, msgId, from, joy) {
 }
 
 // ---------- menyu ----------
-function menyu(ism, davom) {
+function menyu(ism, davom, video) {
   return {
     text:
       `🧪 <b>${esc(ism)}, nimadan boshlaymiz?</b>\n\n` +
       "📝 <b>Bugungi test</b>: 10 ta savol, har kuni yangi\n" +
       "📚 <b>Mavzu bo‘yicha</b>: mavzuni tanlaysiz, bot test tuzadi\n" +
       "🏛 <b>Imtihon</b>: 43 savollik to‘liq variantlar, vaqt bilan" +
-      (YE().length ? `\n🎬 <b>${esc(DATA.yechimlar.nomi)}</b>: savollarning video yechimlari` : ""),
+      (video ? `\n🎬 <b>${esc(DATA.yechimlar.nomi)}</b>: savollarning video yechimlari` : ""),
     reply_markup: {
       inline_keyboard: [
         ...(davom ? [DAVOM] : []),
         [{ text: "📝 Bugungi test", callback_data: "kun" }],
         [{ text: "📚 Mavzu bo‘yicha", callback_data: "mt" }, { text: "🏛 Imtihon", callback_data: "ms" }],
-        ...(YE().length ? [[{ text: `🎬 ${DATA.yechimlar.nomi}`, callback_data: "ye" }]] : []),
+        ...(video ? [[{ text: `🎬 ${DATA.yechimlar.nomi}`, callback_data: "ye" }]] : []),
         [{ text: "👤 Natijalarim", callback_data: "nat" }, { text: "🏆 Reyting", callback_data: "rey" }],
         [{ text: "☰ Yana", callback_data: "yana" }],
       ],
@@ -1297,7 +1297,7 @@ async function edit(env, chat, msgId, m) {
 
 async function menyuniKorsat(env, chat, msgId, uid) {
   const u = await kvGet(env, `u:${uid}`);
-  return edit(env, chat, msgId, menyu(u?.ism || "Do‘st", !!(await faolTest(env, uid))));
+  return edit(env, chat, msgId, menyu(u?.ism || "Do‘st", !!(await faolTest(env, uid)), YE().length > 0 && adminmi(env, uid)));
 }
 
 // Yechilmagan bo'lsa — darhol birinchi savol (yoki to'xtagan joyi), yechilgan bo'lsa — natija va reyting
@@ -1386,6 +1386,7 @@ async function materialBolim(env, chat, msgId) {
 }
 
 // ---------- video yechimlar (bot/yechimlar.json): variant bosilsa, hamma savolning videosi tartib bilan keladi ----------
+// Faqat admin (ADMIN_ID) ko'radi va ocha oladi: menyuda ham, tugma bosilganda ham tekshiriladi.
 // Tugmalar: ye — variantlar, yv:<v> — variantning hamma videosi, yk:<v>:<n> — bitta video (eski xabarlardagi tugmalar).
 // Video birinchi marta fayldan yuklanadi (env.FAYL, poll.mjs beradi), keyin Telegram file_id si bilan darhol ketadi.
 // Fayl o'zgarsa build.py dagi "h" (fayl izi) ham o'zgaradi va video qaytadan yuklanadi.
@@ -1650,6 +1651,8 @@ async function onCallback(env, cb) {
   if (d === "nat") return natijaBolim(env, chat, mid, from.id);
   if (d === "srt") return sertifikatBolim(env, chat, mid, from.id);
   if (d === "mat") return materialBolim(env, chat, mid);
+  // video yechimlar faqat adminga: boshqalarda eski xabardagi tugma bosilsa ham menyu ochiladi
+  if (/^(ye$|yv:|yk:)/.test(d) && !adminmi(env, from.id)) return menyuniKorsat(env, chat, null, from.id);
   if (d === "ye") return yeBolim(env, chat, cb.message.video ? null : mid);
   if (d.startsWith("yv:")) {
     // uzoq davom etadi: bot boshqa o'quvchilarni kutdirmasin (env.FON — poll.mjs fonda yuritadi)
