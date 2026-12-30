@@ -8,6 +8,10 @@ const KANALLAR = ["@kimyo_noldann"];
 // Instagram obunasini bot tekshira olmaydi: foydalanuvchi "📸 Instagram" tugmasini bosib, sahifani ochgan bo'lishi kerak.
 const INSTAGRAM = "akhmadjonov_najmiddin";
 const BOT = "yosh_kimyogar_bot";
+// O‘yinlar sahifasi (oyinlar/index.html, GitHub Pages). OYIN_OCHIQ = false qilinsa, bo‘limni faqat admin ko‘radi.
+const OYIN_URL = "https://najmiddinakhmadjonov011-pixel.github.io/telegram-kanal/";
+const OYIN_OCHIQ = true; // Najmiddin, 2026-12-30: "Oyinni telegramga qosh"
+const oyinBormi = (env, uid) => OYIN_OCHIQ || adminmi(env, uid);
 const BEPUL = 5; // obunasiz yechib ko'rish mumkin bo'lgan savollar soni (Najmiddin, 2026-12-28)
 const ESLATMA_SOAT = 18; // kunlik test eslatmasi, Toshkent vaqti
 const KUNLIK_SONI = 10;
@@ -226,14 +230,15 @@ async function statMatni(env) {
 }
 
 // ---------- havolalar: t.me/<bot>?start=k-kun (k — kanaldan, d — do'stidan) ----------
-// Joylar: kun — kunlik test, hafta — oxirgi haftalik test, m26 — mavzu, imtihon, menyu; gr-<nom> — guruh testi
-const HAVOLA = /^(?:([kd])-(kun|hafta|imtihon|menyu|m\d{1,2})|(gr-[\w-]+))$/;
+// Joylar: oyin — o'yinlar, kun — kunlik test, hafta — oxirgi haftalik test, m26 — mavzu, imtihon, menyu; gr-<nom> — guruh testi
+const HAVOLA = /^(?:([kd])-(kun|hafta|imtihon|menyu|oyin|m\d{1,2})|(gr-[\w-]+))$/;
 const havola = (joy) => `https://t.me/${BOT}?start=${joy}`;
 const sinash = (joy, matn) => [{ text: "🤝 Do‘stimni sinayman", url: `https://t.me/share/url?url=${encodeURIComponent(havola(`d-${joy}`))}&text=${encodeURIComponent(matn)}` }];
 async function joyOch(env, chat, msgId, from, joy) {
   if (joy.startsWith("gr-")) return grKirish(env, chat, msgId, from.id, joy);
   if (joy === "kun") return kunlikOch(env, chat, msgId, from.id);
   if (joy === "imtihon") return milliyBolim(env, chat, msgId);
+  if (joy === "oyin") return oyinBolim(env, chat, msgId, from.id);
   if (joy === "hafta") {
     const t = ochiqTestlar().filter((x) => x.imtihon).at(-1);
     return t ? imKirish(env, chat, msgId, from.id, t.id) : haftalikBolim(env, chat, msgId, from.id);
@@ -243,18 +248,19 @@ async function joyOch(env, chat, msgId, from, joy) {
 }
 
 // ---------- menyu ----------
-function menyu(ism, davom, video) {
+function menyu(ism, davom, video, oyin) {
   return {
     text:
       `🧪 <b>${esc(ism)}, nimadan boshlaymiz?</b>\n\n` +
       "📝 <b>Bugungi test</b>: 10 ta savol, har kuni yangi\n" +
       "📚 <b>Mavzu bo‘yicha</b>: mavzuni tanlaysiz, bot test tuzadi\n" +
       "🏛 <b>Imtihon</b>: 43 savollik to‘liq variantlar, vaqt bilan" +
+      (oyin ? "\n🎮 <b>O‘yinlar</b>: 20 ta kimyo o‘yini" : "") +
       (video ? `\n🎬 <b>${esc(DATA.yechimlar.nomi)}</b>: savollarning video yechimlari` : ""),
     reply_markup: {
       inline_keyboard: [
         ...(davom ? [DAVOM] : []),
-        [{ text: "📝 Bugungi test", callback_data: "kun" }],
+        [{ text: "📝 Bugungi test", callback_data: "kun" }, ...(oyin ? [{ text: "🎮 O‘yinlar", callback_data: "oyin" }] : [])],
         [{ text: "📚 Mavzu bo‘yicha", callback_data: "mt" }, { text: "🏛 Imtihon", callback_data: "ms" }],
         ...(video ? [[{ text: `🎬 ${DATA.yechimlar.nomi}`, callback_data: "ye" }]] : []),
         [{ text: "👤 Natijalarim", callback_data: "nat" }, { text: "🏆 Reyting", callback_data: "rey" }],
@@ -262,6 +268,17 @@ function menyu(ism, davom, video) {
       ],
     },
   };
+}
+async function oyinBolim(env, chat, msgId, uid) {
+  if (!oyinBormi(env, uid)) return menyuniKorsat(env, chat, msgId, uid);
+  return edit(env, chat, msgId, {
+    text: "🎮 <b>Kimyo o‘yinlari</b>\n\n" +
+      "🕵️ <b>Sarguzasht</b>: detektiv, boss jangi, bomba, element ovi\n" +
+      "🔎 <b>Topish</b>: elementni top, men kimman, emoji kimyo\n" +
+      "⚗️ <b>Reaksiya</b>: reaksiyani top, tarozi, zanjir\n" +
+      "⚡️ <b>Tezlik va bahs</b>: bellashuv, 60 soniya, millioner",
+    reply_markup: { inline_keyboard: [[{ text: "▶️ O‘ynash", web_app: { url: OYIN_URL } }], ORQAGA] },
+  });
 }
 async function yanaBolim(env, chat, msgId, uid) {
   const es = ((await kvGet(env, "es")) || {})[uid] != null;
@@ -1301,7 +1318,7 @@ async function edit(env, chat, msgId, m) {
 
 async function menyuniKorsat(env, chat, msgId, uid) {
   const u = await kvGet(env, `u:${uid}`);
-  return edit(env, chat, msgId, menyu(u?.ism || "Do‘st", !!(await faolTest(env, uid)), YE().length > 0 && adminmi(env, uid)));
+  return edit(env, chat, msgId, menyu(u?.ism || "Do‘st", !!(await faolTest(env, uid)), YE().length > 0 && adminmi(env, uid), oyinBormi(env, uid)));
 }
 
 // Yechilmagan bo'lsa — darhol birinchi savol (yoki to'xtagan joyi), yechilgan bo'lsa — natija va reyting
@@ -1638,6 +1655,7 @@ async function onCallback(env, cb) {
   if (d.startsWith("mt:")) return mtRoyxat(env, chat, mid, Number(d.slice(3)));
   if (d.startsWith("mv:")) return mtMavzu(env, chat, mid, from.id, Number(d.slice(3)));
   if (d === "kun") return kunlikOch(env, chat, mid, from.id);
+  if (d === "oyin") return oyinBolim(env, chat, mid, from.id);
   if (d === "yana") return yanaBolim(env, chat, mid, from.id);
   if (d.startsWith("es:")) return eslatmaSozla(env, chat, mid, from.id, d === "es:1");
   if (d === "ad") return adaptivBolim(env, chat, mid, from.id);

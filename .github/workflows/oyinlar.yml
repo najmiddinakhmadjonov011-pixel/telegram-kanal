@@ -1,0 +1,33 @@
+name: O'yinlar sahifasi (GitHub Pages)
+
+# oyinlar/index.html ni https://najmiddinakhmadjonov011-pixel.github.io/telegram-kanal/ ga joylaydi.
+# Bir marta yoqiladi: Settings → Pages → Source: GitHub Actions.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "oyinlar/index.html"
+      - ".github/workflows/oyinlar.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: oyinlar
+  cancel-in-progress: false
+
+jobs:
+  joylash:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir _sayt && cp oyinlar/index.html _sayt/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _sayt
+      - uses: actions/deploy-pages@v4
