@@ -507,11 +507,14 @@ const bahoMatni = (foiz) => (foiz >= 90 ? "🏆 A’lo!" : foiz >= SERT_FOIZ ? "
 
 // ---------- guruh testi: o'qituvchi havolasini guruhga tashlaydi (testlar/guruh/*.json) ----------
 // Havola: t.me/<bot>?start=gr-<nom>. O'quvchi ism-familiyasini yozadi, savollarni yechadi; to'g'ri javob va yechimlar
-// yakunlagach ochiladi. Bir marta topshiriladi (admin sinash uchun qayta yecha oladi). Reytingga kirmaydi.
-// Natijalar: gt:<test id> = { uid: { ism, user, togri, jami, jv, b, t } }. Adminga bitta jadval xabari boradi va
+// yakunlagach ochiladi. Istagancha qayta ishlash mumkin (Najmiddin, 2026-12-30): jadvalda oxirgi natija va necha marta
+// ishlagani turadi. Reytingga kirmaydi.
+// Natijalar: gt:<test id> = { uid: { ism, user, togri, jami, jv, b, t, n (necha marta), old: [{ togri, t }] (avvalgilari) } }. Adminga bitta jadval xabari boradi va
 // har yangi natijada yangilanadi (gx:<test id>); /natija — jadvalni qaytadan yuboradi.
 const GR_TTL = 3 * 86400;
 const adminmi = (env, uid) => !!env.ADMIN_ID && String(uid) === String(env.ADMIN_ID);
+
+const grMarta = (x) => ((x.n || 1) > 1 ? ` · <b>${x.n} marta</b>` : "");
 
 async function grKirish(env, chat, msgId, uid, id) {
   const test = testTop(id);
@@ -520,13 +523,13 @@ async function grKirish(env, chat, msgId, uid, id) {
   const n = ((await kvGet(env, `gt:${id}`)) || {})[uid];
   const kb = [];
   if (f?.test === id) kb.push(DAVOM);
-  else if (!n || adminmi(env, uid)) kb.push([{ text: "▶️ Boshlash", callback_data: `t:${id}` }]);
+  else kb.push([{ text: n ? "🔁 Qayta ishlash" : "▶️ Boshlash", callback_data: `t:${id}` }]);
   if (n) kb.push([{ text: "🔍 Javob va yechimlar", callback_data: `gy:${id}` }]);
   if (adminmi(env, uid)) kb.push([{ text: "📊 O‘quvchilar natijasi", callback_data: `gn:${id}` }]);
   return edit(env, chat, msgId, {
     text: `<b>${esc(test.nomi)}</b>\n${esc(test.mavzu)}\n\n` +
-      (n ? `✅ Siz bu testni topshirgansiz: <b>${n.togri}/${n.jami}</b> (${Math.round((n.togri / n.jami) * 100)}%)` :
-        `📝 ${test.savollar.length} ta savol, vaqt cheklanmagan.\nJavobni o‘zgartirish mumkin. To‘g‘ri javob va yechimlar testni yakunlagach ochiladi. Test bir marta topshiriladi, natijani o‘qituvchi ham ko‘radi.`),
+      (n ? `✅ Siz bu testni topshirgansiz: <b>${n.togri}/${n.jami}</b> (${Math.round((n.togri / n.jami) * 100)}%)${grMarta(n)}\nQayta ishlasangiz, natijangiz yangisiga almashadi.` :
+        `📝 ${test.savollar.length} ta savol, vaqt cheklanmagan.\nJavobni o‘zgartirish mumkin. To‘g‘ri javob va yechimlar testni yakunlagach ochiladi. Testni qayta ishlash ham mumkin, natijani o‘qituvchi ham ko‘radi.`),
     reply_markup: { inline_keyboard: [...kb, ORQAGA] },
   });
 }
@@ -534,7 +537,6 @@ async function grKirish(env, chat, msgId, uid, id) {
 async function grBoshla(env, chat, msgId, uid, test) {
   const f = await faolTest(env, uid);
   if (f?.test === test.id) return savolKorsat(env, chat, msgId, uid, f, f.i);
-  if (((await kvGet(env, `gt:${test.id}`)) || {})[uid] && !adminmi(env, uid)) return grKirish(env, chat, msgId, uid, test.id);
   const u = await kvGet(env, `u:${uid}`);
   if (!u?.toliqIsm && !adminmi(env, uid)) {
     await kvPut(env, `w:${uid}`, { kut: "ism", test: test.id }, 86400);
@@ -564,7 +566,9 @@ async function grYakunla(env, chat, msgId, from, test, sess) {
   const foiz = Math.round((togri / jami) * 100);
   const u = await foydalanuvchi(env, from);
   const g = (await kvGet(env, `gt:${test.id}`)) || {};
-  g[uid] = { ism: u.toliqIsm || u.ism, user: from.username || "", togri, jami, jv: sess.jv, b: sess.bv, t: Date.now() };
+  const e = g[uid];
+  g[uid] = { ism: u.toliqIsm || u.ism, user: from.username || "", togri, jami, jv: sess.jv, b: sess.bv, t: Date.now(),
+    ...(e && { n: (e.n || 1) + 1, old: [...(e.old || []), { togri: e.togri, t: e.t }] }) };
   await kvPut(env, `gt:${test.id}`, g);
   u.natijalar[test.id] = { ball: togri, jami, foiz, sana: bugun(), nomi: test.nomi };
   await kvPut(env, `u:${uid}`, u);
@@ -573,7 +577,7 @@ async function grYakunla(env, chat, msgId, from, test, sess) {
   await edit(env, chat, msgId, {
     text: `🏁 <b>${esc(test.nomi)}</b>\n\nNatija: <b>${togri}/${jami}</b> (${foiz}%) — ${bahoMatni(foiz)}\n` + xatoMatni(xato, bosh) +
       "\nHar bir savolning to‘g‘ri javobi va yechimini pastdagi tugmadan ko‘ring.",
-    reply_markup: { inline_keyboard: [[{ text: "🔍 Javob va yechimlar", callback_data: `gy:${test.id}` }], ORQAGA] },
+    reply_markup: { inline_keyboard: [[{ text: "🔍 Javob va yechimlar", callback_data: `gy:${test.id}` }], [{ text: "🔁 Qayta ishlash", callback_data: `t:${test.id}` }], ORQAGA] },
   });
   if (env.ADMIN_ID && !adminmi(env, uid)) await grAdminga(env, test);
 }
@@ -589,7 +593,7 @@ async function grJadval(env, test) {
     (xatolar.length ? `Eng ko‘p xato: ${xatolar.slice(0, 5).map(([n, k]) => `${n}-savol (${k} ta)`).join(", ")}\n` : "") + "\n" +
     r.map((x, n) => {
       const { xato, bosh } = natija(test, x);
-      return `${n + 1}. <b>${esc(x.ism)}</b>${x.user ? ` (@${esc(x.user)})` : ""} — <b>${x.togri}/${x.jami}</b>, ${Math.max(1, Math.round((x.t - x.b) / 60000))} daq` +
+      return `${n + 1}. <b>${esc(x.ism)}</b>${x.user ? ` (@${esc(x.user)})` : ""} — <b>${x.togri}/${x.jami}</b>, ${Math.max(1, Math.round((x.t - x.b) / 60000))} daq${grMarta(x)}` +
         (xato.length ? ` · xato: ${xato.join(", ")}` : "") + (bosh.length ? ` · javobsiz: ${bosh.join(", ")}` : "");
     }).join("\n");
 }
@@ -1618,7 +1622,7 @@ async function onCallback(env, cb) {
       reply_markup: { inline_keyboard: [DAVOM, [{ text: "🆕 Baribir yangi test", callback_data: `z:${d}` }], ORQAGA] },
     });
   }
-  // guruh testi bir marta topshiriladi: boshqa test ochilsa, yarim qolgan javoblar jim o'chib ketmasin
+  // guruh testi uzun: boshqa test ochilsa, yarim qolgan javoblar jim o'chib ketmasin
   if (/^(t|a|e2):/.test(d)) {
     const f = await faolTest(env, from.id);
     if (f?.test?.startsWith("gr-") && d !== `t:${f.test}`) return edit(env, chat, mid, {
