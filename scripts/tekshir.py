@@ -140,7 +140,7 @@ for f in sorted((ROOT / "navbat").glob("*.json")):
         xatolar.append(f"{f.name}: tugma_matn va tugma_url birga bo'lishi kerak")
     u = p.get("tugma_url", "")
     if "yosh_kimyogar_bot" in u:
-        j = re.fullmatch(r"https://t\.me/yosh_kimyogar_bot\?start=(?:k-(?:kun|hafta|imtihon|menyu|m(\d{1,2}))|gr-[\w-]+)", u)
+        j = re.fullmatch(r"https://t\.me/yosh_kimyogar_bot\?start=(?:k-(?:kun|oyin|hafta|imtihon|menyu|m(\d{1,2}))|gr-[\w-]+)", u)
         if not j or (j[1] and not 1 <= int(j[1]) <= 58):
             xatolar.append(f"{f.name}: bot havolasi noto'g'ri: {u}")
 
