@@ -8,9 +8,9 @@ const KANALLAR = ["@kimyo_noldann"];
 // Instagram obunasini bot tekshira olmaydi: foydalanuvchi "📸 Instagram" tugmasini bosib, sahifani ochgan bo'lishi kerak.
 const INSTAGRAM = "akhmadjonov_najmiddin";
 const BOT = "yosh_kimyogar_bot";
-// O'yinlar sahifasi (oyinlar/index.html, GitHub Pages). OYIN_OCHIQ = false — bo'limni faqat admin ko'radi (Najmiddin tekshirguncha).
+// O‘yinlar sahifasi (oyinlar/index.html, GitHub Pages). OYIN_OCHIQ = false qilinsa, bo‘limni faqat admin ko‘radi.
 const OYIN_URL = "https://najmiddinakhmadjonov011-pixel.github.io/telegram-kanal/";
-const OYIN_OCHIQ = false;
+const OYIN_OCHIQ = true; // Najmiddin, 2026-12-30: "Oyinni telegramga qosh"
 const oyinBormi = (env, uid) => OYIN_OCHIQ || adminmi(env, uid);
 const BEPUL = 5; // obunasiz yechib ko'rish mumkin bo'lgan savollar soni (Najmiddin, 2026-12-28)
 const ESLATMA_SOAT = 18; // kunlik test eslatmasi, Toshkent vaqti
