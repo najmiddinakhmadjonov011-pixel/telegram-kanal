@@ -14,6 +14,7 @@ const OYIN_OCHIQ = true; // Najmiddin, 2026-12-30: "Oyinni telegramga qosh"
 const oyinBormi = (env, uid) => OYIN_OCHIQ || adminmi(env, uid);
 const BEPUL = 5; // obunasiz yechib ko'rish mumkin bo'lgan savollar soni (Najmiddin, 2026-12-28)
 const ESLATMA_SOAT = 18; // kunlik test eslatmasi, Toshkent vaqti
+const TONG_SOAT = 8; // kunlik test hammaga ertalab (Najmiddin, 2027-01-01: "kunlik 10 ta savolni ertalabdan boshlab tashla", hamma ulanganlarga)
 const KUNLIK_SONI = 10;
 const SERT_FOIZ = 80;
 const HARFLAR = ["A", "B", "C", "D", "E", "F"];
@@ -282,10 +283,12 @@ async function oyinBolim(env, chat, msgId, uid) {
 }
 async function yanaBolim(env, chat, msgId, uid) {
   const es = ((await kvGet(env, "es")) || {})[uid] != null;
+  const tongOff = !!((await kvGet(env, "tongoff")) || {})[uid];
   return edit(env, chat, msgId, {
     text: "☰ <b>Yana</b>\n\n" + (es ? `🔔 Kunlik test eslatmasi yoqilgan (soat ${ESLATMA_SOAT}:00).` : "🔕 Kunlik test eslatmasi o‘chiq."),
     reply_markup: { inline_keyboard: [
       [es ? { text: "🔕 Eslatmani o‘chirish", callback_data: "es:0" } : { text: "🔔 Har kuni eslatib tur", callback_data: "es:1" }],
+      [tongOff ? { text: "☀️ Ertalabki testni yoqish", callback_data: "to:1" } : { text: "🔕 Ertalabki testni o‘chirish", callback_data: "to:0" }],
       [{ text: "🎁 Bepul materiallar", callback_data: "mat" }],
       [{ text: "🏅 O‘quvchilarimiz natijalari", callback_data: "sn" }],
       ORQAGA] },
@@ -318,6 +321,35 @@ async function eslatmaYubor(env) {
       reply_markup: { inline_keyboard: [[{ text: "▶️ Boshlash", callback_data: "kun" }], [{ text: "🔕 Eslatmani o‘chirish", callback_data: "es:0" }]] },
     });
     if (r?.error_code === 403) { delete es[uid]; await kvPut(env, "es", es); } // botni bloklagan
+  }
+}
+
+// ---------- kunlik test hammaga ertalab (o'chirib qo'yganlardan tashqari) ----------
+// tongoff = { uid: 1 } — o'chirganlar; tong:<sana> = { uid: 1 } — bugun yuborilganlar
+async function tongSozla(env, chat, msgId, uid, yoq) {
+  const off = (await kvGet(env, "tongoff")) || {};
+  if (yoq) delete off[uid]; else off[uid] = 1;
+  await kvPut(env, "tongoff", off);
+  return edit(env, chat, msgId, {
+    text: yoq ? `☀️ Ertalabki test yoqildi. Har kuni soat <b>${TONG_SOAT}:00</b> da 10 ta savol yuboraman.` : "🔕 Ertalabki test o‘chirildi. Qayta yoqish: ☰ Yana.",
+    reply_markup: { inline_keyboard: [ORQAGA] },
+  });
+}
+async function tongYubor(env) {
+  const soati = tashkent().getUTCHours();
+  if (!env.USERS || soati < TONG_SOAT || soati > TONG_SOAT + 2) return;
+  const sana = bugun(), k = `tong:${sana}`;
+  const bor = (await kvGet(env, k)) || {};
+  for (const uid of env.USERS()) {
+    if (bor[uid] || ((await kvGet(env, "tongoff")) || {})[uid]) continue;
+    bor[uid] = 1; // avval belgilanadi: bir kunda ikki marta yozilmasin
+    await kvPut(env, k, bor, 2 * 86400);
+    if ((await kvGet(env, `u:${uid}`))?.natijalar?.[`kun-${sana}`] || (await faolTest(env, uid))?.b) continue;
+    await edit(env, Number(uid), null, {
+      text: "☀️ <b>Bugungi 10 ta savol tayyor</b>\nTaxminan 10 daqiqa vaqt oladi.",
+      reply_markup: { inline_keyboard: [[{ text: "▶️ Boshlash", callback_data: "kun" }], [{ text: "🔕 Ertalab yubormang", callback_data: "to:0" }]] },
+    });
+    await new Promise((r) => setTimeout(r, 50)); // Telegram: soniyasiga 30 tadan kam
   }
 }
 
@@ -1658,6 +1690,7 @@ async function onCallback(env, cb) {
   if (d === "oyin") return oyinBolim(env, chat, mid, from.id);
   if (d === "yana") return yanaBolim(env, chat, mid, from.id);
   if (d.startsWith("es:")) return eslatmaSozla(env, chat, mid, from.id, d === "es:1");
+  if (d.startsWith("to:")) return tongSozla(env, chat, mid, from.id, d === "to:1");
   if (d === "ad") return adaptivBolim(env, chat, mid, from.id);
   if (d === "ms") return milliyBolim(env, chat, mid);
   if (d.startsWith("msy:")) return milliyYil(env, chat, mid, Number(d.slice(4)));
@@ -1771,6 +1804,10 @@ export default {
   // Kunlik test eslatmasi: poll.mjs har siklda chaqiradi, soat va takror tekshiruvi ichida
   async eslatma(env) {
     return eslatmaYubor(env);
+  },
+  // Kunlik test hammaga ertalab: poll.mjs fonda chaqiradi
+  async tong(env) {
+    return tongYubor(env);
   },
   async scheduled(ev, env, ctx) {
     ctx.waitUntil(haftalikElon(env));

@@ -80,7 +80,8 @@ const FAYL = (yol) => { try { return /^kitob\/yechimlar\/[\w/-]+\.mp4$/.test(yol
 // Uzoq ishlar (hamma videoni yuborish) fonda ketadi; dastur tugashidan oldin kutib olinadi
 const fondagi = new Set();
 const FON = (p) => { const x = Promise.resolve(p).catch((e) => console.log("fon:", String(e?.stack || e).slice(0, 300))).finally(() => fondagi.delete(x)); fondagi.add(x); };
-const env = { BOT_TOKEN: TOKEN, WEBHOOK_SECRET: SECRET, KV, FAYL, FON, ...(ADMIN_ENV ? { ADMIN_ID: ADMIN_ENV } : {}) };
+const USERS = () => Object.keys(kv).filter((k) => /^u:\d+$/.test(k)).map((k) => k.slice(2));
+const env = { BOT_TOKEN: TOKEN, WEBHOOK_SECRET: SECRET, KV, FAYL, FON, USERS, ...(ADMIN_ENV ? { ADMIN_ID: ADMIN_ENV } : {}) };
 
 // ---------- tasdiqlash (korik.py tugmalari) ----------
 let adminCache = null;
@@ -292,6 +293,49 @@ async function jadvalTurtki() {
   console.log(`Jadval ishga tushirildi (${k}): ${r.status}`);
 }
 
+// ---------- hammaga bir martalik xabar: bot/ommaviy.json { id, muddat, rasm, matn } ----------
+// Har bir odamga bir marta: om:<id> = { uid: 1 }. Muddat o'tsa yuborilmaydi.
+async function ommaviy() {
+  const fp = path.join(ROOT, "bot", "ommaviy.json");
+  if (!fs.existsSync(fp)) return;
+  const o = JSON.parse(fs.readFileSync(fp, "utf8"));
+  const k = `om:${o.id}`;
+  const bor = JSON.parse((await KV.get(k)) || "{}");
+  let fid = null, ok = 0, xato = 0, tarmoq = 0;
+  for (const uid of USERS()) {
+    if (Date.now() > Date.parse(o.muddat)) break;
+    if (bor[uid]) continue;
+    bor[uid] = 1; // avval belgilanadi va diskka yoziladi: ikki marta bormasin
+    await KV.put(k, JSON.stringify(bor), { expirationTtl: 30 * 86400 });
+    saqla();
+    for (let n = 0; n < 3; n++) {
+      const f = new FormData();
+      f.set("chat_id", uid); f.set("caption", o.matn); f.set("parse_mode", "HTML");
+      f.set("photo", fid || new Blob([fs.readFileSync(path.join(ROOT, o.rasm))], { type: "image/png" }), ...(fid ? [] : ["rasm.png"]));
+      let r;
+      try { r = await (await fetch(`${process.env.TG_API || "https://api.telegram.org"}/bot${TOKEN}/sendPhoto`, { method: "POST", body: f })).json(); }
+      catch { tarmoq++; break; } // borgan bo'lishi mumkin, takrorlanmaydi
+      if (r.error_code === 429) { await sleep(((r.parameters?.retry_after || 5) + 1) * 1000); continue; }
+      if (r.ok) { ok++; fid = fid || r.result.photo.at(-1).file_id; } else xato++;
+      break;
+    }
+    await sleep(60);
+  }
+  if (ok || xato || tarmoq) console.log(`OMMAVIY ${o.id}: yuborildi ${ok}, yetmadi ${xato} (botni bloklagan va b.), tarmoq ${tarmoq}`);
+}
+// Uzoq yuborishlar fonda, bir vaqtda bittadan ketadi: bot javob berishdan to'xtamaydi
+let yuborilyapti = false;
+function fonYuborish() {
+  if (yuborilyapti) return;
+  yuborilyapti = true;
+  FON((async () => {
+    try {
+      await ommaviy();
+      await worker.tong(env);
+    } finally { yuborilyapti = false; }
+  })());
+}
+
 // ---------- repo yangilandimi? (yangi test, savol, sertifikat natijalari) ----------
 const BOSH = git("rev-parse", "HEAD").trim();
 function yangilandimi() {
@@ -363,6 +407,7 @@ while (Date.now() < tugash) {
   if (r.result.length) saqla();
   await imtihonVaqti();
   try { await worker.eslatma(env); } catch (e) { console.log("eslatma:", String(e.stack || e).slice(0, 300)); }
+  fonYuborish();
   await cronTekshir();
   await jadvalTurtki();
   try { await kutilayotganTasdiqlar(); } catch (e) { console.log("kutilayotgan tasdiq:", String(e.stderr || e.message).slice(0, 200)); }
