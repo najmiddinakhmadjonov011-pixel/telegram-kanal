@@ -9,5 +9,15 @@
   "tasdiq": "ha",
   "tasdiq_id": "2027-01-01T1630-yangi-yil-011632",
   "_korik": "2027-01-01T11:32:00.548937+00:00",
-  "_korik_iz": "e81d39280a73bff7"
+  "_korik_iz": "e81d39280a73bff7",
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        463
+      ]
+    }
+  }
 }
