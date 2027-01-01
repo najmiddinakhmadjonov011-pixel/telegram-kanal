@@ -1,8 +1,9 @@
-# Katta media fayllar gitga tushmasin
-*.mp4
-*.mov
-*.mkv
-*.wav
-*.mp3
-*.m4a
+__pycache__/
+
+# Reels montaji: katta media fayllar gitga tushmasin (faqat shu papkalarda)
+footage/*
+references/*
+SFX/*
+final/*
+!*/.gitkeep
 _project/

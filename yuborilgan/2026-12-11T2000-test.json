@@ -1,0 +1,76 @@
+{
+  "vaqt": "2026-12-11T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol · 3-daraja</b>\nMavzu: Dastlabki kimyoviy tushunchalar. Modda va jism. Fizik va kimyoviy hodisalar. Sof modda va aralashma\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 1-mavzu: 55, 57, 58, 89, 90",
+  "savollar": [
+    {
+      "savol": "Ammoniy xlorid, osh tuzi va qum aralashmasini ajratishning to‘g‘ri tartibini toping.",
+      "variantlar": [
+        "suvda eritish → filtrlash → qizdirish → bug‘latish",
+        "filtrlash → qizdirish → suvda eritish → bug‘latish",
+        "qizdirib NH4Cl ni haydash → suvda eritish → filtrlash → bug‘latish",
+        "bug‘latish → suvda eritish → qizdirish → filtrlash"
+      ],
+      "togri": 2
+    },
+    {
+      "savol": "Ajratish usullaridan qaysi biri aralashma komponentlarining eruvchanligi farqiga asoslangan?",
+      "variantlar": [
+        "sublimatsiya",
+        "magnit yordamida ajratish",
+        "suvda eritib, filtrlash va bug‘latish",
+        "fraksion haydash"
+      ],
+      "togri": 2
+    },
+    {
+      "savol": "Qum, osh tuzi va yog‘och qipig‘i aralashmasini suvga solindi. Qaysi komponent suv yuzasida qoladi, qaysi biri cho‘kadi, qaysi biri eriydi? (yog‘och qipig‘ining zichligi suvnikidan kichik)",
+      "variantlar": [
+        "yog‘och — yuzada, qum — eriydi, tuz — cho‘kadi",
+        "yog‘och — eriydi, qum — yuzada, tuz — cho‘kadi",
+        "yog‘och — cho‘kadi, qum — yuzada, tuz — eriydi",
+        "yog‘och — yuzada, qum — cho‘kadi, tuz — eriydi"
+      ],
+      "togri": 3
+    },
+    {
+      "savol": "Quyidagi fikrlardan qaysi biri to‘g‘ri?",
+      "variantlar": [
+        "qotishma — sof modda",
+        "dengiz suvini haydash natijasida distillangan suv (sof modda) olinadi",
+        "havoni suyuqlantirib haydash kimyoviy hodisa",
+        "tuzli eritma bug‘latilganda suv kimyoviy parchalanadi"
+      ],
+      "togri": 1
+    },
+    {
+      "savol": "Qaysi holda aralashmaning komponentlari kimyoviy reaksiyaga kirishgan?",
+      "variantlar": [
+        "tuz va suv aralashmasi bug‘latilganda",
+        "temir va qum aralashmasi magnit bilan ajratilganda",
+        "spirt va suv aralashmasi haydalganda",
+        "temir va oltingugurt kukunlari aralashmasi qizdirilganda"
+      ],
+      "togri": 3
+    }
+  ],
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        331,
+        332,
+        333,
+        334,
+        335,
+        336
+      ],
+      "kirish": true,
+      "n": 5
+    }
+  }
+}

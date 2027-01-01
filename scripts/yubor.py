@@ -78,6 +78,8 @@ def kanallar_royxati(post):
     else:
         qosh = [k.strip() for k in os.environ.get("QOSHIMCHA_KANALLAR", "").split(",") if k.strip()]
         k = [CHAT_ID] + [x for x in qosh if x != CHAT_ID]
+    import korik
+    k = korik.faol_kanallar(k)  # PAUZA: @biokimyoatm ga hech narsa ketmaydi (korik.PAUZA)
     if CHAT_ID in k:
         k.remove(CHAT_ID)
         k.insert(0, CHAT_ID)
@@ -139,6 +141,11 @@ def yubor(post, chat, holat):
         holat.setdefault("ids", []).append(r["result"]["message_id"])
         return r
 
+    # Ixtiyoriy "tugma_matn" + "tugma_url": matn, rasm, video va hujjat tagida havola tugmasi
+    # (JSON matn sifatida: fayl yuborilganda ham, oddiy so'rovda ham Telegram qabul qiladi)
+    tugma = {"reply_markup": json.dumps({"inline_keyboard": [[{"text": post["tugma_matn"], "url": post["tugma_url"]}]]},
+                                        ensure_ascii=False)} if post.get("tugma_url") and tur != "video_tahrir" else {}
+
     if tur == "matn":
         matn = m(post["matn"])
         # @kimyo_noldann dan boshqa kanalga nusxa qilingan matn (kimyo yangiliklari) —
@@ -146,7 +153,7 @@ def yubor(post, chat, holat):
         if chat != CHAT_ID and CHAT_ID in post.get("kanallar", []):
             matn += f"\n👉 {CHAT_ID}"
         yub("sendMessage", {"chat_id": chat, "text": matn, "parse_mode": "HTML",
-                            "disable_web_page_preview": True})
+                            "disable_web_page_preview": True, **tugma})
     elif tur == "quiz":
         d = {"chat_id": chat, "question": post["savol"], "type": "quiz",
              "options": [{"text": v} for v in post["variantlar"]],
@@ -185,13 +192,28 @@ def yubor(post, chat, holat):
                                 "disable_web_page_preview": True})
     elif tur == "rasm":
         # Rasm + izoh (savol, variantlar, spoyler ichida javob). Izoh ≤ 1024 belgi.
-        yub("sendPhoto", {"chat_id": chat, "caption": m(post.get("matn", "")),
-                          "parse_mode": "HTML"}, files={"photo": ROOT / post["fayl"]})
+        # Ixtiyoriy: "pin": true — kanalda pin qilinadi.
+        d = {"chat_id": chat, "caption": m(post.get("matn", "")), "parse_mode": "HTML", **tugma}
+        r = yub("sendPhoto", d, files={"photo": ROOT / post["fayl"]})
+        if post.get("pin"):
+            try:
+                api("pinChatMessage", {"chat_id": chat, "message_id": r["result"]["message_id"],
+                                       "disable_notification": True})
+            except RuntimeError as e:
+                print(f"Pin bo'lmadi: {e}")
     elif tur == "video":
         # Video (reel) + izoh. Izoh ≤ 1024 belgi, video ≤ 50 MB.
+        # "fayl_url" berilsa va fayl repoda bo'lmasa, video avval o'sha havoladan yuklab olinadi
+        # (masalan Instagram'dagi tayyor reel).
+        if post.get("fayl_url") and not (ROOT / post["fayl"]).exists():
+            (ROOT / post["fayl"]).parent.mkdir(parents=True, exist_ok=True)
+            so = urllib.request.Request(post["fayl_url"], headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(so, timeout=120) as r:
+                (ROOT / post["fayl"]).write_bytes(r.read())
         r = yub("sendVideo", {"chat_id": chat, "caption": m(post.get("matn", "")),
                           "parse_mode": "HTML", "supports_streaming": "true",
-                          "width": post.get("eni", 720), "height": post.get("boyi", 1280)},
+                          "width": post.get("eni", 720), "height": post.get("boyi", 1280),
+                          **tugma},
             files={"video": ROOT / post["fayl"]})
         holat["message_id"] = r["result"]["message_id"]  # keyin tahrirlash uchun
     elif tur == "video_tahrir":
@@ -222,7 +244,7 @@ def yubor(post, chat, holat):
         holat["message_id"] = mid
     elif tur == "hujjat":
         yub("sendDocument", {"chat_id": chat, "caption": m(post.get("matn", "")),
-                             "parse_mode": "HTML"}, files={"document": ROOT / post["fayl"]})
+                             "parse_mode": "HTML", **tugma}, files={"document": ROOT / post["fayl"]})
     else:
         raise ValueError(f"Noma'lum tur: {tur}")
 
@@ -232,25 +254,29 @@ def main():
         sys.exit("TELEGRAM_TOKEN yoki TELEGRAM_CHAT_ID secret topilmadi")
     hozir = dt.datetime.now(dt.timezone.utc)
     majburiy = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--hammasi-hozir" else None
-    if not majburiy:
-        import korik  # tasdiqlash: dars va quizlar avval adminga botda ko'rsatiladi
-        try:
-            korik.tasdiqlarni_oqi(api, NAVBAT, CHAT_ID)
-            korik.korik_yubor(api, ROOT, NAVBAT, CHAT_ID, hozir)
-        except Exception as e:  # ko'rik xatosi boshqa postlarni to'xtatmasin
-            print(f"KORIK XATO: {e}")
+    import korik  # tasdiqlash: HAR BIR post avval adminga botda ko'rsatiladi (korik.py)
+    try:
+        korik.tasdiqlarni_oqi(api, NAVBAT, CHAT_ID)
+        korik.korik_yubor(api, ROOT, NAVBAT, CHAT_ID, hozir)
+    except Exception as e:  # ko'rik xatosi bo'lsa ham tasdiqlanmagan post baribir chiqmaydi
+        print(f"KORIK XATO: {e}")
     postlar = []
     YUBORILGAN.mkdir(exist_ok=True)
     for f in sorted(NAVBAT.glob("*.json")):
         p = json.loads(f.read_text(encoding="utf-8"))
         vaqt = dt.datetime.fromisoformat(p["vaqt"])
-        if p.get("tasdiq") == "rad" and not majburiy:
+        if p.get("tasdiq") == "rad":
             shutil.move(str(f), YUBORILGAN / f.name)
             print(f"RAD  {f.name} (admin chiqarmaslikni tanladi)")
             continue
-        if p.get("tasdiq") not in (None, "ha") and not majburiy:
-            if vaqt <= hozir + OLDINDAN:
+        # DOIMIY QOIDA: Najmiddin tasdiqlamagan post hech qachon chiqmaydi (--hammasi-hozir bilan ham)
+        if not korik.tasdiqlanganmi(p):
+            if vaqt <= hozir + OLDINDAN or (majburiy and f.name == Path(majburiy).name):
                 print(f"KUT  {f.name} (tasdiq kutilmoqda)")
+            continue
+        if not kanallar_royxati(p):
+            if vaqt <= hozir + OLDINDAN:
+                print(f"PAUZA {f.name} (faqat pauzadagi kanalga edi, yuborilmaydi)")
             continue
         if (majburiy and f.name == Path(majburiy).name) or (not majburiy and vaqt <= hozir + OLDINDAN):
             postlar.append((vaqt, f, p))

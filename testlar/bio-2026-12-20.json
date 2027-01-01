@@ -1,0 +1,230 @@
+{
+  "raqam": 2,
+  "sana": "20-dekabr 2026",
+  "mavzu": "Ildiz va poya: tuzilishi, shakl o‘zgarishlari",
+  "vaqt": "30 daqiqa",
+  "format_nomi": "biologiya",
+  "kanal": "@biokimyoatm",
+  "yopiq": [
+    {
+      "savol": "Ildiz uchini tuproqda shikastlanishdan himoya qiluvchi qism qaysi?",
+      "variantlar": [
+        "ildiz qini",
+        "bo‘linish zonasi",
+        "ildiz tukchalari",
+        "perisikl"
+      ],
+      "togri": 0,
+      "izoh": "Ildiz qini hujayralari shilliq ajratadi va doim yangilanib turadi; bo‘linish zonasi uning ostida joylashgan."
+    },
+    {
+      "savol": "Ildiz uzunasiga asosan qaysi zona hujayralarining cho‘zilishi hisobiga o‘sadi?",
+      "variantlar": [
+        "so‘rish zonasi",
+        "o‘sish (cho‘zilish) zonasi",
+        "o‘tkazuvchi zona",
+        "ildiz qini"
+      ],
+      "togri": 1,
+      "izoh": "Bo‘linish zonasida hujayralar ko‘payadi, o‘sish zonasida esa ular cho‘zilib, ildizni tuproqqa suradi."
+    },
+    {
+      "savol": "Qaysi o‘simlikda o‘q ildiz tizimi bo‘ladi?",
+      "variantlar": [
+        "bug‘doy",
+        "piyoz",
+        "no‘xat",
+        "sholi"
+      ],
+      "togri": 2,
+      "izoh": "No‘xat — ikki pallali, asosiy ildizi yaxshi rivojlangan; qolganlari bir pallali, ularda popuk ildiz."
+    },
+    {
+      "savol": "Qo‘shimcha ildizlar qayerdan o‘sib chiqadi?",
+      "variantlar": [
+        "faqat asosiy ildizdan",
+        "faqat yon ildizlardan",
+        "ildiz qinidan",
+        "poya va barglardan"
+      ],
+      "togri": 3,
+      "izoh": "Qo‘shimcha ildizlar poya, barg kabi ildiz bo‘lmagan organlardan chiqadi; popuk ildiz tizimi shulardan tashkil topadi."
+    },
+    {
+      "savol": "Ildiz endodermasi hujayralarining asosiy vazifasi nima?",
+      "variantlar": [
+        "fotosintez qilish",
+        "markaziy silindrga o‘tadigan moddalarni nazorat qilish",
+        "yon ildizlar hosil qilish",
+        "ildiz uchini himoya qilish"
+      ],
+      "togri": 1,
+      "izoh": "Endoderma hujayralari devoridagi suv o‘tkazmaydigan belbog‘ moddalarni tanlab o‘tkazishga majbur qiladi; yon ildizlar perisikldan chiqadi."
+    },
+    {
+      "savol": "Qaysi o‘simlikda ildiz tuganaklari hosil bo‘ladi?",
+      "variantlar": [
+        "georgina",
+        "kartoshka",
+        "lavlagi",
+        "piyoz"
+      ],
+      "togri": 0,
+      "izoh": "Georginaning yon va qo‘shimcha ildizlari yo‘g‘onlashib, tuganak hosil qiladi; kartoshka tugunagi — poya, lavlagi — ildizmeva."
+    },
+    {
+      "savol": "Botqoqda o‘sadigan mangr o‘simliklarining nafas ildizlari qanday vazifani bajaradi?",
+      "variantlar": [
+        "suvni tuproqdan so‘radi",
+        "o‘simlikni qumga mahkamlaydi",
+        "kislorod kam tuproqdagi ildizlarni havo bilan ta’minlaydi",
+        "zaxira moddalar to‘playdi"
+      ],
+      "togri": 2,
+      "izoh": "Botqoq tuprog‘ida kislorod juda kam; ildizlar yuqoriga — havoga o‘sib chiqib, gaz almashinuvini ta’minlaydi."
+    },
+    {
+      "savol": "Novda qanday qismlardan iborat?",
+      "variantlar": [
+        "ildiz va poya",
+        "poya, barglar va kurtaklar",
+        "faqat poya va gullar",
+        "ildiz, barg va meva"
+      ],
+      "togri": 1,
+      "izoh": "Novda — poya, unda joylashgan barglar va kurtaklar; ildiz novdaga kirmaydi."
+    },
+    {
+      "savol": "Poyaning barg birikkan joyi qanday ataladi?",
+      "variantlar": [
+        "bo‘g‘im oralig‘i",
+        "barg qo‘ltig‘i",
+        "yasmiqcha",
+        "bo‘g‘im"
+      ],
+      "togri": 3,
+      "izoh": "Barg bo‘g‘imga birikadi; ikki bo‘g‘im orasidagi qism — bo‘g‘im oralig‘i, barg bilan poya orasidagi burchak — barg qo‘ltig‘i."
+    },
+    {
+      "savol": "Generativ kurtakdan nima rivojlanadi?",
+      "variantlar": [
+        "faqat barglar",
+        "gul yoki to‘pgul",
+        "ildiz",
+        "faqat poya"
+      ],
+      "togri": 1,
+      "izoh": "Generativ (gul) kurtakda boshlang‘ich gul yoki to‘pgul bo‘ladi; vegetativ kurtakdan barg chiqaradigan novda rivojlanadi."
+    },
+    {
+      "savol": "Organik moddalar lubning qaysi tuzilmalari orqali tashiladi?",
+      "variantlar": [
+        "traxeyalar",
+        "elak naylari",
+        "traxeidlar",
+        "sklerenxima tolalari"
+      ],
+      "togri": 1,
+      "izoh": "Elak naylari — lubdagi tirik hujayralar qatori; traxeya va traxeidlar yog‘ochlikda suv o‘tkazadi."
+    },
+    {
+      "savol": "Daraxtning yoshi qanday aniqlanadi?",
+      "variantlar": [
+        "bo‘g‘imlar soni bo‘yicha",
+        "po‘kak qalinligi bo‘yicha",
+        "yillik halqalar soni bo‘yicha",
+        "o‘zak diametri bo‘yicha"
+      ],
+      "togri": 2,
+      "izoh": "Mo‘tadil iqlimda kambiy har yili bitta halqa hosil qiladi; halqalar soni — daraxt yoshi."
+    },
+    {
+      "savol": "Poya o‘zagi hujayralarining asosiy vazifasi nima?",
+      "variantlar": [
+        "zaxira oziq moddalarni to‘plash",
+        "suvni tashish",
+        "poyani yo‘g‘onlashtirish",
+        "himoya qilish"
+      ],
+      "togri": 0,
+      "izoh": "O‘zak yupqa devorli parenxima hujayralaridan iborat, unda zaxira moddalar to‘planadi."
+    },
+    {
+      "savol": "Qaysi o‘simlikning poyasi chirmashib o‘sadi?",
+      "variantlar": [
+        "kungaboqar",
+        "qulupnay",
+        "bug‘doy",
+        "qo‘ypechak"
+      ],
+      "togri": 3,
+      "izoh": "Qo‘ypechak poyasi tayanchga o‘ralib ko‘tariladi; qulupnay uslari yer bag‘irlab o‘sadi."
+    },
+    {
+      "savol": "Qulupnay qanday yer ustki novdalar yordamida ko‘payadi?",
+      "variantlar": [
+        "piyozboshlar",
+        "uslar (yer bag‘irlab o‘suvchi novdalar)",
+        "ildiz tuganaklari",
+        "tugunaklar"
+      ],
+      "togri": 1,
+      "izoh": "Usning bo‘g‘imlarida ildiz va barglar chiqib, yangi tup hosil bo‘ladi."
+    },
+    {
+      "savol": "Qaysi o‘simlikda ildizpoya bo‘ladi?",
+      "variantlar": [
+        "bug‘doyiq",
+        "sabzi",
+        "lavlagi",
+        "turp"
+      ],
+      "togri": 0,
+      "izoh": "Bug‘doyiqning yer osti poyasi — ildizpoya: unda bo‘g‘imlar, qobiqsimon barglar va kurtaklar bor. Sabzi, lavlagi, turp — ildizmevalar."
+    },
+    {
+      "savol": "Qishlovchi kurtakni tashqi tomondan nima qoplab, himoya qiladi?",
+      "variantlar": [
+        "po‘kak qatlami",
+        "ildiz qini",
+        "kurtak tangachalari (shakli o‘zgargan barglar)",
+        "epidermis tukchalari"
+      ],
+      "togri": 2,
+      "izoh": "Kurtak tangachalari — mayda, qattiq, ko‘pincha smola bilan qoplangan barglar; ular ichidagi boshlang‘ich novdani sovuq va qurishdan saqlaydi."
+    },
+    {
+      "savol": "Kaktusda barglar va poya qanday o‘zgargan?",
+      "variantlar": [
+        "barglar etli, poya tikanga aylangan",
+        "barglar tikanga aylangan, etli poya suv to‘playdi va fotosintez qiladi",
+        "poya ildizga aylangan",
+        "barglar va poya o‘zgarmagan"
+      ],
+      "togri": 1,
+      "izoh": "Tikanlar suv bug‘lanishini kamaytiradi; yashil, etli poya suv to‘playdi va fotosintez qiladi."
+    },
+    {
+      "savol": "Ichi kovak, bo‘g‘imlari aniq ko‘rinadigan somonpoya qaysi oila o‘simliklariga xos?",
+      "variantlar": [
+        "ra’nodoshlar",
+        "dukkakdoshlar",
+        "ituzumdoshlar",
+        "boshoqdoshlar (g‘alladoshlar)"
+      ],
+      "togri": 3,
+      "izoh": "Bug‘doy, arpa, sholi kabi boshoqdoshlar poyasi — somonpoya: bo‘g‘im oraliqlari ichi kovak."
+    },
+    {
+      "savol": "Kartoshka tupini chopiq qilib, tuproq bilan ko‘mish (tuproq tortish) nima uchun foydali?",
+      "variantlar": [
+        "ildiz qinini himoya qiladi",
+        "barglarni sovuqdan saqlaydi",
+        "yer osti novdalari (stolonlar) ko‘payib, tugunaklar ko‘proq hosil bo‘ladi",
+        "fotosintezni kuchaytiradi"
+      ],
+      "togri": 2,
+      "izoh": "Tuproq ostida qolgan poya qismidan yangi stolonlar chiqadi, ularning uchida tugunaklar hosil bo‘ladi."
+    }
+  ]
+}

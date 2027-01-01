@@ -1,0 +1,27 @@
+{
+  "vaqt": "2026-12-17T10:31:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 7-dars: Misning izotoplari 63Cu va 65Cu atomlari soni 7 : 3 nisbatda. Misning nisbiy atom massasini toping.",
+  "variantlar": [
+    "63,4",
+    "64",
+    "64,4",
+    "63,6"
+  ],
+  "togri": 3,
+  "izoh": "Ar = (63·7 + 65·3) / 10 = (441 + 195) / 10 = 63,6",
+  "tasdiq": "ha",
+  "tasdiq_id": "2026-12-17-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu, 36-savol",
+  "_korik": "2026-12-15T13:36:36.412212+00:00",
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        402
+      ]
+    }
+  }
+}

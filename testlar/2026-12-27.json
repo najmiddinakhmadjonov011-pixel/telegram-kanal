@@ -1,0 +1,496 @@
+{
+ "raqam": 3,
+ "sana": "27-dekabr 2026",
+ "mavzu": "Aralash mavzular (umumiy, anorganik va organik kimyo)",
+ "vaqt": "180 daqiqa",
+ "manba": "Nekov va Jurayev diagnostik testlari (28.01.2025), 1-test",
+ "yopiq": [
+  {
+   "savol": "Na₃XO₄ tarkibiga kiruvchi X metallmas kalsiy bilan qanday birikma hosil qiladi?",
+   "variantlar": [
+    "Ca₅X₂",
+    "CaX",
+    "Ca₃X₂",
+    "CaX₂"
+   ],
+   "togri": 2,
+   "izoh": "Na₃XO₄ da X ning oksidlanish darajasi +5, X — VA guruh elementi (masalan, P). Kalsiy bilan −3: Ca₃X₂.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 1-savol"
+  },
+  {
+   "savol": "Ammiak parchalanishi natijasida o‘rtacha molyar massasi 10 g/mol bo‘lgan gazlar aralashmasi olindi. Ammiakning necha foizi parchalangan?",
+   "variantlar": [
+    "50",
+    "60",
+    "70",
+    "80"
+   ],
+   "togri": 2,
+   "izoh": "2NH₃ → N₂ + 3H₂. 1 mol NH₃ dan α mol parchalansa, jami 1 + α mol. 17 / (1 + α) = 10 → α = 0,7 (70%).",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 2-savol"
+  },
+  {
+   "savol": "XO₂ ning molyar massasi a, H₂XO₃ niki (2a − 46) g/mol. Quyidagi ifodalardan nechtasi to‘g‘ri?\n1) X ning oxirgi elektroni uchun barcha kvant sonlari yig‘indisi 2,5\n2) X stalagmit tarkibida uchraydi\n3) XO₂ tarkibida ω(X) = 1/2\n4) H₂XO₃ ning molyar massasi HNO₃ nikidan 1 g/mol ga kam",
+   "variantlar": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "togri": 1,
+   "izoh": "2a − 46 = a + 18 → a = 64, X — S. 1) 3p⁴: 3 + 1 + (−1) + (−1/2) = 2,5 — to‘g‘ri; 2) stalagmit CaCO₃ — noto‘g‘ri; 3) 32/64 = 1/2 — to‘g‘ri; 4) 82 va 63 — noto‘g‘ri.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 3-savol"
+  },
+  {
+   "savol": "Qo‘zg‘algan holatdagi atom va uning elektron konfiguratsiyasi berilgan javobni ko‘rsating.",
+   "variantlar": [
+    "₉F; 1s²2s²2p⁵",
+    "₁₇Cl; [Ne]3s²3p⁵",
+    "₁₆S; 1s²2s²2p⁶3s²3p³3d¹",
+    "₂₄Cr; [Ar]3d⁵4s¹"
+   ],
+   "togri": 2,
+   "izoh": "Oltingugurtda bitta 3p-elektron 3d-pog‘onachaga o‘tgan. Qolgan uchtasi asosiy holat (Cr da 3d⁵4s¹ — asosiy holat).",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 4-savol"
+  },
+  {
+   "savol": "²⁴³Pu → E + xα + 3n + 3e⁻\nYadro reaksiyasida plutoniy izotopidagi neytronlar soni E izotopidagi neytronlar sonidan 14 taga ko‘p bo‘lsa, E ning massa sonini aniqlang.",
+   "variantlar": [
+    "222",
+    "224",
+    "226",
+    "228"
+   ],
+   "togri": 1,
+   "izoh": "Neytronlar: har α da 2 ta, 3 ta erkin, har β⁻ da 1 ta kamayadi: 2x + 3 + 3 = 14 → x = 4. A = 243 − 4·4 − 3 = 224.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 5-savol"
+  },
+  {
+   "savol": "ClF₃ va XeF₄ molekulalaridagi markaziy atom orbitallarining gibridlanishini aniqlang.",
+   "variantlar": [
+    "sp² va sp³",
+    "sp³d va sp³d²",
+    "sp³ va sp²",
+    "sp³d² va sp³d"
+   ],
+   "togri": 1,
+   "izoh": "ClF₃: 3 ta bog‘ + 2 ta erkin juft = 5 → sp³d. XeF₄: 4 ta bog‘ + 2 ta erkin juft = 6 → sp³d².",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 6-savol"
+  },
+  {
+   "savol": "Reaksiya 40 °C dagiga nisbatan 30 °C da 6 sekund ko‘p, 50 °C da esa 2 sekund kam davom etadi. 20 °C da reaksiyaning davomiyligini (s) aniqlang.",
+   "variantlar": [
+    "2",
+    "27",
+    "81",
+    "248"
+   ],
+   "togri": 1,
+   "izoh": "t(40) = t: γt = t + 6; t/γ = t − 2 → γ = 3, t = 3 s. t(20) = 3 · 3² = 27 s.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 7-savol"
+  },
+  {
+   "savol": "H₂(g) + I₂(g) ⇄ 2HI(g) reaksiyasining muvozanat konstantasi 36 ga teng. 90% yod vodorod yodidga aylanishi uchun dastlabki H₂ va I₂ ni qanday mol nisbatda olish kerak?",
+   "variantlar": [
+    "1,2 : 1",
+    "1,4 : 1",
+    "1,6 : 1",
+    "1,8 : 1"
+   ],
+   "togri": 3,
+   "izoh": "I₂ 1 mol, H₂ a mol: 1,8² / ((a − 0,9) · 0,1) = 36 → a − 0,9 = 0,9 → a = 1,8.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 8-savol"
+  },
+  {
+   "savol": "200 g 44,4% li magniy nitrat eritmasiga 200 g kumush(I) ftorid eritmasi qo‘shildi. Hosil bo‘lgan eritmada kumush ionlarining konsentratsiyasi (mol/l) magniy ionlarinikidan 4 marta katta bo‘lsa, dastlabki eritmadagi kumush(I) ftoridning massa ulushini (%) aniqlang.",
+   "variantlar": [
+    "50,8",
+    "25,4",
+    "40",
+    "20"
+   ],
+   "togri": 0,
+   "izoh": "n(Mg²⁺) = 88,8 / 148 = 0,6 mol. Mg²⁺ + 2F⁻ → MgF₂↓. AgF y mol: y = 4(0,6 − y/2) → y = 0,8 mol; m = 0,8 · 127 = 101,6 g; ω = 50,8%.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 9-savol"
+  },
+  {
+   "savol": "X²⁺ va Y⁻ ionlarini aniqlang.\nXY₂ → X²⁺ + 2Y⁻\nX²⁺ + H₂O ⇄ XOH⁺ + H⁺",
+   "variantlar": [
+    "Ba²⁺ va F⁻",
+    "Cu²⁺ va Cl⁻",
+    "Ca²⁺ va Cl⁻",
+    "Fe²⁺ va F⁻"
+   ],
+   "togri": 1,
+   "izoh": "Faqat kation gidrolizlanadi: kuchsiz asos kationi (Cu²⁺) va kuchli kislota anioni (Cl⁻). F⁻ ning o‘zi ham gidrolizlanadi.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 10-savol"
+  },
+  {
+   "savol": "Suyultirilgan sulfat kislota eritmasiga nitrat kislota qo‘shilganda anionlarning umumiy konsentratsiyasi 0,009 mol/l, pH = 2 bo‘lgan eritma olindi. Ikkala kislota to‘liq dissotsilangan bo‘lsa, 1 m³ shu eritmadagi nitrat kislota miqdorini (mol) aniqlang.",
+   "variantlar": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "togri": 3,
+   "izoh": "[SO₄²⁻] = a, [NO₃⁻] = b: a + b = 0,009; 2a + b = 0,01 → a = 0,001; b = 0,008 mol/l. 1000 l da 8 mol.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 11-savol"
+  },
+  {
+   "savol": "Quyidagi tenglamadagi barcha koeffitsiyentlar yig‘indisi 26 bo‘lsa, x ni aniqlang.\nHNO₃ + HI → HIOₓ + NO + H₂O",
+   "variantlar": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "togri": 3,
+   "izoh": "x = 4: 8HNO₃ + 3HI → 3HIO₄ + 8NO + 4H₂O; 8 + 3 + 3 + 8 + 4 = 26.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 12-savol"
+  },
+  {
+   "savol": "Ishqoriy metall bromidi teng ikki qismga ajratildi. Birinchi qismining suyuqlanmasi, ikkinchi qismining eritmasi to‘liq elektroliz qilindi. Ikkala jarayonda katodlarda jami 160 g, anodlarda jami 3,2 kg modda ajraldi. Metallni aniqlang.",
+   "variantlar": [
+    "Li",
+    "Na",
+    "K",
+    "Rb"
+   ],
+   "togri": 0,
+   "izoh": "n(Br₂) = 3200 / 160 = 20 mol, har qismda 10 mol. Eritma katodida 10 mol H₂ (20 g), suyuqlanmada 20 mol Me: 140 / 20 = 7 — Li.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 13-savol"
+  },
+  {
+   "savol": "X — rangsiz, o‘tkir hidli gaz, argonga nisbatan zichligi 1,6. Katalizator ishtirokida X kislorod bilan oksidlanib Y ni, Y suvda eriganda K mineral kislotani, K potash bilan ta’sirlashib L o‘rta tuzni hosil qiladi. X, K va L ning molyar massalari (g/mol) yig‘indisini aniqlang.",
+   "variantlar": [
+    "320",
+    "336",
+    "352",
+    "400"
+   ],
+   "togri": 1,
+   "izoh": "M(X) = 1,6 · 40 = 64 — SO₂; Y — SO₃; K — H₂SO₄ (98); L — K₂SO₄ (174). 64 + 98 + 174 = 336.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 14-savol"
+  },
+  {
+   "savol": "1,2 g natriy digidrofosfat va 4,26 g natriy gidrofosfat tuzlarini olish uchun necha g ortofosfat kislota neytrallanishi kerak?",
+   "variantlar": [
+    "1,96",
+    "2,24",
+    "3,92",
+    "5,88"
+   ],
+   "togri": 2,
+   "izoh": "n(NaH₂PO₄) = 1,2 / 120 = 0,01; n(Na₂HPO₄) = 4,26 / 142 = 0,03; n(H₃PO₄) = 0,04 mol; m = 3,92 g.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 15-savol"
+  },
+  {
+   "savol": "To‘g‘ri ifodalarni aniqlang.\n1) ftor past haroratda ham vodorod, yod va fosfor bilan reaksiyaga kirishadi\n2) yod suvda benzoldagiga qaraganda yaxshiroq eriydi\n3) gidroksoniy ionida kislorod 2 valentli\n4) yodning 5% li spirtli eritmasi antiseptik vosita sifatida ishlatiladi",
+   "variantlar": [
+    "1, 3",
+    "2, 4",
+    "1, 4",
+    "2, 3"
+   ],
+   "togri": 2,
+   "izoh": "2) yod qutbsiz, benzolda yaxshi, suvda yomon eriydi; 3) H₃O⁺ da kislorod 3 valentli. 1 va 4 to‘g‘ri.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 16-savol"
+  },
+  {
+   "savol": "415 g 40% li KI eritmasi orqali yetarli miqdorda ozon o‘tkazildi. Hosil bo‘lgan gaz bilan teng massadagi gazni olish uchun necha mol KMnO₄ parchalanishi kerak?",
+   "variantlar": [
+    "0,5",
+    "2",
+    "1",
+    "0,2"
+   ],
+   "togri": 2,
+   "izoh": "n(KI) = 166 / 166 = 1 mol. 2KI + O₃ + H₂O → I₂ + 2KOH + O₂: 0,5 mol O₂. 2KMnO₄ → K₂MnO₄ + MnO₂ + O₂: 1 mol KMnO₄.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 17-savol"
+  },
+  {
+   "savol": "Qaysi moddalarning ikkinchi nomi to‘g‘ri berilgan?\n1) gematit — qizil temirtosh\n2) limonit — magnitli temirtosh\n3) siderit — temir shpati\n4) pirit — qo‘ng‘ir temirtosh",
+   "variantlar": [
+    "1, 2",
+    "3, 4",
+    "1, 3",
+    "2, 4"
+   ],
+   "togri": 2,
+   "izoh": "Limonit — qo‘ng‘ir temirtosh, magnitli temirtosh — magnetit, pirit — temir kolchedani.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 18-savol"
+  },
+  {
+   "savol": "Alyuminiy gidrid va kalsiy karbonatdan iborat 46 g aralashma suyultirilgan sulfat kislota eritmasida to‘liq reaksiyaga kirishdi. Bunda neonga nisbatan zichligi 0,94 bo‘lgan gazlar aralashmasi olindi. Dastlabki aralashmadagi alyuminiy gidrid miqdorini (mol) aniqlang.",
+   "variantlar": [
+    "0,2",
+    "0,3",
+    "0,4",
+    "0,5"
+   ],
+   "togri": 0,
+   "izoh": "M = 0,94 · 20 = 18,8 (H₂ va CO₂): n(H₂) : n(CO₂) = 25,2 : 16,8 = 3 : 2. 1 mol AlH₃ dan 3 mol H₂: AlH₃ n, CaCO₃ 2n mol: 30n + 200n = 46 → n = 0,2.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 19-savol"
+  },
+  {
+   "savol": "Lukas reaktivi bilan eng tez reaksiyaga kirishuvchi spirtni aniqlang.",
+   "variantlar": [
+    "etanol",
+    "2-metilpropanol-2",
+    "propanol-2",
+    "butanol-1"
+   ],
+   "togri": 1,
+   "izoh": "Uchlamchi spirtlar Lukas reaktivi bilan eng tez reaksiyaga kirishadi.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 20-savol"
+  },
+  {
+   "savol": "38,4 g CₙH₂ₙ₊₁COONa tuzi NaOH bilan qizdirilganda 8,96 l (n.sh.) alkan ajraldi. Alkanni aniqlang.",
+   "variantlar": [
+    "CH₄",
+    "C₃H₈",
+    "C₂H₆",
+    "C₄H₁₀"
+   ],
+   "togri": 2,
+   "izoh": "n = 0,4 mol; M(tuz) = 96; radikal 96 − 67 = 29 — C₂H₅. Alkan — C₂H₆.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 21-savol"
+  },
+  {
+   "savol": "Benzol gomologida σ-bog‘lar soni π-bog‘lar sonidan 6 marta ko‘p bo‘lsa, shu tarkibli arenlarning izomerlari sonini aniqlang.",
+   "variantlar": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "togri": 2,
+   "izoh": "CₙH₂ₙ₋₆ da σ = 3n − 6 = 6 · 3 = 18 → n = 8. C₈H₁₀: etilbenzol va 3 ta ksilol — 4 ta.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 22-savol"
+  },
+  {
+   "savol": "29,6 g kalsiy gidrid va kalsiy karbid aralashmasiga mo‘l xlorid kislota ta’sir ettirilganda ajralgan 22,4 l (n.sh.) gazlar platina katalizatori ustidan o‘tkazildi va uglevodorod to‘liq gidrogenlandi. Oxirgi aralashmadagi vodorodning hajmiy ulushini aniqlang.",
+   "variantlar": [
+    "2/5",
+    "1/3",
+    "2/3",
+    "3/5"
+   ],
+   "togri": 2,
+   "izoh": "42x + 64y = 29,6; 2x + y = 1 → x = 0,4; y = 0,2. H₂ 0,8, C₂H₂ 0,2 mol. C₂H₂ + 2H₂ → C₂H₆: H₂ 0,4, C₂H₆ 0,2 mol; φ(H₂) = 2/3.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 23-savol"
+  },
+  {
+   "savol": "Pentaeritrit (neopentanning to‘rt atomli spirt hosilasi) molekulasidagi atomlar sonini aniqlang.",
+   "variantlar": [
+    "15",
+    "18",
+    "21",
+    "24"
+   ],
+   "togri": 2,
+   "izoh": "C(CH₂OH)₄ — C₅H₁₂O₄: 5 + 12 + 4 = 21.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 24-savol"
+  },
+  {
+   "savol": "Chumoli va sirka kislotalar aralashmasi teng ikki qismga ajratildi. Birinchi qismi magniy bilan ta’sirlashganda 5,6 l (n.sh.) vodorod ajraldi. Ikkinchi qismi yondirilib, mahsulotlar mo‘l ohakli suvga yuttirilganda 80 g cho‘kma tushdi. Dastlabki aralashma massasini (g) aniqlang.",
+   "variantlar": [
+    "48,4",
+    "54,4",
+    "45,6",
+    "51,6"
+   ],
+   "togri": 1,
+   "izoh": "Har qismda: a + b = 0,5 (2 · 0,25); a + 2b = 0,8 → a = 0,2 (HCOOH), b = 0,3 (CH₃COOH). m = 2 · (9,2 + 18) = 54,4 g.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 25-savol"
+  },
+  {
+   "savol": "Tarkibi C₁₀H₁₂O₂ bo‘lgan murakkab efirning ishqoriy gidrolizidan C₃H₅O₂Na tarkibli tuz olindi. Gidrolizning ikkinchi mahsulotini aniqlang.",
+   "variantlar": [
+    "C₆H₅CH₂OH",
+    "C₆H₄(CH₃)OH",
+    "C₆H₃(CH₃)₂OH",
+    "C₆H₄(C₂H₅)OH"
+   ],
+   "togri": 0,
+   "izoh": "Efir — benzilpropionat; ikkinchi mahsulot C₇H₈O. Krezol bo‘lganda ishqorda fenolyat hosil bo‘lardi, shuning uchun benzil spirti.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 26-savol"
+  },
+  {
+   "savol": "Molyar massasi 386 g/mol bo‘lgan yog‘ (bir xil kislota qoldiqli triglitserid) hosil bo‘lishida reaksiyaga kirishgan kislotaning molyar massasini (g/mol) aniqlang.",
+   "variantlar": [
+    "116",
+    "130",
+    "348",
+    "390"
+   ],
+   "togri": 0,
+   "izoh": "C₃H₅(OH)₃ + 3RCOOH → yog‘ + 3H₂O: 92 + 3M − 54 = 386 → M = 116.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 27-savol"
+  },
+  {
+   "savol": "Quyidagi molekula tarkibidagi aminokislota qoldiqlari sonini aniqlang.\nH₂N–CO–CH₂–CH₂–CH(NH₂)–CO–NH–CH(CH₂CH₂COOH)–CO–NH–CH(CH₂OH)–COOH",
+   "variantlar": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "togri": 1,
+   "izoh": "2 ta peptid bog‘i bor — 3 ta qoldiq (glutamin, glutamin kislota, serin). Chapdagi H₂N–CO– glutaminning yon zanjiri.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 28-savol"
+  },
+  {
+   "savol": "6,3 g propendan 4,816 · 10²⁰ ta makromolekula olindi. Reaksiyaga kirishmagan propen 79 g 4% li kaliy permanganatning suvli eritmasini rangsizlantiradi. Polipropilenning o‘rtacha molyar massasini (g/mol) aniqlang.",
+   "variantlar": [
+    "4200",
+    "6300",
+    "8400",
+    "10500"
+   ],
+   "togri": 1,
+   "izoh": "n(KMnO₄) = 3,16 / 158 = 0,02; 3C₃H₆ ~ 2KMnO₄ → 0,03 mol = 1,26 g propen ortgan. Polimer 5,04 g, 4,816 · 10²⁰ / 6,02 · 10²³ = 0,0008 mol; M = 6300.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 29-savol"
+  },
+  {
+   "savol": "Laboratoriyada ishlashga oid to‘g‘ri ifodalarni aniqlang.\n1) Byuxner voronkasi vakuumda filtrlash uchun mo‘ljallangan\n2) yozuvsiz idishlardagi moddalardan foydalanish taqiqlanadi",
+   "variantlar": [
+    "faqat 1 to‘g‘ri",
+    "faqat 2 to‘g‘ri",
+    "ikkala ifoda to‘g‘ri",
+    "ikkala ifoda noto‘g‘ri"
+   ],
+   "togri": 2,
+   "izoh": "Ikkala ifoda ham to‘g‘ri.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 30-savol"
+  },
+  {
+   "savol": "I idishdagi X eritmasiga (lakmus qo‘shilgan) mo‘l Y eritmasi quyilganda lakmusning rangi qizildan ko‘kka o‘zgardi. II idishdagi Z eritmasiga (lakmus qo‘shilgan) mo‘l X eritmasi quyilganda esa ko‘kdan qizilga o‘zgardi. X, Y, Z dan qaysilari kislota (a), qaysilari asos (b)?",
+   "variantlar": [
+    "a – X, Y; b – Z",
+    "a – Y, Z; b – X",
+    "a – Z; b – X, Y",
+    "a – X; b – Y, Z"
+   ],
+   "togri": 3,
+   "izoh": "Lakmus kislotada qizil, ishqorda ko‘k: X — kislota, Y va Z — asos.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 31-savol"
+  },
+  {
+   "savol": "Probirkada MgS va suyultirilgan H₂SO₄ aralashtirilib qizdirildi, ajralgan gaz ikkinchi probirkaga yig‘ildi. Yig‘ilgan gaz uchun to‘g‘ri ifodani aniqlang.",
+   "variantlar": [
+    "havodan yengil",
+    "suvli eritmasi — kuchli kislota",
+    "hidsiz va zaharsiz",
+    "alyuminiy sulfid gidrolizidan olish mumkin"
+   ],
+   "togri": 3,
+   "izoh": "MgS + H₂SO₄ → MgSO₄ + H₂S. H₂S havodan og‘ir, kuchsiz kislota, zaharli va palag‘da tuxum hidli. Al₂S₃ + 6H₂O → 2Al(OH)₃ + 3H₂S.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 32-savol"
+  }
+ ],
+ "moslashtirish": [
+  {
+   "savol": "Mis va mis(I) oksididan iborat 42,4 g aralashma 460 g konsentrlangan sulfat kislota eritmasida to‘liq eritildi (nordon tuz hosil bo‘lmaydi). Mis(I) oksididagi mis bergan elektronlar soni oddiy modda mis bergan elektronlar sonidan 2,5 marta ko‘p.",
+   "chap": [
+    "Aralashma eriganda ajralgan gaz miqdori (mol)"
+   ],
+   "ong": [
+    "20",
+    "22,2",
+    "11,1",
+    "40",
+    "0,60",
+    "0,35"
+   ],
+   "javob": "1–F. Cu 0,1 mol, Cu₂O 0,25 mol (64x + 144 · 2,5x = 42,4). Cu dan 0,1, Cu₂O dan 0,25 mol SO₂: jami 0,35 mol.",
+   "izoh": "Cu 0,1 mol, Cu₂O 0,25 mol (64x + 144 · 2,5x = 42,4). Cu dan 0,1, Cu₂O dan 0,25 mol SO₂: jami 0,35 mol.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 33-savol"
+  },
+  {
+   "savol": "Mis va mis(I) oksididan iborat 42,4 g aralashma 460 g konsentrlangan sulfat kislota eritmasida to‘liq eritildi (nordon tuz hosil bo‘lmaydi). Mis(I) oksididagi mis bergan elektronlar soni oddiy modda mis bergan elektronlar sonidan 2,5 marta ko‘p.",
+   "chap": [
+    "Hosil bo‘lgan eritmadagi tuzning massa ulushi (%)"
+   ],
+   "ong": [
+    "20",
+    "22,2",
+    "11,1",
+    "40",
+    "0,60",
+    "0,35"
+   ],
+   "javob": "1–A. n(CuSO₄) = 0,1 + 0,5 = 0,6 mol = 96 g; m(eritma) = 42,4 + 460 − 0,35 · 64 = 480 g; ω = 20%.",
+   "izoh": "n(CuSO₄) = 0,1 + 0,5 = 0,6 mol = 96 g; m(eritma) = 42,4 + 460 − 0,35 · 64 = 480 g; ω = 20%.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 34-savol"
+  },
+  {
+   "savol": "Mis va mis(I) oksididan iborat 42,4 g aralashma 460 g konsentrlangan sulfat kislota eritmasida to‘liq eritildi (nordon tuz hosil bo‘lmaydi). Mis(I) oksididagi mis bergan elektronlar soni oddiy modda mis bergan elektronlar sonidan 2,5 marta ko‘p.",
+   "chap": [
+    "Aralashmadagi oddiy modda misdan olinadigan malaxit massasi (g)"
+   ],
+   "ong": [
+    "20",
+    "22,2",
+    "11,1",
+    "40",
+    "0,60",
+    "0,35"
+   ],
+   "javob": "1–C. 0,1 mol Cu → 0,05 mol (CuOH)₂CO₃; m = 0,05 · 222 = 11,1 g.",
+   "izoh": "0,1 mol Cu → 0,05 mol (CuOH)₂CO₃; m = 0,05 · 222 = 11,1 g.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 35-savol"
+  }
+ ],
+ "ochiq": [
+  {
+   "savol": "33,8 g ikki valentli metall gidridi va nitridi aralashmasi suvda eritilganda 13,44 l (n.sh.) gazlar aralashmasi hosil bo‘ldi. Gazlar HCl eritmasidan o‘tkazilganda ularning 1/3 qismi yutilmay qoldi. Dastlabki aralashmadagi gidridning massasini (g) aniqlang.",
+   "javob": "n(gaz) = 13,44 / 22,4 = 0,6 mol. HCl ga NH₃ yutiladi, H₂ yutilmaydi:\nn(H₂) = 0,2 mol; n(NH₃) = 0,4 mol.\nMeH₂ + 2H₂O → Me(OH)₂ + 2H₂\nMe₃N₂ + 6H₂O → 3Me(OH)₂ + 2NH₃\nn(MeH₂) = 0,1 mol; n(Me₃N₂) = 0,2 mol.\n0,1(M + 2) + 0,2(3M + 28) = 33,8 → 0,7M = 28 → M = 40 (Ca).\nm(CaH₂) = 0,1 · 42 = <b>4,2 g</b>",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 36-savol"
+  },
+  {
+   "savol": "MeSO₄·xH₂O kristallogidrati 100 g 10% li MeSO₄ eritmasida eritildi va 20,8% li eritma olindi. Bu eritmaga mo‘l bariy nitrat eritmasi qo‘shilganda 37,86 g cho‘kma tushdi. Kristallogidrat suvsizlantirilganda ajralgan suv 11,2 l (n.sh.) etenni gidratlashga yetsa, kristallogidratning molyar massasini (g/mol) aniqlang.",
+   "javob": "n(H₂O) = n(C₂H₄) = 11,2 / 22,4 = 0,5 mol = 9 g.\nKristallogidratdagi suvsiz tuz a g: (10 + a) / (100 + a + 9) = 0,208 → a = 16 g.\nEritmadagi tuz: 10 + 16 = 26 g; n(BaSO₄) = 37,86 / 233 = 0,1625 mol.\nM(MeSO₄) = 26 / 0,1625 = 160 g/mol (CuSO₄).\nn(tuz) = 16 / 160 = 0,1 mol; x = 0,5 / 0,1 = 5.\nM(CuSO₄·5H₂O) = 160 + 90 = <b>250 g/mol</b>",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 37-savol"
+  },
+  {
+   "savol": "15 sm³ (ρ = 1,2 g/sm³) kalsiy amalgamasi 1 l xlorid kislota eritmasiga qo‘shilganda eritmaning pH qiymati 1 dan 2 gacha ortdi. Amalgamadagi kalsiyning massa ulushini (%) aniqlang.",
+   "javob": "m(amalgama) = 15 · 1,2 = 18 g.\nSarflangan H⁺: 0,1 − 0,01 = 0,09 mol.\nCa + 2HCl → CaCl₂ + H₂\nn(Ca) = 0,045 mol; m(Ca) = 1,8 g.\nω(Ca) = 1,8 / 18 = <b>10%</b>",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 38-savol"
+  },
+  {
+   "savol": "Etin, eten va vodorod aralashmasida etenning hajmiy ulushi 20%. Aralashma katalizator ustidan uglevodorodlar to‘liq gidrogenlanguncha o‘tkazilganda hajmi 26,88 l (n.sh.), geliyga nisbatan zichligi 5,75 bo‘ldi. Dastlabki aralashmadagi etinning hajmiy ulushini (%) aniqlang.",
+   "javob": "Oxirgi aralashma: n = 1,2 mol; M = 5,75 · 4 = 23 g/mol; m = 27,6 g (C₂H₆ va H₂).\n30a + 2(1,2 − a) = 27,6 → a = 0,9 mol C₂H₆; H₂ — 0,3 mol.\nEtin x, eten y: x + y = 0,9. Dastlabki miqdor = 1,2 + 2x + y (sarflangan H₂).\ny = 0,2(1,2 + 2x + y) → x = 0,4; y = 0,5; jami 2,5 mol.\nφ(C₂H₂) = 0,4 / 2,5 = <b>16%</b>",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 39-savol"
+  },
+  {
+   "savol": "To‘yingan aldegid teng ikki qismga ajratildi. Birinchi qismi Cu(OH)₂ bilan 57,6 g qizil cho‘kma va karbon kislota hosil qildi. Ikkinchi qismi vodorod bilan qaytarilganda 29,6 g spirt hosil bo‘ldi. Dastlabki aldegidning massasini (g) aniqlang.",
+   "javob": "RCHO + 2Cu(OH)₂ → RCOOH + Cu₂O + 2H₂O\nn(Cu₂O) = 57,6 / 144 = 0,4 mol = n(aldegid), har bir qismda.\nM(spirt) = 29,6 / 0,4 = 74 g/mol → C₄H₉OH; aldegid C₃H₇CHO, M = 72.\nm = 2 · 0,4 · 72 = <b>57,6 g</b>",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 40-savol"
+  }
+ ],
+ "yozma": [
+  {
+   "ball": 25,
+   "savol": "x mol litiy gidrid va y mol alyuminiy fosfid aralashmasi 212 g suvda eritildi. Olingan eritmaning massasi aralashma va suvning umumiy massasidan 74 g kam bo‘lib, hosil bo‘lgan tuzning massa ulushi 25,5% ni tashkil qildi.\n1) x + y ni aniqlang.\n2) Aralashma massasini (g) aniqlang.\n3) Ajralgan gazlar hajmini (l, n.sh.) aniqlang.\n4) Ajralgan vodorodni to‘liq yondirish uchun sarflangan kislorod hajmini (l, n.sh.) aniqlang.\n5) Olingan eritmadagi suv massasini (g) aniqlang.\n6) Cho‘kma filtrlab, massasi o‘zgarmay qolguncha qizdirilsa, qattiq qoldiq massasini (g) aniqlang.",
+   "yechim": "LiH + H₂O → LiOH + H₂\nAlP + 3H₂O → Al(OH)₃ + PH₃\nAl(OH)₃ + LiOH → Li[Al(OH)₄]\nEritmadan chiqadi: H₂ (x mol), PH₃ (y mol), Al(OH)₃ (y − x mol).\n2x + 34y + 78(y − x) = 74 → 112y − 76x = 74.\nm(eritma) = 212 + 8x + 58y − 74 = 138 + 8x + 58y; tuz: 102x = 0,255(138 + 8x + 58y).\nYechim: x = 0,5; y = 1.\n\n1) x + y = 1,5 mol\n2) 0,5 · 8 + 1 · 58 = 62 g\n3) n = 0,5 + 1 = 1,5 mol; V = 33,6 l\n4) 2H₂ + O₂ → 2H₂O; n(O₂) = 0,25 mol; V = 5,6 l\n5) m(eritma) = 200 g; tuz 51 g; suv 149 g\n6) Cho‘kma 0,5 mol Al(OH)₃; 2Al(OH)₃ → Al₂O₃ + 3H₂O; m(Al₂O₃) = 0,25 · 102 = 25,5 g",
+   "baholash": "Reaksiya tenglamalari — 1; 1–6-bandlarning har biri — 4 ball.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 41-savol"
+  },
+  {
+   "ball": 25,
+   "savol": "Reaksiya tenglamalarini davom ettiring, tenglang va har birining koeffitsiyentlari yig‘indisini aniqlang.\n1) C₂H₅OC₂H₅ + HI → ...\n2) ... → propandiol-1,2 + MnO₂ + KOH\n3) C₂H₅COONa + H₂O → (elektroliz) ...\n4) ... → Al(OH)₃ + CH₄\n5) benzol + CH₃–CH=CH₂ → (AlCl₃) ...\n6) C₆H₅CH=CH₂ + KMnO₄ → C₆H₅COOK + K₂CO₃ + ...",
+   "yechim": "1) C₂H₅OC₂H₅ + HI → C₂H₅I + C₂H₅OH (yig‘indi 4)\n2) 3CH₃CH=CH₂ + 2KMnO₄ + 4H₂O → 3CH₃CH(OH)CH₂OH + 2MnO₂ + 2KOH (yig‘indi 16)\n3) 2C₂H₅COONa + 2H₂O → C₄H₁₀ + 2CO₂ + H₂ + 2NaOH (yig‘indi 10)\n4) Al₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄ (yig‘indi 20)\n5) C₆H₆ + CH₃CH=CH₂ → C₆H₅CH(CH₃)₂ (yig‘indi 3)\n6) 3C₆H₅CH=CH₂ + 10KMnO₄ → 3C₆H₅COOK + 3K₂CO₃ + 10MnO₂ + KOH + 4H₂O (yig‘indi 34)",
+   "baholash": "Har bir to‘g‘ri tugallangan va tenglangan reaksiya — 3 ball, koeffitsiyentlar yig‘indisi — 1 ball; hammasi to‘g‘ri bo‘lsa, yana 1 ball.",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 42-savol"
+  },
+  {
+   "ball": 25,
+   "savol": "Temir(III) xlorid natriy karbonat eritmasi bilan ta’sirlashdi [1-tajriba]. Cho‘kma ajratib olinib, qizdirildi [2-tajriba]. Qattiq qoldiqning bir qismi is gazi bilan qizdirildi [3-tajriba], ikkinchi qismiga xlorid kislota ta’sir ettirildi [4-tajriba].\n1) To‘rtala reaksiya tenglamasini yozing va tenglang.\n2) 3-tajribada is gazi o‘rniga alyuminiy ishlatilsa, 0,2 mol oksidni qaytarish uchun necha g alyuminiy kerak?\n3) 4-tajribada 65 g tuz hosil bo‘lsa, sarflangan HCl miqdorini (mol) aniqlang.",
+   "yechim": "1) 2FeCl₃ + 3Na₂CO₃ + 3H₂O → 2Fe(OH)₃ + 6NaCl + 3CO₂\n2Fe(OH)₃ → Fe₂O₃ + 3H₂O\nFe₂O₃ + 3CO → 2Fe + 3CO₂\nFe₂O₃ + 6HCl → 2FeCl₃ + 3H₂O\n\n2) Fe₂O₃ + 2Al → Al₂O₃ + 2Fe\nn(Al) = 0,4 mol; m = 0,4 · 27 = 10,8 g\n\n3) n(FeCl₃) = 65 / 162,5 = 0,4 mol; n(HCl) = 0,4 · 3 = 1,2 mol",
+   "baholash": "1) har bir tenglama — 4 ball (16); 2) mol nisbat — 2, massa — 3 (5); 3) n(FeCl₃) — 2, n(HCl) — 2 (4).",
+   "manba": "Nekov va Jurayev, 1-diagnostik test, 43-savol"
+  }
+ ]
+}

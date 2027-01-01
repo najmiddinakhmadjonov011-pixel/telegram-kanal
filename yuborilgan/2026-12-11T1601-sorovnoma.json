@@ -1,0 +1,22 @@
+{
+  "vaqt": "2026-12-11T16:01:00+05:00",
+  "tur": "sorovnoma",
+  "savol": "📊 Kanaldagi qaysi postlar sizga eng foydali?",
+  "variantlar": [
+    "20:00 dagi kun testi",
+    "10:30 dagi nazariya darsi",
+    "Ertalabki kimyo yangiliklari",
+    "Yakshanbalik sertifikat testi",
+    "Hammasi foydali 👍"
+  ],
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        329
+      ]
+    }
+  }
+}

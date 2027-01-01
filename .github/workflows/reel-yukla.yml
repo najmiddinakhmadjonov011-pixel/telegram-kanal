@@ -1,0 +1,33 @@
+name: Reel videolarini yuklab olish
+
+# Instagram reel havolasi (fayl_url) 2-3 kunda eskiradi. navbat/ ga yangi video post push qilinganda
+# video darhol navbat/fayllar/ ga yuklab olinadi va commit qilinadi.
+on:
+  push:
+    branches: [main]
+    paths: ["navbat/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jadval
+  cancel-in-progress: false
+
+jobs:
+  yuklash:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/reel_yukla.py
+      - name: Saqlash
+        run: |
+          git config user.name "kanal-bot"
+          git config user.email "kanal-bot@users.noreply.github.com"
+          git add navbat/fayllar
+          if ! git diff --cached --quiet; then
+            git commit -m "Reel videosi yuklab olindi"
+            git pull --rebase
+            git push
+          fi

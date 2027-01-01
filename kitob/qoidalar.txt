@@ -1,0 +1,344 @@
+# Botdagi mavzu, adaptiv va kunlik testlarda javobdan keyin chiqadigan qisqa qoidalar.
+# Qator: <mavzu>.<bo'lim harfi>|<qoida>. "*" — shu mavzuning o'z qoidasi yozilmagan bo'limlari uchun (jadval, aralash savollar).
+# Mavzu va bo'limlar: kitob/testlar-2-qism.json. bot/build.py o'qiydi.
+1.*|Modda — jism nimadan yasalgani, jism — shakli va hajmi bor buyum. Yangi modda hosil bo‘lsa — kimyoviy hodisa, bo‘lmasa — fizik.
+1.A|Jism — shakli va hajmi bor buyum (mix, stakan), modda — u yasalgan narsa (temir, shisha). Rang, zichlik, qaynash harorati — moddaning fizik xossalari.
+1.B|Fizik hodisada faqat holat yoki shakl o‘zgaradi (erish, bug‘lanish, maydalash). Kimyoviy hodisada yangi modda hosil bo‘ladi: rang, hid, gaz, cho‘kma, issiqlik — belgisi.
+1.C|Sof moddaning tarkibi va qaynash harorati o‘zgarmas. Aralashma tarkibi o‘zgaruvchan, unda moddalar o‘z xossalarini saqlaydi. Havo, dengiz suvi, sut, po‘lat — aralashma.
+1.D|Erimaydigan qattiq modda — filtrlash; erigan tuz — bug‘latish; qaynash harorati har xil suyuqliklar — distillash; aralashmaydigan suyuqliklar — ajratgich voronka; temir — magnit.
+1.E|Massa ulushi ω = m(modda) / m(aralashma) · 100%. Toza modda massasi = aralashma massasi · ω / 100.
+2.*|Mr — formuladagi barcha atomlar Ar larining yig‘indisi. Bitta zarracha massasi m₀ = M / Nₐ, Nₐ = 6,02·10²³ mol⁻¹.
+2.A|Molekula — moddaning kimyoviy xossalarini saqlovchi eng kichik zarracha, atom — kimyoviy bo‘linmas zarracha. Reaksiyada molekulalar parchalanadi, atomlar esa saqlanadi.
+2.B|Oddiy modda bitta element atomlaridan (O₂, O₃, S₈), murakkab modda turli elementlardan (H₂O) tuzilgan. Allotropiya — bitta elementning bir necha oddiy modda hosil qilishi: olmos va grafit, O₂ va O₃.
+2.C|O‘rtacha nisbiy atom massa: Ar = A₁·ω₁ + A₂·ω₂ + …, ω — izotoplarning ulushi (birdan qism).
+2.D|Mr ni topish: har element Ar ini indeksiga ko‘paytirib qo‘shing. Qavs indeksi ichidagi hamma atomga tegishli: Al₂(SO₄)₃ = 2·27 + 3·(32 + 4·16) = 342.
+2.E|Bitta atom yoki molekula massasi: m₀ = M / Nₐ (g). 1 m.a.b. = 1,66·10⁻²⁴ g.
+3.*|Element massa ulushi: ω = n·Ar / Mr · 100%. Formula topish: har element ulushini Ar ga bo‘lib, eng kichik butun nisbatni oling.
+3.A|Formulada valentliklar ko‘paytmasi teng bo‘ladi: AₓBᵧ uchun x·V(A) = y·V(B). Al(III) va O(II) → Al₂O₃.
+3.B|ω(E) = n·Ar(E) / Mr · 100%, n — elementning formuladagi atomlar soni.
+3.C|Atomlar nisbati x : y = ω₁/Ar₁ : ω₂/Ar₂. Natijani eng kichigiga bo‘lib, butun songa keltiring. Haqiqiy formula uchun molyar massa kerak.
+3.D|ω(E) = n·Ar / Mr dan noma’lum Ar ni toping. Turli valentliklarni (I, II, III…) sinab, jadvaldagi elementga mosini tanlang.
+3.E|Kristallogidratda M = M(tuz) + n·18. Element yoki suv ulushi shu to‘liq massaga nisbatan olinadi.
+4.*|n = m / M = N / Nₐ = V / 22,4 (gaz, n.sh.). Nₐ = 6,02·10²³ mol⁻¹.
+4.A|1 mol — 6,02·10²³ ta zarracha. Molyar massa M (g/mol) son jihatdan Mr ga teng.
+4.B|n = m / M va N = n·Nₐ. Atomlar soni so‘ralsa, molekulalar sonini formuladagi atomlar soniga ham ko‘paytiring.
+4.C|Atomda proton = elektron = tartib raqami, neytron = A − Z. Molekuladagi elektronlar — atomlar elektronlari yig‘indisi. Anionda zaryadni qo‘shing, kationda ayiring.
+4.D|Har bir modda mollarini alohida toping, so‘ng qo‘shing. Noma’lum bo‘lsa, x va y belgilab, massa va mol bo‘yicha ikkita tenglama tuzing.
+4.E|Namunalarni taqqoslash uchun hammasini molga o‘tkazing: massasi teng bo‘lsa, molyar massasi kichik moddaning moli va molekulasi ko‘p.
+5.*|Yo‘l: berilgan modda → mol → tenglama koeffitsientlari nisbati → izlanayotgan modda moli → massa yoki hajm.
+5.A|n = m / M ni toping, koeffitsientlar nisbatiga ko‘paytiring, keyin m = n·M yoki V = n·22,4 (n.sh.).
+5.B|Tenglashtirishda har elementning atomlari ikkala tomonda teng bo‘lishi kerak. Indeks o‘zgartirilmaydi, faqat koeffitsient qo‘yiladi.
+5.C|Har reagent molini o‘z koeffitsientiga bo‘ling. Kichik chiqqani — kam olingan modda, mahsulot shunga qarab hisoblanadi.
+5.D|Aralashma moddalarini x va y bilan belgilab, har biri uchun alohida tenglama yozing. Ko‘p bosqichda oxirgi mahsulotni birinchi moddaga element soni orqali bog‘lang.
+5.E|Bir xil sharoitda gazlar hajmlari koeffitsientlar kabi nisbatda: N₂ + 3H₂ → 2NH₃ uchun 1 : 3 : 2. Suyuq suv hajmi hisobga olinmaydi.
+6.*|Unum η = m(amaliy) / m(nazariy) · 100%. Toza modda massasi = namuna massasi · (100% − qo‘shimcha%) / 100%.
+6.A|Unum doim nazariy miqdorga nisbatan olinadi: η = amaliy / nazariy · 100%. Nazariy miqdor tenglamadan topiladi.
+6.B|Mahsulot topilayotgan bo‘lsa, nazariy miqdorni η ga ko‘paytiring. Dastlabki modda topilayotgan bo‘lsa, η ga bo‘ling. Ko‘p bosqichda unumlar ko‘paytiriladi.
+6.C|Avval toza modda massasini toping: m(toza) = m(namuna) · ω(toza). Tenglama faqat toza modda bo‘yicha ishlaydi.
+6.D|Tartib: namunadan toza modda → tenglama bo‘yicha nazariy mahsulot → unumga ko‘paytirish.
+6.E|Gazlarda unumni hajm bo‘yicha ham olish mumkin: η = V(amaliy) / V(nazariy) · 100%. Reaksiyaga kirishmay qolgan gazlarni ham aralashmaga qo‘shing.
+7.*|Ekvivalentlar qonuni: m₁ / m₂ = E₁ / E₂. Element uchun E = Ar / valentlik.
+7.A|Massaning saqlanishi (Lomonosov, Lavuazye), tarkibning doimiyligi (Prust), karrali nisbatlar (Dalton), hajmiy nisbatlar (Gey-Lyussak), Avogadro qonuni.
+7.B|Reaksiyagacha va keyin umumiy massa teng. Molekulyar tuzilishli modda tarkibi olinish usuliga bog‘liq emas.
+7.C|Ikki element bir necha birikma hosil qilsa, birining bir xil massasiga to‘g‘ri keladigan ikkinchisining massalari kichik butun sonlar nisbatida bo‘ladi: CO va CO₂ da O — 1 : 2.
+7.D|Bir xil sharoitda gazlar hajmlari tenglamadagi koeffitsientlar kabi nisbatda bo‘ladi.
+7.E|E(element) = Ar / valentlik; E(oksid) = M / (element soni · valentligi); E(kislota) = M / almashingan H soni; E(asos) = M / OH soni; E(tuz) = M / (metall soni · valentligi).
+7.F|m₁ / E₁ = m₂ / E₂. Gaz uchun ekvivalent hajm (n.sh.): H₂ — 11,2 l, O₂ — 5,6 l.
+7.G|Aralashmada ekvivalentlar soni qo‘shiladi: m₁/E₁ + m₂/E₂ = reagentning ekvivalentlar soni.
+8.*|N.sh. da 1 mol gaz 22,4 l. Zichlik ρ = M / 22,4 g/l. Nisbiy zichlik D = M₁ / M₂.
+8.A|Bir xil harorat va bosimda teng hajmdagi gazlarda molekulalar soni teng. N.sh. (0 °C, 101,3 kPa) da Vₘ = 22,4 l/mol.
+8.B|n = V / 22,4 = m / M = N / Nₐ — bittasidan molni topib, qolganiga o‘ting.
+8.C|D = M(gaz) / M(taqqoslanuvchi): H₂ bo‘yicha M = 2D, havo — 29D, He — 4D, O₂ — 32D, N₂ — 28D.
+8.D|ρ = M / 22,4 (n.sh.), demak M = 22,4·ρ. Zichlik g/l da.
+8.E|Molekulalar soni N = n·Nₐ. Atom yoki elektronlar soni uchun bitta molekuladagi soniga ko‘paytiring.
+8.F|Hammasini molga keltiring: V / 22,4, m / M yoki N / Nₐ. Teng hajm — teng mol (bir xil sharoitda).
+9.*|O‘rtacha molyar massa: M(o‘rt) = M₁φ₁ + M₂φ₂ = m(umumiy) / n(umumiy). Gazlarda hajmiy ulush = mol ulush.
+9.A|φ = V(gaz) / V(aralashma) = mol ulush. Massa ulush ω = φ·M / M(o‘rt).
+9.B|M(o‘rt) = φ₁M₁ + φ₂M₂; H₂ bo‘yicha D = M(o‘rt) / 2. O‘rtacha qiymat doim eng yengil va eng og‘ir gaz M lari orasida bo‘ladi.
+9.C|Ikki gaz uchun krest usuli: n₁ : n₂ = (M₂ − M(o‘rt)) : (M(o‘rt) − M₁), bunda M₁ < M(o‘rt) < M₂.
+9.D|Reaksiyadan keyingi aralashma = ortib qolgan gazlar + gaz mahsulotlar. Suv bug‘i sovitilsa, hajmdan chiqariladi.
+9.E|Aralashma massasi reaksiyada o‘zgarmaydi (yopiq idish), shuning uchun M(o‘rt) va mollar soni teskari bog‘langan: n₁M₁ = n₂M₂.
+10.*|pV = nRT = (m / M)·RT. T = t + 273. p — kPa, V — l bo‘lsa, R = 8,314.
+10.A|T = const: p₁V₁ = p₂V₂ (Boyl–Mariott). p = const: V₁/T₁ = V₂/T₂ (Gey-Lyussak). V = const: p₁/T₁ = p₂/T₂ (Sharl).
+10.B|p₁V₁ / T₁ = p₂V₂ / T₂. Harorat faqat kelvinda: T = t °C + 273.
+10.C|pV = (m / M)·RT, bundan M = mRT / (pV). kPa va litrda R = 8,314; atm va litrda R = 0,082.
+10.D|Parsial bosim p(gaz) = φ·p(umumiy). O‘zgarmas hajm va haroratda bosim gaz mollar soniga proporsional.
+10.E|Hajm va harorat o‘zgarmasa, p₁/p₂ = n₁/n₂. Sharoit har xil bo‘lsa, avval n = pV / (RT) ni toping.
+11.*|Asosli oksid + kislota, kislotali oksid + ishqor → tuz + suv. Amfoter oksidlar (Al₂O₃, ZnO, BeO, Cr₂O₃) ikkalasi bilan ham reaksiyaga kirishadi.
+11.A|Asosli — metall oksidlari (+1, +2), kislotali — nometall oksidlari va metallning yuqori darajalari (CrO₃, Mn₂O₇), amfoter — ZnO, Al₂O₃, BeO, Cr₂O₃, tuz hosil qilmaydigan — CO, NO, N₂O.
+11.B|Asosli va kislotali oksid o‘zaro tuz beradi: CaO + CO₂ → CaCO₃. Suv bilan ishqoriy va ishqoriy-yer metall oksidlari hamda ko‘p kislotali oksidlar (SiO₂ dan tashqari) reaksiyaga kirishadi.
+11.C|Oksid olinadi: oddiy modda yoki murakkab moddaning yonishi; erimaydigan asos, karbonat, ayrim nitratlarning parchalanishi.
+11.D|Oksid massasidagi element: ω = n·Ar / M(oksid). Noma’lum oksidda metall massasi : kislorod massasi = E(metall) : 8.
+11.E|Zanjirda oksid turini aniqlang: asosli oksid → asos yoki tuz, kislotali oksid → kislota yoki tuz.
+12.*|Ishqorlar suvda eriydi (LiOH, NaOH, KOH, Ca(OH)₂, Ba(OH)₂), kislota, kislotali oksid va tuz bilan reaksiyaga kirishadi. Erimaydigan asoslar qizdirilganda parchalanadi.
+12.A|Ishqorda fenolftalein pushti, lakmus ko‘k. Asosning kislotaliligi — OH guruhlar soni.
+12.B|Ishqor + tuz → yangi asos + yangi tuz, agar cho‘kma tushsa. Cu(OH)₂ → CuO + H₂O (qizdirish); NaOH, KOH qizdirilganda parchalanmaydi.
+12.C|Neytrallanishda n(H⁺) = n(OH⁻). H₂SO₄ + 2NaOH: 1 mol kislotaga 2 mol ishqor kerak.
+12.D|2Me + 2H₂O → 2MeOH + H₂: 1 mol ishqoriy metall 0,5 mol H₂ beradi. Eritma massasi = metall + suv − H₂.
+12.E|Metall → oksid → asos → tuz ketma-ketligini eslang. Erimaydigan asos oksiddan suv bilan olinmaydi, tuzga ishqor ta’sir ettirib olinadi.
+13.*|Kislota + metall (H gacha) → tuz + H₂; + asosli oksid yoki asos → tuz + suv; + tuz → gaz yoki cho‘kma hosil bo‘lsa.
+13.A|Asoslilik — metallga almashina oladigan H soni: HCl — 1, H₂SO₄ — 2, H₃PO₄ — 3 (H₃PO₃ — 2). Kuchlilar: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄.
+13.B|H dan keyingi metallar (Cu, Hg, Ag) HCl va suyultirilgan H₂SO₄ bilan reaksiyaga kirishmaydi. HNO₃ dan odatda H₂ chiqmaydi.
+13.C|Me + kislota: n(H₂) = n(Me)·valentlik / 2. Al uchun 1,5 mol, Mg, Zn, Fe uchun 1 mol H₂ (HCl bilan).
+13.D|m(kislota) = V·ρ·ω. Aralashtirganda toza kislota massalari qo‘shiladi: ω = (m₁ω₁ + m₂ω₂) / (m₁ + m₂).
+13.E|Nometall → kislotali oksid → kislota → tuz. Kuchli kislota kuchsizini tuzidan siqib chiqaradi: H₂SO₄ > H₂SO₃ > H₂CO₃ > H₂SiO₃.
+14.*|Tuz — metall (yoki NH₄⁺) kationi va kislota qoldig‘i. Almashinish reaksiyasi cho‘kma, gaz yoki suv hosil bo‘lsa oxirigacha boradi.
+14.A|O‘rta (Na₂SO₄), nordon (NaHSO₄ — gidrosulfat), asosli (MgOHCl — gidroksoxlorid), qo‘sh (KAl(SO₄)₂). Metall valentligi o‘zgaruvchan bo‘lsa, qavsda yoziladi.
+14.B|Tuz + metall: faol metall kuchsizini siqib chiqaradi. Tuz + ishqor, kislota yoki tuz: cho‘kma yoki gaz bo‘lsa boradi. Nordon tuz + ishqor → o‘rta tuz.
+14.C|Nordon va o‘rta tuz masalasi: n(asos) : n(kislota) nisbatini toping. Ikki asosli kislotada 1 : 1 — nordon, 2 : 1 — o‘rta tuz, oraliqda ikkalasi.
+14.D|Kristallogidratdagi tuz: m(tuz) = m(kristall)·M(tuz) / M(kristall). Eruvchanlik S — 100 g suvda eriydigan massa.
+14.E|Metall qatori: Me → oksid → asos → tuz. Nometall qatori: nometall → oksid → kislota → tuz. Ikkala qator vakillari o‘zaro tuz beradi.
+15.*|Davrda chapdan o‘ngga atom radiusi va metallik kamayadi, elektrmanfiylik ortadi. Guruhda (bosh guruhcha) pastga radius va metallik ortadi.
+15.A|Tartib raqami = proton soni, davr raqami = elektron qavatlar soni, bosh guruhcha raqami = tashqi elektronlar soni.
+15.B|Davrda → : radius ↓, EM va ionlanish energiyasi ↑. Guruhda ↓ : radius va metallik ↑, EM ↓. Eng elektrmanfiyi — F.
+15.C|Yuqori oksidda valentlik = guruh raqami, uchuvchan vodorodli birikmada = 8 − guruh raqami. RO₃ → RH₂, R₂O₅ → RH₃, R₂O₇ → RH.
+15.D|Guruhini oksid yoki vodorodli birikma formulasidan toping, so‘ng ω = n·Ar / Mr dan Ar ni hisoblang.
+16.*|Z = proton, A = proton + neytron. Izotoplar — Z bir xil, izobarlar — A bir xil, izotonlar — neytron soni bir xil.
+16.A|Neytron N = A − Z. Ionda elektron = Z − zaryad: Ca²⁺ da 20 − 2 = 18, S²⁻ da 16 + 2 = 18.
+16.B|Izotop: Z teng, A har xil (³⁵Cl va ³⁷Cl). Izobar: A teng, Z har xil (⁴⁰Ar va ⁴⁰Ca). Izoton: A − Z teng.
+16.C|Ar(o‘rt) = A₁x + A₂(1 − x), x — birinchi izotop ulushi.
+16.D|α-yemirilish: A 4 ga, Z 2 ga kamayadi. β⁻-yemirilish: A o‘zgarmaydi, Z 1 ga ortadi. Ikkala tomonda A va Z yig‘indisi teng.
+17.*|Qavatda 2n², pog‘onachalarda s — 2, p — 6, d — 10, f — 14 elektron. To‘lish: 1s 2s 2p 3s 3p 4s 3d 4p 5s…
+17.A|n = 1, 2, 3…; l = 0…n − 1 (s, p, d, f); mₗ = −l…+l; mₛ = ±½. Qavatdagi orbitallar n², elektronlar 2n².
+17.B|n + l yig‘indisi kichik pog‘onacha oldin to‘ladi, teng bo‘lsa n kichigi. Istisno: Cr — 3d⁵4s¹, Cu — 3d¹⁰4s¹.
+17.C|Kation hosil bo‘lganda avval tashqi qavat elektroni ketadi: Fe²⁺ — 3d⁶ (4s bo‘sh). Xund qoidasi: orbitallar avval bittadan to‘ladi.
+17.D|Elektronlar umumiy soni = Z. Eng katta n — davr, oxirgi s va p elektronlar — bosh guruhcha raqami.
+18.*|Yadro reaksiyasida A lar va Z lar yig‘indisi saqlanadi. Yarim yemirilish: m = m₀ / 2^(t/T).
+18.A|α (⁴₂He): A − 4, Z − 2. β⁻: Z + 1, A o‘zgarmaydi. β⁺ yoki elektron yutish: Z − 1.
+18.B|Zarralar: α — ⁴₂He, neytron — ¹₀n, proton — ¹₁p, β⁻ — ⁰₋₁e. Chap va o‘ng tomonda A va Z yig‘indisini tenglang.
+18.C|Qolgan qism = (1/2)ⁿ, n = t / T. 3 ta yarim yemirilishdan keyin 1/8 qismi (12,5%) qoladi.
+18.D|α soni = (A₁ − A₂) / 4. β⁻ soni = 2·α soni − (Z₁ − Z₂). Har α zarracha geliy atomiga aylanadi.
+19.*|EM farqi katta (metall + nometall) — ion, turli nometallar — qutbli kovalent, bir xil nometall — qutbsiz kovalent, metallar — metall bog‘.
+19.A|Bog‘ qutbliligi EM farqiga bog‘liq. Bog‘ qancha qisqa va karrali bo‘lsa, shuncha mustahkam: C≡C > C=C > C–C.
+19.B|Yakka bog‘ — 1σ; qo‘shbog‘ — 1σ + 1π; uchbog‘ — 1σ + 2π.
+19.C|NH₄⁺ va H₃O⁺ da bittadan donor-akseptor bog‘ bor. Vodorod bog‘ — H bilan F, O, N orasida. CO₂, CH₄, CCl₄ — bog‘i qutbli, molekulasi qutbsiz.
+19.D|Ion (NaCl) — qattiq, qiyin suyuqlanadi; atom (olmos, SiO₂) — eng qattiq; molekulyar (I₂, CO₂, muz) — oson suyuqlanadi; metall panjara — tok o‘tkazadi.
+20.*|Markaziy atomning σ-bog‘lari + erkin elektron juftlari: 4 — sp³, 3 — sp², 2 — sp.
+20.A|σ-bog‘lar va bo‘linmagan juftlar yig‘indisi: 2 — sp, 3 — sp², 4 — sp³, 5 — sp³d, 6 — sp³d². π-bog‘ hisobga olinmaydi.
+20.B|sp — chiziqli, 180° (BeCl₂, CO₂); sp² — tekis uchburchak, 120° (BF₃); sp³ — tetraedr, 109,5° (CH₄). NH₃ — piramida, 107°; H₂O — burchakli, 104,5°.
+20.C|Uglerod: faqat yakka bog‘ — sp³; bitta qo‘shbog‘ — sp²; uchbog‘ yoki ikkita qo‘shbog‘ — sp. Benzolda hamma C — sp².
+20.D|Simmetrik molekula (CO₂, BF₃, CH₄, SF₆) qutbsiz. Erkin juftli yoki nosimmetrik (H₂O, NH₃, SO₂, CHCl₃) — qutbli.
+21.*|Molekulada oksidlanish darajalari yig‘indisi 0. Oksidlovchi elektron oladi va qaytariladi, qaytaruvchi elektron beradi va oksidlanadi.
+21.A|H +1 (gidridda −1), O −2 (peroksidda −1, OF₂ da +2), ishqoriy metall +1. Yig‘indi 0 ga, ionda zaryadga teng.
+21.B|KMnO₄: kislotali muhitda Mn²⁺, neytralda MnO₂, ishqoriyda MnO₄²⁻. Eng yuqori darajadagi element faqat oksidlovchi, eng quyi darajadagi faqat qaytaruvchi.
+21.C|Elektron balans: berilgan va olingan elektronlar sonini eng kichik umumiy karraliga tenglang, so‘ng metall, kislota qoldig‘i, H va oxirida O ni tekshiring.
+22.*|Q = ΣQ(mahsulot hosil bo‘lishi) − ΣQ(boshlang‘ich). ΔH = −Q. Oddiy modda hosil bo‘lish issiqligi 0.
+22.A|Gess qonuni: issiqlik effekti yo‘lga emas, faqat boshlang‘ich va oxirgi holatga bog‘liq. Koeffitsientlarga ko‘paytirishni unutmang.
+22.B|Q = Σ(hosil bo‘lgan bog‘lar energiyasi) − Σ(uzilgan bog‘lar energiyasi).
+22.C|Tenglamadagi Q koeffitsientdagi mol uchun berilgan. Issiqlikni kam olingan modda moli bo‘yicha proporsiya bilan toping.
+23.*|v = Δc / Δt. Massalar ta’siri: v = k·[A]ᵃ·[B]ᵇ. Vant-Goff: v₂ = v₁·γ^((t₂ − t₁)/10).
+23.A|Tezlikni konsentratsiya, harorat, sirt yuzasi va katalizator oshiradi. Katalizator aktivlanish energiyasini kamaytiradi, muvozanatni siljitmaydi.
+23.B|v = k·[A]ᵃ·[B]ᵇ, qattiq modda kirmaydi. Bosim n marta oshsa, gaz konsentratsiyalari ham n marta oshadi.
+23.C|Bitta reagent konsentratsiyasi o‘zgarib, ikkinchisi o‘zgarmagan tajribalarni solishtiring: tezlik 2ˣ marta oshsa, tartib x ga teng.
+23.D|v = Δc / Δt = Δn / (V·Δt). Moddalar tezliklari koeffitsientlar nisbatida bo‘ladi.
+23.E|v₂ / v₁ = γ^(Δt/10). Vaqt tezlikka teskari: t₁ / t₂ = γ^(ΔT/10).
+24.*|K = [mahsulot]ᵏ / [boshlang‘ich]ᵏ (qattiq moddasiz). Muvozanat ta’sirni kamaytiradigan tomonga siljiydi.
+24.A|aA + bB ⇄ cC + dD: K = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ). K faqat haroratga bog‘liq.
+24.B|Jadval tuzing: boshlang‘ich, o‘zgargan, muvozanat. O‘zgargan miqdorlar koeffitsientlar nisbatida. Boshlang‘ich = muvozanat + sarflangan.
+24.C|O‘zgarmas hajm va haroratda bosim mollar soniga proporsional. Aralashma massasi o‘zgarmaydi, shuning uchun M(o‘rt) = m / n.
+24.D|Harorat ↑ — endotermik tomonga, bosim ↑ — gaz moli kam tomonga, konsentratsiya ↑ — sarflanadigan tomonga. Katalizator siljitmaydi.
+25.*|Eruvchanlik S — shu haroratda 100 g suvda eriydigan modda massasi. To‘yingan eritmada ω = S / (100 + S).
+25.A|Qattiq modda eruvchanligi harorat bilan odatda ortadi, gazniki kamayadi (bosim bilan esa ortadi). Suspenziya — qattiq zarracha, emulsiya — suyuq tomchi.
+25.B|S = m(modda) / m(suv)·100. To‘yingan eritma massasi 100 + S bo‘lsa, unda S g tuz bor — shu proporsiyani tuzing.
+25.C|Sovutilganda suv massasi o‘zgarmaydi (suvsiz tuzda): cho‘kma = m(suv)·(S₁ − S₂) / 100.
+25.D|Genri qonuni: gaz eruvchanligi uning parsial bosimiga proporsional. Harorat ortsa, gaz kam eriydi.
+26.*|ω = m(modda) / m(eritma)·100%. m(eritma) = V·ρ. Reaksiyadan keyin gaz va cho‘kma massasini ayiring.
+26.A|Suyultirish va bug‘latishda modda massasi o‘zgarmaydi: m₁ω₁ = m₂ω₂. Aralashtirishda: ω = (m₁ω₁ + m₂ω₂) / (m₁ + m₂).
+26.B|Suv bilan reaksiyaga kirishadigan modda (Na, Na₂O, SO₃, P₂O₅) eritmada yangi moddaga aylanadi: NaOH, H₂SO₄, H₃PO₄. Ajralgan gazni ayiring.
+26.C|m(oxirgi eritma) = m₁ + m₂ − m(gaz) − m(cho‘kma). Mahsulotni kam olingan modda bo‘yicha hisoblang.
+27.*|Cₘ = n / V(l). Cₙ = Cₘ·f (f — asoslilik yoki kislotalilik). Cₘ = 10·ρ·ω% / M.
+27.A|Cₘ = 10·ρ·ω / M, Cₙ = 10·ρ·ω / E, bunda ω — foizda, ρ — g/ml. Molyal konsentratsiya: mol / 1 kg erituvchi.
+27.B|Suyultirishda C₁V₁ = C₂V₂. Aralashtirishda C = (C₁V₁ + C₂V₂) / (V₁ + V₂).
+27.C|Ion konsentratsiyasi = Cₘ·indeks: 0,1 M Al₂(SO₄)₃ da [Al³⁺] = 0,2 M, [SO₄²⁻] = 0,3 M (to‘liq dissotsilansa).
+27.D|Titrlashda Cₙ₁·V₁ = Cₙ₂·V₂. Oksidlovchi yoki qaytaruvchining ekvivalenti E = M / olgan yoki bergan elektronlar soni.
+28.*|M(kristallogidrat) = M(tuz) + 18n. Eritishda kristall suvi erituvchiga qo‘shiladi.
+28.A|n = n(H₂O) : n(tuz): suv massasini 18 ga, suvsiz tuz massasini M ga bo‘lib, nisbatini oling.
+28.B|Qizdirishda yo‘qolgan massa — suv. Bosqichda chiqqan suv moli = Δm / 18, tuz moli o‘zgarmaydi.
+28.C|m(tuz) = m(kristall)·M(tuz) / M(kristall). Eritma massasi = kristall + qo‘shilgan suv.
+28.D|Kristallogidrat cho‘kkanda suv ham kamayadi. Cho‘kma massasini x deb, tuz va suv balansini tuzing.
+28.E|Reaksiyaga faqat tuz kirishadi: n(tuz) = n(kristallogidrat). Kristall suvi eritma massasiga qo‘shiladi.
+29.*|Kuchli elektrolitlar to‘liq dissotsilanadi. α = dissotsilangan / erigan molekulalar. Kuchsizda K = α²C / (1 − α).
+29.A|α kichik bo‘lsa K ≈ α²·C, bundan α = √(K / C). Suyultirilganda α ortadi, K o‘zgarmaydi.
+29.B|n(ion) = n(tuz)·indeks·α. Na₂SO₄ → 2Na⁺ + SO₄²⁻: 1 moldan 3 mol ion.
+29.C|Reaksiya cho‘kma, gaz yoki kuchsiz elektrolit (suv) hosil bo‘lsa boradi. Qisqa ionli tenglamada cho‘kma, gaz, suv va kuchsizlar molekula holida yoziladi.
+29.D|Eritmada musbat va manfiy zaryadlar teng: Σ n(kation)·zaryad = Σ n(anion)·zaryad.
+30.*|[H⁺]·[OH⁻] = 10⁻¹⁴ (25 °C). pH = −lg[H⁺], pH + pOH = 14.
+30.A|pH = −lg[H⁺], pOH = −lg[OH⁻], yig‘indisi 14. pH < 7 — kislotali, > 7 — ishqoriy. pH 1 ga o‘zgarsa, [H⁺] 10 marta o‘zgaradi.
+30.B|Kuchsiz kislotada [H⁺] = α·C = √(K·C), kuchsiz asosda [OH⁻] = √(K·C).
+30.C|Avval [H⁺] yoki [OH⁻] mollarini toping, keyin umumiy hajmga bo‘ling. pH larni to‘g‘ridan-to‘g‘ri qo‘shib yoki o‘rtachasini olib bo‘lmaydi.
+30.D|n(H⁺) va n(OH⁻) ni solishtiring, ortiqchasini umumiy hajmga bo‘ling va shundan pH yoki pOH ni toping.
+30.E|Avval C = 10·ρ·ω% / M ni toping, so‘ng H⁺ yoki OH⁻ soniga ko‘paytirib, logarifm oling.
+31.*|Muhitni kuchlisi belgilaydi: kuchli asos + kuchsiz kislota — ishqoriy, kuchsiz asos + kuchli kislota — kislotali, ikkalasi kuchli — neytral.
+31.A|Na₂CO₃, K₂S, CH₃COONa — ishqoriy; NH₄Cl, AlCl₃, CuSO₄, FeCl₃ — kislotali; NaCl, KNO₃, Na₂SO₄ — neytral, gidrolizlanmaydi.
+31.B|Kuchsiz qism ioni suv bilan reaksiyaga kirishadi: CO₃²⁻ + H₂O ⇄ HCO₃⁻ + OH⁻; Fe³⁺ + H₂O ⇄ FeOH²⁺ + H⁺. Birinchi bosqich ustun.
+31.C|Al₂S₃, Cr₂S₃, Al₂(CO₃)₃ suvda to‘liq gidrolizlanadi: gidroksid cho‘kadi, gaz ajraladi. Karbid, nitrid, fosfidlar ham: Al₄C₃ → CH₄, CaC₂ → C₂H₂, Mg₃N₂ → NH₃.
+31.D|Kuchsiz kislota tuzida Kg = 10⁻¹⁴ / K(kislota), [OH⁻] ≈ √(Kg·C). Kislota qancha kuchsiz bo‘lsa, tuzi shuncha kuchli gidrolizlanadi.
+31.E|Gidrolizni suyultirish va qizdirish kuchaytiradi. Kislotali muhitli tuzda kislota, ishqoriy muhitlida ishqor qo‘shish uni susaytiradi.
+31.F|Avval qaysi modda ortiqchaligini aniqlang. Ekvivalent miqdorda olingan bo‘lsa, muhitni hosil bo‘lgan tuz gidrolizi belgilaydi.
+32.*|Faradey: m = M·I·t / (n·F), F = 96500 Kl/mol. Katodda qaytarilish, anodda oksidlanish.
+32.A|Eritmada katod: Al va undan faol metallar o‘rniga H₂, Cu, Ag — metallning o‘zi chiqadi. Anod: Cl⁻, Br⁻, I⁻ — galogen, SO₄²⁻, NO₃⁻ — O₂.
+32.B|NaCl eritmasi → H₂ + Cl₂ + NaOH; CuSO₄ → Cu + O₂ + H₂SO₄; Na₂SO₄ da faqat suv parchalanadi: 2H₂O → 2H₂ + O₂.
+32.C|n(elektron) = I·t / 96500 (t — sekundda). Modda moli = n(elektron) / shu moddaning 1 moli uchun elektron soni: O₂ — 4, H₂ va Cl₂ — 2.
+32.D|Oxirgi eritma massasi = boshlang‘ich − katodda cho‘kkan metall − chiqqan gazlar. Tuz tugasa, suv parchalana boshlaydi.
+32.E|Ketma-ket ulangan elektrolizyorlardan bir xil zaryad o‘tadi: ajralgan moddalar massasi ekvivalentlariga proporsional. Avval faolligi kam metall cho‘kadi.
+33.*|2H₂O₂ → 2H₂O + O₂; 3O₂ ⇄ 2O₃. Gidrid + suv → ishqor + H₂.
+33.A|H₂ laboratoriyada Zn + HCl dan olinadi. Gidridda H −1: CaH₂ + 2H₂O → Ca(OH)₂ + 2H₂.
+33.B|O₂ olinishi: 2KMnO₄ → K₂MnO₄ + MnO₂ + O₂; 2KClO₃ → 2KCl + 3O₂; 2H₂O₂ → 2H₂O + O₂.
+33.C|3O₂ → 2O₃: hajm kamayadi, kamayish hosil bo‘lgan O₃ hajmining yarmiga teng. Ozon KI dan I₂ ni ajratadi: 2KI + O₃ + H₂O → I₂ + 2KOH + O₂.
+33.D|Suv bilan faol metallar → ishqor + H₂, asosli oksid → ishqor, kislotali oksid → kislota.
+33.E|Peroksidda O −1, shuning uchun H₂O₂ ham oksidlovchi, ham qaytaruvchi. 2Na₂O₂ + 2CO₂ → 2Na₂CO₃ + O₂.
+34.*|Faollik: F₂ > Cl₂ > Br₂ > I₂. Kislotalik: HF < HCl < HBr < HI.
+34.A|Guruhda pastga radius va qaytaruvchilik ortadi, elektrmanfiylik kamayadi. F₂ och sariq, Cl₂ sarg‘ish-yashil gaz, Br₂ qizil-qo‘ng‘ir suyuqlik, I₂ qattiq.
+34.B|MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O; 2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O. Xlorid kislotaning bir qismi qaytaruvchi, qolgani tuzga ketadi.
+34.C|Faol galogen kuchsizini tuzidan siqib chiqaradi: Cl₂ + 2KBr → 2KCl + Br₂. Tuz massasi galogenlar massasi farqiga o‘zgaradi. F₂ suvli eritmada suv bilan reaksiyaga kirishadi.
+34.D|HCl olinadi: NaCl (qattiq) + H₂SO₄ (kons.). HF shishani yemiradi: SiO₂ + 4HF → SiF₄ + 2H₂O. HBr va HI ni kons. H₂SO₄ oksidlaydi.
+34.E|AgNO₃ bilan: AgCl oq, AgBr och sariq, AgI sariq cho‘kma, AgF eriydi. Kraxmal + I₂ → ko‘k.
+34.F|Cl₂ + ishqor: sovuqda Cl⁻ + ClO⁻, issiqda Cl⁻ + ClO₃⁻. Kislota kuchi: HClO < HClO₂ < HClO₃ < HClO₄.
+35.*|S darajalari: −2 (H₂S), +4 (SO₂), +6 (H₂SO₄). SO₂ — ham oksidlovchi, ham qaytaruvchi. SO₄²⁻ + Ba²⁺ → BaSO₄ oq cho‘kma.
+35.A|H₂S faqat qaytaruvchi. Yonishi: 2H₂S + 3O₂ → 2SO₂ + 2H₂O, kislorod kam bo‘lsa S hosil bo‘ladi. PbS va CuS — qora.
+35.B|SO₂ KMnO₄ va bromli suvni rangsizlantiradi (qaytaruvchi), H₂S bilan S beradi (oksidlovchi). SO₂ + ishqor: 1 : 1 — gidrosulfit, 1 : 2 — sulfit.
+35.C|4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂; 2SO₂ + O₂ ⇄ 2SO₃ (V₂O₅); SO₃ kons. H₂SO₄ ga yuttiriladi. FeS₂ → 2H₂SO₄.
+35.D|Kons. H₂SO₄ + Cu → CuSO₄ + SO₂ + H₂O. Faol metallar bilan H₂S yoki S gacha qaytariladi. Fe va Al sovuqda passivlashadi.
+35.E|n(BaSO₄) = n(SO₄²⁻), M(BaSO₄) = 233. Eritmaga SO₃ solinsa, H₂SO₄ ham hosil bo‘ladi, ham suv kamayadi.
+36.*|N darajalari −3…+5: NH₃, N₂, N₂O, NO, N₂O₃, NO₂, HNO₃. HNO₃ metall bilan H₂ emas, azot birikmalarini beradi.
+36.A|N₂ + 3H₂ ⇄ 2NH₃ + Q: bosimni oshirish unumni oshiradi, harorat kamaytiradi. NH₃ yonishi: katalizatorsiz N₂, Pt bilan NO.
+36.B|N₂O va NO tuz hosil qilmaydi. 2NO + O₂ → 2NO₂ (qo‘ng‘ir). 2NO₂ + H₂O → HNO₃ + HNO₂; O₂ bilan birga 4NO₂ + O₂ + 2H₂O → 4HNO₃.
+36.C|Cu + kons. HNO₃ → NO₂; Cu + suyult. HNO₃ → NO (3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O). Faol metall va juda suyult. kislota — NH₄NO₃. Fe, Al, Cr sovuq kons. HNO₃ da passiv.
+36.D|Mg gacha metallar nitrati → nitrit + O₂; Mg–Cu → oksid + NO₂ + O₂; Cu dan keyingilar (Ag, Hg) → metall + NO₂ + O₂. NH₄NO₃ → N₂O + 2H₂O.
+36.E|H₃PO₄ — uch asosli, o‘rtacha kuchli: NaOH bilan 1 : 1, 1 : 2, 1 : 3 nisbatda NaH₂PO₄, Na₂HPO₄, Na₃PO₄. P₂O₅ + 3H₂O → 2H₃PO₄.
+36.F|O‘g‘it qiymati: azotli — N, fosforli — P₂O₅, kaliyli — K₂O massa ulushi bilan. ω = n·Ar / M (K₂O va P₂O₅ ga qayta hisoblanadi).
+37.*|CO — qaytaruvchi, tuz hosil qilmaydi. CO₂ — kislotali oksid. Karbonat + kislota → CO₂ + H₂O.
+37.A|CuO + CO → Cu + CO₂: qattiq modda massasi yo‘qotilgan O massasiga (1 mol CO ga 16 g) kamayadi. C + CO₂ ⇄ 2CO.
+37.B|n(NaOH) : n(CO₂) = 1 — NaHCO₃, 2 — Na₂CO₃, orasida ikkalasi. Ca(OH)₂ da ortiqcha CO₂ cho‘kmani eritadi: CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂.
+37.C|CaCO₃ → CaO + CO₂; 2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O. Na₂CO₃ va K₂CO₃ qizdirilganda parchalanmaydi. Karbonat + 2H⁺ → CO₂.
+37.D|SiO₂ suvda erimaydi, HF va ishqor bilan reaksiyaga kirishadi. Si + 2NaOH + H₂O → Na₂SiO₃ + 2H₂. H₂SiO₃ karbonat kislotadan ham kuchsiz.
+38.*|Faollik qatori: Li K Ba Ca Na Mg Al Mn Zn Cr Fe Ni Sn Pb (H) Cu Hg Ag Pt Au. Chapdagisi o‘ngdagisini tuzidan siqib chiqaradi.
+38.A|Metallar faqat qaytaruvchi, tashqi qavatida odatda 1–3 elektron. Eng yaxshi o‘tkazgich — Ag, eng oson suyuqlanadigani — Hg, eng qiyini — W.
+38.B|H gacha metallar HCl dan H₂ chiqaradi. Li–Na qatori suv bilan sovuqda, Mg qaynoq suvda, Zn, Fe suv bug‘i bilan reaksiyaga kirishadi.
+38.C|Δm = n·(M(cho‘kkan)·a − M(erigan)·b). Fe + CuSO₄: 1 mol temirda plastinka 64 − 56 = 8 g og‘irlashadi.
+38.D|Fe₂O₃ + 3CO → 2Fe + 3CO₂; Al va ishqoriy metallar suyuqlanma elektrolizi bilan olinadi. Avval rudadagi toza oksid massasini toping.
+38.E|Cho‘yan — Fe + 2% dan ko‘p C, po‘lat — C 2% dan kam; bronza — Cu + Sn, jez — Cu + Zn. Metall massasi = qotishma massasi·ω.
+38.F|Ikki metall tegib tursa, faolrog‘i yemiriladi: rux temirni himoya qiladi, qalay va mis esa zangni tezlashtiradi.
+39.*|Ishqoriy metallar suv bilan ishqor va H₂ beradi. Vaqtinchalik qattiqlik — Ca va Mg gidrokarbonatlari, doimiy — xlorid va sulfatlari.
+39.A|Havoda yonganda: Li → Li₂O, Na → Na₂O₂, K → KO₂. Alanga rangi: Li qizil, Na sariq, K binafsha.
+39.B|2Na + 2H₂O → 2NaOH + H₂. m(eritma) = m(Na) + m(suv) − m(H₂); 23 g Na ga 1 g H₂ chiqadi.
+39.C|CaO — so‘ndirilmagan ohak, Ca(OH)₂ — so‘ndirilgan ohak, CaCO₃ — ohaktosh, CaSO₄·2H₂O — gips. Alanga: Ca g‘isht-qizil, Ba yashil.
+39.D|Vaqtinchalik qattiqlik qaynatish yoki Ca(OH)₂ bilan, doimiysi Na₂CO₃ bilan yo‘qotiladi. Qattiqlik (mmol-ekv/l) = m(mg) / (E·V).
+40.*|Al₂O₃ va Al(OH)₃ amfoter: kislotada Al³⁺, ishqor eritmasida [Al(OH)₄]⁻ hosil qiladi.
+40.A|2Al + 6HCl → 2AlCl₃ + 3H₂; 2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂: ikkala holda ham 1 mol Al dan 1,5 mol H₂. Sovuq kons. HNO₃ va H₂SO₄ da passiv.
+40.B|Amfoterlar: Al₂O₃, ZnO, BeO, Cr₂O₃ va gidroksidlari — ham kislota, ham ishqor bilan reaksiyaga kirishadi.
+40.C|Al³⁺ + 3OH⁻ → Al(OH)₃; ortiqcha ishqorda Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻. Shuning uchun bir xil cho‘kma ishqorning ikki xil miqdorida chiqishi mumkin.
+40.D|2Al₂O₃ → 4Al + 3O₂ (kriolitdagi suyuqlanma elektrolizi). Alyuminotermiya: 2Al + Fe₂O₃ → Al₂O₃ + 2Fe.
+41.*|Yuqori oksidlanish darajasida (CrO₃, Mn₂O₇) kislotali, o‘rtada (Cr₂O₃, ZnO) amfoter, pastda (FeO, CrO, MnO) asosli xossa ustun.
+41.A|Fe + HCl, S, Cu²⁺ → Fe²⁺; Fe + Cl₂ → FeCl₃. Fe²⁺ + K₃[Fe(CN)₆] — ko‘k; Fe³⁺ + KSCN — qizil. Fe(OH)₂ havoda Fe(OH)₃ ga o‘tadi.
+41.B|Cu HCl da erimaydi, Zn esa kislotada ham, ishqorda ham H₂ chiqaradi. Cu(OH)₂ ko‘k, ortiqcha NH₃ da to‘q ko‘k [Cu(NH₃)₄]²⁺. Zn(OH)₂ amfoter.
+41.C|2CrO₄²⁻ (sariq) + 2H⁺ ⇄ Cr₂O₇²⁻ (to‘q sariq) + H₂O. Kislotali muhitda Cr₂O₇²⁻ → 2Cr³⁺, 6 elektron oladi.
+41.D|MnO₄⁻ (binafsha): kislotada Mn²⁺ (5e), neytralda MnO₂ (3e), ishqorda MnO₄²⁻ yashil (1e). MnO₂ + 4HCl → Cl₂.
+42.*|Uglerod organik birikmada IV valentli. Izomerlar — formulasi bir xil, tuzilishi har xil. Gomologlar CH₂ ga farq qiladi.
+42.A|Butlerov: xossalar atomlarning bog‘lanish tartibiga ham bog‘liq. Yakka bog‘li C — sp³, qo‘shbog‘li — sp², uchbog‘li — sp.
+42.B|Birlamchi C 1 ta, ikkilamchi 2 ta, uchlamchi 3 ta, to‘rtlamchi 4 ta uglerod bilan bog‘langan.
+42.C|Izomerlar soni: C₄H₁₀ — 2, C₅H₁₂ — 3, C₆H₁₄ — 5, C₇H₁₆ — 9. Tuzilish, holat, sinflararo va sis-trans izomeriya bor.
+42.D|Eng uzun zanjirni tanlang, funksional guruh yoki karrali bog‘ga yaqin uchidan raqamlang, radikallarni alifbo tartibida yozing.
+42.E|M = 22,4ρ = 2·D(H₂). C : H : O = ω(C)/12 : ω(H)/1 : ω(O)/16. Yonishda n(C) = n(CO₂), n(H) = 2n(H₂O).
+43.*|Alkan CₙH₂ₙ₊₂, faqat σ-bog‘, sp³. Asosiy reaksiyasi — radikal o‘rin olish. Sikloalkan — CₙH₂ₙ.
+43.A|Alkanda C–C 0,154 nm, burchak 109,5°. σ-bog‘lar soni CₙH₂ₙ₊₂ da 3n + 1. Butandan boshlab izomeri bor.
+43.B|Galogenlash radikal zanjirli mexanizmda boradi, H ni olish osonligi: uchlamchi > ikkilamchi > birlamchi C. Nitrolash — Konovalov reaksiyasi.
+43.C|Vyurs: 2RCl + 2Na → R–R + 2NaCl. Tuzdan: CH₃COONa + NaOH → CH₄ + Na₂CO₃ (C bitta kamayadi). Al₄C₃ + 12H₂O → 3CH₄ + 4Al(OH)₃.
+43.D|Kichik halqalar (C₃, C₄) birikadi va halqa ochiladi, C₅, C₆ esa o‘rin oladi. Sikloalkanlar alkenlarga sinflararo izomer.
+43.E|CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → nCO₂ + (n + 1)H₂O. Alkan yonganda n(alkan) = n(H₂O) − n(CO₂).
+43.F|Gazlarda hajmlar koeffitsientlar nisbatida. Aralashmani x va y bilan belgilab, umumiy hajm va CO₂ hajmi bo‘yicha tenglama tuzing.
+44.*|Alken CₙH₂ₙ, bitta qo‘shbog‘ (1σ + 1π), birikish reaksiyalari. Bromli suv va KMnO₄ ni rangsizlantiradi.
+44.A|Sis-trans izomeriya uchun qo‘shbog‘dagi har bir C da ikki xil guruh bo‘lishi kerak. Alkenlar sikloalkanlarga sinflararo izomer.
+44.B|Markovnikov: HX dagi H ko‘p vodorodli uglerodga birikadi. CH₃–CH=CH₂ + HBr → CH₃–CHBr–CH₃.
+44.C|Olinishi: spirt degidratatsiyasi (kons. H₂SO₄, 140 °C dan yuqori), galogenalkan + spirtli ishqor, alkan degidrogenlanishi. Zaysev: H kam vodorodli C dan ketadi.
+44.D|Alkadiyen CₙH₂ₙ₋₂. Butadiyenda birikish asosan 1,4-holatda. Izopren polimeri — tabiiy kauchuk; kauchuk + S → rezina.
+44.E|Alken + Br₂ — 1 : 1. M(alken) = 14n. Massa ortishi = birikkan modda massasi. Yonishda n(CO₂) = n(H₂O).
+44.F|Bromli suv bilan faqat to‘yinmagan uglevodorod reaksiyaga kirishadi: idish massasining ortishi — shu uglevodorod massasi.
+45.*|Alkin CₙH₂ₙ₋₂, uchbog‘ (1σ + 2π), sp, chiziqli. 1 mol alkin 2 mol H₂ yoki Br₂ biriktiradi.
+45.A|Uchbog‘li C — sp, burchak 180°, bog‘ 0,120 nm. Alkinlar alkadiyenlarga sinflararo izomer, sis-trans izomeri yo‘q.
+45.B|Kucherov: C₂H₂ + H₂O → CH₃CHO (Hg²⁺), gomologlari keton beradi. 3C₂H₂ → C₆H₆. Uchidagi ≡C–H [Ag(NH₃)₂]OH bilan cho‘kma beradi.
+45.C|CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂; 2CH₄ → C₂H₂ + 3H₂ (1500 °C); digalogenalkan + 2 mol spirtli ishqor.
+45.D|M(alkin) = 14n − 2. Yonishda n(alkin) = n(CO₂) − n(H₂O).
+45.E|1 mol alkin 2 mol, 1 mol alken 1 mol Br₂ biriktiradi. Ag₂O (NH₃) bilan faqat uchki uchbog‘li alkin reaksiyaga kirishadi.
+45.F|Muhim zanjir: CH₄ → C₂H₂ → C₆H₆ yoki CaC₂ → C₂H₂ → CH₃CHO → CH₃COOH.
+46.*|Arenlar CₙH₂ₙ₋₆. Benzolda 12σ-bog‘ va 6 ta π-elektron, hamma C — sp². O‘rin olish birikishdan oson.
+46.A|Benzolda C–C bog‘lar teng (0,140 nm). C₈H₁₀ ning 4 ta aren izomeri bor: etilbenzol va o-, m-, p-ksilol.
+46.B|–CH₃, –OH, –NH₂, –Cl orto- va para- holatga, –NO₂, –COOH, –SO₃H, –CHO meta- holatga yo‘naltiradi.
+46.C|C₆H₆ + 3H₂ → C₆H₁₂; yorug‘likda + 3Cl₂ → C₆H₆Cl₆. Benzol KMnO₄ bilan oksidlanmaydi, gomologlari benzoy kislota beradi.
+46.D|Benzol olinadi: 3C₂H₂ → C₆H₆; siklogeksan yoki geksan degidrogenlanishi; benzoat + ishqor. Neft fraksiyalari rektifikatsiya bilan ajratiladi.
+46.E|M(aren) = 14n − 6. C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O: 78 g benzoldan 123 g nitrobenzol (100% unumda).
+46.F|Bromli suv bilan alken yoki stirol yon zanjiri reaksiyaga kirishadi, benzol esa yo‘q. FeBr₃ bilan benzol o‘rin oladi va HBr chiqadi.
+46.G|Metan → atsetilen → benzol → nitrobenzol → anilin — eng ko‘p uchraydigan zanjir.
+47.*|Bir atomli to‘yingan spirt CₙH₂ₙ₊₁OH. 2ROH + 2Na → 2RONa + H₂. Fenol NaOH bilan ham reaksiyaga kirishadi, spirt esa yo‘q.
+47.A|Spirt oddiy efirga sinflararo izomer. Vodorod bog‘i tufayli qaynash harorati yuqori. C₄H₉OH ning 4 ta spirt izomeri bor.
+47.B|Birlamchi spirt → aldegid → kislota, ikkilamchi spirt → keton. Kons. H₂SO₄: 140 °C gacha efir, undan yuqorida alken.
+47.C|Ko‘p atomli spirt (glikol, glitserin) Cu(OH)₂ ni eritib, to‘q ko‘k eritma beradi. n(H₂) = n(spirt)·OH soni / 2.
+47.D|C₂H₄ + H₂O → C₂H₅OH; C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂; galogenalkan + suvli ishqor; CO + 2H₂ → CH₃OH.
+47.E|Fenol + 3Br₂ → 2,4,6-tribromfenol (oq cho‘kma) + 3HBr. FeCl₃ bilan binafsha rang. Fenol karbonat kislotadan kuchsiz.
+47.F|M(spirt) = 14n + 18. 1 mol bir atomli spirt Na bilan 0,5 mol H₂ beradi.
+47.G|Na bilan spirt ham, fenol ham, NaOH va bromli suv bilan faqat fenol reaksiyaga kirishadi.
+48.*|Aldegid R–CHO, keton R–CO–R′, umumiy formulasi CₙH₂ₙO. Aldegid + H₂ → birlamchi spirt, oksidlansa → kislota.
+48.A|Aldegid va keton o‘zaro sinflararo izomer. C=O dagi C — sp². Chumoli aldegidi HCHO — gaz, 40% li eritmasi — formalin.
+48.B|Aldegid + Ag₂O (NH₃) → 2Ag «kumush ko‘zgu»; + 2Cu(OH)₂ → Cu₂O qizil cho‘kma. Keton bu reaksiyalarni bermaydi.
+48.C|Birlamchi spirt + CuO → aldegid, ikkilamchi spirt → keton. C₂H₂ + H₂O → CH₃CHO (Kucherov), boshqa alkinlar — keton.
+48.D|1 mol aldegid — 2 mol Ag (216 g), HCHO dan 4 mol Ag gacha. M(CₙH₂ₙO) = 14n + 16.
+48.E|Kumush ko‘zguda faqat aldegid qatnashadi: n(aldegid) = n(Ag) / 2 (HCHO uchun / 4). Spirt faqat Na bilan H₂ beradi.
+49.*|Bir asosli to‘yingan kislota CₙH₂ₙO₂. Metall, asosli oksid, ishqor, karbonat va spirt bilan reaksiyaga kirishadi.
+49.A|Kislota murakkab efirlarga sinflararo izomer. HCOOH — chumoli, CH₃COOH — sirka, C₁₇H₃₅COOH — stearin, C₁₇H₃₃COOH — olein kislota (1 ta qo‘shbog‘).
+49.B|2CH₃COOH + Na₂CO₃ → 2CH₃COONa + CO₂ + H₂O. RCOOH + R′OH ⇄ RCOOR′ + H₂O. HCOOH kumush ko‘zgu ham beradi. Halogen α-holatni oladi.
+49.C|Olinishi: aldegid yoki birlamchi spirt oksidlanishi, efir gidrolizi, tuz + kuchli kislota; 2C₄H₁₀ + 5O₂ → 4CH₃COOH + 2H₂O.
+49.D|M(CₙH₂ₙO₂) = 14n + 32. Neytrallanishda n(kislota)·asosliligi = n(NaOH).
+49.E|NaOH bilan kislota va fenol, Na₂CO₃ dan CO₂ ni kislota chiqaradi. Kumush ko‘zgu — aldegid yoki HCOOH.
+50.*|Murakkab efir RCOOR′ kislotaga sinflararo izomer. Gidroliz: kislota + spirt; ishqor bilan — tuz + spirt.
+50.A|Oddiy efir R–O–R′ spirtlarga, murakkab efir RCOOR′ karbon kislotalarga izomer. Nomi spirt radikalidan boshlanadi: CH₃COOC₂H₅ — etilatsetat.
+50.B|Eterifikatsiyada OH kislotadan, H spirtdan ketadi. Kislotali gidroliz qaytar, ishqoriy gidroliz oxirigacha boradi.
+50.C|Yog‘ — glitserin va yuqori kislotalar efiri: 1 mol yog‘ + 3 mol NaOH → 3 mol sovun + 1 mol glitserin. Suyuq yog‘ + H₂ → qattiq yog‘.
+50.D|M(efir) = 14n + 32 (to‘yingan, CₙH₂ₙO₂). M(tristearin) = 890, M(triolein) = 884.
+50.E|Ishqor bilan kislota ham, efir ham reaksiyaga kirishadi, Na₂CO₃ bilan esa faqat kislota.
+51.*|Glyukoza C₆H₁₂O₆ — aldegidospirt, fruktoza — ketospirt. Saxaroza C₁₂H₂₂O₁₁. Kraxmal va sellyuloza (C₆H₁₀O₅)ₙ.
+51.A|Monosaxaridlar gidrolizlanmaydi (glyukoza, fruktoza, riboza). Disaxarid: saxaroza, maltoza, laktoza. Polisaxarid: kraxmal, sellyuloza, glikogen.
+51.B|Glyukoza kumush ko‘zgu beradi, Cu(OH)₂ ni sovuqda eritadi, qizdirilganda Cu₂O beradi. Bijg‘ish: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Qaytarilsa sorbit.
+51.C|Saxaroza → glyukoza + fruktoza, maltoza → 2 glyukoza; saxaroza kumush ko‘zgu bermaydi. Kraxmal + I₂ → ko‘k. Kraxmal — α-, sellyuloza — β-glyukozadan.
+51.D|(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆: 162 g kraxmaldan 180 g glyukoza. 180 g glyukozadan 92 g spirt (100% unumda).
+51.E|Kumush ko‘zguda n(glyukoza) = n(Ag) / 2. Saxaroza va kraxmal avval gidroliz qilingandagina reaksiyaga kirishadi.
+52.*|Amin — asos, aminokislota — amfoter (NH₂ va COOH). Peptid bog‘ –CO–NH–, har bog‘da 1 mol suv ajraladi.
+52.A|Birlamchi RNH₂, ikkilamchi R₂NH, uchlamchi R₃N — N dagi radikallar soniga qarab. To‘yingan amin CₙH₂ₙ₊₃N, C₃H₉N ning 4 ta izomeri bor.
+52.B|Asoslilik: C₆H₅NH₂ < NH₃ < CH₃NH₂ < (CH₃)₂NH. Zinin: C₆H₅NO₂ + 6H → C₆H₅NH₂ + 2H₂O. Anilin bromli suv bilan oq cho‘kma beradi.
+52.C|n ta aminokislotadan peptid: n − 1 ta peptid bog‘ va n − 1 ta H₂O. M(peptid) = ΣM − 18(n − 1). Glitsin M = 75, alanin M = 89.
+52.D|Biuret reaksiyasi (Cu(OH)₂) — binafsha, ksantoprotein (kons. HNO₃) — sariq. Birlamchi tuzilish peptid bog‘lar, ikkilamchisi vodorod bog‘lar bilan saqlanadi.
+52.E|n(N) = 2·n(N₂). Aminokislotada NH₂ kislota bilan, COOH ishqor bilan 1 : 1 reaksiyaga kirishadi.
+52.F|HCl bilan amin va aminokislota, NaOH bilan fenol, kislota va aminokislota reaksiyaga kirishadi.
+53.*|Polimerlanishda qo‘shimcha mahsulot yo‘q, polikondensatsiyada suv kabi kichik molekula ajraladi. Polimerlanish darajasi n = M(polimer) / M(bo‘g‘in).
+53.A|Polimerlanish uchun karrali bog‘ yoki halqa, polikondensatsiya uchun kamida ikkita funksional guruh kerak. Chiziqli polimer eriydi va yumshaydi, fazoviysi yo‘q.
+53.B|Etilen → polietilen, propilen → polipropilen, vinilxlorid → PVX, stirol → polistirol, C₂F₄ → teflon, izopren → izopren kauchuk.
+53.C|Neylon-6,6 — geksametilendiamin + adipin kislota; lavsan — etilenglikol + tereftal kislota; fenolformaldegid smola — fenol + HCHO.
+53.D|n = M(polimer) / M(bo‘g‘in): etilen — 28, vinilxlorid — 62,5, stirol — 104. Polimerlanishda monomer va polimer massasi teng (100% unumda).
+54.*|Oleum — SO₃ ning 100% li H₂SO₄ dagi eritmasi. Suv qo‘shilganda SO₃ + H₂O → H₂SO₄: 80 g SO₃ 18 g suvni bog‘laydi.
+54.A|n% li oleum — 100 g ida n g SO₃ va (100 − n) g H₂SO₄ bor. Suyultirishda kislota suvga quyiladi, aksincha emas.
+54.B|m(SO₃) = m(oleum)·ω, m(H₂SO₄) = m(oleum) − m(SO₃). Mol nisbat uchun 80 va 98 ga bo‘ling.
+54.C|100% li kislotaga kerakli suv: m(H₂O) = m(SO₃)·18 / 80. H₂SO₄ umumiy massasi = m(H₂SO₄) + m(SO₃)·98 / 80.
+54.D|Eritmadagi suv SO₃ ni bog‘laydi. n(SO₃) va n(H₂O) ni solishtiring: SO₃ ortsa — oleum, suv ortsa — kislota eritmasi.
+54.E|Eritmaga SO₃ yuttirilganda avval suv H₂SO₄ ga aylanadi (18 g suvga 80 g SO₃), qolgan SO₃ oleum hosil qiladi.
+54.F|Neytrallanishda oleumdagi SO₃ ham H₂SO₄ deb olinadi: n(NaOH) = 2·(n(H₂SO₄) + n(SO₃)).
+55.*|Faol metall kuchsizini tuzidan siqib chiqaradi. Plastinka massasi Δm = m(cho‘kkan) − m(erigan) ga o‘zgaradi.
+55.A|Cho‘kkan metall og‘irroq bo‘lsa plastinka og‘irlashadi (Fe → Cu), yengilroq bo‘lsa yengillashadi (Zn → Cu, 65 → 64). Ishqoriy metallar olinmaydi: ular suv bilan reaksiyaga kirishadi.
+55.B|1 mol uchun farqni toping: Fe + CuSO₄ — +8 g, Zn + CuSO₄ — −1 g, Zn + 2AgNO₃ — +151 g, Cu + 2AgNO₃ — +152 g. So‘ng proporsiya tuzing.
+55.C|m(oxirgi) = m(boshlang‘ich) − m(erigan) + m(cho‘kkan). Tuz massasidan kelib chiqib mollarni toping.
+55.D|Plastinka qancha og‘irlashsa, eritma shuncha yengillashadi. Eritmada boshlang‘ich tuz qoldig‘i va yangi tuz bo‘ladi.
+55.E|Δm = n·(M(cho‘kkan) − M(noma’lum)) — ikkalasi ikki valentli bo‘lsa. Valentligi har xil bo‘lsa, koeffitsientlarni qo‘ying.
+55.F|Ikki tuzli eritmadan avval faolligi eng kam metall (Ag⁺, keyin Cu²⁺) cho‘kadi.
+56.*|Aralashma tarkibi: x va y mol deb belgilab, massa hamda gaz (yoki cho‘kma) bo‘yicha ikkita tenglama tuzing.
+56.A|H₂ moli: Al — 1,5x, Mg, Zn, Fe — 1y (HCl da). Cu va Ag erimay qoladi, qoldiq massasi — ularniki.
+56.B|Ishqorda faqat Al, Zn (Be) eriydi, HCl da H gacha metallarning hammasi. Al ikkala holda ham 1,5 mol H₂ beradi, farq — ikkinchi metall hissasi.
+56.C|Qizdirganda NaHCO₃ parchalanadi, Na₂CO₃ esa yo‘q. AgNO₃ bilan galogenidlar, BaCl₂ bilan sulfatlar cho‘kadi.
+56.D|Qaytarishda massa kamayishi = kislorod massasi. HCl sarfi: MeO — 2 mol, Me₂O₃ — 6 mol. Ishqorda faqat amfoter oksid eriydi.
+56.E|Ishqor eritmasi CO₂, SO₂, HCl ni, kislota eritmasi NH₃ ni yutadi, CO va N₂ yutilmaydi. Hajm kamayishi — yutilgan gaz.
+56.F|Na bilan spirt, fenol, kislota; NaOH bilan fenol, kislota; NaHCO₃ bilan faqat kislota; bromli suv bilan alken, alkin, fenol.
+57.*|Zanjirda har o‘tish uchun modda sinfini aniqlang: metall → asosli oksid → asos → tuz; nometall → kislotali oksid → kislota → tuz.
+57.A|Me → MeO → Me(OH)ₙ → tuz. Erimaydigan asos tuz + ishqordan olinadi. Tuzdan metall — faolrog‘i yoki elektroliz orqali.
+57.B|S → SO₂ → SO₃ → H₂SO₄; N₂ → NH₃ → NO → NO₂ → HNO₃; P → P₂O₅ → H₃PO₄; C → CO₂ → karbonat ⇄ gidrokarbonat.
+57.C|Alkan —(−H₂)→ alken —(+Br₂, spirtli ishqor)→ alkin → aren. Vyurs zanjirni uzaytiradi, tuzni ishqor bilan qizdirish C ni bittaga kamaytiradi.
+57.D|Alken → spirt → aldegid → kislota → efir. Galogenalkan + suvli ishqor → spirt, spirtli ishqor → alken.
+57.E|Benzol → nitrobenzol → anilin. Kislota → xlorkislota → aminokislota (NH₃ bilan) → peptid.
+57.F|Oraliq moddalarni hisoblash shart emas: element soni saqlansa, FeS₂ → 2H₂SO₄ kabi umumiy nisbat tuzing. Unumlarni ko‘paytiring.
+58.*|Avval savol qaysi mavzudanligini aniqlang, berilganlarni molga o‘tkazing va javob birligini tekshiring.

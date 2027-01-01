@@ -1,0 +1,101 @@
+{
+  "vaqt": "2026-12-22T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 8 ta savol · 3-daraja</b>\nMavzu: Valentlik. Kimyoviy formula tuzish. Massa ulushi va formulani aniqlash\n\nFaqat eng qiyin (3-daraja) savollar — shoshilmang, qog‘ozda ishlang.\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Oxirgi 3 tasi — nazariya darslaridan. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 3-mavzu: 70, 71, 75, 76, 85; nazariya quizi (2026-12-14): kitob/testlar-2-qism.json, 1-mavzu, 54-savol; nazariya quizi (2026-12-18): kitob/testlar-2-qism.json, 2-mavzu, 98-savol; nazariya quizi (2026-12-21): kitob/testlar-2-qism.json, 3-mavzu, 102-savol",
+  "savollar": [
+    {
+      "savol": "Na₂EO₃ tarkibli birikmada E elementining massa ulushi 11,32%. E elementning nisbiy atom massasini toping.",
+      "variantlar": [
+        "28",
+        "14",
+        "32",
+        "12"
+      ],
+      "togri": 3,
+      "izoh": "M = 94 + Ar(E); Ar = 0,1132·(94 + Ar) → Ar = 12 (uglerod, Na₂CO₃)."
+    },
+    {
+      "savol": "XY₃ tarkibli birikmada X ning massa ulushi 40%. Ar(X) : Ar(Y) nisbati qanday?",
+      "variantlar": [
+        "0,5",
+        "3",
+        "2",
+        "1,5"
+      ],
+      "togri": 2,
+      "izoh": "X/(X + 3Y) = 0,4 → 0,6X = 1,2Y → X : Y = 2."
+    },
+    {
+      "savol": "CuSO₄·nH₂O kristallogidratida suvning massa ulushi 36%. n ni toping.",
+      "variantlar": [
+        "10",
+        "5",
+        "4",
+        "7"
+      ],
+      "togri": 1,
+      "izoh": "18n/(160 + 18n) = 0,36 → 11,52n = 57,6 → n = 5 (CuSO₄·5H₂O)."
+    },
+    {
+      "savol": "Na₂SO₄·nH₂O kristallogidratida suvning massa ulushi 55,9%. n ni toping.",
+      "variantlar": [
+        "7",
+        "12",
+        "10",
+        "5"
+      ],
+      "togri": 2,
+      "izoh": "18n/(142 + 18n) = 0,559 → n = 10 (Na₂SO₄·10H₂O, glauber tuzi)."
+    },
+    {
+      "savol": "Natriy sulfat dekagidrati Na₂SO₄·10H₂O (Mr = 322) dagi natriyning massa ulushini (%) toping.",
+      "variantlar": [
+        "14,3",
+        "44,1",
+        "7,1",
+        "28,6"
+      ],
+      "togri": 0,
+      "izoh": "ω(Na) = 2·23 / 322 = 46 / 322 ≈ 14,3%."
+    },
+    {
+      "savol": "🧠 4-dars: Temir qipig‘i, qum va osh tuzi aralashmasini ajratishning to‘g‘ri tartibini toping.",
+      "variantlar": [
+        "suvda eritish → magnit → bug‘latish → filtrlash",
+        "magnit → suvda eritish → filtrlash → filtratni bug‘latish",
+        "filtrlash → magnit → suvda eritish → bug‘latish",
+        "bug‘latish → magnit → suvda eritish → filtrlash"
+      ],
+      "togri": 1,
+      "izoh": "Avval magnit temirni oladi, so‘ng tuz suvda eritiladi, qum filtrda qoladi, filtrat bug‘latilsa tuz qoladi."
+    },
+    {
+      "savol": "🧠 8-dars: E2O3 va ECl3 ning nisbiy molekulyar massalari farqi (Mr(ECl3) − Mr(E2O3)) 31,5 ga teng. E ning nisbiy atom massasini toping.",
+      "variantlar": [
+        "27",
+        "52",
+        "56",
+        "11"
+      ],
+      "togri": 0,
+      "izoh": "(E + 106,5) − (2E + 48) = 31,5 → 58,5 − E = 31,5 → E = 27 (alyuminiy)."
+    },
+    {
+      "savol": "🧠 9-dars: E elementi yuqori oksidida VI, vodorodli birikmasida II valentlik namoyon qiladi. Uning yuqori oksidida kislorodning massa ulushi 60% bo‘lsa, E ni toping.",
+      "variantlar": [
+        "Te",
+        "Se",
+        "Cr",
+        "S"
+      ],
+      "togri": 3,
+      "izoh": "Yuqori oksid EO₃: 48/(Ar + 48) = 0,6 → Ar = 32 → S (H₂S da II, SO₃ da VI)."
+    }
+  ],
+  "kanallar": [
+    "@kimyo_noldann"
+  ],
+  "_izoh": "2026-12-17: Najmiddin 'Quiz testlarni chiqarma' — kanalga chiqmaydi, zaxirada (o'chirilmagan)."
+}

@@ -1,0 +1,18 @@
+{
+  "vaqt": "2026-12-29T10:31:00+05:00",
+  "kanallar": [
+    "@kimyo_noldann"
+  ],
+  "tur": "quiz",
+  "savol": "🧠 15-dars: Quyidagi namunalardan qaysi birida elektronlar soni eng ko‘p?",
+  "variantlar": [
+    "0,4 mol NH₃",
+    "0,5 mol H₂O",
+    "0,6 mol HF",
+    "0,35 mol CH₄"
+  ],
+  "togri": 2,
+  "izoh": "Har bir molekulada 10 tadan elektron: 0,6·10 = 6 mol (HF) > 5 > 4 > 3,5 mol. Mol soni katta — elektron ko‘p.",
+  "manba": "kitob/testlar-2-qism.json, 4-mavzu, 70-savol",
+  "_izoh": "2026-12-17: Najmiddin 'Quiz testlarni chiqarma' — kanalga chiqmaydi, zaxirada (o'chirilmagan)."
+}

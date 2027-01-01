@@ -1,0 +1,27 @@
+{
+  "vaqt": "2026-12-16T10:31:00+05:00",
+  "tur": "quiz",
+  "savol": "🧠 6-dars: Quyidagilardan nechtasi allotropik shakllar hosil qiladi: uglerod, kislorod, vodorod, oltingugurt, fosfor, natriy, xlor?",
+  "variantlar": [
+    "4",
+    "2",
+    "5",
+    "3"
+  ],
+  "togri": 0,
+  "izoh": "Uglerod, kislorod, oltingugurt, fosfor — 4 ta. Vodorod, natriy va xlor allotropik shakl hosil qilmaydi.",
+  "tasdiq": "ha",
+  "tasdiq_id": "2026-12-16-nazariya",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu, 25-savol",
+  "_korik": "2026-12-14T13:55:17.246990+00:00",
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        388
+      ]
+    }
+  }
+}

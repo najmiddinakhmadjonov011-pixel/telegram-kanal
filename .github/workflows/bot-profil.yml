@@ -1,0 +1,55 @@
+name: Bot profil rasmi
+
+# kanal/bot-profil.jpg o'zgarsa, @yosh_kimyogar_bot ning profil rasmi yangilanadi.
+# Eski rasm "eski-profil" artefaktida saqlanadi.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "kanal/bot-profil.jpg"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  profil:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Profil rasmini yangilash
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          set -e
+          TOKEN=$(printf '%s' "$TOKEN" | tr -d '[:space:]')
+          [ -n "$TOKEN" ] || { echo "::error::TELEGRAM_TOKEN secret topilmadi"; exit 1; }
+          API="https://api.telegram.org/bot${TOKEN}"
+          CURL="curl -s --retry 5 --retry-all-errors --connect-timeout 20"
+          ME=$($CURL "$API/getMe")
+          NOM=$(echo "$ME" | jq -r '.result.username'); ID=$(echo "$ME" | jq -r '.result.id')
+          echo "Bot: @$NOM"
+          [ "$NOM" = "yosh_kimyogar_bot" ] || { echo "::error::Kutilmagan bot: @$NOM"; exit 1; }
+          rasm() { $CURL "$API/getUserProfilePhotos?user_id=$ID&limit=1" | jq -r '.result.photos[0][-1] // {} | .[$k] // empty' --arg k "$1"; }
+          ESKI=$(rasm file_unique_id); FID=$(rasm file_id)
+          if [ -n "$FID" ]; then
+            YOL=$($CURL "$API/getFile?file_id=$FID" | jq -r '.result.file_path')
+            $CURL -f -o eski-profil.jpg "https://api.telegram.org/file/bot${TOKEN}/$YOL"
+          fi
+          echo "Eski rasm: ${ESKI:-topilmadi}"
+          javob=$($CURL -X POST "$API/setMyProfilePhoto" \
+            -F 'photo={"type":"static","photo":"attach://rasm"}' -F "rasm=@kanal/bot-profil.jpg;type=image/jpeg")
+          echo "$javob"
+          echo "$javob" | jq -e '.ok == true' > /dev/null || { echo "::error::Rasm qo'yilmadi: $javob"; exit 1; }
+          sleep 5
+          YANGI=$(rasm file_unique_id)
+          echo "Yangi rasm: ${YANGI:-topilmadi}"
+          [ -n "$YANGI" ] && [ "$YANGI" != "$ESKI" ] || echo "::warning::getUserProfilePhotos hali yangi rasmni ko'rsatmadi"
+
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('eski-profil.jpg') != ''
+        with:
+          name: eski-profil
+          path: eski-profil.jpg
+          retention-days: 90

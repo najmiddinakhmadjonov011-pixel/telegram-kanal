@@ -1,0 +1,489 @@
+{
+  "raqam": 4,
+  "sana": "3-yanvar 2027",
+  "mavzu": "Eritmalar. Eruvchanlik. Konsentratsiya. Kristallogidratlar",
+  "yopiq": [
+    {
+      "savol": "x g 10% li, 2x g 20% li va 3x g 30% li eritmalar aralashtirildi. Hosil bo‘lgan eritmaning massa ulushini (%) toping.",
+      "variantlar": [
+        "25",
+        "23,3",
+        "20",
+        "60"
+      ],
+      "togri": 1,
+      "izoh": "m(modda) = 0,1x + 0,4x + 0,9x = 1,4x; m(eritma) = 6x → ω = 1,4 / 6 = 23,3%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 14-savol"
+    },
+    {
+      "savol": "Massasi 200 g bo‘lgan 20% li eritmadan 50 g to‘kilib, o‘rniga 50 g 40% li shu modda eritmasi qo‘shildi. Hosil bo‘lgan eritmaning massa ulushini (%) toping.",
+      "variantlar": [
+        "22,5",
+        "25",
+        "20",
+        "30"
+      ],
+      "togri": 1,
+      "izoh": "Qolgan 150 g da 30 g modda; qo‘shilgan 50 g da 20 g. ω = 50 / 200 = 25%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 120-savol"
+    },
+    {
+      "savol": "300 g 10% li eritmaning bir qismi to‘kildi va o‘rniga shuncha massada 40% li eritma qo‘shildi. Hosil bo‘lgan eritma 20% li bo‘ldi. Necha gramm eritma to‘kilgan?",
+      "variantlar": [
+        "50",
+        "150",
+        "200",
+        "100"
+      ],
+      "togri": 3,
+      "izoh": "Modda: 30 − 0,1m + 0,4m = 0,2 · 300 = 60 → 0,3m = 30 → m = 100 g.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 15-savol"
+    },
+    {
+      "savol": "93,8 g suvda 7,8 g Na₂O₂ eritildi (2Na₂O₂ + 2H₂O = 4NaOH + O₂). Hosil bo‘lgan eritmadagi NaOH ning massa ulushini (%) toping.",
+      "variantlar": [
+        "7,87",
+        "8",
+        "7,8",
+        "4"
+      ],
+      "togri": 1,
+      "izoh": "0,1 mol Na₂O₂ → 0,2 mol NaOH (8 g) va 0,05 mol O₂ (1,6 g) ajraladi. m = 93,8 + 7,8 − 1,6 = 100 g → 8%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 26-savol"
+    },
+    {
+      "savol": "100 g 12% li NaOH eritmasi 100 g 9,8% li sulfat kislota bilan aralashtirildi. Hosil bo‘lgan eritmadagi ortiqcha NaOH ning massa ulushini (%) toping.",
+      "variantlar": [
+        "2",
+        "0",
+        "1",
+        "4"
+      ],
+      "togri": 0,
+      "izoh": "NaOH 0,3 mol, H₂SO₄ 0,1 mol (0,2 mol NaOH sarflaydi). Ortiqcha 0,1 mol = 4 g; 4 / 200 = 2%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 42-savol"
+    },
+    {
+      "savol": "200 g 3,4% li AgNO₃ eritmasiga 100 g 1,17% li NaCl eritmasi qo‘shildi. Qaysi modda ortiqcha va eritmadagi uning massa ulushini (%) toping (cho‘kma ajratilgandan so‘ng).",
+      "variantlar": [
+        "AgNO₃; 2,3",
+        "AgNO₃; 1,14",
+        "NaCl; 0,6",
+        "ortiqcha modda yo‘q"
+      ],
+      "togri": 1,
+      "izoh": "AgNO₃ 0,04 mol, NaCl 0,02 mol → AgCl 2,87 g. Ortiqcha AgNO₃ 0,02 mol = 3,4 g; 3,4 / (300 − 2,87) = 1,14%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 43-savol"
+    },
+    {
+      "savol": "100 g 16% li CuSO₄ eritmasi 100 g 8% li NaOH eritmasi bilan aralashtirildi. Cho‘kma ajratilgandan so‘ng eritmadagi Na₂SO₄ ning massa ulushini (%) toping. (natijani yaxlitlang)",
+      "variantlar": [
+        "14,2",
+        "7,47",
+        "7,1",
+        "8"
+      ],
+      "togri": 1,
+      "izoh": "CuSO₄ 0,1 mol, NaOH 0,2 mol — to‘liq. Cu(OH)₂ 9,8 g cho‘kadi, Na₂SO₄ 14,2 g. 14,2 / 190,2 = 7,47%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 96-savol"
+    },
+    {
+      "savol": "200 g 11,1% li CaCl₂ eritmasiga 200 g 10,6% li Na₂CO₃ eritmasi qo‘shildi. Cho‘kma ajratilgandan so‘ng eritmadagi NaCl ning massa ulushini (%) toping. (natijani yaxlitlang)",
+      "variantlar": [
+        "5,85",
+        "6,16",
+        "11,7",
+        "3,08"
+      ],
+      "togri": 1,
+      "izoh": "CaCl₂ 0,2 mol, Na₂CO₃ 0,2 mol → CaCO₃ 20 g, NaCl 0,4 mol = 23,4 g. 23,4 / 380 = 6,16%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 98-savol"
+    },
+    {
+      "savol": "23 g natriy 200 g 18,25% li xlorid kislotaga solindi. Hosil bo‘lgan eritmadagi NaCl ning massa ulushini (%) toping. (natijani yaxlitlang)",
+      "variantlar": [
+        "29,25",
+        "26,23",
+        "26,35",
+        "25"
+      ],
+      "togri": 2,
+      "izoh": "1 mol Na: 1 mol HCl bilan → 1 mol NaCl (58,5 g), 0,5 mol H₂ (1 g). m = 223 − 1 = 222 g → 26,35%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 104-savol"
+    },
+    {
+      "savol": "6,9 g natriy 100 g 3,65% li xlorid kislotaga solindi. Hosil bo‘lgan eritmadagi NaOH ning massa ulushini (%) toping. (natijani yaxlitlang)",
+      "variantlar": [
+        "7,5",
+        "11,3",
+        "5,5",
+        "12"
+      ],
+      "togri": 0,
+      "izoh": "0,3 mol Na: 0,1 mol HCl bilan NaCl, qolgan 0,2 mol suv bilan NaOH (8 g). H₂ 0,15 mol = 0,3 g. 8 / 106,6 = 7,5%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 105-savol"
+    },
+    {
+      "savol": "CaO va CaCO₃ dan iborat 10 g aralashma mo‘l xlorid kislotada eritilganda eritma massasi 7,8 g ga ortdi. Aralashmadagi CaO ning massa ulushini (%) toping.",
+      "variantlar": [
+        "50",
+        "44",
+        "78",
+        "22"
+      ],
+      "togri": 0,
+      "izoh": "Ortish = 10 − m(CO₂) → m(CO₂) = 2,2 g = 0,05 mol → CaCO₃ 5 g, CaO 5 g → 50%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 106-savol"
+    },
+    {
+      "savol": "NaOH eritmasiga sulfat kislota qo‘shilgach, eritmada Na₂SO₄ va NaOH ning massa ulushlari teng bo‘lib qoldi. Sarflangan H₂SO₄ 9,8 g bo‘lsa, dastlabki eritmada necha gramm NaOH bo‘lgan?",
+      "variantlar": [
+        "8",
+        "14,2",
+        "18,2",
+        "22,2"
+      ],
+      "togri": 3,
+      "izoh": "0,1 mol H₂SO₄ → 0,2 mol NaOH (8 g) sarflanadi, 14,2 g Na₂SO₄ hosil bo‘ladi; qolgan NaOH ham 14,2 g. Jami 8 + 14,2 = 22,2 g.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 107-savol"
+    },
+    {
+      "savol": "50 g CuSO₄·5H₂O ga necha gramm 4% li CuSO₄ eritmasi qo‘shilsa, 16% li eritma hosil bo‘ladi?",
+      "variantlar": [
+        "250",
+        "150",
+        "200",
+        "100"
+      ],
+      "togri": 2,
+      "izoh": "Kuporosda 32 g CuSO₄. (32 + 0,04x) / (50 + x) = 0,16 → 0,12x = 24 → x = 200 g.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 108-savol"
+    },
+    {
+      "savol": "Mis(II) oksid va mis aralashmasining 14,4 g i 196 g 10% li sulfat kislotada qizdirilmasdan eritildi, 6,4 g qattiq qoldiq qoldi. Hosil bo‘lgan eritmadagi CuSO₄ ning massa ulushini (%) toping. (natijani yaxlitlang)",
+      "variantlar": [
+        "13,3",
+        "7,84",
+        "16",
+        "15,7"
+      ],
+      "togri": 1,
+      "izoh": "Qoldiq — Cu (6,4 g), demak CuO 8 g = 0,1 mol (kislota 0,2 mol — mo‘l). CuSO₄ 16 g; m = 196 + 8 = 204 g → 7,84%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 117-savol"
+    },
+    {
+      "savol": "Al va Al₂O₃ dan iborat 15,6 g aralashma mo‘l NaOH eritmasida eritilganda 6,72 l (n.sh.) gaz ajraldi. Aralashmadagi Al₂O₃ ning massa ulushini (%) toping. (natijani yaxlitlang)",
+      "variantlar": [
+        "5,4",
+        "50",
+        "34,6",
+        "65,4"
+      ],
+      "togri": 3,
+      "izoh": "Gazni faqat Al beradi: 0,3 mol H₂ → 0,2 mol Al = 5,4 g. Al₂O₃ = 10,2 g → 10,2 / 15,6 = 65,4%.",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 119-savol"
+    },
+    {
+      "savol": "Tuzning eruvchanlik koeffitsienti 80 °C da 60. 200 g to‘yingan eritma 20 °C gacha sovutilganda 50 g tuz cho‘kdi. 20 °C dagi eruvchanlik koeffitsientini toping.",
+      "variantlar": [
+        "40",
+        "30",
+        "20",
+        "25"
+      ],
+      "togri": 2,
+      "izoh": "80 °C: 200 g eritmada 75 g tuz, 125 g suv. 50 g cho‘kkach 25 g tuz 125 g suvda → S = 20.",
+      "manba": "kitob/testlar-2-qism.json, 25-mavzu, 27-savol"
+    },
+    {
+      "savol": "Tuzning eruvchanlik koeffitsienti 70 °C da 80, 10 °C da 20. 360 g to‘yingan eritmadagi suvning yarmi bug‘latilib, qolgan eritma 10 °C gacha sovutildi. Necha gramm tuz cho‘kadi?",
+      "variantlar": [
+        "100",
+        "120",
+        "140",
+        "160"
+      ],
+      "togri": 2,
+      "izoh": "360 g da 160 g tuz, 200 g suv. 100 g suv qoladi, 10 °C da 20 g eriydi → 160 − 20 = 140 g cho‘kadi.",
+      "manba": "kitob/testlar-2-qism.json, 25-mavzu, 36-savol"
+    },
+    {
+      "savol": "Bir xil tuzning 80 °C dagi 150 g to‘yingan eritmasi (S = 50) va 20 °C dagi 120 g to‘yingan eritmasi (S = 20) aralashtirilib, 20 °C da saqlandi. Necha gramm tuz cho‘kadi?",
+      "variantlar": [
+        "20",
+        "50",
+        "10",
+        "30"
+      ],
+      "togri": 3,
+      "izoh": "1-eritma: 50 g tuz + 100 g suv; 2-eritma: 20 g tuz + 100 g suv. 200 g suvda 20 °C da 40 g eriydi → 70 − 40 = 30 g.",
+      "manba": "kitob/testlar-2-qism.json, 25-mavzu, 88-savol"
+    },
+    {
+      "savol": "Tuzning eruvchanlik koeffitsienti 80 °C da 60, 20 °C da 30. 80 °C dagi 240 g to‘yingan eritma 20 °C gacha sovutilib, cho‘kma ajratildi. Qolgan eritmadan qancha suv bug‘latilsa (20 °C da), yana 15 g tuz cho‘kadi?",
+      "variantlar": [
+        "15",
+        "45",
+        "50",
+        "30"
+      ],
+      "togri": 2,
+      "izoh": "240 g da 90 g tuz, 150 g suv; 20 °C da 45 g eriydi, 45 g cho‘kadi. Yana 15 g cho‘kishi uchun 30 g tuz qolishi kerak → 100 g suv; 150 − 100 = 50 g bug‘latiladi.",
+      "manba": "kitob/testlar-2-qism.json, 25-mavzu, 95-savol"
+    },
+    {
+      "savol": "Ca(OH)₂ ning eruvchanlik koeffitsienti 0,16. 100 g suvga 5,6 g CaO qo‘shildi. Necha gramm Ca(OH)₂ cho‘kmada qoladi?",
+      "variantlar": [
+        "7,24",
+        "7,4",
+        "0,16",
+        "5,6"
+      ],
+      "togri": 0,
+      "izoh": "0,1 mol CaO → 7,4 g Ca(OH)₂, 1,8 g suv sarflanadi. 98,2 g suvda 0,157 g eriydi → 7,4 − 0,16 ≈ 7,24 g cho‘kmada.",
+      "manba": "kitob/testlar-2-qism.json, 25-mavzu, 105-savol"
+    },
+    {
+      "savol": "20 °C da 365 g 20% li xlorid kislotaga 106 g Na₂CO₃ qo‘shildi (S(NaCl) = 36). Necha gramm NaCl cho‘kmaga tushadi?",
+      "variantlar": [
+        "0",
+        "117",
+        "5,4",
+        "11,7"
+      ],
+      "togri": 2,
+      "izoh": "2 mol HCl + 1 mol Na₂CO₃ → 117 g NaCl, 1 mol H₂O hosil bo‘ladi. Suv: 292 + 18 = 310 g, unda 111,6 g NaCl eriydi → 5,4 g cho‘kadi.",
+      "manba": "kitob/testlar-2-qism.json, 25-mavzu, 111-savol"
+    },
+    {
+      "savol": "100 ml 20% li NaOH (ρ = 1,2 g/ml) va 100 ml 10% li NaOH (ρ = 1,1 g/ml) aralashtirildi. Aralashma zichligi 1,15 g/ml. Uning molyar konsentratsiyasini (mol/l) toping.",
+      "variantlar": [
+        "8,75",
+        "4,375",
+        "4,5",
+        "4,125"
+      ],
+      "togri": 1,
+      "izoh": "m = 120 + 110 = 230 g; NaOH = 24 + 11 = 35 g = 0,875 mol. V = 230 / 1,15 = 200 ml → C = 4,375 M.",
+      "manba": "kitob/testlar-2-qism.json, 27-mavzu, 23-savol"
+    },
+    {
+      "savol": "1 l 0,3 M eritmadan qancha hajm (ml) to‘kilib, o‘rniga shuncha hajm 0,8 M eritma qo‘shilsa, 0,5 M eritma hosil bo‘ladi?",
+      "variantlar": [
+        "200",
+        "500",
+        "300",
+        "400"
+      ],
+      "togri": 3,
+      "izoh": "0,3(1 − V) + 0,8V = 0,5 → 0,5V = 0,2 → V = 0,4 l = 400 ml.",
+      "manba": "kitob/testlar-2-qism.json, 27-mavzu, 24-savol"
+    },
+    {
+      "savol": "1,25 g ohaktosh namunasi 50 ml 0,5 M xlorid kislotada eritildi. Ortiqcha kislotani neytrallash uchun 50 ml 0,1 M NaOH sarflandi. Namunadagi CaCO₃ ning massa ulushini (%) toping.",
+      "variantlar": [
+        "40",
+        "80",
+        "90",
+        "100"
+      ],
+      "togri": 1,
+      "izoh": "HCl 0,025 mol, ortiqchasi 0,005 mol → CaCO₃ bilan 0,02 mol → 0,01 mol CaCO₃ = 1 g → 80%.",
+      "manba": "kitob/testlar-2-qism.json, 27-mavzu, 52-savol"
+    },
+    {
+      "savol": "100 ml 0,2 M FeCl₃ eritmasiga 100 ml 0,5 M NaOH qo‘shildi. Cho‘kma ajratilgandan so‘ng eritmadagi Fe³⁺ ionlari konsentratsiyasini (mol/l) toping. (natijani yaxlitlang)",
+      "variantlar": [
+        "0,1",
+        "0",
+        "0,033",
+        "0,017"
+      ],
+      "togri": 3,
+      "izoh": "Fe³⁺ 0,02 mol, OH⁻ 0,05 mol → 0,05/3 = 0,0167 mol Fe(OH)₃. Qolgan Fe³⁺ 0,0033 mol / 0,2 l ≈ 0,017 M.",
+      "manba": "kitob/testlar-2-qism.json, 27-mavzu, 98-savol"
+    },
+    {
+      "savol": "NaCl va KCl dan iborat 2,66 g aralashma suvda eritilib 100 ml eritma tayyorlandi. Uning 20 ml idagi xloridlarni cho‘ktirish uchun 16 ml 0,5 M AgNO₃ sarflandi. Eritmadagi KCl ning molyar konsentratsiyasini (mol/l) toping.",
+      "variantlar": [
+        "0,4",
+        "0,1",
+        "0,02",
+        "0,2"
+      ],
+      "togri": 3,
+      "izoh": "20 ml da Cl⁻ 0,008 mol → 100 ml da 0,04 mol. 58,5a + 74,5b = 2,66, a + b = 0,04 → b = 0,02 mol KCl / 0,1 l = 0,2 M.",
+      "manba": "kitob/testlar-2-qism.json, 27-mavzu, 103-savol"
+    },
+    {
+      "savol": "200 ml 0,15 M AlCl₃ eritmasiga 0,5 M NaOH eritmasidan 200 ml qo‘shildi. Hosil bo‘lgan cho‘kma massasini (g) toping.",
+      "variantlar": [
+        "2,34",
+        "1,56",
+        "0",
+        "0,78"
+      ],
+      "togri": 1,
+      "izoh": "Al³⁺ 0,03 mol, OH⁻ 0,1 mol: 0,09 mol → 0,03 mol Al(OH)₃; ortiqcha 0,01 mol OH⁻ 0,01 mol Al(OH)₃ ni eritadi. 0,02 · 78 = 1,56 g.",
+      "manba": "kitob/testlar-2-qism.json, 27-mavzu, 121-savol"
+    },
+    {
+      "savol": "100 ml 0,3 M HCl eritmasiga 100 ml 0,2 M Na₂CO₃ eritmasi sekin-asta qo‘shildi (kislotaga karbonat). Necha litr (n.sh.) CO₂ ajraladi?",
+      "variantlar": [
+        "0,448",
+        "0,224",
+        "0,336",
+        "0,112"
+      ],
+      "togri": 2,
+      "izoh": "Kislotaga karbonat tomizilsa, darhol CO₂ chiqadi: CO₃²⁻ + 2H⁺. HCl 0,03 mol → CO₂ 0,015 mol = 0,336 l (karbonat 0,02 mol — ortiqcha).",
+      "manba": "kitob/testlar-2-qism.json, 27-mavzu, 111-savol"
+    },
+    {
+      "savol": "MeSO₄·xH₂O ning 2,87 g namunasi qizdirilganda 1,61 g suvsiz tuz qoldi. Shu namuna eritmasidan mo‘l BaCl₂ bilan 2,33 g cho‘kma olindi. Kristallogidrat formulasini aniqlang.",
+      "variantlar": [
+        "ZnSO₄·7H₂O",
+        "CuSO₄·5H₂O",
+        "FeSO₄·7H₂O",
+        "MgSO₄·7H₂O"
+      ],
+      "togri": 0,
+      "izoh": "BaSO₄ 0,01 mol → M(MeSO₄) = 1,61 / 0,01 = 161 → ZnSO₄. Suv 1,26 g = 0,07 mol → x = 7.",
+      "manba": "kitob/testlar-2-qism.json, 28-mavzu, 16-savol"
+    },
+    {
+      "savol": "200 g 5,3% li Na₂CO₃ eritmasiga necha gramm kristall soda qo‘shilsa, eritmadagi Na₂CO₃ ning massa ulushi 12,36% bo‘ladi?",
+      "variantlar": [
+        "28,6",
+        "42,9",
+        "71,5",
+        "57,2"
+      ],
+      "togri": 3,
+      "izoh": "x g sodada 106x/286 g Na₂CO₃. (10,6 + 0,3706x) / (200 + x) = 0,1236 → x ≈ 57,2 g.",
+      "manba": "kitob/testlar-2-qism.json, 28-mavzu, 53-savol"
+    },
+    {
+      "savol": "CuSO₄ ning eruvchanlik koeffitsienti 80 °C da 55, 20 °C da 20. 80 °C dagi 200 g to‘yingan eritma 20 °C gacha sovutildi. Necha gramm mis kuporosi cho‘kadi?",
+      "variantlar": [
+        "70,56",
+        "79,51",
+        "45,16",
+        "61,62"
+      ],
+      "togri": 1,
+      "izoh": "200 g da 70,97 g CuSO₄, 129,03 g suv. Cho‘kma y g kuporos (0,64y CuSO₄ + 0,36y suv): (70,97 − 0,64y) / (129,03 − 0,36y) = 0,2 → y = 79,51 g.",
+      "manba": "kitob/testlar-2-qism.json, 28-mavzu, 65-savol"
+    },
+    {
+      "savol": "20 °C da CuSO₄ ning eruvchanlik koeffitsienti 20. 20 °C dagi to‘yingan eritmadan 80 g suv bug‘latilib, harorat yana 20 °C ga keltirildi. Necha gramm mis kuporosi cho‘kadi?",
+      "variantlar": [
+        "22,22",
+        "28,17",
+        "25",
+        "16"
+      ],
+      "togri": 1,
+      "izoh": "Ketgan 80 g suv + y g kuporos ham 20 : 100 nisbatda bo‘lishi kerak: 0,64y = 0,2(80 + 0,36y) → y = 28,17 g.",
+      "manba": "kitob/testlar-2-qism.json, 28-mavzu, 69-savol"
+    }
+  ],
+  "vaqt": "180 daqiqa",
+  "moslashtirish": [
+    {
+      "savol": "Eritmani undagi erigan moddaning massa ulushi bilan moslashtiring.",
+      "chap": [
+        "25 g CuSO₄·5H₂O + 175 g suv (CuSO₄)",
+        "7,8 g K + 192,4 g suv (KOH)",
+        "15,5 g Na₂O + 184,5 g suv (NaOH)",
+        "8 g SO₃ + 92 g suv (H₂SO₄)"
+      ],
+      "ong": [
+        "5,6%",
+        "8%",
+        "9,8%",
+        "10%"
+      ],
+      "javob": "1–B, 2–A, 3–D, 4–C"
+    },
+    {
+      "savol": "0,1 M eritmani uning normal konsentratsiyasi bilan moslashtiring (kislota va tuzlar to‘liq reaksiyaga kirishadi).",
+      "chap": [
+        "H₂SO₄",
+        "H₃PO₄ (Na₃PO₄ gacha)",
+        "Al₂(SO₄)₃",
+        "HCl"
+      ],
+      "ong": [
+        "0,6 N",
+        "0,1 N",
+        "0,3 N",
+        "0,2 N"
+      ],
+      "javob": "1–D, 2–C, 3–A, 4–B"
+    },
+    {
+      "savol": "200 g 20% li NaCl eritmasi bilan bajarilgan amalni hosil bo‘lgan eritmaning massa ulushi bilan moslashtiring.",
+      "chap": [
+        "50 g suv bug‘latildi",
+        "200 g suv qo‘shildi",
+        "10 g NaCl qo‘shildi",
+        "200 g 30% li NaCl eritmasi qo‘shildi"
+      ],
+      "ong": [
+        "25%",
+        "26,7%",
+        "10%",
+        "23,8%"
+      ],
+      "javob": "1–B, 2–C, 3–D, 4–A"
+    }
+  ],
+  "ochiq": [
+    {
+      "savol": "111 g 10% li CaCl₂ eritmasini to‘liq cho‘ktirish uchun 10% li Na₂CO₃ eritmasidan necha gramm kerak va cho‘kma ajratilgach eritmadagi NaCl ning massa ulushi (%) qancha?",
+      "javob": "CaCl₂ 11,1 g = 0,1 mol → Na₂CO₃ 0,1 mol = 10,6 g → eritma <b>106 g</b>. CaCO₃ 10 g cho‘kadi, NaCl 0,2 mol = 11,7 g. m = 111 + 106 − 10 = 207 g → ω = <b>5,65%</b>",
+      "manba": "kitob/testlar-2-qism.json, 26-mavzu, 109-savol"
+    },
+    {
+      "savol": "Mg va Al dan iborat 5,1 g aralashma 500 ml 2 M HCl da eritildi va 5,6 l (n.sh.) vodorod ajraldi. Eritmada qolgan HCl va Al³⁺ ionlarining molyar konsentratsiyalarini toping (V = 500 ml).",
+      "javob": "n(H₂) = 0,25 mol → 0,5 mol HCl sarflandi; qoldi 1 − 0,5 = 0,5 mol → <b>1 M</b>. 24a + 27b = 5,1; a + 1,5b = 0,25 → b = 0,1 mol Al → C(Al³⁺) = <b>0,2 M</b>",
+      "manba": "kitob/testlar-2-qism.json, 27-mavzu, 104- va 105-savollar"
+    },
+    {
+      "savol": "CuSO₄ ning eruvchanlik koeffitsienti 60 °C da 40, 20 °C da 20. 60 °C dagi 700 g to‘yingan eritma 20 °C gacha sovutildi. Dastlabki CuSO₄ ning necha foizi kuporos holida cho‘kadi?",
+      "javob": "700 g da 200 g CuSO₄, 500 g suv. (200 − 0,64y) / (500 − 0,36y) = 0,2 → y = 176,06 g kuporos; undagi CuSO₄ = 112,68 g → 112,68 / 200 = <b>56,3%</b>",
+      "manba": "kitob/testlar-2-qism.json, 28-mavzu, 67-savol"
+    },
+    {
+      "savol": "Tuzning eruvchanlik koeffitsienti 20 °C da 20, 80 °C da 50, 100 °C da 80. 80 °C dagi 300 g to‘yingan eritmaga 50 g tuz qo‘shilib, 100 °C gacha isitildi, so‘ng 20 °C gacha sovutildi. Necha gramm tuz cho‘kadi?",
+      "javob": "300 g da 100 g tuz, 200 g suv; +50 g → 150 g tuz (100 °C da 160 g gacha eriydi — hammasi eriydi). 20 °C da 200 g suvda 40 g eriydi → <b>110 g</b> cho‘kadi",
+      "manba": "kitob/testlar-2-qism.json, 25-mavzu, 120-savol"
+    },
+    {
+      "savol": "CuSO₄·5H₂O va FeSO₄·7H₂O dan iborat 52,8 g aralashma to‘liq suvsizlantirilganda 21,6 g suv ajraldi. Aralashmadagi mis kuporosi massasini (g) toping.",
+      "javob": "250a + 278b = 52,8; 90a + 126b = 21,6 → a = b = 0,1 mol → m(CuSO₄·5H₂O) = <b>25 g</b>",
+      "manba": "kitob/testlar-2-qism.json, 28-mavzu, 34-savol"
+    }
+  ],
+  "yozma": [
+    {
+      "ball": 25,
+      "savol": "13,8 g natriy 200 g 7,3% li xlorid kislotaga solindi.\na) Sodir bo‘lgan reaksiyalar tenglamalarini yozing va ajralgan gaz hajmini (n.sh.) toping.\nb) Hosil bo‘lgan eritmadagi moddalarning massa ulushlarini toping.\nc) Hosil bo‘lgan eritmani to‘liq neytrallash (o‘rta tuz hosil bo‘lguncha) uchun 9,8% li sulfat kislotadan necha gramm kerak? Oxirgi eritmadagi tuzlarning massa ulushlarini toping.",
+      "yechim": "a) n(Na) = 13,8 / 23 = 0,6 mol; n(HCl) = 200 · 0,073 / 36,5 = 0,4 mol.\n2Na + 2HCl → 2NaCl + H₂ (0,4 mol Na);\nqolgan 0,2 mol Na suv bilan: 2Na + 2H₂O → 2NaOH + H₂.\nn(H₂) = 0,6 / 2 = 0,3 mol → V = 0,3 · 22,4 = 6,72 l.\nb) m(eritma) = 200 + 13,8 − 0,6 = 213,2 g.\nNaCl: 0,4 · 58,5 = 23,4 g → ω = 23,4 / 213,2 = 10,98%;\nNaOH: 0,2 · 40 = 8 g → ω = 8 / 213,2 = 3,75%.\nc) 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O: n(H₂SO₄) = 0,1 mol = 9,8 g → 9,8 / 0,098 = 100 g eritma.\nm = 213,2 + 100 = 313,2 g; Na₂SO₄ 14,2 g → 4,53%; NaCl 23,4 g → 7,47%.\nTekshiruv: Na balansi 0,4 + 0,2 = 0,6 mol ✓.",
+      "baholash": "a) ikki tenglama — 4, Na ning suv bilan ham reaksiyaga kirishini ko‘rsatish — 2, V(H₂) — 2 (8); b) eritma massasidan H₂ ni ayirish — 3, ikkala ω — 2 + 2 (7); c) H₂SO₄ eritmasi massasi — 4, ikkala ω — 3 + 3 (10)."
+    },
+    {
+      "ball": 25,
+      "savol": "CuSO₄ ning eruvchanlik koeffitsienti 80 °C da 55 g, 20 °C da 20 g (100 g suvda).\na) 80 °C dagi 155 g to‘yingan eritmani mis kuporosidan (CuSO₄·5H₂O) tayyorlash uchun necha gramm kuporos va necha gramm suv kerak?\nb) Bu eritma 20 °C gacha sovutilganda necha gramm mis kuporosi cho‘kadi?\nc) Cho‘kma ajratilgach qolgan eritmadagi CuSO₄ ning massa ulushini toping. Undagi Cu²⁺ ionlarini to‘liq cho‘ktirish uchun 10% li NaOH eritmasidan necha gramm kerak?",
+      "yechim": "a) 155 g to‘yingan eritmada 55 g CuSO₄ va 100 g suv.\nω(CuSO₄ kuporosda) = 160 / 250 = 0,64 → m(kuporos) = 55 / 0,64 = 85,94 g; suv = 155 − 85,94 = 69,06 g.\nb) Cho‘kma y g kuporos: 0,64y g CuSO₄ va 0,36y g suv olib ketadi. Qolgan eritma to‘yingan:\n(55 − 0,64y) / (100 − 0,36y) = 20 / 100 → 55 − 0,64y = 20 − 0,072y → 0,568y = 35 → y = 61,62 g.\nc) Qolgan CuSO₄ = 55 − 0,64 · 61,62 = 15,56 g; eritma = 155 − 61,62 = 93,38 g; ω = 16,67% (= 20 / 120 ✓, to‘yingan).\nCuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄: n(CuSO₄) = 15,56 / 160 = 0,0973 mol → NaOH 0,1945 mol = 7,78 g → 10% li eritma 77,8 g.",
+      "baholash": "a) to‘yingan eritma tarkibi — 3, kuporos va suv massalari — 3 + 2 (8); b) kuporos suvini hisobga olgan tenglama — 5, y — 4 (9); c) ω va to‘yinganlikni tekshirish — 3, NaOH eritmasi massasi — 5 (8)."
+    },
+    {
+      "ball": 25,
+      "savol": "Na₂CO₃ va NaHCO₃ dan iborat 13,7 g aralashma suvda eritilib, 250 ml eritma tayyorlandi. Shu eritmaning 50 ml ini to‘liq neytrallash (CO₂ to‘liq ajralguncha) uchun 0,5 M HCl dan 80 ml sarflandi.\na) Aralashmadagi tuzlarning massalarini toping.\nb) Dastlabki eritmadagi Na⁺ ionlarining molyar konsentratsiyasini toping.\nc) Qolgan 200 ml eritmaga 200 ml 0,5 M NaOH eritmasi qo‘shildi. Hosil bo‘lgan eritmadagi moddalarning molyar konsentratsiyalarini toping (V = 400 ml).",
+      "yechim": "a) 50 ml da n(HCl) = 0,08 · 0,5 = 0,04 mol → 250 ml uchun 0,2 mol.\nNa₂CO₃ + 2HCl → 2NaCl + CO₂ + H₂O; NaHCO₃ + HCl → NaCl + CO₂ + H₂O.\n2a + b = 0,2; 106a + 84b = 13,7 → 106a + 84(0,2 − 2a) = 13,7 → 62a = 3,1 → a = 0,05 mol, b = 0,1 mol.\nm(Na₂CO₃) = 5,3 g; m(NaHCO₃) = 8,4 g (5,3 + 8,4 = 13,7 ✓).\nb) n(Na⁺) = 2 · 0,05 + 0,1 = 0,2 mol → C = 0,2 / 0,25 = 0,8 M.\nc) 200 ml da: Na₂CO₃ 0,04 mol, NaHCO₃ 0,08 mol; NaOH 0,1 mol.\nNaHCO₃ + NaOH → Na₂CO₃ + H₂O: 0,08 mol sarflanadi, NaOH 0,02 mol ortadi.\nNa₂CO₃ = 0,04 + 0,08 = 0,12 mol → 0,3 M; NaOH = 0,02 mol → 0,05 M.",
+      "baholash": "a) ikki tenglama — 3, 250 ml ga o‘tkazish — 2, tenglamalar sistemasi va massalar — 4 (9); b) Na⁺ soni — 2, C — 2 (4); c) NaHCO₃ ning NaOH bilan reaksiyasi — 4, ortiqcha moddani topish — 3, ikkala konsentratsiya — 2 + 3 (12)."
+    }
+  ]
+}

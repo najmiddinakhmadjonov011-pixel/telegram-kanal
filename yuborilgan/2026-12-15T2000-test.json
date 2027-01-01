@@ -1,0 +1,76 @@
+{
+  "vaqt": "2026-12-15T20:00:00+05:00",
+  "tur": "quizlar",
+  "daraja": "🔴",
+  "oldin_matn": "🔴 <b>Kun testi: 5 ta savol</b>\nMavzu: Atom-molekulyar ta’limot. Kimyoviy element, oddiy va murakkab modda, allotropiya. Nisbiy atom va molekulyar massa\n\n📚 Savollar «Kimyo. Mavzulashtirilgan testlar to‘plami» kitobidan. Javobni bosing — to‘g‘ri javob darhol chiqadi. Omad! 👇",
+  "manba": "kitob/testlar-2-qism.json, 2-mavzu: 40, 41, 58, 59, 60",
+  "savollar": [
+    {
+      "savol": "Xlor molekulasi (Cl2) 35Cl va 37Cl izotoplaridan tuzilgan. Massalari turlicha bo‘lgan Cl2 molekulalarining nechta turi mavjud?",
+      "variantlar": [
+        "6",
+        "4",
+        "2",
+        "3"
+      ],
+      "togri": 3
+    },
+    {
+      "savol": "Vodorodning uchta izotopi (1H, 2H, 3H) va xlorning ikkita izotopi (35Cl, 37Cl) dan nechta xil HCl molekulasi hosil bo‘lishi mumkin?",
+      "variantlar": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "togri": 3
+    },
+    {
+      "savol": "(NH4)2SO4 ning nisbiy molekulyar massasini toping.",
+      "variantlar": [
+        "148",
+        "114",
+        "116",
+        "132"
+      ],
+      "togri": 3
+    },
+    {
+      "savol": "Fe2(SO4)3 ning nisbiy molekulyar massasini toping.",
+      "variantlar": [
+        "400",
+        "352",
+        "208",
+        "296"
+      ],
+      "togri": 0
+    },
+    {
+      "savol": "Na2CO3·10H2O ning nisbiy molekulyar massasini toping.",
+      "variantlar": [
+        "106",
+        "304",
+        "286",
+        "196"
+      ],
+      "togri": 2
+    }
+  ],
+  "_tugadi": [
+    "@kimyo_noldann"
+  ],
+  "_holat": {
+    "@kimyo_noldann": {
+      "ids": [
+        380,
+        381,
+        382,
+        383,
+        384,
+        385
+      ],
+      "kirish": true,
+      "n": 5
+    }
+  }
+}
