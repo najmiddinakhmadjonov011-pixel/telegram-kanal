@@ -1,0 +1,8 @@
+# Katta media fayllar gitga tushmasin
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+_project/
