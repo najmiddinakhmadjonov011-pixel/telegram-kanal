@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<title>Sinama reels montaji</title>
+<meta name="claude:search" content="Bitta reels videodan bir nechta har xil montaj chiqaradigan vosita. Foydalanuvchi video tanlaydi, har variantning boshlanishi, sarlavhasi, foni, subtitri va savol stikerini o'zgartiradi, MP4 qilib yuklab oladi, trial reels jadvalini va ko'rishlar sonini yuritadi. Firuza va qizg'ish rangli video montaj sahifasi. Trial reels variant maker, reels editor.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#06272a);--ink:light-dark(#05282b,#e9fbfa);--sea:light-dark(#2fcfc8,#0b5458);--pale:light-dark(#dcf7f5,#0a383c);--hot:light-dark(#c9300f,#ff8a6b);--line:light-dark(#05282b40,#e9fbfa40)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Onest,system-ui,sans-serif;overflow-x:clip}
+section,header{padding:clamp(22px,3.5vw,48px) max(5vw,16px)}
+section>*,header>*{max-width:1180px;margin-inline:auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin-block:0 10px;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin-block:0 8px}
+p{margin-block:0 14px}header p,section>p{padding-right:max(0px,calc(100% - 66ch))}
+header{background:var(--sea);padding-bottom:20px}section.work{background:var(--sea);padding-top:0}section.pale{background:var(--pale)}
+.work>div{display:grid;grid-template-columns:minmax(0,310px) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+@media(min-width:721px){.left{position:sticky;top:16px}}
+.phone{background:#05282b;border-radius:30px;padding:9px}
+.phone canvas{display:block;width:100%;aspect-ratio:9/16;border-radius:22px}
+.panel{background:var(--bg);border-radius:18px;padding:clamp(14px,2vw,24px)}
+button,.file{font:600 16px/1.2 Onest,system-ui,sans-serif;min-height:44px;padding:10px 18px;border-radius:12px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+button.main,.file{background:var(--ink);color:var(--bg)}[hidden]{display:none!important}button:disabled{opacity:.45;cursor:default}
+:focus-visible,.file:focus-within{outline:3px solid var(--hot);outline-offset:2px}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.phone+.row{margin-top:12px}.phone+.row button{flex:1}
+label{display:block;font-weight:600;font-size:15px}
+input,select,textarea{font:16px/1.4 Onest,system-ui,sans-serif;width:100%;min-height:44px;margin-top:4px;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input[type=range]{padding:0;border:0;accent-color:var(--hot)}textarea{resize:vertical}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}.wide{grid-column:1/-1}
+.strip{display:flex;gap:10px;overflow-x:auto;padding:4px 4px 12px;margin-block:14px 6px}
+.strip button{flex:none;width:96px;padding:5px;display:block;border-color:var(--line);font-size:13px;text-align:left}
+.strip canvas{display:block;width:100%;aspect-ratio:9/16;border-radius:7px;margin-bottom:5px}
+.strip [aria-pressed=true]{border-color:var(--hot);box-shadow:inset 0 0 0 2px var(--hot)}
+.strip .add{align-self:stretch;text-align:center}
+summary{font-weight:600;min-height:44px;display:list-item;padding-block:10px;cursor:pointer}
+#msg,.warn{color:var(--hot);font-weight:600}#msg:empty,.warn:empty{display:none}
+ul.out{list-style:none;padding:0;margin-block:16px 0}
+.out li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:12px 0;border-top:1.5px solid var(--line)}
+.out small{display:block;font-size:14px}progress{width:100%;grid-column:1/-1;accent-color:var(--hot);height:8px}
+.plan li{grid-template-columns:150px minmax(0,1fr) 130px}.plan b.best{color:var(--hot)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px 34px}.three h3{margin:0 0 4px;font-size:19px}
+@media(max-width:720px){.work>div{grid-template-columns:minmax(0,1fr)}.left{width:min(100%,250px);margin-inline:auto}.plan li{grid-template-columns:minmax(0,1fr) 120px}.plan li>:first-child{grid-column:1/-1}}
+@media(max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><h1>Bitta reels, bir nechta montaj</h1>
+<p>Videoni tanlang, har bir variantga boshqa boshlanish, sarlavha, fon yoki savol bering, tayyor MP4'ni yuklab oling. Video qurilmangizdan chiqmaydi.</p></header>
+<section class="work"><div>
+<div class="left"><div class="phone"><canvas id="big" width="540" height="960" aria-label="Tanlangan variant ko'rinishi"></canvas></div>
+<div class="row"><button id="play" disabled>Ko'rish</button></div></div>
+<div class="panel">
+<div class="row"><label class="file"><input type="file" id="file" accept="video/*">Video tanlash</label><span id="info">Hozircha namuna ko'rinib turibdi</span></div>
+<p id="msg" role="status"></p>
+<div class="grid" style="margin-top:14px"><label class="wide">Reels mavzusi<input id="topic" maxlength="40" placeholder="Masalan: Mol hisoblash"></label></div>
+<div class="row" style="margin-top:10px"><button id="fill">Sarlavhalarni mavzudan yozish</button></div>
+<details style="margin-top:12px"><summary>Subtitr matni (hamma variantlar uchun)</summary><label style="margin-top:8px">Videoda aytilgan gaplar yoki SRT<textarea id="talk" rows="4" maxlength="12000"></textarea></label><label style="margin-top:10px">Subtitrni surish: <output id="shiftO"></output><input type="range" id="shift" min="-3" max="3" step="0.1"></label><p style="margin-top:8px">Oddiy matn ovoz eshitilgan joylarga taxminan taqsimlanadi, shuning uchun "Ko'rish" bilan tekshiring. SRT qo'ysangiz, vaqti aniq bo'ladi.</p></details>
+<div class="strip" id="strip"></div>
+<div class="grid" id="edit">
+<label class="wide">Ekrandagi sarlavha<textarea id="hook" rows="2" maxlength="90"></textarea></label>
+<label>Video qayerdan boshlansin: <output id="fromO"></output><input type="range" id="from" min="0" step="0.1"></label>
+<label>Qayerda tugasin: <output id="toO"></output><input type="range" id="to" min="1" step="0.1"></label>
+<label>Oldiga parcha qo'yish<select id="teaser"><option value="0">Yo'q</option><option value="1">Ha, eng qiziq joyini</option></select></label>
+<label>Parcha joyi (2,5 soniya): <output id="tAtO"></output><input type="range" id="tAt" min="0" step="0.1"></label>
+<label>Sarlavha joyi<select id="pos"><option value="top">Yuqorida</option><option value="mid">O'rtada</option><option value="low">Pastroqda</option></select></label>
+<label>Sarlavha ko'rinishi<select id="look"><option value="box">Oq quti</option><option value="hot">Rangli quti</option><option value="line">Oq harf, qora hoshiya</option></select></label>
+<label>Sarlavha vaqti<select id="secs"><option value="3">Boshida 3 soniya</option><option value="6">Boshida 6 soniya</option><option value="999">Oxirigacha</option></select></label>
+<label>Yaqinlashtirish: <output id="zoomO"></output><input type="range" id="zoom" min="1" max="1.5" step="0.05"></label>
+<label>Fon<select id="bg"><option value="">O'zgarishsiz</option><option value="#2fcfc8">Firuza ramka</option><option value="#ffc94d">Sariq ramka</option><option value="#05282b">To'q ramka</option></select></label>
+<label>Subtitr<select id="sub"><option value="0">Yo'q</option><option value="1">Ha</option></select></label>
+<label class="wide">Savol stikeri (boshida 4 soniya)<input id="ask" maxlength="90" placeholder="Masalan: Ustoz, molni qanday topamiz?"></label>
+<label class="wide">Oxirgi 2,5 soniyadagi yozuv<input id="cta" maxlength="60" placeholder="Bo'sh qoldirsa, chiqmaydi"></label>
+<label class="wide">Instagram izohi<textarea id="cap" rows="3" maxlength="2200"></textarea></label>
+</div>
+<p class="warn" id="warn" style="margin-top:12px"></p>
+<div class="row" style="margin-top:12px"><button id="dup">Nusxa olish</button><button id="del">O'chirish</button><button id="undo" disabled>Qaytarish</button></div>
+</div></div></section>
+<section><h2>Tayyor videolar</h2><p>Tayyorlash tugaguncha sahifani ochiq qoldiring.</p>
+<div class="grid" style="max-width:620px;margin-left:max(0px,calc((100% - 1180px)/2))"><label>O'lcham<select id="size"><option value="720">720 × 1280, tezroq</option><option value="1080">1080 × 1920, sifatliroq</option></select></label>
+<label>Yotiq video bo'lsa<select id="fit"><option value="blur">To'liq, chetlari xira fonda</option><option value="crop">Ekranni to'ldirib qirqish</option></select></label></div>
+<div class="row" style="margin-top:14px"><button class="main" id="all" disabled>Hammasini tayyorlash</button><button id="one" disabled>Faqat tanlanganini</button><button id="stop" hidden>To'xtatish</button></div>
+<ul class="out" id="out"></ul></section>
+<section class="pale"><h2>Qo'yish jadvali va natija</h2><p>Trial reels'ni o'zingiz qo'yasiz. Bir-ikki kundan keyin ko'rishlar sonini yozing, eng yaxshisi belgilanadi. Yozganlaringiz shu brauzerda saqlanadi.</p>
+<div class="grid" style="max-width:780px;margin-left:max(0px,calc((100% - 1180px)/2));grid-template-columns:repeat(auto-fit,minmax(170px,1fr))"><label>Birinchi kun<input type="date" id="day"></label><label>Vaqti<input type="time" id="hour"></label><label>Kuniga<select id="per"><option value="1">1 ta</option><option value="2">2 ta</option><option value="3">3 ta</option></select></label></div>
+<ul class="out plan" id="plan"></ul><div class="row" style="margin-top:12px"><button id="copy">Jadval va izohlarni nusxalash</button><span id="copied" role="status"></span></div></section>
+<section><h2>Qo'yishdan oldin</h2><div class="three">
+<div><h3>Boshlanishini o'zgartiring</h3><p>Instagram avvalgisiga juda o'xshash trial reels'ning tarqalishini cheklaydi. Faqat izoh yoki rang o'zgarsa yetmaydi: birinchi soniyalar va sarlavha boshqa bo'lsin.</p></div>
+<div><h3>Ko'p qo'ymang</h3><p>Kunlik chegara har akkauntda har xil. Kuniga 1–2 tadan boshlang. Chegaradan oshsa, trial vaqtincha yopilishi mumkin.</p></div>
+<div><h3>Trial tugmasini yoqing</h3><p>Instagram'da reels ulashish oynasida "Trial" ni yoqing. U faqat ochiq va shartlarga mos akkauntlarda chiqadi. Ko'rinmasa, akkauntingizga hali berilmagan.</p></div></div></section>
+<script src="lib/mediabunny.js"></script><script src="lib/aac.js"></script>
+<script>{
+const $=i=>document.getElementById(i),KEY='sinama1',T=2.5,DEMO=24
+const V=(name,hook,o)=>({id:Math.random().toString(36).slice(2),name,hook,from:0,to:1,teaser:0,tAt:.7,pos:'top',look:'box',secs:3,zoom:1,cta:'',bg:'',sub:0,ask:'',cap:'',views:'',...o})
+// from, to, tAt: video uzunligiga nisbatan ulush (0..1)
+const HOOKS=[m=>m+': shu xatoni siz ham qilasizmi?',m=>'Avval natijani ko\'ring: '+m,m=>m+': eng qisqa yo\'li',m=>'Imtihonda '+m+' tushsa, shunday ishlang',m=>m+': shu videodan keyin esingizda qoladi']
+let S={topic:'Mol hisoblash',talk:'',shift:0,sel:0,size:'720',fit:'blur',per:'1',hour:'19:00',day:'',v:[
+V('Savol','',{}),V('Natijadan','',{teaser:1,look:'hot'}),V('Tez kirish','',{from:.08,pos:'mid',look:'line',zoom:1.15}),V('Imtihon','',{teaser:1,tAt:.4,pos:'low',secs:6,ask:'Ustoz, buni qanday ishlaymiz?'}),V('Yangi fon','',{from:.04,zoom:1.1,bg:'#ffc94d',secs:999,cta:'Saqlab qo\'ying, kerak bo\'ladi'})]}
+const fill=()=>{const m=S.topic.trim()||'Bu mavzu';S.v.forEach((v,i)=>{v.hook=HOOKS[i%5](m);v.cap=v.hook+'\n\nFoydali bo\'lsa, do\'stingizga yuboring.'})}
+fill()
+const load=d=>{if(d&&Array.isArray(d.v)&&d.v.length)S={...S,...d,v:d.v.map(x=>({...V('',''),...x}))}}
+try{load(JSON.parse(localStorage.getItem(KEY)))}catch{}
+const today=()=>{const d=new Date();d.setDate(d.getDate()+1);return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)}
+S.day||=today()
+let file=null,url='',dur=DEMO,done={},busy=false,cancel=false,trash=null,playing=0,shots={}
+const vid=document.createElement('video');vid.playsInline=true;vid.preload='auto'
+const cur=()=>S.v[S.sel]
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}window.claude?.hot?.snapshot?.(()=>S)}
+const sec=t=>(Math.round(t*10)/10).toString().replace('.',',')+' s'
+const segs=v=>{const a=v.from*dur,b=Math.max(a+Math.min(1,dur-a),v.to*dur),r=[];if(v.teaser){const t=Math.min(v.tAt*dur,Math.max(0,dur-T));r.push([t,Math.min(dur,t+T)])}r.push([a,b]);return r}
+const total=v=>segs(v).reduce((s,x)=>s+x[1]-x[0],0)
+
+// ---- subtitr: SRT bo'lsa aniq vaqt, oddiy matn bo'lsa ovozli joylarga taqsimlanadi ----
+let voice=[],words=[]
+async function listen(f){voice=[];const A=window.AudioContext||window.webkitAudioContext;if(!A)return;const x=new A();try{const b=await x.decodeAudioData(await f.arrayBuffer());if(f!=file)return
+ const d=b.getChannelData(0),n=Math.round(b.sampleRate*.05),e=[];for(let i=0;i<d.length;i+=n){let q=0;for(let j=i;j<Math.min(d.length,i+n);j+=4)q+=d[j]*d[j];e.push(Math.sqrt(q*4/n))}
+ const o=[...e].sort((p,q)=>p-q),lo=o[o.length*.1|0],hi=o[o.length*.9|0],lim=lo+(hi-lo)*.2;voice=e.map((q,i)=>q>lim||e[i-1]>lim||e[i+1]>lim?i*.05:-1).filter(t=>t>=0)}catch(e){console.warn(e)}finally{x.close()}}
+function timing(){const s=S.talk.trim();words=[];if(!s)return
+ if(s.includes('-->')){const n=t=>t.trim().replace(',','.').split(':').reduce((a,x)=>a*60+parseFloat(x),0)
+  for(const m of s.replace(/\r/g,'').matchAll(/([\d:.,]+)\s*-->\s*([\d:.,]+)[^\n]*\n([\s\S]*?)(?=\n\s*\n|$)/g)){const a=n(m[1]),b=n(m[2]),w=m[3].replace(/<[^>]*>/g,'').split(/\s+/).filter(Boolean),L=w.join('').length;let t=a;for(const x of w){const e=t+(b-a)*x.length/L;words.push([t,e,x]);t=e}}
+ }else{const w=s.split(/\s+/),L=w.reduce((a,x)=>a+x.length+1,0),at=k=>voice.length?voice[Math.min(voice.length-1,Math.floor(k*voice.length))]:k*dur;let n=0;for(const x of w){const a=at(n/L);n+=x.length+1;words.push([a,Math.max(a+.1,at(n/L)),x])}}}
+function subs(c,W,H,t){t-=S.shift;let i=-1;for(let k=0;k<words.length&&words[k][0]<=t;k++)i=k;if(i<0||t>words[i][1]+.4)return
+ const a=i-i%3,g=words.slice(a,a+3).map(x=>x[2]);let f=W*.072;do{c.font='800 '+f+'px Onest, system-ui, sans-serif';f*=.93}while(c.measureText(g.join(' ')).width>W*.84&&f>W*.03)
+ f/=.93;const sp=c.measureText(' ').width;let x=(W-c.measureText(g.join(' ')).width)/2;c.textAlign='left';c.textBaseline='middle';c.lineJoin='round';c.lineWidth=f*.24;c.strokeStyle='#05282b'
+ g.forEach((q,k)=>{c.strokeText(q,x,H*.72);c.fillStyle=a+k==i?'#5ff0e8':'#fff';c.fillText(q,x,H*.72);x+=c.measureText(q).width+sp})}
+function bubble(c,W,H,s){if(!s.trim())return;const f=W*.05;c.font='600 '+f+'px Onest, system-ui, sans-serif';const L=wrap(c,s,W*.6),w=W*.7,h=f*(2.3+L.length*1.25),x=W*.15,y=H*.36
+ c.beginPath();c.roundRect?c.roundRect(x,y,w,h,f*.9):c.rect(x,y,w,h);c.moveTo(x+f*1.6,y+h-1);c.lineTo(x+f*1.2,y+h+f*.9);c.lineTo(x+f*3,y+h-1);c.fillStyle='#fff';c.fill()
+ c.textAlign='left';c.textBaseline='middle';c.fillStyle='#c9300f';c.font='800 '+f*.72+'px Onest, system-ui, sans-serif';c.fillText('Savol',x+f,y+f*1.05);c.fillStyle='#05282b';c.font='600 '+f+'px Onest, system-ui, sans-serif';L.forEach((l,i)=>c.fillText(l,x+f,y+f*(2.2+i*1.25)))}
+
+// ---- kadr chizish (ko'rish va MP4 uchun bitta funksiya) ----
+const tiny=document.createElement('canvas');tiny.width=18;tiny.height=32
+function demo(c,w,h,t){c.fillStyle='#0b7f84';c.fillRect(0,0,w,h);c.fillStyle='#0a5f66';c.fillRect(0,h*.72,w,h)
+ const x=w/2,y=h*.72,k=w*.3;c.fillStyle='#ffffff30';c.strokeStyle='#eafffd';c.lineWidth=w*.014;c.lineJoin='round'
+ const p=new Path2D();p.moveTo(x-k*.28,y-k*1.75);p.lineTo(x-k*.28,y-k*.95);p.lineTo(x-k,y+k*.1);p.quadraticCurveTo(x-k*1.05,y+k*.3,x-k*.8,y+k*.3);p.lineTo(x+k*.8,y+k*.3);p.quadraticCurveTo(x+k*1.05,y+k*.3,x+k,y+k*.1);p.lineTo(x+k*.28,y-k*.95);p.lineTo(x+k*.28,y-k*1.75);c.fill(p)
+ c.save();c.clip(p);c.fillStyle='#ff6a45';c.fillRect(0,y-k*(.15+.5*(t/DEMO)),w,k*2);c.restore();c.stroke(p)
+ c.fillStyle='#ffd9cd';[[-.3,.05,.09],[.25,-.02,.06],[.05,.13,.05],[.02,-1.1,.07],[-.05,-1.45,.05]].forEach(q=>{c.beginPath();c.arc(x+q[0]*k,y+q[1]*k,q[2]*k,0,7);c.fill()})}
+function wrap(c,s,w){const r=[];for(const para of s.split('\n')){let l='';for(const q of para.split(/\s+/)){const n=l?l+' '+q:q;if(l&&c.measureText(n).width>w){r.push(l);l=q}else l=n}if(l)r.push(l)}return r}
+function label(c,W,H,s,pos,look,bg){if(!s.trim())return;let f=W*.078,L
+ do{c.font='800 '+f+'px Onest, system-ui, sans-serif';L=wrap(c,s,W*.76);f*=.92}while((L.length>4||L.some(l=>c.measureText(l).width>W*.8))&&f>W*.03)
+ f/=.92;const lh=f*1.2,h=L.length*lh,y=pos=='top'?(bg?Math.max(H*.03,H*.115-h/2):H*.13):pos=='mid'?H*.48-h/2:H*.66-h,w=Math.max(...L.map(l=>c.measureText(l).width)),p=f*.5
+ c.textAlign='center';c.textBaseline='middle';c.lineJoin='round'
+ if(look!='line'){c.fillStyle=look=='hot'?'#e03c16':'#fff';c.beginPath();c.roundRect?c.roundRect(W/2-w/2-p,y-p*.6,w+2*p,h+p*1.2,f*.35):c.rect(W/2-w/2-p,y-p*.6,w+2*p,h+p*1.2);c.fill()}
+ L.forEach((l,i)=>{const ty=y+lh*(i+.5);if(look=='line'){c.strokeStyle='#05282b';c.lineWidth=f*.22;c.strokeText(l,W/2,ty)}c.fillStyle=look=='box'?'#05282b':'#fff';c.fillText(l,W/2,ty)})}
+function frame(c,W,H,src,sw,sh,v,t,len,at){
+ if(v.bg){c.fillStyle=v.bg;c.fillRect(0,0,W,H)
+  const bw=W*.9,wide=src&&sw>sh,bh=wide?bw*sh/sw:H*.74,x=W*.05,y=wide?(H-bh)/2:H*.22
+  c.save();c.beginPath();c.roundRect?c.roundRect(x,y,bw,bh,W*.05):c.rect(x,y,bw,bh);c.clip();c.translate(x,y)
+  if(src){const k=Math.max(bw/sw,bh/sh)*v.zoom;c.drawImage(src,(bw-sw*k)/2,(bh-sh*k)/2,sw*k,sh*k)}else demo(c,bw,bh,at);c.restore()
+ }else if(!src)demo(c,W,H,at);else{const cov=Math.max(W/sw,H/sh),con=Math.min(W/sw,H/sh),blur=S.fit=='blur'&&con<cov*.95
+  if(blur){const q=tiny.getContext('2d'),k=Math.max(18/sw,32/sh);q.drawImage(src,(18-sw*k)/2,(32-sh*k)/2,sw*k,sh*k);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.drawImage(tiny,0,0,W,H);c.fillStyle='#0005';c.fillRect(0,0,W,H)}
+  const k=(blur?con:cov)*v.zoom;c.drawImage(src,(W-sw*k)/2,(H-sh*k)/2,sw*k,sh*k)}
+ if(v.sub)subs(c,W,H,at)
+ if(t<4)bubble(c,W,H,v.ask)
+ if(t<v.secs)label(c,W,H,v.hook,v.ask.trim()&&t<4?'top':v.pos,v.look,v.bg)
+ if(v.cta&&t>=len-T)label(c,W,H,v.cta,v.pos=='low'?'mid':'low',v.look=='hot'?'line':'hot')}
+const paint=(cv,v,src,t,at)=>frame(cv.getContext('2d'),cv.width,cv.height,src,src?.videoWidth||src?.width,src?.videoHeight||src?.height,v,t,total(v),at)
+
+// ---- ko'rinish ----
+let job=0
+const seek=(t)=>new Promise(r=>{const f=()=>{clearTimeout(z);vid.removeEventListener('seeked',f);r()},z=setTimeout(f,2500);vid.addEventListener('seeked',f);vid.currentTime=Math.min(t+.01,Math.max(0,dur-.05))})
+async function grab(v){const t=segs(v)[0][0],k=t.toFixed(1);if(shots[k])return shots[k];await seek(t);const c=document.createElement('canvas'),z=Math.min(1,960/Math.max(vid.videoWidth,vid.videoHeight));c.width=vid.videoWidth*z;c.height=vid.videoHeight*z;c.getContext('2d').drawImage(vid,0,0,c.width,c.height);return shots[k]=c}
+async function paintAll(){if(playing)return;const me=++job;await document.fonts.load('800 40px Onest').catch(()=>{})
+ const order=[S.sel,...S.v.keys()].filter((x,i,a)=>a.indexOf(x)==i)
+ for(const i of order){const v=S.v[i];if(!v)continue;const s=url?await grab(v):null;if(me!=job||playing)return
+  const at=segs(v)[0][0],b=$('strip').querySelector(`[data-i="${i}"] canvas`);if(b)paint(b,v,s,0,at);if(i==S.sel)paint($('big'),v,s,0,at)}}
+let wait;const later=()=>{clearTimeout(wait);wait=setTimeout(paintAll,120)}
+function halt(){if(!playing)return;cancelAnimationFrame(playing);playing=0;vid.pause();$('play').textContent='Ko\'rish';paintAll()}
+async function play(){if(playing)return halt();const v=cur(),q=segs(v);let i=0,off=0,jump=false;playing=-1;job++;$('play').textContent='To\'xtatish';$('msg').textContent=''
+ vid.currentTime=q[0][0];try{await vid.play()}catch{$('msg').textContent='Brauzer videoni ijro eta olmadi.';return halt()}
+ const step=()=>{if(!playing)return;if(vid.seeking){playing=requestAnimationFrame(step);return}jump=false
+  const t=vid.currentTime,[a,b]=q[i];if(t>=b-.02||vid.ended){off+=b-a;i++;if(i>=q.length)return halt();vid.currentTime=q[i][0];if(vid.ended||vid.paused)vid.play().catch(halt);playing=requestAnimationFrame(step);return}
+  paint($('big'),v,vid,off+Math.max(0,t-a),t);playing=requestAnimationFrame(step)};playing=requestAnimationFrame(step)}
+
+const same=(a,b)=>Math.abs(segs(a)[0][0]-segs(b)[0][0])<.5&&a.zoom==b.zoom&&a.bg==b.bg&&a.ask==b.ask
+function strip(){const el=$('strip');el.replaceChildren(...S.v.map((v,i)=>{const b=document.createElement('button'),c=document.createElement('canvas');c.width=180;c.height=320;b.dataset.i=i;b.setAttribute('aria-pressed',i==S.sel);b.append(c,`${i+1}. ${v.name}`);b.onclick=()=>{halt();S.sel=i;el.querySelectorAll('[data-i]').forEach((x,k)=>x.setAttribute('aria-pressed',k==i));form();outs();save();later()};return b}))
+ const a=document.createElement('button');a.className='add';a.textContent='Yangi';a.disabled=S.v.length>=10;a.onclick=()=>{halt();S.v.push(V('Yangi',HOOKS[S.v.length%5](S.topic||'Bu mavzu')));S.sel=S.v.length-1;draw()};el.append(a)}
+function outs(){const v=cur();$('fromO').value=sec(v.from*dur);$('toO').value=sec(v.to*dur);$('tAtO').value=sec(Math.min(v.tAt*dur,Math.max(0,dur-T)));$('shiftO').value=sec(S.shift);$('zoomO').value=Math.round(v.zoom*100)+'%';$('tAt').disabled=!v.teaser
+ const k=S.v.findIndex((x,i)=>i!=S.sel&&same(x,v));$('warn').textContent=k<0?'':`Bu variant ${k+1}-variant bilan bir xil kadrdan boshlanadi. Boshlanishini yoki kadrini o'zgartiring.`
+ $('all').disabled=$('one').disabled=!file||busy;$('play').disabled=!file;$('del').disabled=S.v.length<2;$('dup').disabled=S.v.length>=10;$('undo').disabled=!trash}
+function form(){const v=cur();for(const k of['from','to','tAt']){$(k).max=dur;$(k).value=v[k]*dur}for(const k of['hook','pos','look','secs','zoom','cta','bg','sub','ask','cap'])$(k).value=v[k];$('teaser').value=v.teaser;for(const k of['talk','shift','topic','size','fit','per','hour','day'])$(k).value=S[k]}
+function list(){$('out').replaceChildren(...S.v.map((v,i)=>{const l=document.createElement('li'),d=document.createElement('div'),s=document.createElement('small'),x=done[v.id];d.append(`${i+1}. ${v.name}`,s);s.textContent=x?.err||(x?.blob?`Tayyor, ${(x.blob.size/1048576).toFixed(1).replace('.',',')} MB`:x?.p>=0?'Tayyorlanmoqda':file?`Uzunligi ${sec(total(v))}`:'Avval video tanlang');l.append(d)
+ if(x?.blob){const b=document.createElement('button');b.className='main';b.textContent='Yuklab olish';b.onclick=()=>get(x.blob,`sinama-${i+1}.mp4`);l.append(b)}
+ if(x?.p>=0&&!x.blob&&!x.err){const p=document.createElement('progress');p.max=1;p.value=x.p;p.id='p-'+v.id;l.append(p)}return l}))}
+const when=i=>{const[y,m,d]=(S.day||today()).split('-').map(Number),[h,n]=(S.hour||'19:00').split(':').map(Number),p=+S.per;return new Date(y,m-1,d+Math.floor(i/p),h-(p-1-i%p)*4,n)}
+const two=n=>String(n).padStart(2,'0'),stamp=d=>`${two(d.getDate())}.${two(d.getMonth()+1)}.${d.getFullYear()}, ${two(d.getHours())}:${two(d.getMinutes())}`
+function best(){const m=Math.max(0,...S.v.map(v=>+v.views||0));document.querySelectorAll('#plan li').forEach((l,i)=>{const b=l.querySelector('b'),w=m>0&&+S.v[i].views==m;b.className=w?'best':'';b.textContent=`${i+1}. ${S.v[i].name}${w?', eng yaxshisi':''}`})}
+function plan(){$('plan').replaceChildren(...S.v.map((v,i)=>{const l=document.createElement('li'),t=document.createElement('span'),d=document.createElement('div'),b=document.createElement('b'),s=document.createElement('small'),n=document.createElement('input');t.textContent=stamp(when(i));s.textContent=v.hook;d.append(b,s);n.type='number';n.min=0;n.id='views-'+v.id;n.placeholder='Ko\'rishlar';n.setAttribute('aria-label',`${i+1}-variant ko'rishlari`);n.value=v.views;n.oninput=()=>{v.views=n.value;best();save()};l.append(t,d,n);return l}));best()}
+function draw(){S.sel=Math.min(S.sel,S.v.length-1);strip();form();outs();list();plan();save();later()}
+
+// ---- MP4 tayyorlash ----
+async function render(v,tick){const M=Mediabunny,input=new M.Input({source:new M.BlobSource(file),formats:M.ALL_FORMATS}),W=+S.size,H=W*16/9
+ const out=new M.Output({format:new M.Mp4OutputFormat({fastStart:'in-memory'}),target:new M.BufferTarget()})
+ try{const vt=await input.getPrimaryVideoTrack(),at=await input.getPrimaryAudioTrack()
+ if(!vt||!(await vt.canDecode()))throw Error('Brauzer bu videoni ocha olmadi. Boshqa brauzerda yoki H.264 MP4 bilan urinib ko\'ring.')
+ if(!(await M.canEncodeVideo('avc',{width:W,height:H})))throw Error('Bu brauzer MP4 tayyorlay olmaydi. Yangilangan Chrome yoki Safari\'da oching.')
+ const cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d',{alpha:false}),vs=new M.CanvasSource(cv,{codec:'avc',bitrate:W>720?8e6:4.5e6,keyFrameInterval:2})
+ out.addVideoTrack(vs,{frameRate:30})
+ let as=null,sound=at&&await at.canDecode();if(at&&!sound)throw Error('Videoning ovozini ocha olmadim. MP4 (AAC) video bilan urinib ko\'ring.')
+ if(sound){if(!(await M.canEncodeAudio('aac')))MediabunnyAacEncoder.registerAacEncoder();as=new M.AudioBufferSource({codec:'aac',bitrate:128000});out.addAudioTrack(as)}
+ await out.start();const q=segs(v),len=total(v),chk=()=>{if(cancel)throw Error('To\'xtatildi')}
+ const z=Math.min(1,1920/Math.max(vid.videoWidth,vid.videoHeight)),sink=new M.CanvasSink(vt,{width:Math.round(vid.videoWidth*z),height:Math.round(vid.videoHeight*z),fit:'fill',poolSize:2})
+ // manba 60 k/s bo'lsa ham 30 k/s ga bir tekis chiqariladi
+ const video=async()=>{const fps=30,n=Math.round(len*fps),ts=[];for(let i=0;i<n;i++){let t=i/fps;for(const[a,b]of q){if(t<b-a-1e-6||b==q.at(-1)[1]&&a==q.at(-1)[0]){ts.push(Math.min(a+t,b-.001));break}t-=b-a}}
+  let i=0,last=null;for await(const w of sink.canvasesAtTimestamps(ts)){chk();last=w||last;c.fillStyle='#000';c.fillRect(0,0,W,H);if(last)frame(c,W,H,last.canvas,last.canvas.width,last.canvas.height,v,i/fps,len,ts[i]);await vs.add(i/fps,1/fps);i++;tick(i/n)}vs.close()}
+ const audio=async()=>{if(!as)return;const s=new M.AudioBufferSink(at);let rate=0,ch=0
+  const quiet=n=>n>0?as.add(new AudioBuffer({length:n,sampleRate:rate,numberOfChannels:ch})):null
+  for(const[a,b]of q){let pos=0,need=0;for await(const{buffer:f,timestamp:t}of s.buffers(a,b)){chk();rate=f.sampleRate;ch=f.numberOfChannels;need=Math.round((b-a)*rate)
+    const at0=Math.round((t-a)*rate);if(at0>pos+rate*.01){await quiet(at0-pos);pos=at0}
+    const skip=Math.max(0,pos-at0),n=Math.min(f.length-skip,need-pos);if(n<=0)continue
+    const o=new AudioBuffer({length:n,sampleRate:rate,numberOfChannels:ch});for(let k=0;k<ch;k++)o.copyToChannel(f.getChannelData(k).subarray(skip,skip+n),k);await as.add(o);pos+=n}
+   if(rate)await quiet(need-pos)}as.close()}
+ await Promise.all([video(),audio()]);await out.finalize();return new Blob([out.target.buffer],{type:'video/mp4'})
+ }catch(e){try{await out.cancel()}catch{}throw e}finally{input.dispose?.()}}
+async function run(ids){halt();$('talk').disabled=$('shift').disabled=true;busy=true;cancel=false;$('stop').hidden=false;$('edit').inert=true;outs();for(const id of ids)delete done[id]
+ for(const id of ids){if(cancel)break;const v=S.v.find(x=>x.id==id);if(!v)continue;done[id]={p:0};list();try{const copy={...v,secs:+v.secs,zoom:+v.zoom};done[id]={blob:await render(copy,p=>{const e=$('p-'+id);if(e)e.value=p;done[id].p=p})}}catch(e){console.error(e);done[id]={err:e.message||'Tayyorlab bo\'lmadi'}}list()}
+ busy=false;$('talk').disabled=$('shift').disabled=false;$('stop').hidden=true;$('edit').inert=false;outs()}
+let dl=null;window.claude?.use?.('downloads').then(x=>dl=x).catch(()=>{})
+async function get(blob,name){if(dl){try{await dl.save({filename:name,data:blob})}catch(e){$('msg').textContent='Yuklab olinmadi: '+(e.message||'bekor qilindi')}return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)}
+
+// ---- hodisalar ----
+async function open(f){if(!f||busy)return;halt();$('msg').textContent='';const u=URL.createObjectURL(f)
+ const ok=await new Promise(r=>{vid.onloadeddata=()=>r(1);vid.onerror=()=>r(0);vid.src=u;vid.load()})
+ if(!ok||!vid.videoWidth||!isFinite(vid.duration)){URL.revokeObjectURL(u);file=null;url='';dur=DEMO;$('msg').textContent='Bu video ochilmadi. MP4 yoki MOV video tanlang.';draw();return}
+ if(url)URL.revokeObjectURL(url);file=f;url=u;dur=vid.duration;shots={};done={};$('info').textContent=`${f.name}, ${sec(dur)}`;draw();await listen(f);timing();later()}
+$('file').onchange=e=>open(e.target.files[0])
+addEventListener('dragover',e=>e.preventDefault());addEventListener('drop',e=>{e.preventDefault();open(e.dataTransfer.files[0])})
+$('play').onclick=play;$('stop').onclick=()=>cancel=true
+$('all').onclick=()=>run(S.v.map(v=>v.id));$('one').onclick=()=>run([cur().id])
+for(const k of['hook','from','to','tAt','teaser','pos','look','secs','zoom','cta','bg','sub','ask','cap'])$(k).addEventListener('input',e=>{halt();const v=cur();let x=e.target.value
+ if(k=='from'||k=='to'||k=='tAt'){x=x/dur;if(k=='from')x=Math.min(x,Math.max(0,v.to-1/dur));if(k=='to')x=Math.max(x,Math.min(1,v.from+1/dur));e.target.value=x*dur}
+ else if(k=='secs'||k=='zoom'||k=='teaser'||k=='sub')x=+x
+ v[k]=x;if(k!='cap')delete done[v.id];outs();list();plan();save();later()})
+for(const k of['talk','shift'])$(k).oninput=e=>{halt();S[k]=k=='shift'?+e.target.value:e.target.value;if(k=='talk'&&S.talk.trim()&&!S.v.some(v=>v.sub)){S.v.forEach(v=>v.sub=1);form()}
+ for(const v of S.v)if(v.sub&&!busy)delete done[v.id];timing();outs();list();save();later()}
+$('topic').oninput=e=>{S.topic=e.target.value;save()}
+let old=null;$('fill').onclick=()=>{halt();fill();done={};draw()}
+for(const k of['size','fit'])$(k).onchange=e=>{S[k]=e.target.value;if(!busy)done={};list();save();later()}
+for(const k of['day','hour','per'])$(k).oninput=e=>{S[k]=e.target.value;plan();save()}
+$('dup').onclick=()=>{halt();S.v.splice(S.sel+1,0,{...cur(),id:V().id,name:cur().name,views:''});S.sel++;draw()}
+$('del').onclick=()=>{halt();trash=[S.sel,S.v.splice(S.sel,1)[0]];draw()}
+$('undo').onclick=()=>{halt();S.v.splice(trash[0],0,trash[1]);S.sel=trash[0];trash=null;draw()}
+$('copy').onclick=async()=>{const t=S.v.map((v,i)=>`${stamp(when(i))} | ${i+1}-variant (sinama-${i+1}.mp4)\n${v.cap}`).join('\n\n');try{await navigator.clipboard.writeText(t);$('copied').textContent='Nusxalandi'}catch{$('copied').textContent='Brauzer nusxalashga ruxsat bermadi'}}
+const start=d=>{load(d);timing();draw()};const hot=window.claude?.hot;hot?.ready?hot.ready(start):start(hot?.data)
+timing();draw()
+}</script></body></html>
