@@ -34,8 +34,11 @@ Jadval sana bo'yicha tartiblangan; dars raqami kitobdagi tartib (3- va 4-dars ke
 | 23 | 2027-01-08 | 7-bob | Ekvivalentlar qonuni |
 | 24 | 2027-01-09 | 8-bob | Oksidlar va ularning turlari |
 | 25 | 2027-01-11 | 8-bob | Oksidlarning olinishi va xossalari |
+| 26 | 2027-01-15 | 9-bob | Asoslar (tasnifi, olinishi, kimyoviy xossalari) |
+| 27 | 2027-01-16 | 10-bob | Kislotalar (tasnifi, asosligi, kimyoviy xossalari) |
 
-Keyingisi (26-dars, 2027-01-12): 9-bob. Asoslar (tasnifi, olinishi, kimyoviy xossalari).
+Keyingisi (28-dars, 2027-01-18): 11-bob. Tuzlar (tasnifi, eruvchanlik, olinishi, xossalari); so‘ng genetik bog‘lanish.
+2027-01-12 … 01-14 da 10:30 uyachalari reel bilan band (kunlik 3 ta post chegarasi), shuning uchun 26-dars 15-yanvarga tushdi.
 
 ❗ Uslub (Najmiddin, 2026-12-23, 20-darsdan boshlab): darslar QISQA, 1 daqiqada o‘qiladigan bo‘lsin — asosiy qoida, "⚠️" tuzoq, bitta yechilgan misol
 va oxirida "❓ O‘zingiz toping" savoli, javobi `<tg-spoiler>` ichida. Namuna: navbat/2027-01-05 … 2027-01-11 dagi nazariya fayllari.

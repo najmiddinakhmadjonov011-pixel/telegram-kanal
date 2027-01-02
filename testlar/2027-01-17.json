@@ -1,0 +1,484 @@
+{
+  "raqam": 6,
+  "sana": "17-yanvar 2027",
+  "mavzu": "Kislotalar, asoslar, tuzlar",
+  "yopiq": [
+    {
+      "savol": "Qaysi fikrlar to‘g‘ri?\n1) barcha asoslar suvda eriydi; 2) ishqorlar indikatorlarning rangini o‘zgartiradi; 3) Al(OH)₃ kislota va ishqor bilan reaksiyaga kirishadi; 4) KOH qizdirilganda oson parchalanadi",
+      "variantlar": [
+        "2, 3",
+        "1, 2, 3",
+        "1, 2",
+        "2, 3, 4"
+      ],
+      "togri": 0,
+      "izoh": "1) Cu(OH)₂, Fe(OH)₃ erimaydi — noto‘g‘ri; 2) to‘g‘ri; 3) Al(OH)₃ amfoter — to‘g‘ri; 4) KOH qizdirilganda parchalanmaydi — noto‘g‘ri.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 16-savol"
+    },
+    {
+      "savol": "Quyidagi kislotalarning qaysi biri bir asosli?",
+      "variantlar": [
+        "H₂SO₃",
+        "H₃PO₂",
+        "H₃PO₄",
+        "H₃PO₃"
+      ],
+      "togri": 1,
+      "izoh": "H₃PO₂ da metallga almashina oladigan H bitta (ikki H fosforga bog‘langan) → bir asosli. H₃PO₃ — ikki asosli.",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 19-savol"
+    },
+    {
+      "savol": "Cl₂ sovuq NaOH eritmasi bilan reaksiyaga kirishganda qanday tuzlar hosil bo‘ladi?",
+      "variantlar": [
+        "faqat NaClO",
+        "NaCl va NaClO₃",
+        "NaClO₄ va NaCl",
+        "NaCl va NaClO"
+      ],
+      "togri": 3,
+      "izoh": "Sovuqda: Cl₂ + 2NaOH = NaCl + NaClO + H₂O. Issiqda NaCl va NaClO₃ hosil bo‘ladi.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 30-savol"
+    },
+    {
+      "savol": "CuSO₄ eritmasiga mo‘l NH₃ eritmasi qo‘shilsa, nima kuzatiladi?",
+      "variantlar": [
+        "gaz ajraladi, eritma rangsizlanadi",
+        "to‘q ko‘k eritma hosil bo‘ladi",
+        "qora cho‘kma tushadi",
+        "oq cho‘kma tushadi"
+      ],
+      "togri": 1,
+      "izoh": "Avval Cu(OH)₂ cho‘kadi, mo‘l NH₃ da [Cu(NH₃)₄]²⁺ kompleksi hosil bo‘lib, to‘q ko‘k eritma olinadi.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 31-savol"
+    },
+    {
+      "savol": "Cu(NO₃)₂ qizdirilganda qanday moddalar hosil bo‘ladi?",
+      "variantlar": [
+        "CuO, NO₂ va O₂",
+        "Cu(NO₂)₂ va O₂",
+        "CuO va N₂",
+        "Cu, NO₂ va O₂"
+      ],
+      "togri": 0,
+      "izoh": "2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂ (Mg dan Cu gacha bo‘lgan metallar nitratlari — oksid, NO₂ va O₂).",
+      "manba": "kitob/testlar-2-qism.json, 14-mavzu, 35-savol"
+    },
+    {
+      "savol": "NH₄NO₃ ni 200 °C da parchalanishida qanday moddalar hosil bo‘ladi?",
+      "variantlar": [
+        "N₂ va H₂O",
+        "NH₃ va HNO₃ gazlar",
+        "NO₂ va H₂",
+        "N₂O va H₂O"
+      ],
+      "togri": 3,
+      "izoh": "NH₄NO₃ → N₂O + 2H₂O (ichki oksidlanish-qaytarilish).",
+      "manba": "kitob/testlar-2-qism.json, 14-mavzu, 36-savol"
+    },
+    {
+      "savol": "Qaysi fikrlar to‘g‘ri?\n1) H₂SO₄ suyultirilganda suvga kislotani oz-ozdan quyiladi; 2) Cu suyultirilgan HCl bilan reaksiyaga kirishadi; 3) Fe sovuq konsentrlangan H₂SO₄ da passivlanadi; 4) HCl bilan AgNO₃ orasida oq cho‘kma hosil bo‘ladi",
+      "variantlar": [
+        "1, 3, 4",
+        "1, 3",
+        "3, 4",
+        "1, 4"
+      ],
+      "togri": 0,
+      "izoh": "Kislota suvga quyiladi (1), Fe sovuq kons. H₂SO₄ da passivlanadi (3), AgCl oq cho‘kma (4). Cu HCl bilan reaksiyaga kirishmaydi.",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 21-savol"
+    },
+    {
+      "savol": "NaOH, Cu(OH)₂, Fe(OH)₃, KOH, Al(OH)₃, Mg(OH)₂ ichida nechtasi qizdirilganda parchalanadi?",
+      "variantlar": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "togri": 2,
+      "izoh": "Qizdirilganda parchalanadi: Cu(OH)₂, Fe(OH)₃, Al(OH)₃, Mg(OH)₂ — 4 ta. NaOH va KOH parchalanmaydi.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 32-savol"
+    },
+    {
+      "savol": "NaOH, Ba(OH)₂, Fe(OH)₃, KOH, Cu(OH)₂, Ca(OH)₂ ichida nechtasi CuSO₄ eritmasi bilan cho‘kma hosil qilib reaksiyaga kirishadi?",
+      "variantlar": [
+        "6",
+        "4",
+        "5",
+        "3"
+      ],
+      "togri": 1,
+      "izoh": "Cho‘kma: NaOH, KOH, Ca(OH)₂ (Cu(OH)₂) va Ba(OH)₂ (BaSO₄ + Cu(OH)₂) — 4 ta. Fe(OH)₃ va Cu(OH)₂ erimaydi — reaksiya yo‘q.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 33-savol"
+    },
+    {
+      "savol": "HCl bilan reaksiyaga kirishadigan moddalar: Zn, CuO, Na₂CO₃, AgNO₃, Cu, SiO₂, NaOH, CO₂. Nechtasi reaksiyaga kirishadi?",
+      "variantlar": [
+        "5",
+        "6",
+        "4",
+        "3"
+      ],
+      "togri": 0,
+      "izoh": "Reaksiyaga kirishadi: Zn, CuO, Na₂CO₃, AgNO₃, NaOH — 5 ta. Cu, SiO₂, CO₂ — yo‘q.",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 37-savol"
+    },
+    {
+      "savol": "Nechta fikr to‘g‘ri?\n1) Al(OH)₃ ni NaOH ning mo‘l eritmasi eritadi; 2) Mg(OH)₂ ni NaOH eritmasi eritadi; 3) Zn(OH)₂ ham kislota, ham ishqor bilan reaksiyaga kirishadi; 4) Fe(OH)₂ havoda barqaror; 5) NaOH eritmasiga CO₂ yuborilsa, Na₂CO₃ hosil bo‘lishi mumkin",
+      "variantlar": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "togri": 3,
+      "izoh": "To‘g‘ri: 1, 3, 5. Mg(OH)₂ ishqorda erimaydi (2), Fe(OH)₂ havoda Fe(OH)₃ ga oksidlanadi (4).",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 85-savol"
+    },
+    {
+      "savol": "Nechta fikr to‘g‘ri?\n1) sovuq konsentrlangan H₂SO₄ da Al passivlanadi; 2) Cu suyultirilgan H₂SO₄ bilan H₂ ajratadi; 3) HNO₃ bilan metallarning reaksiyasida H₂ ajralmaydi (odatda); 4) HCl bilan AgNO₃ reaksiyasida oq cho‘kma tushadi; 5) H₂SO₃ barqaror kislota",
+      "variantlar": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "togri": 1,
+      "izoh": "To‘g‘ri: 1, 3, 4. Cu suyultirilgan H₂SO₄ dan H₂ ajratmaydi (2), H₂SO₃ beqaror (5).",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 94-savol"
+    },
+    {
+      "savol": "Nechta fikr to‘g‘ri?\n1) Al(OH)₃ mo‘l NaOH da eriydi; 2) Cu(OH)₂ qizdirilganda CuO ga aylanadi; 3) NaHCO₃ ni NaOH o‘rta tuzga aylantiradi; 4) Fe(OH)₂ havoda o‘zgarmaydi; 5) NaCl va KNO₃ eritmalari aralashtirilsa, cho‘kma tushadi",
+      "variantlar": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "togri": 0,
+      "izoh": "To‘g‘ri: 1, 2, 3. Fe(OH)₂ havoda oksidlanadi (4); NaCl + KNO₃ orasida cho‘kma yo‘q (5).",
+      "manba": "kitob/testlar-2-qism.json, 14-mavzu, 92-savol"
+    },
+    {
+      "savol": "Uch xil tuz eritmasiga reagentlar qo‘shildi. 1-eritma: AgNO₃ bilan oq cho‘kma, BaCl₂ bilan cho‘kma yo‘q. 2-eritma: AgNO₃ bilan cho‘kma yo‘q, BaCl₂ bilan oq cho‘kma. 3-eritma: ikkalasi bilan ham oq cho‘kma. Qaysi eritma NaCl?",
+      "variantlar": [
+        "1",
+        "1 va 3",
+        "2",
+        "3"
+      ],
+      "togri": 0,
+      "izoh": "NaCl: AgNO₃ bilan AgCl↓ (oq), BaCl₂ bilan cho‘kma yo‘q → 1-eritma. 2 — sulfat, 3 — xlorid va sulfat.",
+      "manba": "kitob/testlar-2-qism.json, 14-mavzu, 94-savol"
+    },
+    {
+      "savol": "Al + NaOH + H₂O → Na[Al(OH)₄] + H₂ reaksiya tenglashtirilganda barcha koeffitsientlar yig‘indisi qancha?",
+      "variantlar": [
+        "15",
+        "12",
+        "11",
+        "17"
+      ],
+      "togri": 0,
+      "izoh": "2Al + 2NaOH + 6H₂O = 2Na[Al(OH)₄] + 3H₂: 2 + 2 + 6 + 2 + 3 = 15.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 35-savol"
+    },
+    {
+      "savol": "Cl₂ + NaOH (issiq) → NaCl + NaClO₃ + H₂O reaksiya tenglashtirilganda barcha koeffitsientlar yig‘indisi qancha?",
+      "variantlar": [
+        "20",
+        "18",
+        "14",
+        "16"
+      ],
+      "togri": 1,
+      "izoh": "3Cl₂ + 6NaOH = 5NaCl + NaClO₃ + 3H₂O: 3 + 6 + 5 + 1 + 3 = 18.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 37-savol"
+    },
+    {
+      "savol": "KMnO₄ + HCl → KCl + MnCl₂ + Cl₂ + H₂O reaksiya tenglashtirilganda barcha koeffitsientlar yig‘indisi qancha?",
+      "variantlar": [
+        "32",
+        "37",
+        "35",
+        "30"
+      ],
+      "togri": 2,
+      "izoh": "2KMnO₄ + 16HCl = 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O: yig‘indi 35.",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 40-savol"
+    },
+    {
+      "savol": "Zn + HNO₃ (juda suyultirilgan) → Zn(NO₃)₂ + NH₄NO₃ + H₂O reaksiya tenglashtirilganda barcha koeffitsientlar yig‘indisi qancha?",
+      "variantlar": [
+        "20",
+        "24",
+        "18",
+        "22"
+      ],
+      "togri": 3,
+      "izoh": "4Zn + 10HNO₃ = 4Zn(NO₃)₂ + NH₄NO₃ + 3H₂O: 4 + 10 + 4 + 1 + 3 = 22.",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 44-savol"
+    },
+    {
+      "savol": "K₂Cr₂O₇ + HCl → KCl + CrCl₃ + Cl₂ + H₂O reaksiya tenglashtirilganda barcha koeffitsientlar yig‘indisi qancha?",
+      "variantlar": [
+        "24",
+        "29",
+        "31",
+        "27"
+      ],
+      "togri": 1,
+      "izoh": "K₂Cr₂O₇ + 14HCl = 2KCl + 2CrCl₃ + 3Cl₂ + 7H₂O: 1 + 14 + 2 + 2 + 3 + 7 = 29.",
+      "manba": "kitob/testlar-2-qism.json, 14-mavzu, 41-savol"
+    },
+    {
+      "savol": "HCl (M = 36,5 g/mol, bir asosli), H₂SO₄ (M = 98 g/mol, ikki asosli) va X kislota (M = 98 g/mol, uch asosli) berilgan. X ning ekvivalent massasi necha g/mol?",
+      "variantlar": [
+        "49",
+        "98",
+        "36,5",
+        "32,67"
+      ],
+      "togri": 3,
+      "izoh": "X — uch asosli, M = 98 (H₃PO₄): E = 98 / 3 = 32,67 g/mol.",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 98-savol"
+    },
+    {
+      "savol": "200 g 8% li NaOH eritmasi 20% li H₂SO₄ eritmasi bilan neytrallandi. Sarflangan H₂SO₄ eritmasi massasi necha gramm?",
+      "variantlar": [
+        "49",
+        "196",
+        "19,6",
+        "98"
+      ],
+      "togri": 3,
+      "izoh": "m(NaOH) = 16 g = 0,4 mol → H₂SO₄ 0,2 mol = 19,6 g; eritma 19,6 / 0,2 = 98 g. (19,6 — kislota massasini eritma deb olish xatosi.)",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 51-savol"
+    },
+    {
+      "savol": "pH = 13 bo‘lgan 100 ml NaOH eritmasida necha gramm NaOH bor?",
+      "variantlar": [
+        "0,4",
+        "0,04",
+        "4",
+        "0,1"
+      ],
+      "togri": 0,
+      "izoh": "pH = 13 → pOH = 1, [OH⁻] = 0,1 M; 0,1 l da 0,01 mol NaOH = 0,4 g.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 59-savol"
+    },
+    {
+      "savol": "9,6 g NaOH va KOH aralashmasi 7,3 g HCl bilan to‘liq neytrallandi. Aralashmadagi KOH massasi necha gramm?",
+      "variantlar": [
+        "6,4",
+        "4",
+        "4,8",
+        "5,6"
+      ],
+      "togri": 3,
+      "izoh": "40x + 56y = 9,6; x + y = 0,2 (HCl 0,2 mol) → x = 0,1, y = 0,1 → m(KOH) = 5,6 g.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 66-savol"
+    },
+    {
+      "savol": "100 g 8% li NaOH va 100 g 3,65% li HCl eritmalari aralashtirildi. Hosil bo‘lgan eritmadagi NaOH ning massa ulushi necha foiz?",
+      "variantlar": [
+        "2",
+        "8",
+        "4",
+        "1"
+      ],
+      "togri": 0,
+      "izoh": "NaOH 0,2 mol, HCl 0,1 mol → 0,1 mol NaOH ortadi = 4 g; eritma 200 g → 2%.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 69-savol"
+    },
+    {
+      "savol": "0,2 mol AlCl₃ ga 0,7 mol NaOH ta’sir ettirildi. Qoldiq cho‘kma Al(OH)₃ massasi necha gramm? (cho‘kma NaOH ortiqchasida Na[Al(OH)₄] hosil qilib eriydi)",
+      "variantlar": [
+        "7,8",
+        "3,9",
+        "15,6",
+        "0"
+      ],
+      "togri": 0,
+      "izoh": "0,6 mol NaOH → 0,2 mol Al(OH)₃; qolgan 0,1 mol NaOH 0,1 mol Al(OH)₃ ni eritadi → 0,1 · 78 = 7,8 g.",
+      "manba": "kitob/testlar-2-qism.json, 12-mavzu, 70-savol"
+    },
+    {
+      "savol": "9,6 g Cu suyultirilgan HNO₃ bilan reaksiyaga kirishganda ajralgan NO ning hajmi (n.sh.) necha litr?",
+      "variantlar": [
+        "3,36",
+        "1,12",
+        "2,24",
+        "4,48"
+      ],
+      "togri": 2,
+      "izoh": "3Cu + 8HNO₃ → 2NO: n(Cu) = 0,15 mol → n(NO) = 0,1 mol → 2,24 l.",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 59-savol"
+    },
+    {
+      "savol": "10 g Al va Cu aralashmasi HCl bilan ishlanganda 6,72 l (n.sh.) H₂ ajraldi. Aralashmadagi Cu ning massa ulushi necha foiz?",
+      "variantlar": [
+        "35",
+        "54",
+        "27",
+        "46"
+      ],
+      "togri": 3,
+      "izoh": "H₂ ni faqat Al beradi: 0,3 mol H₂ → 0,2 mol Al = 5,4 g; Cu = 4,6 g → 46%.",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 61-savol"
+    },
+    {
+      "savol": "10,2 g Al₂O₃ ni to‘liq eritish uchun 20% li HCl eritmasidan necha gramm kerak?",
+      "variantlar": [
+        "21,9",
+        "219",
+        "109,5",
+        "54,75"
+      ],
+      "togri": 2,
+      "izoh": "Al₂O₃ 0,1 mol → HCl 0,6 mol = 21,9 g; eritma 21,9 / 0,2 = 109,5 g.",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 65-savol"
+    },
+    {
+      "savol": "Zichligi 1,84 g/ml bo‘lgan 98% li H₂SO₄ eritmasining molyar konsentratsiyasi necha mol/l?",
+      "variantlar": [
+        "1,84",
+        "9,2",
+        "18,4",
+        "36,8"
+      ],
+      "togri": 2,
+      "izoh": "C = 1000 · ρ · ω / M = 1000 · 1,84 · 0,98 / 98 = 18,4 mol/l.",
+      "manba": "kitob/testlar-2-qism.json, 13-mavzu, 74-savol"
+    },
+    {
+      "savol": "16,25 g FeCl₃ ga mo‘l AgNO₃ ta’sir ettirilganda hosil bo‘lgan AgCl massasi necha gramm?",
+      "variantlar": [
+        "28,7",
+        "14,35",
+        "16,25",
+        "43,05"
+      ],
+      "togri": 3,
+      "izoh": "n(FeCl₃) = 16,25 / 162,5 = 0,1 mol → 0,3 mol AgCl · 143,5 = 43,05 g.",
+      "manba": "kitob/testlar-2-qism.json, 14-mavzu, 51-savol"
+    },
+    {
+      "savol": "13,3 g NaCl va KCl aralashmasiga mo‘l AgNO₃ ta’sir ettirilganda 28,7 g AgCl hosil bo‘ldi. Aralashmadagi NaCl massasi necha gramm?",
+      "variantlar": [
+        "7,45",
+        "5,85",
+        "11,7",
+        "6,65"
+      ],
+      "togri": 1,
+      "izoh": "n(AgCl) = 0,2 mol: 58,5x + 74,5y = 13,3; x + y = 0,2 → x = 0,1 → m(NaCl) = 5,85 g.",
+      "manba": "kitob/testlar-2-qism.json, 14-mavzu, 52-savol"
+    },
+    {
+      "savol": "Temir plastinka CuSO₄ eritmasiga tushirildi. Plastinka massasi 0,8 g ga ortdi. Cho‘kkan mis massasi necha gramm? (Fe + CuSO₄ → FeSO₄ + Cu)",
+      "variantlar": [
+        "0,8",
+        "6,4",
+        "3,2",
+        "12,8"
+      ],
+      "togri": 1,
+      "izoh": "Fe + CuSO₄ = FeSO₄ + Cu: har 1 mol da plastinka 64 − 56 = 8 g og‘irlashadi → 0,1 mol Cu = 6,4 g.",
+      "manba": "kitob/testlar-2-qism.json, 14-mavzu, 59-savol"
+    }
+  ],
+  "vaqt": "180 daqiqa",
+  "moslashtirish": [
+    {
+      "savol": "Gidroksidni uning xossasi bilan moslashtiring.",
+      "chap": [
+        "Cu(OH)₂",
+        "Fe(OH)₂",
+        "Zn(OH)₂",
+        "Fe(OH)₃"
+      ],
+      "ong": [
+        "qo‘ng‘ir cho‘kma, qizdirilsa Fe₂O₃ hosil qiladi",
+        "ko‘k cho‘kma, qizdirilsa qora oksidga aylanadi",
+        "mo‘l ishqorda eriydigan oq cho‘kma",
+        "oq-yashil cho‘kma, havoda qo‘ng‘irlashadi"
+      ],
+      "javob": "1–B, 2–D, 3–C, 4–A"
+    },
+    {
+      "savol": "Kislotani uning asosligi bilan moslashtiring.",
+      "chap": [
+        "H₃PO₄",
+        "H₃PO₃",
+        "H₃PO₂",
+        "H₄P₂O₇"
+      ],
+      "ong": [
+        "bir asosli",
+        "to‘rt asosli",
+        "uch asosli",
+        "ikki asosli"
+      ],
+      "javob": "1–C, 2–D, 3–A, 4–B"
+    },
+    {
+      "savol": "Tuzni uning turi bilan moslashtiring.",
+      "chap": [
+        "NaHCO₃",
+        "MgOHCl",
+        "KAl(SO₄)₂",
+        "CaOCl₂"
+      ],
+      "ong": [
+        "asosli tuz",
+        "nordon tuz",
+        "aralash tuz",
+        "qo‘sh tuz"
+      ],
+      "javob": "1–B, 2–A, 3–D, 4–C"
+    }
+  ],
+  "ochiq": [
+    {
+      "savol": "200 g 9,8% li H₂SO₄ eritmasiga 12 g NaOH qo‘shildi. Eritmada hosil bo‘lgan NaHSO₄ va Na₂SO₄ ning massalarini (g) toping.",
+      "javob": "n(H₂SO₄) = 19,6 / 98 = 0,2 mol, n(NaOH) = 0,3 mol (nisbat 1,5). Avval 0,2 mol NaHSO₄ (0,2 mol NaOH), qolgan 0,1 mol NaOH 0,1 mol NaHSO₄ ni Na₂SO₄ ga aylantiradi. m(NaHSO₄) = 0,1 · 120 = <b>12</b> g; m(Na₂SO₄) = 0,1 · 142 = <b>14,2</b> g"
+    },
+    {
+      "savol": "0,2 mol H₃PO₄ tutgan eritmaga 0,5 mol NaOH qo‘shildi. Hosil bo‘lgan Na₂HPO₄ va Na₃PO₄ ning massalarini (g) toping.",
+      "javob": "n(NaOH) : n(H₃PO₄) = 2,5 → Na₂HPO₄ (x) va Na₃PO₄ (y): x + y = 0,2; 2x + 3y = 0,5 → x = y = 0,1. m(Na₂HPO₄) = 0,1 · 142 = <b>14,2</b> g; m(Na₃PO₄) = 0,1 · 164 = <b>16,4</b> g"
+    },
+    {
+      "savol": "7,8 g Mg va Al aralashmasi mo‘l xlorid kislotada eritilganda 8,96 l (n.sh.) H₂ ajraldi. Aralashmadagi Al massasini (g) va xuddi shunday aralashma mo‘l NaOH eritmasi bilan ishlanganda ajraladigan gaz hajmini (l, n.sh.) toping.",
+      "javob": "24x + 27y = 7,8; x + 1,5y = 0,4 → y = 0,2 mol Al, x = 0,1 mol Mg. m(Al) = <b>5,4</b> g. Ishqor bilan faqat Al: 2Al + 2NaOH + 6H₂O = 2Na[Al(OH)₄] + 3H₂ → 0,3 mol H₂ = <b>6,72</b> l"
+    },
+    {
+      "savol": "6,72 l (n.sh.) CO₂ 200 g 8% li NaOH eritmasidan to‘liq yutildi. Hosil bo‘lgan eritmadagi Na₂CO₃ va NaHCO₃ ning massa ulushlarini (%) toping (0,01 gacha).",
+      "javob": "n(NaOH) = 0,4 mol, n(CO₂) = 0,3 mol (nisbat 1,33). x + y = 0,3; 2x + y = 0,4 → x = 0,1 mol Na₂CO₃ (10,6 g), y = 0,2 mol NaHCO₃ (16,8 g). m(eritma) = 200 + 13,2 = 213,2 g. ω(Na₂CO₃) = <b>4,97</b>%; ω(NaHCO₃) = <b>7,88</b>%"
+    },
+    {
+      "savol": "25 g CuSO₄·5H₂O suvda eritilib, unga 60 g 10% li NaOH eritmasi qo‘shildi. Hosil bo‘lgan cho‘kma massasini (g) va cho‘kma ajratib olinib qizdirilgandan keyin qolgan qattiq modda massasini (g) toping.",
+      "javob": "n(CuSO₄) = 25 / 250 = 0,1 mol; n(NaOH) = 6 / 40 = 0,15 mol — kam. Cu(OH)₂ = 0,075 mol · 98 = <b>7,35</b> g; Cu(OH)₂ → CuO + H₂O: 0,075 · 80 = <b>6</b> g CuO"
+    }
+  ],
+  "yozma": [
+    {
+      "ball": 25,
+      "savol": "16,1 g ZnSO₄ tutgan 100 g eritmaga 200 g 8,4% li KOH eritmasi qo‘shildi.\na) Sodir bo‘lgan reaksiyalarning tenglamalarini yozing va cho‘kma massasini toping.\nb) Cho‘kma ajratilgach, filtratdagi tuzlarning massa ulushlarini (%) toping.\nc) Cho‘kma massasi eng katta bo‘lishi uchun va cho‘kma to‘liq erib ketishi uchun 8,4% li KOH eritmasidan necha grammdan olish kerak edi?",
+      "yechim": "a) n(ZnSO₄) = 16,1 / 161 = 0,1 mol; n(KOH) = 16,8 / 56 = 0,3 mol.\nZnSO₄ + 2KOH = Zn(OH)₂↓ + K₂SO₄ — 0,1 mol Zn(OH)₂, 0,2 mol KOH sarflandi.\nOrtiqcha 0,1 mol KOH: Zn(OH)₂ + 2KOH = K₂[Zn(OH)₄] — 0,05 mol Zn(OH)₂ eriydi.\nCho‘kma: 0,05 · 99 = 4,95 g.\nb) Filtratda: K₂SO₄ 0,1 mol = 17,4 g; K₂[Zn(OH)₄] 0,05 mol · 211 = 10,55 g.\nm(filtrat) = 100 + 200 − 4,95 = 295,05 g.\nω(K₂SO₄) = 17,4 / 295,05 = 5,90%; ω(K₂[Zn(OH)₄]) = 10,55 / 295,05 = 3,58%.\nTekshiruv: K⁺ 0,2 + 0,1 = 0,3 mol = n(KOH) ✓; Zn 0,05 + 0,05 = 0,1 ✓.\nc) Eng ko‘p cho‘kma — 0,2 mol KOH: 11,2 / 0,084 = 133,3 g eritma.\nTo‘liq erishi — 0,4 mol KOH: 22,4 / 0,084 = 266,7 g eritma.",
+      "baholash": "a) ikki tenglama — 4, amfoterlikni hisobga olish — 3, cho‘kma massasi — 3 (10); b) filtrat massasi — 2, ikki massa ulushi — 3 + 3, tekshiruv — 1 (9); c) 133,3 g — 3, 266,7 g — 3 (6)."
+    },
+    {
+      "ball": 25,
+      "savol": "Mis va temirdan iborat 12 g aralashma mo‘l suyultirilgan xlorid kislota bilan ishlanganda 2,24 l (n.sh.) H₂ ajraldi.\na) Aralashmadagi metallarning massa ulushlarini toping.\nb) Xuddi shunday 12 g aralashma mo‘l suyultirilgan HNO₃ da eritilsa (faqat NO ajraladi, temir Fe(NO₃)₃ ga o‘tadi), necha litr NO ajraladi va necha gramm HNO₃ sarflanadi? Elektron balans bilan tekshiring.\nc) Aralashma sovuq konsentrlangan HNO₃ bilan ishlansa-chi (faqat NO₂ ajraladi)?",
+      "yechim": "a) HCl bilan faqat Fe: Fe + 2HCl = FeCl₂ + H₂ → n(Fe) = 0,1 mol = 5,6 g; Cu = 6,4 g = 0,1 mol.\nω(Fe) = 46,67%, ω(Cu) = 53,33%.\nb) Fe + 4HNO₃ = Fe(NO₃)₃ + NO + 2H₂O: 0,1 mol NO, 0,4 mol HNO₃.\n3Cu + 8HNO₃ = 3Cu(NO₃)₂ + 2NO + 4H₂O: 0,0667 mol NO, 0,2667 mol HNO₃.\nn(NO) = 0,1667 mol → V = 3,73 l; n(HNO₃) = 0,6667 mol → m = 42 g.\nTekshiruv: berilgan e⁻ = 0,1 · 3 + 0,1 · 2 = 0,5 mol; olingan e⁻ = 0,1667 · 3 = 0,5 mol ✓.\nc) Fe sovuq kons. HNO₃ da passivlanadi, faqat Cu: Cu + 4HNO₃ = Cu(NO₃)₂ + 2NO₂ + 2H₂O → 0,2 mol NO₂ = 4,48 l.",
+      "baholash": "a) Faqat Fe reaksiyaga kirishini ko‘rsatish — 3, massa ulushlari — 4 (7); b) ikki tenglama — 4, NO hajmi — 3, HNO₃ massasi — 3, elektron balans — 2 (12); c) passivlanish — 3, NO₂ hajmi — 3 (6)."
+    },
+    {
+      "ball": 25,
+      "savol": "18,4 g CaCO₃ va MgCO₃ aralashmasi to‘liq parchalanguncha qizdirilganda 4,48 l (n.sh.) CO₂ ajraldi.\na) Aralashma tarkibini (massa ulushlarini) toping.\nb) Qolgan oksidlar massasini va ularni to‘liq eritish uchun kerak bo‘ladigan 14,6% li HCl eritmasi massasini toping.\nc) Hosil bo‘lgan eritmadagi tuzlarning massa ulushlarini (%) toping.",
+      "yechim": "a) CaCO₃ = CaO + CO₂; MgCO₃ = MgO + CO₂.\n100x + 84y = 18,4; x + y = 0,2 → x = 0,1 mol CaCO₃ (10 g), y = 0,1 mol MgCO₃ (8,4 g).\nω(CaCO₃) = 54,35%, ω(MgCO₃) = 45,65%.\nb) CaO 5,6 g + MgO 4 g = 9,6 g (tekshiruv: 18,4 − 0,2 · 44 = 9,6 ✓).\nCaO + 2HCl = CaCl₂ + H₂O; MgO + 2HCl = MgCl₂ + H₂O → n(HCl) = 0,4 mol = 14,6 g → eritma 100 g.\nc) m(eritma) = 9,6 + 100 = 109,6 g (gaz ajralmaydi).\nCaCl₂ 0,1 · 111 = 11,1 g → 10,13%; MgCl₂ 0,1 · 95 = 9,5 g → 8,67%.",
+      "baholash": "a) tenglamalar — 3, sistema va yechimi — 4, massa ulushlari — 2 (9); b) oksidlar massasi — 3, HCl eritmasi massasi — 4 (7); c) eritma massasi — 3, ikki massa ulushi — 3 + 3 (9)."
+    }
+  ]
+}

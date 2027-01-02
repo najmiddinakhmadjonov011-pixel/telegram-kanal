@@ -144,7 +144,7 @@ Kuniga ko'pi bilan BITTA quiz to'plami — 5 ta savol (20:00, qo'llanma bilan na
   Postga `"manba": "kitob/testlar-2-qism.json, M-mavzu: n1, n2, ..."` yoz — bir savol ikki marta ishlatilmasin (oldingi `manba`larni tekshir).
 - Kun misoli rasmi: `scripts/story.py post "KUN MISOLI · 3-DARAJA" "<savol>" "A) ..\nB) ..\nC) ..\nD) .." "" navbat/fayllar/kun-misoli-SANA.png`;
   izohda savol, variantlar, `<tg-spoiler>` ichida javob va bosqichma-bosqich yechim, "💡 Usul". Namuna: 2026-12-22T1600-kun-misoli.json.
-- Ishlatilganlar: 1-mavzu — 10–13-dek, 2-mavzu — 14–16-dek, 3-mavzu — 17–23-dek (3-darajalilar deyarli tugadi), 4-mavzu — 23–27-dek (3-daraja zaxira: 46, 48, 69, 71; 70 — 15-dars quizi). Nazariya quizlari 7- va 8-mavzudan ham olindi (8-mavzu: 84, 87, 104 ishlatilgan); haftalik test №3 (testlar/2026-12-27.json) 27-dekabrda Najmiddin so‘rovi bilan u yuborgan Nekov–Jurayev faylidagi 1-diagnostik testga almashtirildi; eski, 21-mavzudan tuzilgan OQR testi chiqmadi — zaxirada: kitob/test-zaxira/oqr-testi-2026-12-27.json. Keyingi hafta 4-mavzu qoldig'i va 5-mavzudan davom et. Haftalik test №4 (testlar/2027-01-03.json) 25–28-mavzulardan (eritmalar, massa ulushi, konsentratsiya, kristallogidratlar) olindi — ishlatilganlari o'sha fayldagi `manba` larda. Haftalik test №5 (testlar/2027-01-10.json) va 9-yanvar 20:00 sertifikat masalasi (111, 80) 29-mavzudan; 29-mavzuning 3-daraja zaxirasi: 19, 74 (shartida gaz hajmi yo'q — olinmasin), 81, 96, 107, 108, 110. Keyingi haftalik test — 30-mavzu (pH) yoki keyingi mavzu.
+- Ishlatilganlar: 1-mavzu — 10–13-dek, 2-mavzu — 14–16-dek, 3-mavzu — 17–23-dek (3-darajalilar deyarli tugadi), 4-mavzu — 23–27-dek (3-daraja zaxira: 46, 48, 69, 71; 70 — 15-dars quizi). Nazariya quizlari 7- va 8-mavzudan ham olindi (8-mavzu: 84, 87, 104 ishlatilgan); haftalik test №3 (testlar/2026-12-27.json) 27-dekabrda Najmiddin so‘rovi bilan u yuborgan Nekov–Jurayev faylidagi 1-diagnostik testga almashtirildi; eski, 21-mavzudan tuzilgan OQR testi chiqmadi — zaxirada: kitob/test-zaxira/oqr-testi-2026-12-27.json. Keyingi hafta 4-mavzu qoldig'i va 5-mavzudan davom et. Haftalik test №4 (testlar/2027-01-03.json) 25–28-mavzulardan (eritmalar, massa ulushi, konsentratsiya, kristallogidratlar) olindi — ishlatilganlari o'sha fayldagi `manba` larda. Haftalik test №5 (testlar/2027-01-10.json) va 9-yanvar 20:00 sertifikat masalasi (111, 80) 29-mavzudan; 29-mavzuning 3-daraja zaxirasi: 19, 74 (shartida gaz hajmi yo'q — olinmasin), 81, 96, 107, 108, 110. Haftalik test №6 (testlar/2027-01-17.json) 12–14-mavzulardan (asoslar, kislotalar, tuzlar) — yopiq savollar manbasi o‘sha faylda; 15-yanvar 20:00 masala (12-mavzu: 65, 72) va 16-yanvar 20:00 sertifikat masalasi (14-mavzu: 55, 73). Keyingi haftalik test — 14-mavzu qoldig‘i (tuzlar, genetik bog‘lanish) yoki 7-mavzu (metallar) / 30-mavzu (pH).
 - 3-mavzu 15-savol olinmadi: HNO₃ da azot valentligi IV (oksidlanish darajasi +5) — kalit noaniq.
 
 ## Mavzular ketma-ketligi
@@ -154,7 +154,7 @@ Kuniga ko'pi bilan BITTA quiz to'plami — 5 ta savol (20:00, qo'llanma bilan na
 3. 21–27 dekabr: Oksidlanish-qaytarilish reaksiyalari ✅
 4. 28-dek – 3-yanvar: Eritmalar va konsentratsiya (massa ulushi, molyar konsentratsiya) ✅
 5. 4–10 yanvar: Elektrolitik dissotsiatsiya, ion almashinish reaksiyalari ✅ (test №5)
-6. Kislotalar, asoslar, tuzlar
+6. 11–17 yanvar: Kislotalar, asoslar, tuzlar ✅ (test №6)
 7. Metallar (umumiy xossalar, ishqoriy metallar)
 8. Nometallar (galogenlar, kislorod, oltingugurt)
 9. Azot va fosfor

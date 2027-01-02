@@ -1,0 +1,11 @@
+{
+  "vaqt": "2027-01-15T20:00:00+05:00",
+  "kanallar": [
+    "@kimyo_noldann"
+  ],
+  "tur": "matn",
+  "manba": "kitob/testlar-2-qism.json, 12-mavzu: 65, 72",
+  "matn": "🧩 <b>Yechimli masalalar · 3-daraja</b>\n<i>Asoslar</i>\n\n<b>1.</b> 7,8 g K 92,4 g suvda eritildi. Hosil bo‘lgan eritmadagi KOH ning massa ulushi necha foiz?\nA) 11,2  B) 22,4  C) 7,8  D) 5,6\n\n<tg-spoiler>✅ Javob: A — 11,2%\n1) 2K + 2H₂O = 2KOH + H₂↑; n(K) = 7,8 / 39 = 0,2 mol.\n2) m(KOH) = 0,2 · 56 = 11,2 g; n(H₂) = 0,1 mol = 0,2 g.\n3) m(eritma) = 7,8 + 92,4 − 0,2 = 100 g → ω = 11,2%.\n⚠️ Vodorod eritmadan chiqib ketadi — uni ayirishni unutmang!</tg-spoiler>\n\n<b>2.</b> 0,1 mol ZnCl₂ ga 0,3 mol NaOH ta’sir ettirildi. Qolgan Zn(OH)₂ cho‘kma massasi necha gramm? (cho‘kma NaOH ortiqchasida eriydi)\nA) 0  B) 4,95  C) 9,9  D) 2,475\n\n<tg-spoiler>✅ Javob: B — 4,95 g\n1) ZnCl₂ + 2NaOH = Zn(OH)₂↓ + 2NaCl: 0,1 mol Zn(OH)₂, 0,2 mol NaOH sarflandi.\n2) Ortiqcha 0,1 mol NaOH: Zn(OH)₂ + 2NaOH = Na₂[Zn(OH)₄] → 0,05 mol Zn(OH)₂ eriydi.\n3) Qoldi 0,05 mol · 99 = 4,95 g.\n⚠️ 9,9 — amfoterlikni unutish, 0 — 1 : 1 nisbat deb hisoblash xatosi.</tg-spoiler>\n\n💡 <b>Usul:</b> Masalada «ortiqcha» reagent bo‘lsa, u qayerga ketishini oxirigacha kuzating; eritma massasida esa chiqib ketgan gaz va cho‘kmani ayiring.\n\n#masala #asoslar\n\n👉 @kimyo_noldann\n📸 Instagram: <a href=\"https://www.instagram.com/akhmadjonov_najmiddin/\">@akhmadjonov_najmiddin</a>",
+  "tugma_matn": "🤖 Shu mavzudan test yechish",
+  "tugma_url": "https://t.me/yosh_kimyogar_bot?start=k-m12"
+}

@@ -1,0 +1,11 @@
+{
+  "vaqt": "2027-01-16T20:00:00+05:00",
+  "kanallar": [
+    "@kimyo_noldann"
+  ],
+  "tur": "matn",
+  "manba": "kitob/testlar-2-qism.json, 14-mavzu: 55, 73",
+  "matn": "🎓 <b>Sertifikat uslubidagi masalalar · 3-daraja</b>\n<i>Tuzlar</i>\n\n<b>1.</b> 19 g Na₂CO₃ va NaHCO₃ aralashmasi qizdirilganda massasi 3,1 g ga kamaydi. Aralashmadagi NaHCO₃ massasi necha gramm?\nA) 10,6  B) 16,8  C) 8,4  D) 4,2\n\n<tg-spoiler>✅ Javob: C — 8,4 g\n1) Qizdirilganda faqat NaHCO₃ parchalanadi: 2NaHCO₃ = Na₂CO₃ + CO₂↑ + H₂O↑.\n2) Har 2 mol (168 g) NaHCO₃ dan 44 + 18 = 62 g gaz va bug‘ chiqadi.\n3) 3,1 / 62 = 0,05 → n(NaHCO₃) = 0,1 mol = 8,4 g.\n🔎 Tekshiruv: Na₂CO₃ = 19 − 8,4 = 10,6 g (0,1 mol).\n⚠️ 4,2 — koeffitsient 2 ni unutish; 10,6 — Na₂CO₃ massasini javob deb olish.</tg-spoiler>\n\n<b>2.</b> Tuzning eruvchanligi 60 °C da 50 g/100 g suv, 20 °C da 20 g/100 g suv. 60 °C da to‘yingan 300 g eritma 20 °C gacha sovutilganda necha gramm tuz kristallanadi?\nA) 30  B) 100  C) 60  D) 40\n\n<tg-spoiler>✅ Javob: C — 60 g\n1) 60 °C da 150 g eritmada 50 g tuz → 300 g eritmada 100 g tuz va 200 g suv.\n2) 20 °C da 200 g suvda 40 g tuz eriydi.\n3) Kristallanadi: 100 − 40 = 60 g.\n⚠️ 30 — faqat 100 g suv uchun hisoblash (50 − 20); 40 — eritmada qolgan tuz.</tg-spoiler>\n\n💡 <b>Usul:</b> Massa kamayishi masalalarida «1 mol uchun kamayish» ni toping; kristallanishda esa suv massasi o‘zgarmaydi — hisobni suvdan boshlang.\n\n📝 Ertaga 20:00 da — haftalik test №6 (milliy sertifikat formatida)!\n\n#sertifikat #masala\n\n👉 @kimyo_noldann\n📸 Instagram: <a href=\"https://www.instagram.com/akhmadjonov_najmiddin/\">@akhmadjonov_najmiddin</a>",
+  "tugma_matn": "🤖 Shu mavzudan test yechish",
+  "tugma_url": "https://t.me/yosh_kimyogar_bot?start=k-m14"
+}

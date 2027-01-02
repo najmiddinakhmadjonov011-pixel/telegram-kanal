@@ -1,0 +1,8 @@
+{
+  "vaqt": "2027-01-16T16:00:00+05:00",
+  "kanallar": [
+    "@kimyo_noldann"
+  ],
+  "tur": "matn",
+  "matn": "👩‍🏫 <b>O‘qituvchilar uchun: qaysi tuz hosil bo‘ladi? — «son o‘qi» usuli</b>\n\nKo‘p negizli kislota yoki CO₂ ishqor bilan reaksiyaga kirishganda o‘quvchilar qaysi tuz chiqishini yodlashga urinadi. Buning o‘rniga doskada bitta <b>son o‘qi</b> chizing: k = n(NaOH) / n(kislota).\n\n📏 H₃PO₄ uchun:\nk ≤ 1 → NaH₂PO₄\n1 &lt; k &lt; 2 → NaH₂PO₄ + Na₂HPO₄\nk = 2 → Na₂HPO₄\n2 &lt; k &lt; 3 → Na₂HPO₄ + Na₃PO₄\nk ≥ 3 → Na₃PO₄\n\n📏 CO₂ uchun: k ≤ 1 → NaHCO₃; 1 &lt; k &lt; 2 → aralash; k ≥ 2 → Na₂CO₃\n\n✏️ Doskada birga yeching: 0,2 mol H₃PO₄ + 0,3 mol NaOH → k = 1,5\nx + y = 0,2 (fosfor bo‘yicha); x + 2y = 0,3 (natriy bo‘yicha)\n→ 0,1 mol NaH₂PO₄ + 0,1 mol Na₂HPO₄\n\n🧠 Ikki tenglama — <b>atomlar balansi</b>: biri kislota qoldig‘i, biri metall bo‘yicha. Bu usul H₂SO₄, H₂S va SO₂ uchun ham ishlaydi.\n\nSinfingizda qaysi nisbatda ko‘p xato qilinadi? 👇\n\n📝 Ertaga 20:00 da — haftalik test №6 (kislotalar, asoslar, tuzlar; milliy sertifikat formatida). O‘quvchilaringizga ham ulashing!\n\n#oqituvchilar #metodika\n\n👉 @kimyo_noldann"
+}
