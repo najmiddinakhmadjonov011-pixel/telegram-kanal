@@ -1,1 +1,9 @@
 __pycache__/
+
+# Reels montaji: katta media fayllar gitga tushmasin (faqat shu papkalarda)
+footage/*
+references/*
+SFX/*
+final/*
+!*/.gitkeep
+_project/
